@@ -1,0 +1,44 @@
+# Statistics
+
+[Home](../../README.md) / [Experimental setup](README.md)
+
+Each method is compared with the plain learner on the same reward, paired by learner and seed, with a correction over the family of comparisons.
+
+## The paired test of RQ1
+
+Two methods of the same learner and seed train on the same 500 layouts, so they are compared run by run.
+
+- Each method is compared with the plain learner on the same [reward](../problem/rewards.md).
+- The pairs are (learner, seed): the learners are taken together, so a method on three learners with ten seeds has 30 pairs.
+- The test flips the signs of the paired differences (a sign-flip test), and the p-values of a family are corrected with Holm.
+- Per learner, the mean difference is reported with its bootstrap interval, and is not tested.
+
+Two families: **interventions** (each method against plain on its reward) and **rewards** (the plain learner and each reward term on joint exit only against the same on the environment reward).
+
+For now the score of a run is on the validation layouts; the final numbers of the article are on the test layouts.
+
+## When a method is "better" in RQ1
+
+Only if both hold:
+
+- the corrected p-value is below 0.05;
+- the mean difference is at least a margin (0.03 on joint success).
+
+Otherwise the result is "not separated", which does not mean "equal".
+
+## When a test is made
+
+Only when all seeds of both methods are finished, so that reading figures seed by seed does not make any test easier. Until then a comparison is "pending".
+
+## What is tested so far
+
+Only [the dead-end termination study](../experiments/dead-end-study.md): 10 seeds, 30 tests. Everything else is an indication.
+
+## The test of the experiments on one layout
+
+The runs of two methods on one layout are not paired, so the dead-end study uses another test: an exact permutation test over the seeds on the share of the run during which the layout is solved, with Holm over the family. A method is "better" only if the corrected p-value is below 0.05 and its interquartile mean is higher by at least 0.1. The test of the [short runs of RQ2](../experiments/rq2-short-runs.md) is of this kind; its family is to be completed.
+
+## See also
+
+- [Metrics](metrics.md)
+- [RQ1: effect](../questions/rq1-effect.md)

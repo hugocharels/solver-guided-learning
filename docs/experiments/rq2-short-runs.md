@@ -1,0 +1,29 @@
+# RQ2: short runs on one layout
+
+[Home](../../README.md) / [Experiments](README.md)
+
+Each method trained on one layout in a short run, to see how fast that layout is learned.
+
+- **Answers:** RQ2
+
+## Design
+
+- **Task.** Each run trains one learner with one method on one of the eight hand-written layouts for 50,000 steps ([the layouts](../problem/layouts.md)).
+- **Evaluation.** Every 1,000 steps the greedy policy plays the layout once ([metrics](../setup/metrics.md)).
+- **Methods.** The plain learner, "plain, dead-end termination", the five reward terms, jump-start, the reverse curriculum and the data intervention of the learner, each on both rewards. Termination is only in the second baseline.
+- **Learners.** The five, with the hand-set settings ([why](../setup/tuning.md)).
+- **Potentials.** [$T^*$ shaping](../interventions/tstar-shaping.md) and the [crossings potential](../interventions/crossings-potential.md) use the learner's discount (0.99) in these runs, not 1.
+- **Size.** 800 runs a seed, 20 seeds planned.
+
+## State
+
+About 10,000 runs are finished; the 20 seeds are not.
+
+## Results
+
+None reported here: the comparisons are tested only when every seed is finished.
+
+## See also
+
+- [RQ2: where](../questions/rq2-where.md)
+- [The layouts](../problem/layouts.md)

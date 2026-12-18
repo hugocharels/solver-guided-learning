@@ -1,0 +1,13 @@
+# Obsidian: the settings of the vault are shared, what belongs to one person's session is not
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Runs
+logs/
