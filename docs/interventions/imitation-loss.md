@@ -40,6 +40,10 @@ No tested result yet.
 
 They are set side by side in a table in [demonstration replay](demonstration-replay.md).
 
+## Code
+
+`add_imitation_loss` in [`sgl/demonstrations.py`](../../sgl/demonstrations.py), where the solver's stream is also defined.
+
 ## See also
 
 - [Demonstration replay](demonstration-replay.md)

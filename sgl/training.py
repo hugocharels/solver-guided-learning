@@ -24,7 +24,7 @@ import numpy as np
 import torch
 from marlenv import Episode, Transition
 
-from . import evaluation, learners, pool
+from . import demonstrations, evaluation, learners, pool
 from .episodes import clock
 from .layouts import TIME_LIMIT
 
@@ -40,6 +40,7 @@ class Run:
     seed: int = 0
     params: dict = field(default_factory=dict)  # settings of the learner, over its defaults (learners.py)
     method: dict = field(default_factory=dict)  # the keyword arguments of `episodes.training`; empty: the plain learner
+    data: dict = field(default_factory=dict)  # a data intervention (demonstrations.py), see `_with_data`; empty: none
     eval_every: int = 50_000
     time_limit: int = TIME_LIMIT
     device: str = "cpu"
@@ -67,27 +68,37 @@ def run(r: Run, out: Path, *, quiet: bool = True) -> dict:
     marl.seed(r.seed)
     env = pool.make(r.train, r.time_limit, **r.method)
     device = torch.device(r.device)
-    trainer = learners.make(r.learner, env, r.params, r.steps).to(device)
+    trainer = _with_data(r, learners.make(r.learner, env, r.params, r.steps)).to(device)
     agent = trainer.make_agent().to(device)
     marl.seed(r.seed, env)
     trainer.randomize()
 
     agents = tuple(f"exit_{i}" for i in range(env.n_agents))
-    evals = _Log(out / "eval.csv", ("time_step", *MEANS, *(f"fit_{k}" for k in MEANS), "wall_s", *agents, *(f"fit_{k}" for k in agents)))
+    evals = _Log(out / "eval.csv", ("time_step", *MEANS, *(f"fit_{k}" for k in MEANS), "wall_s", *agents, *(f"fit_{k}" for k in agents), "gradient_step"))
     train_log = _Log(out / "train.csv", ("time_step", "episode", "score", "length", "joint", "exit_rate", "death", *agents))
     kept = set(evaluation.schedule(r.steps, r.eval_every)[-evaluation.SAVED :])
 
-    def evaluate(time_step: int) -> dict:
+    def evaluate(time_step: int, **extra) -> dict:
         result = evaluation.evaluate(agent, r.evaluation, r.time_limit)
         fit = evaluation.evaluate(agent, r.train, r.time_limit)
         if time_step in kept:
             evaluation.save(agent, out, time_step)
-        evals.write({"time_step": time_step} | result | {f"fit_{k}": v for k, v in fit.items()} | {"wall_s": round(time.monotonic() - started, 3)})
+        evals.write({"time_step": time_step} | result | {f"fit_{k}": v for k, v in fit.items()} | extra | {"wall_s": round(time.monotonic() - started, 3)})
         if not quiet:
             print(f"step {time_step:>9}: joint success {result['joint']:.3f} on {result['n_episodes']} layouts, {fit['joint']:.3f} on the {fit['n_episodes']} training layouts", flush=True)
         return result
 
     try:
+        kind = r.data.get("kind")
+        if kind == "imitation only":  # no step in the environment: the evaluation of step s comes after G s / steps gradient steps
+            imitation = demonstrations.Imitation(trainer, demonstrations.one_pass(r.train, r.time_limit, **r.method))
+            total = learners.gradient_steps(r.learner, r.params, r.steps)
+            for s in evaluation.schedule(r.steps, r.eval_every):
+                imitation.run(total * s // r.steps)
+                final = evaluate(s, gradient_step=imitation.steps)
+            return _final(out, final)
+        if kind == "DQfD":  # before the first step, outside the steps of the run
+            trainer.pretrain(r.data.get("pretrain", min(100_000, learners.gradient_steps(r.learner, r.params, r.steps) // 4)))
         time_step, episode_num = 0, 0
         while time_step < r.steps:
             obs, state = env.reset()
@@ -117,8 +128,34 @@ def run(r: Run, out: Path, *, quiet: bool = True) -> dict:
     finally:
         evals.file.close()
         train_log.file.close()
+    return _final(out, final)
+
+
+def _final(out: Path, final: dict) -> dict:
     with open(out / "eval-final.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(final["episodes"][0]))
         w.writeheader()
         w.writerows(final["episodes"])
     return final
+
+
+def _with_data(r: Run, trainer):
+    """The trainer with the data intervention of the run, `r.data`:
+    {"kind": "demonstration replay", "every": 4}              DQN, VDN, QMIX
+    {"kind": "imitation loss", "every": 4, "weight": 1.0}     IPPO, MAPPO
+    {"kind": "DQfD", "share": 0.25, "weight": 1.0, "margin": 0.8, "pretrain": <gradient steps>}   value-based
+    {"kind": "imitation only"}                                every learner; handled in `run`, the trainer is unchanged"""
+    kind = r.data.get("kind")
+    make_stream = lambda: demonstrations.stream(r.train, r.time_limit, **r.method)  # noqa: E731
+    value_based = r.learner in learners.VALUE_BASED
+    if kind == "demonstration replay":
+        assert value_based, "demonstration replay is for the learners with a replay memory"
+        return demonstrations.add_replay(trainer, make_stream, r.data.get("every", 4))
+    if kind == "imitation loss":
+        assert not value_based, "the imitation loss is for IPPO and MAPPO"
+        return demonstrations.add_imitation_loss(trainer, make_stream, r.data.get("every", 4), r.data.get("weight", 1.0))
+    if kind == "DQfD":
+        assert value_based, "DQfD is for the value-based learners"
+        return demonstrations.add_dqfd(trainer, demonstrations.one_pass(r.train, r.time_limit, **r.method), r.data.get("share", 0.25), r.data.get("weight", 1.0), r.data.get("margin", demonstrations.MARGIN))
+    assert kind in (None, "imitation only"), f"unknown data intervention {kind!r}"
+    return trainer

@@ -48,6 +48,15 @@ def resolve(learner: str, params: dict[str, Any]) -> dict[str, Any]:
     return defaults | params
 
 
+def gradient_steps(learner: str, params: dict[str, Any], steps: int) -> int:
+    """The gradient steps the plain learner makes in a run of `steps` steps: one every `train_every` steps for the
+    value-based learners; for IPPO and MAPPO, per rollout, `epochs` passes over its minibatches."""
+    p = resolve(learner, params)
+    if learner in VALUE_BASED:
+        return steps // p["train_every"]
+    return steps // p["rollout"] * p["epochs"] * -(-p["rollout"] // p["minibatch_size"])
+
+
 def make(learner: str, env, params: dict[str, Any], steps: int):
     """The marl trainer of `learner` for the environment `env`, for a run of `steps` steps."""
     p = resolve(learner, params)

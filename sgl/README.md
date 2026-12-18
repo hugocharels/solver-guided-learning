@@ -15,9 +15,10 @@ The package `sgl` (`from sgl import solver, layouts`). It is added piece by piec
 | [`learners.py`](learners.py) | The five learners, built from `marl` with the settings of a run. | [Learners](../docs/learners/learners.md) |
 | [`evaluation.py`](evaluation.py) | The plain evaluation of a policy (greedy, no solver, no intervention), and the saved networks of a run. | [Metrics](../docs/setup/metrics.md) |
 | [`training.py`](training.py) | One training run: one learner, one method, one seed, with its logs and evaluations. | |
+| [`demonstrations.py`](demonstrations.py) | The solver's stream of episodes and the four data interventions: demonstration replay, the imitation loss, DQfD, imitation only. | [Demonstration replay](../docs/interventions/demonstration-replay.md) |
 | [`layouts.py`](layouts.py) | Reads the layout files, cuts the generated ones in training, validation and test, and can draw them again. | [The layouts](../docs/problem/layouts.md) |
 
-Not here yet: the four data interventions, MAPPO with a critic on the state (level 6), the launcher of the experiments with their settings, the evaluation of saved runs on other layouts, and the statistical tests.
+Not here yet: MAPPO with a critic on the state (level 6), the launcher of the experiments with their settings, the evaluation of saved runs on other layouts, and the statistical tests.
 
 ## Run it
 
@@ -46,7 +47,7 @@ run = training.Run(
 training.run(run, "runs/vdn-tstar-seed0")              # writes train.csv, eval.csv and the last five networks there
 ```
 
-The keys of `method` are the arguments of `episodes.training`: `term`, `strength`, `joint_exit_only`, `discount`, `start`, `curriculum`, `dead_end_termination`.
+The keys of `method` are the arguments of `episodes.training`: `term`, `strength`, `joint_exit_only`, `discount`, `start`, `curriculum`, `dead_end_termination`. A data intervention is given apart, for example `data=dict(kind="demonstration replay", every=4)`; the four kinds are listed in `training._with_data`.
 
 ## The solver, an example
 
