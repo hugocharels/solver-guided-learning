@@ -37,6 +37,10 @@ The event looks the same on every layout (an agent in a blocked beam), so what i
 
 No tested result yet.
 
+## Code
+
+`CooperationBonus` in [`sgl/rewards.py`](../../sgl/rewards.py). A worked example on one layout, step by step: [`figures/reward_example.py`](../../figures/reward_example.py).
+
 ## See also
 
 - [Crossings potential](crossings-potential.md)

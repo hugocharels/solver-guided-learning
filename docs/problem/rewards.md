@@ -25,6 +25,10 @@ What is reported is joint success, which is the same event under both rewards ([
 
 The [step penalty](../interventions/step-penalty.md) on joint exit only: a death ends the episode and stops the cost, and costs nothing else, so dying early is cheaper than waiting.
 
+## Code
+
+[`sgl/environment.py`](../../sgl/environment.py) for the environment reward, `JointExitOnly` in [`sgl/rewards.py`](../../sgl/rewards.py) for joint exit only.
+
 ## See also
 
 - [The environment (LLE)](environment.md)

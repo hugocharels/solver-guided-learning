@@ -13,6 +13,7 @@ T* ignores the time limit of the episode. The search lists every state, so it is
 with two agents has a few hundred states.
 """
 
+import functools
 import itertools
 import math
 from collections import deque
@@ -132,3 +133,30 @@ def crossings_left(world: World, table: Table) -> Table:
     worst = max(crossings.values())
     world.reset()
     return {k: crossings.get(k, worst) for k in table}
+
+
+# ---- for any layout
+
+@functools.cache
+def t_star_of(layout: str):
+    """T* of a layout, computed once per process: the table of `t_star` for a small layout, the array of
+    `dense_solver.py` for a layout with more than two agents or more than 25 tiles. Both answer `table[key]`."""
+    world = World(layout)
+    if world.n_agents > 2 or world.width * world.height > 25:
+        from .dense_solver import DenseTable
+
+        return DenseTable(layout)
+    return t_star(world)
+
+
+@functools.cache
+def crossings_left_of(layout: str):
+    """The crossings left of a layout, computed once per process (see `t_star_of`). Answers `crossings[key]`."""
+    table = t_star_of(layout)
+    world = World(layout)
+    if isinstance(table, dict):
+        return crossings_left(world, table)
+    from .dense_solver import DenseCrossings
+
+    world.reset()
+    return DenseCrossings(table, key(world.get_state()))

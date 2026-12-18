@@ -53,6 +53,10 @@ It should help most where the solution is long or the help comes late.
 
 No tested result yet.
 
+## Code
+
+`TStarShaping` in [`sgl/rewards.py`](../../sgl/rewards.py). A worked example on one layout, step by step: [`figures/reward_example.py`](../../figures/reward_example.py).
+
 ## References
 
 - **Ng, Harada and Russell (1999).** Andrew Y. Ng, Daishi Harada, Stuart Russell. *Policy Invariance under Reward Transformations: Theory and Application to Reward Shaping*. Proceedings of the Sixteenth International Conference on Machine Learning (ICML).

@@ -48,6 +48,10 @@ It marks the bottleneck and leaves the rest of the path to the learner, so there
 
 No tested result yet.
 
+## Code
+
+`CrossingsPotential` in [`sgl/rewards.py`](../../sgl/rewards.py). A worked example on one layout, step by step: [`figures/reward_example.py`](../../figures/reward_example.py).
+
 ## See also
 
 - [The solver](../problem/solver.md)
