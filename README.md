@@ -87,7 +87,7 @@ No result is reported before its runs are finished, and a comparison is called "
 | `figures/` | The pictures that are not drawn from results: the layouts, the diagrams, the worked examples. Used by the article and by the notes. |
 | `pdf/` | `main.pdf`, the compiled article. |
 | [`results/`](results/README.md) | One folder per experiment: the table of its runs, the script that draws its figures, and the figures. |
-| [`sgl/`](sgl/README.md) | The code, a Python package, added piece by piece: for now the solvers, the layouts, every intervention, the five learners, the training loop and the experiments of the article. `tests/` has its tests. |
+| [`sgl/`](sgl/README.md) | The code, a Python package, added piece by piece: for now the solvers, the layouts, every intervention, the five learners, the training loop, the experiments of the article, and the code that turns runs into tables and tests. `tests/` has its tests. |
 | `pyproject.toml`, `uv.lock` | The libraries the code needs, and their exact versions ([install](#install)). |
 | [`layouts/`](layouts/README.md) | The layouts as text files: the 6,000 generated ones, the hand-written ones, level 6. |
 | `.obsidian/` | The settings of the vault, shared so that everyone sees the same thing. The files that describe one person's open tabs are not in git. |

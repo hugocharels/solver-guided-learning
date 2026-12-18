@@ -17,9 +17,11 @@ The package `sgl` (`from sgl import solver, layouts`). It is added piece by piec
 | [`training.py`](training.py) | One training run: one learner, one method, one seed, with its logs and evaluations. | |
 | [`demonstrations.py`](demonstrations.py) | The solver's stream of episodes and the four data interventions: demonstration replay, the imitation loss, DQfD, imitation only. | [Demonstration replay](../docs/interventions/demonstration-replay.md) |
 | [`experiments.py`](experiments.py) | The experiments of the article: the runs each one is made of, the settings of the learners, and the command that runs them. | [Experiments](../docs/experiments/experiments.md), [tuning](../docs/setup/tuning.md) |
+| [`results.py`](results.py) | From the folders of the runs to the tables of `results/`: every evaluation of every run, the saved networks played on the validation or test layouts, and the tests of RQ1. | [Metrics](../docs/setup/metrics.md) |
+| [`statistics.py`](statistics.py) | The two statistical tests over seeds, the Holm correction, and the rule for "better". | [Statistics](../docs/setup/statistics.md) |
 | [`layouts.py`](layouts.py) | Reads the layout files, cuts the generated ones in training, validation and test, and can draw them again. | [The layouts](../docs/problem/layouts.md) |
 
-Not here yet: MAPPO with a critic on the state (level 6), the evaluation of saved runs on other layouts, and the statistical tests.
+Not here yet: MAPPO with a critic on the state (level 6).
 
 ## Run it
 
@@ -42,6 +44,16 @@ uv run python -m sgl.experiments run rq2-short-runs --only "reference/vdn/*" --j
 ```
 
 The experiments are `tuning`, `rq1`, `rq2-short-runs`, `dead-end-study` and `level-6`. A run is written in `runs/<experiment>/<name>/seed-<seed>/` (not in git) and skipped when it is finished there.
+
+## From the runs to the tables
+
+```
+uv run python -m sgl.results collect rq1                  # results/rq1/curves.csv: every evaluation of every finished run
+uv run python -m sgl.results final rq1 --on validation    # the saved networks of each run on the validation layouts
+uv run python -m sgl.results final rq1 --on test --open-test   # the final numbers: only once
+uv run python -m sgl.results tests rq1                    # results/rq1/tests.csv: the paired tests
+uv run python results/dead-end-study/tests.py             # the tests of the dead-end study, from its table
+```
 
 ## A training run
 

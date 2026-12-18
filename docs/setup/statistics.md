@@ -38,6 +38,10 @@ Only [the dead-end termination study](../experiments/dead-end-study.md): 10 seed
 
 The runs of two methods on one layout are not paired, so the dead-end study uses another test: an exact permutation test over the seeds on the share of the run during which the layout is solved, with Holm over the family. A method is "better" only if the corrected p-value is below 0.05 and its interquartile mean is higher by at least 0.1. The test of the [short runs of RQ2](../experiments/rq2-short-runs.md) is of this kind; its family is to be completed.
 
+## Code
+
+[`sgl/statistics.py`](../../sgl/statistics.py). The tests of the dead-end study: [`results/dead-end-study/tests.py`](../../results/dead-end-study/tests.py). The tests of RQ1: `rq1_tests` in [`sgl/results.py`](../../sgl/results.py).
+
 ## See also
 
 - [Metrics](metrics.md)

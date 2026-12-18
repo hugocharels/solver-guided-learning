@@ -26,4 +26,6 @@ The top of each `plot.py` says what the columns of its table are and what each f
 
 A table has one row per run and evaluation: the learner, the method, the seed, the training step, and `joint`, which is 1 when the greedy policy solves the layout at that evaluation. They are copies of the tables written by the training code, with readable names and only the columns the figures use. The table of the short runs is compressed because it has 498,600 rows.
 
-`dead-end-study/tests.csv` is the result of the statistical test of that study ([statistics](../docs/setup/statistics.md)); the code of the test is not here yet.
+`dead-end-study/tests.csv` is the result of the statistical test of that study ([statistics](../docs/setup/statistics.md)). It is written by `dead-end-study/tests.py` from `curves.csv`: `uv run python results/dead-end-study/tests.py`.
+
+New runs made with this repository are turned into such tables by [`sgl/results.py`](../sgl/results.py).
