@@ -2,7 +2,7 @@
 
 [Home](../README.md)
 
-The layouts of the study, as text files in the format of LLE. They are described in [the layouts](../docs/problem/layouts.md) and read by [`src/sgl/layouts.py`](../src/sgl/layouts.py).
+The layouts of the study, as text files in the format of LLE. They are described in [the layouts](../docs/problem/layouts.md) and read by [`sgl/layouts.py`](../sgl/layouts.py).
 
 | Path | What it is |
 | --- | --- |

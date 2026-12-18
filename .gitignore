@@ -11,3 +11,6 @@ __pycache__/
 
 # Runs
 logs/
+
+# The arrays of the solver of large layouts (sgl/dense_solver.py), built on demand
+cache/

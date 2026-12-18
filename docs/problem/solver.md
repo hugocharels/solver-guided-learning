@@ -31,7 +31,7 @@ The exhaustive solver lists the states reached from the start by playing every j
 
 ## Code
 
-[`src/sgl/solver.py`](../../src/sgl/solver.py): the exact solver of a small layout. The solver of level 6 is not in the repository yet.
+[`sgl/solver.py`](../../sgl/solver.py): the exact solver of a small layout. [`sgl/dense_solver.py`](../../sgl/dense_solver.py): the solver of level 6.
 
 ## See also
 

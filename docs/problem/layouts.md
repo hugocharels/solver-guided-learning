@@ -66,7 +66,7 @@ Used in [the dead-end termination study](../experiments/dead-end-study.md).
 
 ## Files and code
 
-The layouts are text files in [`layouts/`](../../layouts/README.md), read by [`src/sgl/layouts.py`](../../src/sgl/layouts.py). Their pictures are drawn by [`figures/draw_layouts.py`](../../figures/draw_layouts.py).
+The layouts are text files in [`layouts/`](../../layouts/README.md), read by [`sgl/layouts.py`](../../sgl/layouts.py). Their pictures are drawn by [`figures/draw_layouts.py`](../../figures/draw_layouts.py).
 
 ## See also
 

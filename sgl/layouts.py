@@ -12,7 +12,7 @@ only when asked for by name: `split("test", open_test=True)`.
 from collections.abc import Iterator
 from pathlib import Path
 
-FOLDER = Path(__file__).resolve().parents[2] / "layouts"
+FOLDER = Path(__file__).resolve().parents[1] / "layouts"
 SPLITS = {"train": range(0, 5000), "validation": range(5000, 5500), "test": range(5500, 6000)}
 HAND_WRITTEN = ("reference", "temptation", "exposure", "detour", "hazard", "late-help", "mutual-dependence", "crossed-exit")
 DEAD_END_STUDY = ("beside-exit", "between-exits", "three-exits", "exit-on-path", "hold-the-beam", "door")

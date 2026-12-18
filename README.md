@@ -1,6 +1,6 @@
 # Solver-guided learning
 
-Notes and paper of the article _Solver-Guided Learning for Required Cooperation_, which is in progress: [the current draft](pdf/main.pdf). The code is added piece by piece in [`src/`](src/README.md).
+Notes and paper of the article _Solver-Guided Learning for Required Cooperation_, which is in progress: [the current draft](pdf/main.pdf). The code is added piece by piece in [`sgl/`](sgl/README.md).
 
 Two agents in the [Laser Learning Environment](https://github.com/yamoling/lle) (LLE) must both reach an exit, and one has to block a laser so the other can cross. A [solver](docs/problem/solver.md) knows, for every state, how many steps are left to joint success. This project uses that knowledge **during training only** to help multi-agent reinforcement learning: the trained agents are then evaluated on their own, without the solver or any intervention.
 
@@ -87,9 +87,22 @@ No result is reported before its runs are finished, and a comparison is called "
 | `figures/` | The pictures that are not drawn from results: the layouts, the diagrams, the worked examples. Used by the article and by the notes. |
 | `pdf/` | `main.pdf`, the compiled article. |
 | [`results/`](results/README.md) | One folder per experiment: the table of its runs, the script that draws its figures, and the figures. |
-| [`src/`](src/README.md) | The code, added piece by piece: for now the solver and the layouts. `tests/` has its tests, `pyproject.toml` its one dependency. |
+| [`sgl/`](sgl/README.md) | The code, a Python package, added piece by piece: for now the two solvers and the layouts. `tests/` has its tests. |
+| `pyproject.toml`, `uv.lock` | The libraries the code needs, and their exact versions ([install](#install)). |
 | [`layouts/`](layouts/README.md) | The layouts as text files: the 6,000 generated ones, the hand-written ones, level 6. |
 | `.obsidian/` | The settings of the vault, shared so that everyone sees the same thing. The files that describe one person's open tabs are not in git. |
+
+## Install
+
+One command makes the environment, in the folder `.venv` of the repository:
+
+```
+uv sync
+```
+
+It needs [uv](https://docs.astral.sh/uv/) and git, and downloads Python if needed. It installs what [`pyproject.toml`](pyproject.toml) lists: the Laser Learning Environment 2.13.0, `multi-agent-rlenv` 4.4.0, PyTorch, and `marl`, the library of the learners, taken from [its repository](https://github.com/yamoling/marl) at the commit the experiments were run with. `uv.lock` records the exact version of every library, so everyone gets the same ones. The environment takes about 1.7 GB.
+
+Then run anything with `uv run`, for example the tests: `uv run pytest`.
 
 ## Compile the article
 

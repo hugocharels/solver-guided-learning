@@ -14,7 +14,7 @@ Level 6 of LLE is 13x12 with four agents and three lasers. Its four gems are rem
 
 ## The solver
 
-$T^*$ is computed once for every placement of the four agents (about $3.6 \times 10^8$ states), backwards from the goal states, and kept in a file the runs share ([the solver](../problem/solver.md)).
+$T^*$ is computed once for every placement of the four agents (about $3.6 \times 10^8$ states), backwards from the goal states, and kept in a file the runs share ([the solver](../problem/solver.md); code: [`sgl/dense_solver.py`](../../sgl/dense_solver.py)).
 
 ## Design
 
