@@ -8,6 +8,7 @@ dependencies = [
   "multi-agent-rlenv==4.4.0",            # the interface between LLE and the learners
   "marl",                                # the learners (DQN, VDN, QMIX, IPPO, MAPPO), from its repository, see below
   "torch",
+  "scipy",                               # the interquartile mean of the statistics
 ]
 
 [dependency-groups]
@@ -27,6 +28,6 @@ testpaths = ["tests"]
 # The three others are libraries marl needs that are not on PyPI either.
 [tool.uv.sources]
 marl = { git = "https://github.com/yamoling/marl.git", rev = "1022bfaa" }
-smac = { git = "https://github.com/oxwhirl/smac.git" }
+smac = { git = "https://github.com/oxwhirl/smac.git", rev = "d6aab33" }
 pysc2 = { git = "https://github.com/google-deepmind/pysc2.git", rev = "0df53d3" }
 critdd = { git = "https://github.com/mirkobunse/critdd", rev = "0d5422d" }

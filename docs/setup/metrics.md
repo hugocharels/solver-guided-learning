@@ -22,6 +22,7 @@ The final numbers of the article are on the test layouts, which are used for no 
 Every 1,000 steps the greedy policy plays the layout once. Policy and environment are deterministic, so the layout is solved or not at that evaluation.
 
 - The **learning curve** of a method on a layout is the share of the seeds that solve it at each evaluation.
+- The figures of the short runs also give the **share of the seeds whose last evaluation solves the layout**, which says where the runs end, not how fast they got there.
 - One number summarizes a run: the **share of the run during which the layout is solved**, the share of its evaluations at which the layout is solved. It is 1 when solved from the first evaluation on and 0 when never solved, so the mean over seeds is always defined (a "number of steps to solve" is not, when some runs never solve).
 
 ## Level 6

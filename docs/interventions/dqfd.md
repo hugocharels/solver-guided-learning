@@ -43,9 +43,6 @@ They are set side by side in a table in [demonstration replay](demonstration-rep
 
 `add_dqfd` in [`sgl/demonstrations.py`](../../sgl/demonstrations.py), where the solver's stream is also defined.
 
-## References
-
-- **Hester et al. (2018).** Todd Hester, Matej Vecerik, Olivier Pietquin, Marc Lanctot, Tom Schaul, Bilal Piot, Dan Horgan, John Quan, Andrew Sendonaris, Gabriel Dulac-Arnold, Ian Osband, John Agapiou, Joel Z. Leibo, Audrunas Gruslys. *Deep Q-learning from Demonstrations*. Proceedings of the AAAI Conference on Artificial Intelligence. <https://doi.org/10.1609/aaai.v32i1.11757>
 
 ## See also
 

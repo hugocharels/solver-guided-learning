@@ -15,6 +15,7 @@ Files written in the folder of the run:
 """
 
 import csv
+import shutil
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -35,7 +36,7 @@ MEANS = ("joint", "exit_rate", "death", "score", "length", "n_episodes")
 class Run:
     learner: str
     train: list[str]  # the training layouts
-    evaluation: list[str]  # the layouts of the evaluations, never trained on
+    evaluation: list[str]  # the layouts of the evaluations: unseen ones in RQ1, the training layout itself in the runs on one layout
     steps: int
     seed: int = 0
     params: dict = field(default_factory=dict)  # settings of the learner, over its defaults (learners.py)
@@ -44,7 +45,6 @@ class Run:
     eval_every: int = 50_000
     time_limit: int = TIME_LIMIT
     device: str = "cpu"
-    threads: int = 1
 
 
 class _Log:
@@ -62,8 +62,9 @@ def run(r: Run, out: Path, *, quiet: bool = True) -> dict:
     """Train, evaluate, save. Returns the last evaluation."""
     started = time.monotonic()
     out = Path(out)
+    shutil.rmtree(out / "checkpoints", ignore_errors=True)  # a run that was stopped starts again from zero
     out.mkdir(parents=True, exist_ok=True)
-    torch.set_num_threads(r.threads)
+    torch.set_num_threads(1)
     clock.steps = 0
     marl.seed(r.seed)
     env = pool.make(r.train, r.time_limit, **r.method)
@@ -80,7 +81,7 @@ def run(r: Run, out: Path, *, quiet: bool = True) -> dict:
 
     def evaluate(time_step: int, **extra) -> dict:
         result = evaluation.evaluate(agent, r.evaluation, r.time_limit)
-        fit = evaluation.evaluate(agent, r.train, r.time_limit)
+        fit = result if r.train == r.evaluation else evaluation.evaluate(agent, r.train, r.time_limit)
         if time_step in kept:
             evaluation.save(agent, out, time_step)
         evals.write({"time_step": time_step} | result | {f"fit_{k}": v for k, v in fit.items()} | extra | {"wall_s": round(time.monotonic() - started, 3)})

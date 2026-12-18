@@ -1,0 +1,31 @@
+layout,learner,method,seed,episodes,steps,steps_after,share_after,solved
+beside exit,DQN,"plain, dead-end termination",0,82580,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",0,97615,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",0,98200,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",0,70195,100000,0,0.0,0.0
+beside exit,VDN,"plain, dead-end termination",0,13913,100000,0,0.0,0.74
+between exits,DQN,"plain, dead-end termination",0,89384,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",0,99270,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",0,98507,100000,0,0.0,0.0
+between exits,QMIX,"plain, dead-end termination",0,68961,100000,0,0.0,0.0
+between exits,VDN,"plain, dead-end termination",0,12582,100000,0,0.0,0.86
+door,DQN,"plain, dead-end termination",0,44405,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",0,49237,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",0,49097,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",0,40180,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",0,41966,100000,0,0.0,0.0
+exit on path,DQN,"plain, dead-end termination",0,84298,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",0,96645,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",0,98516,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",0,76436,100000,0,0.0,0.0
+exit on path,VDN,"plain, dead-end termination",0,58108,100000,0,0.0,0.18
+hold the beam,DQN,"plain, dead-end termination",0,84231,100000,0,0.0,0.0
+hold the beam,IPPO,"plain, dead-end termination",0,30845,100000,0,0.0,0.8
+hold the beam,MAPPO,"plain, dead-end termination",0,27034,100000,0,0.0,0.85
+hold the beam,QMIX,"plain, dead-end termination",0,14866,100000,0,0.0,0.84
+hold the beam,VDN,"plain, dead-end termination",0,11988,100000,0,0.0,0.86
+three exits,DQN,"plain, dead-end termination",0,91853,100000,0,0.0,0.0
+three exits,IPPO,"plain, dead-end termination",0,99289,100000,0,0.0,0.0
+three exits,MAPPO,"plain, dead-end termination",0,99236,100000,0,0.0,0.0
+three exits,QMIX,"plain, dead-end termination",0,24582,100000,0,0.0,0.46
+three exits,VDN,"plain, dead-end termination",0,12964,100000,0,0.0,0.84

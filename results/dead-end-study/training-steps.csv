@@ -1,0 +1,601 @@
+layout,learner,method,seed,episodes,steps,steps_after,share_after,solved
+beside exit,DQN,plain,0,4221,100000,86354,0.8635,0.0
+beside exit,DQN,plain,1,4229,100000,89393,0.8939,0.0
+beside exit,DQN,plain,2,4208,100000,90055,0.9005,0.0
+beside exit,DQN,plain,3,4222,100000,80386,0.8039,0.0
+beside exit,DQN,plain,4,4200,100000,89195,0.892,0.0
+beside exit,DQN,plain,5,4240,100000,89948,0.8995,0.0
+beside exit,DQN,plain,6,4212,100000,89370,0.8937,0.0
+beside exit,DQN,plain,7,4245,100000,90055,0.9005,0.0
+beside exit,DQN,plain,8,4254,100000,89907,0.8991,0.0
+beside exit,DQN,plain,9,4187,100000,81620,0.8162,0.0
+beside exit,DQN,"plain, dead-end termination",0,7845,100000,0,0.0,0.84
+beside exit,DQN,"plain, dead-end termination",1,18763,100000,0,0.0,0.67
+beside exit,DQN,"plain, dead-end termination",2,27157,100000,0,0.0,0.0
+beside exit,DQN,"plain, dead-end termination",3,31502,100000,0,0.0,0.0
+beside exit,DQN,"plain, dead-end termination",4,34532,100000,0,0.0,0.0
+beside exit,DQN,"plain, dead-end termination",5,19327,100000,0,0.0,0.23
+beside exit,DQN,"plain, dead-end termination",6,31405,100000,0,0.0,0.0
+beside exit,DQN,"plain, dead-end termination",7,26950,100000,0,0.0,0.04
+beside exit,DQN,"plain, dead-end termination",8,24273,100000,0,0.0,0.47
+beside exit,DQN,"plain, dead-end termination",9,34878,100000,0,0.0,0.0
+beside exit,IPPO,plain,0,4072,100000,95564,0.9556,0.0
+beside exit,IPPO,plain,1,4046,100000,95699,0.957,0.0
+beside exit,IPPO,plain,2,4100,100000,92908,0.9291,0.0
+beside exit,IPPO,plain,3,4116,100000,95274,0.9527,0.0
+beside exit,IPPO,plain,4,4031,100000,95193,0.9519,0.0
+beside exit,IPPO,plain,5,4096,100000,93704,0.937,0.0
+beside exit,IPPO,plain,6,4039,100000,95470,0.9547,0.0
+beside exit,IPPO,plain,7,4083,100000,95392,0.9539,0.0
+beside exit,IPPO,plain,8,4053,100000,95633,0.9563,0.0
+beside exit,IPPO,plain,9,4034,100000,95683,0.9568,0.0
+beside exit,IPPO,"plain, dead-end termination",0,40148,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",1,23552,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",2,75357,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",3,47166,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",4,8261,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",5,21816,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",6,17561,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",7,16474,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",8,23278,100000,0,0.0,0.0
+beside exit,IPPO,"plain, dead-end termination",9,8838,100000,0,0.0,0.0
+beside exit,MAPPO,plain,0,4047,100000,95775,0.9577,0.0
+beside exit,MAPPO,plain,1,4037,100000,95364,0.9536,0.0
+beside exit,MAPPO,plain,2,4027,100000,95695,0.9569,0.0
+beside exit,MAPPO,plain,3,4036,100000,95305,0.953,0.0
+beside exit,MAPPO,plain,4,4023,100000,95757,0.9576,0.0
+beside exit,MAPPO,plain,5,4043,100000,95403,0.954,0.0
+beside exit,MAPPO,plain,6,4124,100000,95453,0.9545,0.0
+beside exit,MAPPO,plain,7,4116,100000,94796,0.948,0.0
+beside exit,MAPPO,plain,8,4106,100000,95469,0.9547,0.0
+beside exit,MAPPO,plain,9,4080,100000,95521,0.9552,0.0
+beside exit,MAPPO,"plain, dead-end termination",0,79539,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",1,54337,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",2,59747,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",3,69976,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",4,43982,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",5,54962,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",6,28358,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",7,67672,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",8,45175,100000,0,0.0,0.0
+beside exit,MAPPO,"plain, dead-end termination",9,30401,100000,0,0.0,0.0
+beside exit,QMIX,plain,0,4224,100000,91217,0.9122,0.0
+beside exit,QMIX,plain,1,4192,100000,86271,0.8627,0.0
+beside exit,QMIX,plain,2,4192,100000,88896,0.889,0.0
+beside exit,QMIX,plain,3,4224,100000,82513,0.8251,0.0
+beside exit,QMIX,plain,4,4151,100000,85068,0.8507,0.0
+beside exit,QMIX,plain,5,4179,100000,93001,0.93,0.0
+beside exit,QMIX,plain,6,4249,100000,91195,0.912,0.0
+beside exit,QMIX,plain,7,4195,100000,90627,0.9063,0.0
+beside exit,QMIX,plain,8,4233,100000,81560,0.8156,0.0
+beside exit,QMIX,plain,9,4172,100000,73757,0.7376,0.0
+beside exit,QMIX,"plain, dead-end termination",0,4779,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",1,21907,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",2,4586,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",3,4584,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",4,6082,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",5,4670,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",6,7104,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",7,4536,100000,0,0.0,0.0
+beside exit,QMIX,"plain, dead-end termination",8,7422,100000,0,0.0,0.64
+beside exit,QMIX,"plain, dead-end termination",9,10669,100000,0,0.0,0.0
+beside exit,VDN,plain,0,4222,100000,79770,0.7977,0.0
+beside exit,VDN,plain,1,4213,100000,80859,0.8086,0.0
+beside exit,VDN,plain,2,4229,100000,84327,0.8433,0.0
+beside exit,VDN,plain,3,4230,100000,82263,0.8226,0.0
+beside exit,VDN,plain,4,4235,100000,85782,0.8578,0.0
+beside exit,VDN,plain,5,4241,100000,85127,0.8513,0.0
+beside exit,VDN,plain,6,4265,100000,83305,0.833,0.0
+beside exit,VDN,plain,7,4273,100000,82687,0.8269,0.0
+beside exit,VDN,plain,8,5575,100000,29569,0.2957,0.36
+beside exit,VDN,plain,9,4247,100000,77555,0.7755,0.0
+beside exit,VDN,"plain, dead-end termination",0,6851,100000,0,0.0,0.8
+beside exit,VDN,"plain, dead-end termination",1,6467,100000,0,0.0,0.54
+beside exit,VDN,"plain, dead-end termination",2,10047,100000,0,0.0,0.67
+beside exit,VDN,"plain, dead-end termination",3,8690,100000,0,0.0,0.33
+beside exit,VDN,"plain, dead-end termination",4,5532,100000,0,0.0,0.0
+beside exit,VDN,"plain, dead-end termination",5,7729,100000,0,0.0,0.79
+beside exit,VDN,"plain, dead-end termination",6,4926,100000,0,0.0,0.0
+beside exit,VDN,"plain, dead-end termination",7,9816,100000,0,0.0,0.33
+beside exit,VDN,"plain, dead-end termination",8,4877,100000,0,0.0,0.0
+beside exit,VDN,"plain, dead-end termination",9,6607,100000,0,0.0,0.58
+between exits,DQN,plain,0,4344,100000,92494,0.9249,0.0
+between exits,DQN,plain,1,4297,100000,92309,0.9231,0.0
+between exits,DQN,plain,2,4351,100000,89183,0.8918,0.0
+between exits,DQN,plain,3,4335,100000,90958,0.9096,0.0
+between exits,DQN,plain,4,4288,100000,89732,0.8973,0.0
+between exits,DQN,plain,5,4368,100000,87044,0.8704,0.0
+between exits,DQN,plain,6,4324,100000,91122,0.9112,0.0
+between exits,DQN,plain,7,4358,100000,92147,0.9215,0.0
+between exits,DQN,plain,8,4319,100000,89359,0.8936,0.0
+between exits,DQN,plain,9,4320,100000,91904,0.919,0.0
+between exits,DQN,"plain, dead-end termination",0,9413,100000,0,0.0,0.79
+between exits,DQN,"plain, dead-end termination",1,41748,100000,0,0.0,0.18
+between exits,DQN,"plain, dead-end termination",2,23252,100000,0,0.0,0.65
+between exits,DQN,"plain, dead-end termination",3,39748,100000,0,0.0,0.25
+between exits,DQN,"plain, dead-end termination",4,29705,100000,0,0.0,0.6
+between exits,DQN,"plain, dead-end termination",5,19879,100000,0,0.0,0.64
+between exits,DQN,"plain, dead-end termination",6,30098,100000,0,0.0,0.38
+between exits,DQN,"plain, dead-end termination",7,20157,100000,0,0.0,0.7
+between exits,DQN,"plain, dead-end termination",8,29203,100000,0,0.0,0.41
+between exits,DQN,"plain, dead-end termination",9,37681,100000,0,0.0,0.29
+between exits,IPPO,plain,0,4079,100000,95318,0.9532,0.0
+between exits,IPPO,plain,1,4084,100000,95368,0.9537,0.0
+between exits,IPPO,plain,2,4064,100000,95629,0.9563,0.0
+between exits,IPPO,plain,3,4111,100000,95301,0.953,0.0
+between exits,IPPO,plain,4,4108,100000,95579,0.9558,0.0
+between exits,IPPO,plain,5,4062,100000,95705,0.957,0.0
+between exits,IPPO,plain,6,4052,100000,95877,0.9588,0.0
+between exits,IPPO,plain,7,4094,100000,95710,0.9571,0.0
+between exits,IPPO,plain,8,11116,100000,88785,0.8879,0.0
+between exits,IPPO,plain,9,4088,100000,95743,0.9574,0.0
+between exits,IPPO,"plain, dead-end termination",0,47039,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",1,60616,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",2,72690,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",3,76849,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",4,17495,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",5,50624,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",6,48627,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",7,23988,100000,0,0.0,0.47
+between exits,IPPO,"plain, dead-end termination",8,62803,100000,0,0.0,0.0
+between exits,IPPO,"plain, dead-end termination",9,25815,100000,0,0.0,0.0
+between exits,MAPPO,plain,0,4098,100000,95791,0.9579,0.0
+between exits,MAPPO,plain,1,4093,100000,95733,0.9573,0.0
+between exits,MAPPO,plain,2,4063,100000,95645,0.9565,0.0
+between exits,MAPPO,plain,3,4073,100000,95569,0.9557,0.0
+between exits,MAPPO,plain,4,4044,100000,95824,0.9582,0.0
+between exits,MAPPO,plain,5,4077,100000,95585,0.9558,0.0
+between exits,MAPPO,plain,6,4043,100000,95778,0.9578,0.0
+between exits,MAPPO,plain,7,4090,100000,95606,0.9561,0.0
+between exits,MAPPO,plain,8,4053,100000,95755,0.9576,0.0
+between exits,MAPPO,plain,9,4057,100000,95810,0.9581,0.0
+between exits,MAPPO,"plain, dead-end termination",0,59203,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",1,58225,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",2,67642,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",3,63124,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",4,50915,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",5,84459,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",6,58668,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",7,54270,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",8,66969,100000,0,0.0,0.0
+between exits,MAPPO,"plain, dead-end termination",9,53348,100000,0,0.0,0.09
+between exits,QMIX,plain,0,4203,100000,92194,0.9219,0.0
+between exits,QMIX,plain,1,4297,100000,90854,0.9085,0.0
+between exits,QMIX,plain,2,4236,100000,79556,0.7956,0.0
+between exits,QMIX,plain,3,8365,100000,21301,0.213,0.61
+between exits,QMIX,plain,4,4264,100000,66750,0.6675,0.0
+between exits,QMIX,plain,5,4281,100000,93839,0.9384,0.0
+between exits,QMIX,plain,6,4414,100000,91919,0.9192,0.0
+between exits,QMIX,plain,7,4221,100000,88261,0.8826,0.0
+between exits,QMIX,plain,8,4340,100000,76075,0.7608,0.0
+between exits,QMIX,plain,9,4227,100000,90908,0.9091,0.0
+between exits,QMIX,"plain, dead-end termination",0,7724,100000,0,0.0,0.23
+between exits,QMIX,"plain, dead-end termination",1,21368,100000,0,0.0,0.0
+between exits,QMIX,"plain, dead-end termination",2,5046,100000,0,0.0,0.0
+between exits,QMIX,"plain, dead-end termination",3,5349,100000,0,0.0,0.05
+between exits,QMIX,"plain, dead-end termination",4,8774,100000,0,0.0,0.0
+between exits,QMIX,"plain, dead-end termination",5,8125,100000,0,0.0,0.34
+between exits,QMIX,"plain, dead-end termination",6,12467,100000,0,0.0,0.0
+between exits,QMIX,"plain, dead-end termination",7,8569,100000,0,0.0,0.52
+between exits,QMIX,"plain, dead-end termination",8,8515,100000,0,0.0,0.59
+between exits,QMIX,"plain, dead-end termination",9,8999,100000,0,0.0,0.19
+between exits,VDN,plain,0,4300,100000,88735,0.8873,0.0
+between exits,VDN,plain,1,4334,100000,89368,0.8937,0.0
+between exits,VDN,plain,2,4374,100000,88393,0.8839,0.0
+between exits,VDN,plain,3,4297,100000,90580,0.9058,0.0
+between exits,VDN,plain,4,4320,100000,88280,0.8828,0.0
+between exits,VDN,plain,5,7044,100000,17109,0.1711,0.7
+between exits,VDN,plain,6,4330,100000,88894,0.8889,0.0
+between exits,VDN,plain,7,4354,100000,89392,0.8939,0.0
+between exits,VDN,plain,8,4360,100000,89909,0.8991,0.0
+between exits,VDN,plain,9,4313,100000,90376,0.9038,0.0
+between exits,VDN,"plain, dead-end termination",0,8844,100000,0,0.0,0.82
+between exits,VDN,"plain, dead-end termination",1,7887,100000,0,0.0,0.73
+between exits,VDN,"plain, dead-end termination",2,8699,100000,0,0.0,0.43
+between exits,VDN,"plain, dead-end termination",3,9521,100000,0,0.0,0.51
+between exits,VDN,"plain, dead-end termination",4,8638,100000,0,0.0,0.76
+between exits,VDN,"plain, dead-end termination",5,9573,100000,0,0.0,0.8
+between exits,VDN,"plain, dead-end termination",6,9709,100000,0,0.0,0.85
+between exits,VDN,"plain, dead-end termination",7,10055,100000,0,0.0,0.79
+between exits,VDN,"plain, dead-end termination",8,8184,100000,0,0.0,0.79
+between exits,VDN,"plain, dead-end termination",9,6934,100000,0,0.0,0.68
+door,DQN,plain,0,4162,100000,83880,0.8388,0.0
+door,DQN,plain,1,4174,100000,85499,0.855,0.0
+door,DQN,plain,2,4149,100000,84185,0.8418,0.0
+door,DQN,plain,3,4190,100000,87301,0.873,0.0
+door,DQN,plain,4,4166,100000,86220,0.8622,0.0
+door,DQN,plain,5,4120,100000,84186,0.8419,0.0
+door,DQN,plain,6,4146,100000,85081,0.8508,0.0
+door,DQN,plain,7,4137,100000,83008,0.8301,0.0
+door,DQN,plain,8,4137,100000,84330,0.8433,0.0
+door,DQN,plain,9,4168,100000,88000,0.88,0.0
+door,DQN,"plain, dead-end termination",0,18803,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",1,29972,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",2,29585,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",3,29878,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",4,22665,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",5,12084,100000,0,0.0,0.59
+door,DQN,"plain, dead-end termination",6,24973,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",7,29045,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",8,24735,100000,0,0.0,0.0
+door,DQN,"plain, dead-end termination",9,28598,100000,0,0.0,0.0
+door,IPPO,plain,0,4046,100000,91365,0.9136,0.0
+door,IPPO,plain,1,4030,100000,91016,0.9102,0.0
+door,IPPO,plain,2,4041,100000,91016,0.9102,0.0
+door,IPPO,plain,3,4052,100000,90999,0.91,0.0
+door,IPPO,plain,4,4046,100000,91377,0.9138,0.0
+door,IPPO,plain,5,4058,100000,91317,0.9132,0.0
+door,IPPO,plain,6,4048,100000,91172,0.9117,0.0
+door,IPPO,plain,7,4040,100000,91488,0.9149,0.0
+door,IPPO,plain,8,4050,100000,91183,0.9118,0.0
+door,IPPO,plain,9,4074,100000,91005,0.9101,0.0
+door,IPPO,"plain, dead-end termination",0,18664,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",1,9462,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",2,21285,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",3,32060,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",4,10808,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",5,31960,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",6,13997,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",7,12371,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",8,16428,100000,0,0.0,0.0
+door,IPPO,"plain, dead-end termination",9,9564,100000,0,0.0,0.0
+door,MAPPO,plain,0,4056,100000,91162,0.9116,0.0
+door,MAPPO,plain,1,4053,100000,90850,0.9085,0.0
+door,MAPPO,plain,2,4018,100000,91425,0.9143,0.0
+door,MAPPO,plain,3,4013,100000,91550,0.9155,0.0
+door,MAPPO,plain,4,4050,100000,91028,0.9103,0.0
+door,MAPPO,plain,5,4031,100000,91488,0.9149,0.0
+door,MAPPO,plain,6,4125,100000,90463,0.9046,0.0
+door,MAPPO,plain,7,4043,100000,91303,0.913,0.0
+door,MAPPO,plain,8,4028,100000,90695,0.907,0.0
+door,MAPPO,plain,9,4048,100000,91604,0.916,0.0
+door,MAPPO,"plain, dead-end termination",0,35332,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",1,17820,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",2,32549,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",3,27277,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",4,13904,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",5,20574,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",6,31855,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",7,17784,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",8,27428,100000,0,0.0,0.0
+door,MAPPO,"plain, dead-end termination",9,17477,100000,0,0.0,0.0
+door,QMIX,plain,0,4099,100000,86979,0.8698,0.0
+door,QMIX,plain,1,4157,100000,82452,0.8245,0.0
+door,QMIX,plain,2,4103,100000,85364,0.8536,0.0
+door,QMIX,plain,3,4112,100000,82949,0.8295,0.0
+door,QMIX,plain,4,4135,100000,76982,0.7698,0.0
+door,QMIX,plain,5,4138,100000,86905,0.869,0.0
+door,QMIX,plain,6,4114,100000,85518,0.8552,0.0
+door,QMIX,plain,7,4100,100000,83601,0.836,0.0
+door,QMIX,plain,8,4106,100000,78789,0.7879,0.0
+door,QMIX,plain,9,4173,100000,75469,0.7547,0.0
+door,QMIX,"plain, dead-end termination",0,4373,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",1,6711,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",2,4386,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",3,4374,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",4,9108,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",5,4541,100000,0,0.0,0.01
+door,QMIX,"plain, dead-end termination",6,5034,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",7,4534,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",8,5337,100000,0,0.0,0.0
+door,QMIX,"plain, dead-end termination",9,10543,100000,0,0.0,0.0
+door,VDN,plain,0,4176,100000,84499,0.845,0.0
+door,VDN,plain,1,4155,100000,83054,0.8305,0.0
+door,VDN,plain,2,4189,100000,83288,0.8329,0.0
+door,VDN,plain,3,4166,100000,86273,0.8627,0.0
+door,VDN,plain,4,4157,100000,83762,0.8376,0.0
+door,VDN,plain,5,4152,100000,84073,0.8407,0.0
+door,VDN,plain,6,4185,100000,84292,0.8429,0.0
+door,VDN,plain,7,4151,100000,84910,0.8491,0.0
+door,VDN,plain,8,4177,100000,82947,0.8295,0.0
+door,VDN,plain,9,4179,100000,83405,0.834,0.0
+door,VDN,"plain, dead-end termination",0,4599,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",1,5674,100000,0,0.0,0.57
+door,VDN,"plain, dead-end termination",2,7207,100000,0,0.0,0.51
+door,VDN,"plain, dead-end termination",3,10729,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",4,5321,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",5,5192,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",6,5687,100000,0,0.0,0.26
+door,VDN,"plain, dead-end termination",7,6004,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",8,11038,100000,0,0.0,0.0
+door,VDN,"plain, dead-end termination",9,5255,100000,0,0.0,0.04
+exit on path,DQN,plain,0,4186,100000,72223,0.7222,0.0
+exit on path,DQN,plain,1,4212,100000,89603,0.896,0.0
+exit on path,DQN,plain,2,4239,100000,89781,0.8978,0.0
+exit on path,DQN,plain,3,4221,100000,81920,0.8192,0.0
+exit on path,DQN,plain,4,4199,100000,80885,0.8088,0.0
+exit on path,DQN,plain,5,4295,100000,89987,0.8999,0.0
+exit on path,DQN,plain,6,4190,100000,88774,0.8877,0.0
+exit on path,DQN,plain,7,4244,100000,79996,0.8,0.0
+exit on path,DQN,plain,8,4269,100000,85958,0.8596,0.0
+exit on path,DQN,plain,9,4205,100000,86236,0.8624,0.0
+exit on path,DQN,"plain, dead-end termination",0,14512,100000,0,0.0,0.58
+exit on path,DQN,"plain, dead-end termination",1,33150,100000,0,0.0,0.0
+exit on path,DQN,"plain, dead-end termination",2,43090,100000,0,0.0,0.0
+exit on path,DQN,"plain, dead-end termination",3,27818,100000,0,0.0,0.35
+exit on path,DQN,"plain, dead-end termination",4,30021,100000,0,0.0,0.0
+exit on path,DQN,"plain, dead-end termination",5,33806,100000,0,0.0,0.0
+exit on path,DQN,"plain, dead-end termination",6,25167,100000,0,0.0,0.26
+exit on path,DQN,"plain, dead-end termination",7,22401,100000,0,0.0,0.41
+exit on path,DQN,"plain, dead-end termination",8,39021,100000,0,0.0,0.0
+exit on path,DQN,"plain, dead-end termination",9,21497,100000,0,0.0,0.44
+exit on path,IPPO,plain,0,4067,100000,94664,0.9466,0.0
+exit on path,IPPO,plain,1,4049,100000,95318,0.9532,0.0
+exit on path,IPPO,plain,2,4089,100000,95066,0.9507,0.0
+exit on path,IPPO,plain,3,4057,100000,94389,0.9439,0.0
+exit on path,IPPO,plain,4,4048,100000,95211,0.9521,0.0
+exit on path,IPPO,plain,5,4129,100000,93947,0.9395,0.0
+exit on path,IPPO,plain,6,4031,100000,95140,0.9514,0.0
+exit on path,IPPO,plain,7,4064,100000,95469,0.9547,0.0
+exit on path,IPPO,plain,8,4097,100000,95273,0.9527,0.0
+exit on path,IPPO,plain,9,4353,100000,93330,0.9333,0.0
+exit on path,IPPO,"plain, dead-end termination",0,27186,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",1,15399,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",2,33089,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",3,69627,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",4,25587,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",5,24461,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",6,18129,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",7,16032,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",8,23987,100000,0,0.0,0.0
+exit on path,IPPO,"plain, dead-end termination",9,11116,100000,0,0.0,0.0
+exit on path,MAPPO,plain,0,4015,100000,95382,0.9538,0.0
+exit on path,MAPPO,plain,1,4107,100000,95187,0.9519,0.0
+exit on path,MAPPO,plain,2,4022,100000,95625,0.9563,0.0
+exit on path,MAPPO,plain,3,4031,100000,95390,0.9539,0.0
+exit on path,MAPPO,plain,4,4041,100000,95771,0.9577,0.0
+exit on path,MAPPO,plain,5,4090,100000,94329,0.9433,0.0
+exit on path,MAPPO,plain,6,4063,100000,94711,0.9471,0.0
+exit on path,MAPPO,plain,7,4084,100000,95596,0.956,0.0
+exit on path,MAPPO,plain,8,4033,100000,95364,0.9536,0.0
+exit on path,MAPPO,plain,9,4065,100000,95608,0.9561,0.0
+exit on path,MAPPO,"plain, dead-end termination",0,35112,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",1,48690,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",2,65542,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",3,85698,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",4,42324,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",5,43050,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",6,54336,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",7,40581,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",8,62548,100000,0,0.0,0.0
+exit on path,MAPPO,"plain, dead-end termination",9,28347,100000,0,0.0,0.0
+exit on path,QMIX,plain,0,4181,100000,88187,0.8819,0.0
+exit on path,QMIX,plain,1,4143,100000,86166,0.8617,0.0
+exit on path,QMIX,plain,2,4167,100000,85941,0.8594,0.0
+exit on path,QMIX,plain,3,4182,100000,83798,0.838,0.0
+exit on path,QMIX,plain,4,4183,100000,85644,0.8564,0.0
+exit on path,QMIX,plain,5,4241,100000,89647,0.8965,0.0
+exit on path,QMIX,plain,6,4272,100000,85998,0.86,0.0
+exit on path,QMIX,plain,7,4220,100000,86164,0.8616,0.0
+exit on path,QMIX,plain,8,4286,100000,75593,0.7559,0.0
+exit on path,QMIX,plain,9,4186,100000,76703,0.767,0.0
+exit on path,QMIX,"plain, dead-end termination",0,5337,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",1,7990,100000,0,0.0,0.55
+exit on path,QMIX,"plain, dead-end termination",2,4886,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",3,5088,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",4,5532,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",5,6565,100000,0,0.0,0.32
+exit on path,QMIX,"plain, dead-end termination",6,10701,100000,0,0.0,0.76
+exit on path,QMIX,"plain, dead-end termination",7,4895,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",8,5588,100000,0,0.0,0.0
+exit on path,QMIX,"plain, dead-end termination",9,8209,100000,0,0.0,0.0
+exit on path,VDN,plain,0,4233,100000,86192,0.8619,0.0
+exit on path,VDN,plain,1,4216,100000,83203,0.832,0.0
+exit on path,VDN,plain,2,4220,100000,87324,0.8732,0.0
+exit on path,VDN,plain,3,4289,100000,83919,0.8392,0.0
+exit on path,VDN,plain,4,4278,100000,84918,0.8492,0.0
+exit on path,VDN,plain,5,4293,100000,84909,0.8491,0.0
+exit on path,VDN,plain,6,4462,100000,75220,0.7522,0.06
+exit on path,VDN,plain,7,4274,100000,85014,0.8501,0.0
+exit on path,VDN,plain,8,4275,100000,86138,0.8614,0.0
+exit on path,VDN,plain,9,4235,100000,82912,0.8291,0.0
+exit on path,VDN,"plain, dead-end termination",0,5975,100000,0,0.0,0.15
+exit on path,VDN,"plain, dead-end termination",1,8043,100000,0,0.0,0.6
+exit on path,VDN,"plain, dead-end termination",2,10215,100000,0,0.0,0.51
+exit on path,VDN,"plain, dead-end termination",3,8683,100000,0,0.0,0.3
+exit on path,VDN,"plain, dead-end termination",4,7181,100000,0,0.0,0.5
+exit on path,VDN,"plain, dead-end termination",5,9935,100000,0,0.0,0.81
+exit on path,VDN,"plain, dead-end termination",6,8261,100000,0,0.0,0.47
+exit on path,VDN,"plain, dead-end termination",7,6491,100000,0,0.0,0.0
+exit on path,VDN,"plain, dead-end termination",8,7227,100000,0,0.0,0.38
+exit on path,VDN,"plain, dead-end termination",9,6782,100000,0,0.0,0.55
+hold the beam,DQN,plain,0,12891,100000,11775,0.1177,0.84
+hold the beam,DQN,plain,1,6840,100000,48079,0.4808,0.32
+hold the beam,DQN,plain,2,7372,100000,45460,0.4546,0.4
+hold the beam,DQN,plain,3,12143,100000,15610,0.1561,0.8
+hold the beam,DQN,plain,4,7902,100000,53502,0.535,0.4
+hold the beam,DQN,plain,5,13117,100000,11594,0.1159,0.86
+hold the beam,DQN,plain,6,7312,100000,49080,0.4908,0.33
+hold the beam,DQN,plain,7,9540,100000,35042,0.3504,0.6
+hold the beam,DQN,plain,8,5778,100000,54102,0.541,0.2
+hold the beam,DQN,plain,9,9537,100000,28631,0.2863,0.63
+hold the beam,DQN,"plain, dead-end termination",0,15067,100000,0,0.0,0.86
+hold the beam,DQN,"plain, dead-end termination",1,15975,100000,0,0.0,0.88
+hold the beam,DQN,"plain, dead-end termination",2,17888,100000,0,0.0,0.92
+hold the beam,DQN,"plain, dead-end termination",3,16464,100000,0,0.0,0.92
+hold the beam,DQN,"plain, dead-end termination",4,11878,100000,0,0.0,0.84
+hold the beam,DQN,"plain, dead-end termination",5,15981,100000,0,0.0,0.89
+hold the beam,DQN,"plain, dead-end termination",6,16668,100000,0,0.0,0.88
+hold the beam,DQN,"plain, dead-end termination",7,16714,100000,0,0.0,0.89
+hold the beam,DQN,"plain, dead-end termination",8,17090,100000,0,0.0,0.81
+hold the beam,DQN,"plain, dead-end termination",9,16004,100000,0,0.0,0.91
+hold the beam,IPPO,plain,0,4044,100000,95689,0.9569,0.0
+hold the beam,IPPO,plain,1,4037,100000,95185,0.9518,0.0
+hold the beam,IPPO,plain,2,7032,100000,75500,0.755,0.21
+hold the beam,IPPO,plain,3,4084,100000,94992,0.9499,0.0
+hold the beam,IPPO,plain,4,4087,100000,95148,0.9515,0.0
+hold the beam,IPPO,plain,5,4048,100000,95292,0.9529,0.0
+hold the beam,IPPO,plain,6,4064,100000,95562,0.9556,0.0
+hold the beam,IPPO,plain,7,4036,100000,95702,0.957,0.0
+hold the beam,IPPO,plain,8,4064,100000,95491,0.9549,0.0
+hold the beam,IPPO,plain,9,4049,100000,95625,0.9563,0.0
+hold the beam,IPPO,"plain, dead-end termination",0,26559,100000,0,0.0,0.77
+hold the beam,IPPO,"plain, dead-end termination",1,12725,100000,0,0.0,0.38
+hold the beam,IPPO,"plain, dead-end termination",2,15525,100000,0,0.0,0.56
+hold the beam,IPPO,"plain, dead-end termination",3,63091,100000,0,0.0,0.35
+hold the beam,IPPO,"plain, dead-end termination",4,22902,100000,0,0.0,0.77
+hold the beam,IPPO,"plain, dead-end termination",5,5780,100000,0,0.0,0.1
+hold the beam,IPPO,"plain, dead-end termination",6,44133,100000,0,0.0,0.33
+hold the beam,IPPO,"plain, dead-end termination",7,22067,100000,0,0.0,0.38
+hold the beam,IPPO,"plain, dead-end termination",8,25151,100000,0,0.0,0.54
+hold the beam,IPPO,"plain, dead-end termination",9,43396,100000,0,0.0,0.13
+hold the beam,MAPPO,plain,0,4030,100000,95609,0.9561,0.0
+hold the beam,MAPPO,plain,1,4022,100000,95457,0.9546,0.0
+hold the beam,MAPPO,plain,2,4044,100000,95275,0.9527,0.0
+hold the beam,MAPPO,plain,3,4046,100000,95600,0.956,0.0
+hold the beam,MAPPO,plain,4,4040,100000,95221,0.9522,0.0
+hold the beam,MAPPO,plain,5,4046,100000,95366,0.9537,0.0
+hold the beam,MAPPO,plain,6,4072,100000,95587,0.9559,0.0
+hold the beam,MAPPO,plain,7,4024,100000,95732,0.9573,0.0
+hold the beam,MAPPO,plain,8,4057,100000,95561,0.9556,0.0
+hold the beam,MAPPO,plain,9,4090,100000,95221,0.9522,0.0
+hold the beam,MAPPO,"plain, dead-end termination",0,35977,100000,0,0.0,0.53
+hold the beam,MAPPO,"plain, dead-end termination",1,65530,100000,0,0.0,0.0
+hold the beam,MAPPO,"plain, dead-end termination",2,21147,100000,0,0.0,0.42
+hold the beam,MAPPO,"plain, dead-end termination",3,26759,100000,0,0.0,0.17
+hold the beam,MAPPO,"plain, dead-end termination",4,23676,100000,0,0.0,0.65
+hold the beam,MAPPO,"plain, dead-end termination",5,21001,100000,0,0.0,0.86
+hold the beam,MAPPO,"plain, dead-end termination",6,35248,100000,0,0.0,0.66
+hold the beam,MAPPO,"plain, dead-end termination",7,28667,100000,0,0.0,0.77
+hold the beam,MAPPO,"plain, dead-end termination",8,24079,100000,0,0.0,0.64
+hold the beam,MAPPO,"plain, dead-end termination",9,29923,100000,0,0.0,0.63
+hold the beam,QMIX,plain,0,4136,100000,84139,0.8414,0.0
+hold the beam,QMIX,plain,1,4198,100000,86644,0.8664,0.0
+hold the beam,QMIX,plain,2,11086,100000,8067,0.0807,0.79
+hold the beam,QMIX,plain,3,6435,100000,56604,0.566,0.23
+hold the beam,QMIX,plain,4,6892,100000,48192,0.4819,0.32
+hold the beam,QMIX,plain,5,12601,100000,9273,0.0927,0.76
+hold the beam,QMIX,plain,6,6810,100000,40859,0.4086,0.4
+hold the beam,QMIX,plain,7,12332,100000,22579,0.2258,0.68
+hold the beam,QMIX,plain,8,6898,100000,45868,0.4587,0.27
+hold the beam,QMIX,plain,9,5197,100000,58756,0.5876,0.2
+hold the beam,QMIX,"plain, dead-end termination",0,14120,100000,0,0.0,0.79
+hold the beam,QMIX,"plain, dead-end termination",1,12026,100000,0,0.0,0.76
+hold the beam,QMIX,"plain, dead-end termination",2,13042,100000,0,0.0,0.69
+hold the beam,QMIX,"plain, dead-end termination",3,9022,100000,0,0.0,0.6
+hold the beam,QMIX,"plain, dead-end termination",4,15718,100000,0,0.0,0.81
+hold the beam,QMIX,"plain, dead-end termination",5,15130,100000,0,0.0,0.9
+hold the beam,QMIX,"plain, dead-end termination",6,15790,100000,0,0.0,0.84
+hold the beam,QMIX,"plain, dead-end termination",7,16289,100000,0,0.0,0.87
+hold the beam,QMIX,"plain, dead-end termination",8,11716,100000,0,0.0,0.6
+hold the beam,QMIX,"plain, dead-end termination",9,11552,100000,0,0.0,0.75
+hold the beam,VDN,plain,0,11469,100000,20204,0.202,0.76
+hold the beam,VDN,plain,1,8756,100000,30289,0.3029,0.62
+hold the beam,VDN,plain,2,9696,100000,23469,0.2347,0.72
+hold the beam,VDN,plain,3,9596,100000,23905,0.2391,0.69
+hold the beam,VDN,plain,4,8154,100000,39509,0.3951,0.52
+hold the beam,VDN,plain,5,12274,100000,14982,0.1498,0.82
+hold the beam,VDN,plain,6,9731,100000,20711,0.2071,0.75
+hold the beam,VDN,plain,7,9739,100000,12109,0.1211,0.77
+hold the beam,VDN,plain,8,10425,100000,12222,0.1222,0.83
+hold the beam,VDN,plain,9,8995,100000,17684,0.1768,0.79
+hold the beam,VDN,"plain, dead-end termination",0,12948,100000,0,0.0,0.87
+hold the beam,VDN,"plain, dead-end termination",1,11486,100000,0,0.0,0.88
+hold the beam,VDN,"plain, dead-end termination",2,13188,100000,0,0.0,0.84
+hold the beam,VDN,"plain, dead-end termination",3,12914,100000,0,0.0,0.79
+hold the beam,VDN,"plain, dead-end termination",4,13079,100000,0,0.0,0.85
+hold the beam,VDN,"plain, dead-end termination",5,12277,100000,0,0.0,0.91
+hold the beam,VDN,"plain, dead-end termination",6,12923,100000,0,0.0,0.83
+hold the beam,VDN,"plain, dead-end termination",7,11917,100000,0,0.0,0.85
+hold the beam,VDN,"plain, dead-end termination",8,11599,100000,0,0.0,0.86
+hold the beam,VDN,"plain, dead-end termination",9,11755,100000,0,0.0,0.86
+three exits,DQN,plain,0,11891,100000,16413,0.1641,0.85
+three exits,DQN,plain,1,4358,100000,83668,0.8367,0.0
+three exits,DQN,plain,2,4310,100000,92868,0.9287,0.0
+three exits,DQN,plain,3,4266,100000,92070,0.9207,0.0
+three exits,DQN,plain,4,4231,100000,85140,0.8514,0.0
+three exits,DQN,plain,5,9032,100000,37619,0.3762,0.59
+three exits,DQN,plain,6,4362,100000,90613,0.9061,0.0
+three exits,DQN,plain,7,4374,100000,88018,0.8802,0.0
+three exits,DQN,plain,8,4348,100000,85226,0.8523,0.0
+three exits,DQN,plain,9,4391,100000,84829,0.8483,0.0
+three exits,DQN,"plain, dead-end termination",0,14958,100000,0,0.0,0.87
+three exits,DQN,"plain, dead-end termination",1,20110,100000,0,0.0,0.87
+three exits,DQN,"plain, dead-end termination",2,19615,100000,0,0.0,0.85
+three exits,DQN,"plain, dead-end termination",3,30563,100000,0,0.0,0.55
+three exits,DQN,"plain, dead-end termination",4,18166,100000,0,0.0,0.86
+three exits,DQN,"plain, dead-end termination",5,16445,100000,0,0.0,0.89
+three exits,DQN,"plain, dead-end termination",6,20175,100000,0,0.0,0.77
+three exits,DQN,"plain, dead-end termination",7,21361,100000,0,0.0,0.85
+three exits,DQN,"plain, dead-end termination",8,18990,100000,0,0.0,0.89
+three exits,DQN,"plain, dead-end termination",9,17353,100000,0,0.0,0.91
+three exits,IPPO,plain,0,4070,100000,95747,0.9575,0.0
+three exits,IPPO,plain,1,4055,100000,95744,0.9574,0.0
+three exits,IPPO,plain,2,4047,100000,95676,0.9568,0.0
+three exits,IPPO,plain,3,4052,100000,95823,0.9582,0.0
+three exits,IPPO,plain,4,4079,100000,95820,0.9582,0.0
+three exits,IPPO,plain,5,4115,100000,95500,0.955,0.0
+three exits,IPPO,plain,6,4057,100000,95599,0.956,0.0
+three exits,IPPO,plain,7,4138,100000,95673,0.9567,0.0
+three exits,IPPO,plain,8,4130,100000,95735,0.9574,0.0
+three exits,IPPO,plain,9,4117,100000,95766,0.9577,0.0
+three exits,IPPO,"plain, dead-end termination",0,84054,100000,0,0.0,0.01
+three exits,IPPO,"plain, dead-end termination",1,52170,100000,0,0.0,0.0
+three exits,IPPO,"plain, dead-end termination",2,60099,100000,0,0.0,0.28
+three exits,IPPO,"plain, dead-end termination",3,58855,100000,0,0.0,0.33
+three exits,IPPO,"plain, dead-end termination",4,45474,100000,0,0.0,0.14
+three exits,IPPO,"plain, dead-end termination",5,31496,100000,0,0.0,0.56
+three exits,IPPO,"plain, dead-end termination",6,36529,100000,0,0.0,0.38
+three exits,IPPO,"plain, dead-end termination",7,30458,100000,0,0.0,0.47
+three exits,IPPO,"plain, dead-end termination",8,41814,100000,0,0.0,0.26
+three exits,IPPO,"plain, dead-end termination",9,35603,100000,0,0.0,0.57
+three exits,MAPPO,plain,0,4094,100000,95671,0.9567,0.0
+three exits,MAPPO,plain,1,4064,100000,95554,0.9555,0.0
+three exits,MAPPO,plain,2,4076,100000,95563,0.9556,0.0
+three exits,MAPPO,plain,3,4293,100000,95483,0.9548,0.0
+three exits,MAPPO,plain,4,4097,100000,95743,0.9574,0.0
+three exits,MAPPO,plain,5,4108,100000,95719,0.9572,0.0
+three exits,MAPPO,plain,6,4106,100000,95629,0.9563,0.0
+three exits,MAPPO,plain,7,4199,100000,95555,0.9556,0.0
+three exits,MAPPO,plain,8,4131,100000,95753,0.9575,0.0
+three exits,MAPPO,plain,9,4119,100000,95782,0.9578,0.0
+three exits,MAPPO,"plain, dead-end termination",0,20977,100000,0,0.0,0.67
+three exits,MAPPO,"plain, dead-end termination",1,74939,100000,0,0.0,0.0
+three exits,MAPPO,"plain, dead-end termination",2,35411,100000,0,0.0,0.4
+three exits,MAPPO,"plain, dead-end termination",3,34073,100000,0,0.0,0.54
+three exits,MAPPO,"plain, dead-end termination",4,69943,100000,0,0.0,0.0
+three exits,MAPPO,"plain, dead-end termination",5,32212,100000,0,0.0,0.57
+three exits,MAPPO,"plain, dead-end termination",6,46558,100000,0,0.0,0.4
+three exits,MAPPO,"plain, dead-end termination",7,58931,100000,0,0.0,0.37
+three exits,MAPPO,"plain, dead-end termination",8,52803,100000,0,0.0,0.38
+three exits,MAPPO,"plain, dead-end termination",9,62814,100000,0,0.0,0.1
+three exits,QMIX,plain,0,4219,100000,80392,0.8039,0.0
+three exits,QMIX,plain,1,4233,100000,93580,0.9358,0.0
+three exits,QMIX,plain,2,4197,100000,72048,0.7205,0.0
+three exits,QMIX,plain,3,4265,100000,78316,0.7832,0.0
+three exits,QMIX,plain,4,4243,100000,79411,0.7941,0.0
+three exits,QMIX,plain,5,4330,100000,90772,0.9077,0.0
+three exits,QMIX,plain,6,4411,100000,92472,0.9247,0.0
+three exits,QMIX,plain,7,4236,100000,87932,0.8793,0.0
+three exits,QMIX,plain,8,10606,100000,28465,0.2847,0.63
+three exits,QMIX,plain,9,4265,100000,75556,0.7556,0.0
+three exits,QMIX,"plain, dead-end termination",0,16382,100000,0,0.0,0.82
+three exits,QMIX,"plain, dead-end termination",1,15000,100000,0,0.0,0.7
+three exits,QMIX,"plain, dead-end termination",2,12530,100000,0,0.0,0.67
+three exits,QMIX,"plain, dead-end termination",3,12052,100000,0,0.0,0.71
+three exits,QMIX,"plain, dead-end termination",4,7867,100000,0,0.0,0.0
+three exits,QMIX,"plain, dead-end termination",5,13483,100000,0,0.0,0.85
+three exits,QMIX,"plain, dead-end termination",6,14651,100000,0,0.0,0.81
+three exits,QMIX,"plain, dead-end termination",7,15744,100000,0,0.0,0.83
+three exits,QMIX,"plain, dead-end termination",8,6840,100000,0,0.0,0.0
+three exits,QMIX,"plain, dead-end termination",9,14229,100000,0,0.0,0.74
+three exits,VDN,plain,0,9350,100000,29796,0.298,0.72
+three exits,VDN,plain,1,4384,100000,90435,0.9043,0.0
+three exits,VDN,plain,2,4345,100000,92411,0.9241,0.0
+three exits,VDN,plain,3,6160,100000,59600,0.596,0.31
+three exits,VDN,plain,4,4370,100000,89063,0.8906,0.0
+three exits,VDN,plain,5,9062,100000,19836,0.1984,0.82
+three exits,VDN,plain,6,4323,100000,92365,0.9236,0.0
+three exits,VDN,plain,7,4350,100000,90022,0.9002,0.0
+three exits,VDN,plain,8,8718,100000,32494,0.3249,0.64
+three exits,VDN,plain,9,4298,100000,92035,0.9204,0.0
+three exits,VDN,"plain, dead-end termination",0,12477,100000,0,0.0,0.86
+three exits,VDN,"plain, dead-end termination",1,12519,100000,0,0.0,0.85
+three exits,VDN,"plain, dead-end termination",2,13175,100000,0,0.0,0.85
+three exits,VDN,"plain, dead-end termination",3,14658,100000,0,0.0,0.86
+three exits,VDN,"plain, dead-end termination",4,12610,100000,0,0.0,0.86
+three exits,VDN,"plain, dead-end termination",5,12895,100000,0,0.0,0.83
+three exits,VDN,"plain, dead-end termination",6,13409,100000,0,0.0,0.86
+three exits,VDN,"plain, dead-end termination",7,13906,100000,0,0.0,0.77
+three exits,VDN,"plain, dead-end termination",8,12816,100000,0,0.0,0.82
+three exits,VDN,"plain, dead-end termination",9,11667,100000,0,0.0,0.86

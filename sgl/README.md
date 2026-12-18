@@ -21,7 +21,7 @@ The package `sgl` (`from sgl import solver, layouts`). It is added piece by piec
 | [`statistics.py`](statistics.py) | The two statistical tests over seeds, the Holm correction, and the rule for "better". | [Statistics](../docs/setup/statistics.md) |
 | [`layouts.py`](layouts.py) | Reads the layout files, cuts the generated ones in training, validation and test, and can draw them again. | [The layouts](../docs/problem/layouts.md) |
 
-Not here yet: MAPPO with a critic on the state (level 6).
+Not here, on purpose: what no experiment of the article uses, such as MAPPO with a critic on the state (only in early runs on level 6), imitation then RL, DAgger and the literature methods. A stopped run started again begins from zero.
 
 ## Run it
 
@@ -49,7 +49,7 @@ The experiments are `tuning`, `rq1`, `rq2-short-runs`, `dead-end-study` and `lev
 
 ```
 uv run python -m sgl.results collect rq1                  # results/rq1/curves.csv: every evaluation of every finished run
-uv run python -m sgl.results final rq1 --on validation    # the saved networks of each run on the validation layouts
+uv run python -m sgl.results final rq1 --on validation    # the saved networks of each run on the validation layouts: final-validation.csv, per-layout-validation.csv
 uv run python -m sgl.results final rq1 --on test --open-test   # the final numbers: only once
 uv run python -m sgl.results tests rq1                    # results/rq1/tests.csv: the paired tests
 uv run python results/dead-end-study/tests.py             # the tests of the dead-end study, from its table

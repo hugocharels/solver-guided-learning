@@ -48,6 +48,7 @@ It should help most where the solution is long or the help comes late.
 1. The potential is a table per layout: the learner can fit the values of the training layouts without learning a rule that holds on new layouts, where there is no shaping. This is the main risk for generalization.
 2. The cost of exiting alone is large, so the learner may learn not to exit when unsure.
 3. Its effect depends on design choices: the strength and the value given to dead ends.
+4. A step on which an agent dies has no term, while entering a dead end is charged $c(H - T)$: under this shaping a death costs less than an exit that makes the level impossible.
 
 ## What the runs show
 
@@ -57,9 +58,6 @@ No tested result yet.
 
 `TStarShaping` in [`sgl/rewards.py`](../../sgl/rewards.py). A worked example on one layout, step by step: [`figures/reward_example.py`](../../figures/reward_example.py).
 
-## References
-
-- **Ng, Harada and Russell (1999).** Andrew Y. Ng, Daishi Harada, Stuart Russell. *Policy Invariance under Reward Transformations: Theory and Application to Reward Shaping*. Proceedings of the Sixteenth International Conference on Machine Learning (ICML).
 
 ## See also
 

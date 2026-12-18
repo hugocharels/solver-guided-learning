@@ -1,0 +1,9 @@
+settings,method,reward,runs,share_solved
+hand-set,demonstration replay,environment reward,30,0.7
+hand-set,demonstration replay,joint exit only,30,0.75
+hand-set,plain,environment reward,30,0.18
+hand-set,plain,joint exit only,30,0.16
+tuned,demonstration replay,environment reward,30,0.1
+tuned,demonstration replay,joint exit only,30,0.14
+tuned,plain,environment reward,30,0.0
+tuned,plain,joint exit only,30,0.01

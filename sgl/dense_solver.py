@@ -49,12 +49,6 @@ def _is_wall(cell: str) -> bool:
     return cell == "@" or re.fullmatch(r"L\d+[NSEW]", cell) is not None
 
 
-def n_states(layout: str) -> int:
-    rows = [row.split() for row in layout.strip().splitlines()]
-    cells = sum(not _is_wall(c) for row in rows for c in row)
-    return cells ** sum(re.fullmatch(r"S\d+", c) is not None for row in rows for c in row)
-
-
 class DenseTable:
     def __init__(self, layout: str, horizon: int | None = None, folder: Path | None = FOLDER, verbose: bool = False):
         """`folder`: where the array is kept between processes; None computes it in memory (small layouts, tests)."""
@@ -185,9 +179,6 @@ class DenseTable:
             return math.inf
         v = int(self.V[self._at(k[0])])
         return math.inf if v == INF else v
-
-    def solvable(self, k: Key) -> bool:
-        return self[k] != math.inf
 
     def _next(self, s: tuple[int, ...]) -> tuple[list[int], tuple[int, ...]] | None:
         """The first joint move that brings joint success one step closer: (LLE's action values, the state reached)."""

@@ -19,7 +19,7 @@ Each method trained on a pool of layouts and evaluated on layouts it has never s
 
 Running since 18 December 2026, seed 0 first. IPPO and MAPPO are left out for now: their plain learner learns almost nothing with any setting tried ([tuning](../setup/tuning.md)).
 
-The score is on the validation layouts for now; the evaluation of the final policy on the test layouts is not coded yet.
+The score is on the validation layouts for now. The final policy of each run is evaluated on the test layouts once the ten seeds are finished (`final --on test` in [`sgl/results.py`](../../sgl/results.py)).
 
 ## Results
 

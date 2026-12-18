@@ -51,9 +51,6 @@ The solver plays the training layouts from their true start states, one after an
 
 `add_replay` in [`sgl/demonstrations.py`](../../sgl/demonstrations.py), where the solver's stream is also defined.
 
-## References
-
-- **Lee and Lee (2019).** Hyun-Rok Lee, Taesik Lee. *Improved Cooperative Multi-agent Reinforcement Learning Algorithm Augmented by Mixing Demonstrations from Centralized Policy*. Proceedings of the 18th International Conference on Autonomous Agents and MultiAgent Systems (AAMAS). <https://doi.org/10.5555/3306127.3331808>
 
 ## See also
 

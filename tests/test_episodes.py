@@ -73,3 +73,21 @@ def test_termination_leaves_the_solution_alone():
     plan = solver.plan(env.world, solver.t_star_of(layout))
     steps = [env.step(a) for a in plan]
     assert [bool(s.done) for s in steps] == [False] * (len(plan) - 1) + [True] and float(np.sum(steps[-1].reward)) == 3
+
+
+def test_termination_keeps_the_charge_of_t_star_shaping():
+    alone = [S, STAY]
+    shaped = episodes.training(layouts.hand_written("temptation"), term="T* shaping")
+    shaped.reset()
+    charge = float(np.sum(shaped.step(alone).reward)) - 1  # the environment pays 1 for the exit
+    both = episodes.training(layouts.hand_written("temptation"), term="T* shaping", dead_end_termination=True)
+    both.reset()
+    step = both.step(alone)
+    assert step.done and float(np.sum(step.reward)) == pytest.approx(charge) and charge < -3  # the exit is not paid, the charge stays
+
+
+def test_a_death_ends_the_episode_with_its_reward():
+    env = episodes.training(layouts.hand_written("hazard"), dead_end_termination=True)
+    env.reset()
+    step = env.step([STAY, S])  # the helped agent steps into the beam, which nobody blocks
+    assert step.done and not all(env.world.get_state().agents_alive) and float(np.sum(step.reward)) == -1  # a death keeps LLE's -1

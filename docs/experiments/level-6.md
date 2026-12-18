@@ -10,7 +10,7 @@ The methods on level 6 of LLE: a larger layout with four agents and several lase
 
 Level 6 of LLE is 13x12 with four agents and three lasers. Its four gems are removed: a gem rewards something other than joint success and adds steps. The solver's shortest solution has 21 steps, with six crossings of a blocked beam. It is one layout, so this experiment measures fit only.
 
-![Level 6 of LLE without its gems](../../figures/level6.png)
+![Level 6 of LLE without its gems](../../figures/level-6.png)
 
 ## The solver
 
@@ -42,7 +42,7 @@ An indication only (five seeds, no test). Evaluations passed of the 100 made dur
 | PBRS | 7 | 43 | 14 |
 | Plain, cooperation bonus, step penalty | 0 | 0 | 0 |
 
-IPPO and MAPPO are not in these seeds: in a first seed (an indication) their plain learner almost never got an agent out in training.
+IPPO and MAPPO are not in these seeds: in a first seed (an indication) their plain learner almost never got an agent out in training. That first seed also ran the data interventions and "plain, dead-end termination" on level 6; their rows are in the table of [`results/level-6/`](../../results/level-6) but are not reported, and those runs (with MAPPO's critic on the state) cannot be made with this repository.
 
 ## Code
 

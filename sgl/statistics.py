@@ -63,10 +63,9 @@ def probability_of_improvement(a, b, seed: int = 0, resamples: int = 10_000) -> 
     return float(wins.mean()), float(low), float(high)
 
 
-def holm(pvalues: list[float], size: int | None = None) -> list[float]:
-    """Holm-adjusted p-values, in the order given. `size`: the number of tests of the family when it is larger than
-    the number of p-values given (the tests left out count with p = 1)."""
-    size = size or len(pvalues)
+def holm(pvalues: list[float]) -> list[float]:
+    """Holm-adjusted p-values, in the order given. A pending comparison is given with p = 1."""
+    size = len(pvalues)
     order = np.argsort(pvalues)
     adjusted, running = [0.0] * len(pvalues), 0.0
     for rank, k in enumerate(order):
@@ -86,10 +85,11 @@ def compare(a, b, seed: int = 0) -> dict:
 
 
 def decide(row: dict, margin: float = MARGIN) -> str:
-    # two conditions: the corrected test, and a difference of interquartile means of at least the margin
-    if row["p_holm"] < ALPHA and row["diff_iqm"] >= margin:
+    # the corrected test, a difference of interquartile means of at least the margin, and the tested difference of
+    # means in the same direction (with outliers the two could disagree)
+    if row["p_holm"] < ALPHA and row["diff_iqm"] >= margin and row["diff_mean"] > 0:
         return "better"
-    if row["p_holm"] < ALPHA and row["diff_iqm"] <= -margin:
+    if row["p_holm"] < ALPHA and row["diff_iqm"] <= -margin and row["diff_mean"] < 0:
         return "worse"
     return "not separated"
 

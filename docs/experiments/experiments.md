@@ -2,10 +2,20 @@
 
 [Home](../../README.md)
 
-| Note | In one line |
-| --- | --- |
-| [The tuning runs](tuning.md) | The runs that search the settings of each learner. |
-| [RQ1: generalization](rq1-generalization.md) | Each method trained on a pool of layouts and evaluated on layouts it has never seen. |
-| [RQ2: short runs on one layout](rq2-short-runs.md) | Each method trained on one layout in a short run, to see how fast that layout is learned. |
-| [Dead-end termination study](dead-end-study.md) | The plain learner with and without dead-end termination, on layouts where a dead end is easy to reach. |
-| [Level 6](level-6.md) | The methods on level 6 of LLE: a larger layout with four agents and several lasers. |
+What is done, running and planned, for the experiments that are in the article or will be. Updated 18 December 2026: change a row when its state changes.
+
+| Experiment | For | State | Runs | Result | Tables |
+| --- | --- | --- | --- | --- | --- |
+| [Dead-end termination study](dead-end-study.md) | the design: termination is a baseline | done | 600 of 600 (10 seeds) | tested: 13 of 30 better, none worse | [`results/dead-end-study/`](../../results/dead-end-study) |
+| [Tuning](../setup/tuning.md) | the setup: learner settings | done | 130 (20 settings x 5 learners on one seed, the three best on two more; one IPPO run cut) | a choice of settings, not a result | [`results/tuning/`](../../results/tuning) |
+| [Short-run settings check](../setup/tuning.md#short-runs-keep-the-hand-set-settings) | the setup: settings of the short runs | done | 240 (VDN, 10 layouts, 3 seeds, hand-set and tuned) | an indication: the short runs keep the hand-set settings | [`results/short-run-settings/`](../../results/short-run-settings) |
+| [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | running since 18 December, on the workstation | seed 0: 17 of 53 finished at the last check (18 December, about 19:00); 530 planned | none yet | not yet |
+| [RQ2: short runs on one layout](rq2-short-runs.md) | [RQ2](../questions/rq2-where.md) | paused | 9,972 of 16,000 (13 of 20 seeds, not all complete) | none reported: tested when the 20 seeds are in | [`results/rq2-short-runs/`](../../results/rq2-short-runs) |
+| RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | planned, needs RQ1 | none: it reads the runs of RQ1 | | per-layout table coded, analysis by properties not |
+| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | planned, needs RQ1 | the count needs no run; the pilot about 60 | | not coded |
+| RQ4: generated 7x7 layouts | [RQ4](../questions/rq4-scope.md) | planned | | | not coded: the layouts, and the solver for three agents |
+| [Level 6](level-6.md) | [RQ4](../questions/rq4-scope.md), a case study | done | 135 (9 methods x 3 learners x 5 seeds) | an indication, not tested | [`results/level-6/`](../../results/level-6) |
+
+## Which code made the runs
+
+The runs above were made with the code of the earlier repository. The experiments of [`sgl/experiments.py`](../../sgl/experiments.py) give each of them exactly the same settings (checked on all 1,093 runs of the five experiments: learner settings, steps, layouts, method and data intervention), so the runs still to make can be made with this repository.

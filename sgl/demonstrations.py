@@ -148,8 +148,8 @@ def add_imitation_loss(trainer, make_stream, every: int, weight: float = 1.0):
 
 class Imitation:
     """Gradient steps of a trainer on the solver's action in the states of `transitions`, and on nothing else: no
-    reward, no step in the environment. Value-based learners: a softmax cross-entropy over each agent's Q-values,
-    batches of the learner's `batch_size`. IPPO and MAPPO: the actor's cross-entropy, batches of IMITATION_BATCH.
+    reward, no step in the environment. Value-based learners: a softmax cross-entropy over each agent's Q-values (all
+    the actions, the unavailable ones included, as in the earlier code), batches of the learner's `batch_size`. IPPO and MAPPO: the actor's cross-entropy, batches of IMITATION_BATCH.
     Each gradient step is the learner's own: its optimiser, its gradient clipping."""
 
     def __init__(self, trainer, transitions: list[Transition]):

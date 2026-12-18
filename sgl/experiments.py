@@ -6,7 +6,7 @@
 
 A run is written in runs/<experiment>/<name>/seed-<seed>/ and is skipped when it is already finished there.
 
-    tuning           20 settings of the plain learner per learner, on the task of RQ1
+    tuning           20 settings of the plain learner per learner on the first seed, the three best on two more seeds
     rq1              every method on pools of 500 generated layouts, evaluated on 500 others (DQN, VDN, QMIX, tuned settings)
     rq2-short-runs   every method on one hand-written layout, in a short run (five learners, hand-set settings)
     dead-end-study   the plain learner without and with dead-end termination, on layouts made for it
@@ -19,9 +19,8 @@ import random
 from pathlib import Path
 
 from . import layouts, learners
+from .learners import POLICY_GRADIENT, VALUE_BASED
 from .training import Run, run
-
-VALUE_BASED, POLICY_GRADIENT = learners.VALUE_BASED, learners.POLICY_GRADIENT
 SEEDS = {"tuning": range(100, 103), "rq1": range(10), "rq2-short-runs": range(20), "dead-end-study": range(10), "level-6": range(5)}
 RUNS = Path(__file__).resolve().parents[1] / "runs"
 
@@ -66,8 +65,10 @@ SEARCH = {  # the random search of the tuning. A pair: log-uniform between the t
     "qmix": dict(mixer_embed=[32, 64, 128]),
     "ppo": dict(lr_actor=(1e-5, 1e-3), lr_critic=(1e-5, 3e-3), entropy_coef=(1e-4, 1e-1), clip=[0.1, 0.2, 0.3], gae_lambda=[0.9, 0.95, 0.99], rollout=[128, 512, 2048], epochs=[4, 10, 20], minibatches=[1, 4, 16]),
 }
-SETTINGS = 20  # per learner
-KEPT = {"dqn": 12, "vdn": 16, "qmix": 8}  # the setting kept for each learner: the best mean of three seeds among the three best of the first seed
+SETTINGS = 20  # per learner, on the first seed of the tuning
+# The three best settings of each learner on the first seed (results/tuning/ranking.csv): the only ones run on the next two seeds
+BEST_THREE = {"dqn": (7, 12, 1), "vdn": (9, 16, 8), "qmix": (16, 12, 8), "ippo": (15, 3, 0), "mappo": (13, 8, 4)}
+KEPT = {"dqn": 12, "vdn": 16, "qmix": 8}  # the setting kept for each learner: the best mean of its three seeds among the three best
 
 
 def setting(learner: str, i: int) -> dict:
@@ -95,7 +96,7 @@ def runs(experiment: str, seed: int) -> dict[str, Run]:
     if experiment == "tuning":  # the plain learner on the environment reward, on the task of RQ1; the same layouts for every seed
         task = dict(train=layouts.split("train", size=500), evaluation=layouts.split("validation"), steps=2_000_000, eval_every=50_000, seed=seed)
         for learner in learners.LEARNERS:
-            for i in range(SETTINGS):
+            for i in range(SETTINGS) if seed == SEEDS["tuning"][0] else BEST_THREE[learner]:
                 out[f"{learner}/setting {i}"] = Run(learner=learner, params=setting(learner, i), **task)
     elif experiment == "rq1":  # seed k trains on its own 500 layouts, the same for every method
         task = dict(train=layouts.split("train", first=500 * seed, size=500), evaluation=layouts.split("validation"), steps=2_000_000, eval_every=50_000, seed=seed)
@@ -170,9 +171,14 @@ def main(argv=None):
         return
     gpus = [g for g in a.gpus.split(",") if g]
     jobs = [(dataclasses.replace(r, device=f"cuda:{gpus[i % len(gpus)]}" if gpus else "cpu"), folder(a.experiment, name, seed)) for i, (name, r) in enumerate(todo.items())]
+    report = lambda path, error: print(("FAILED " if error else "done   ") + str(path.relative_to(RUNS)) + (f": {error}" if error else ""), flush=True)  # noqa: E731
+    if a.jobs == 1:  # in this process
+        for job in jobs:
+            report(*_job(job))
+        return
     with multiprocessing.get_context("spawn").Pool(a.jobs) as workers:
         for path, error in workers.imap_unordered(_job, jobs):
-            print(("FAILED " if error else "done   ") + str(path.relative_to(RUNS)) + (f": {error}" if error else ""), flush=True)
+            report(path, error)
 
 
 if __name__ == "__main__":

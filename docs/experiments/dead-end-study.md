@@ -12,7 +12,7 @@ What does ending an episode at a dead end change, on layouts where a dead end is
 
 ## Design
 
-Six hand-written 5x5 layouts with one laser ([the six layouts](../problem/layouts.md)). With random actions 59% to 89% of the episodes enter a dead end, against 10% on the reference layout.
+Six hand-written 5x5 layouts with one laser, where random play enters a dead end in most episodes ([the six layouts](../problem/layouts.md)).
 
 Each run trains one learner on one layout for 100,000 steps with the hand-set settings, plain or plain with [termination](../interventions/dead-end-termination.md): 60 combinations of layout, learner and method, 10 seeds each.
 
@@ -22,9 +22,9 @@ Each run trains one learner on one layout for 100,000 steps with the hand-set se
 
 ## Results
 
-**What termination removes.** On these layouts the plain learner spends most of its training after a dead end: in 26 of the 30 pairs of layout and learner, 76% to 96% of its training steps are played in an episode that can no longer succeed.
+**What termination removes.** On these layouts the plain learner spends most of its training after a dead end: in 26 of the 30 pairs of layout and learner, 76% to 96% of its training steps are played in an episode that can no longer succeed (mean of the ten seeds, `share_after` in [`training-steps.csv`](../../results/dead-end-study/training-steps.csv); in the 4 others, DQN, VDN and QMIX on hold the beam and VDN on three exits, 22% to 69%).
 
-**A first version, dropped** (one seed, an indication). The first runs ended the episode at the dead end and left the reward of that step as it was. Over the 30 pairs it was above the plain learner in that seed (0.21 against 0.11), but DQN solved none of the layouts, where plain DQN solved two: the helper steps on the exit, is paid for it, and the episode ends, so the learner settles on episodes of one step.
+**A first version, dropped** (one seed, an indication). The first runs ended the episode at the dead end and left the reward of that step as it was. Over the 30 pairs it was above the plain learner in that seed (0.21 against 0.11, [`first-version.csv`](../../results/dead-end-study/first-version.csv)), but DQN solved none of the layouts, where plain DQN solved two: the helper steps on the exit, is paid for it, and the episode ends, so the learner settles on episodes of one step.
 
 **The version used** (the cut step pays nothing). The share of the run during which the layout is solved, averaged over the 30 pairs and the ten seeds, is **0.32 with termination against 0.08 for the plain learner**.
 

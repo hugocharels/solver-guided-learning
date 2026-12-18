@@ -15,8 +15,8 @@ solved.png           the same for each learner.
 curves-mean.png      the share of the seeds that solve the layout at each evaluation, mean of the learners.
 curves-<learner>.png the same for each learner.
 
-In a mean of the learners each learner counts once, and "data" is demonstration replay on DQN, VDN and QMIX and the
-imitation loss on IPPO and MAPPO: two different interventions.
+In a mean of the learners each learner counts once. "demonstrations" is demonstration replay on DQN, VDN and QMIX and
+the imitation loss on IPPO and MAPPO: two different interventions, put in one row so that every learner has it.
 """
 import sys
 from pathlib import Path
@@ -31,12 +31,12 @@ from common import ENVIRONMENT, JOINT_ONLY, LEARNERS, colour, legend_below, save
 LAYOUTS = ["reference", "temptation", "exposure", "detour", "hazard", "late help", "mutual dependence", "crossed exit"]
 BASELINES = ["plain", "plain, dead-end termination"]
 REWARD_TERMS = ["T* shaping", "crossings potential", "cooperation bonus", "step penalty", "PBRS"]
-OTHERS = ["jump-start", "reverse curriculum", "data"]
+OTHERS = ["jump-start", "reverse curriculum", "demonstrations"]
 METHODS = [*BASELINES, *REWARD_TERMS, *OTHERS]
 REWARDS = [ENVIRONMENT, JOINT_ONLY]
 
 curves = pd.read_csv(HERE / "curves.csv.gz")
-curves["method"] = curves.method.replace({"demonstration replay": "data", "imitation loss": "data"})
+curves["method"] = curves.method.replace({"demonstration replay": "demonstrations", "imitation loss": "demonstrations"})
 seeds = curves.groupby(["learner", "reward", "method"]).seed.nunique().groupby("learner").agg(["min", "max"])  # a learner's methods do not all have the same seeds
 SEEDS = "seeds: " + ", ".join(f"{l} {lo}" if lo == hi else f"{l} {lo} to {hi}" for l, (lo, hi) in seeds.loc[LEARNERS].iterrows())
 # the share of the seeds that solve the layout at each evaluation, per learner; then the mean of the learners
@@ -75,7 +75,7 @@ def curves_figure(solved: pd.Series, name: str, path: Path):
         for ax, layout in zip(row, LAYOUTS):
             for method in [*BASELINES, *methods]:
                 line = trailing(solved[reward, method, layout])
-                (h,) = ax.plot(line.index, line.values, color=colour(method), lw=1.5 if method in BASELINES else 1.8, ls="--" if method == BASELINES[1] else "-", label=method)
+                (h,) = ax.plot(line.index, line.values, color=colour(method), lw=1.5 if method in BASELINES else 1.8, label=method)
                 handles[method] = h
             steps_axis(ax)
             ax.set_ylim(-0.03, 1.03)

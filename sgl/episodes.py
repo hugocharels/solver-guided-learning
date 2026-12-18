@@ -3,7 +3,8 @@
     SolverStart          the solver plays the first h steps of the episode, then the learner takes over
                          jump-start: h drawn at random for each episode
                          reverse curriculum: h large at first (start near the exits), then falling to 0
-    DeadEndTermination   the episode ends as soon as joint success is no longer possible, and that step pays nothing
+    DeadEndTermination   the episode ends as soon as joint success is no longer possible, and the environment pays
+                         nothing for that step (a reward term keeps its own amount)
 
 `training` puts a layout together with one of the two rewards and the interventions. Nothing here is used at
 evaluation, which is `environment.plain`.
@@ -17,7 +18,8 @@ from .environment import Wrapper
 
 
 class Clock:
-    """The steps the learner has taken in training, all layouts together. The reverse curriculum reads it.
+    """The steps the learner has taken in training, all layouts together, counted by `SolverStart` (the only reader:
+    the reverse curriculum). Without a start from the solver it stays at 0.
     One clock per process: the learners library rebuilds the environments from their settings, so a clock held by
     one environment would split. Reset it before each run."""
 
@@ -59,9 +61,10 @@ class SolverStart(Wrapper):
         return step
 
 
-class DeadEndTermination(Wrapper):
-    """The episode ends on the step after which joint success is no longer possible. If every agent is alive (a dead
-    end, not a death), the reward of that step is 0: the exit that makes the level impossible is not paid."""
+class _NothingForTheDeadEnd(Wrapper):
+    """The environment's reward of the step that enters a dead end is 0: the exit that makes the level impossible is not
+    paid. It sits right around the plain environment, so a reward term put on top keeps its own amount on that step
+    (T* shaping still charges the dead end)."""
 
     def __init__(self, env):
         super().__init__(env)
@@ -70,19 +73,34 @@ class DeadEndTermination(Wrapper):
     def step(self, action):
         step = super().step(action)
         now = solver.key(self.world.get_state())
-        if solver.is_dead_end_or_death(self._table, now):
+        if self._table[now] == math.inf and all(now[2]):  # every agent alive: a dead end, not a death
+            step.reward = step.reward * 0
+        return step
+
+
+class DeadEndTermination(Wrapper):
+    """The episode ends on the step after which joint success is no longer possible (a dead end or a death)."""
+
+    def __init__(self, env):
+        super().__init__(env)
+        self._table = solver.t_star_of(self.world.world_string)
+
+    def step(self, action):
+        step = super().step(action)
+        if self._table[solver.key(self.world.get_state())] == math.inf:
             step.done = True
-            if all(now[2]):
-                step.reward = step.reward * 0
         return step
 
 
 def training(layout: str, *, term: str | None = None, strength: float | None = None, joint_exit_only: bool = False, discount: float = 1.0,
-             start: str | None = None, curriculum: int | None = None, dead_end_termination: bool = False, observation: str = "perspective"):
+             start: str | None = None, curriculum: int | None = None, dead_end_termination: bool = False):
     """The training environment of one layout: the reward (`rewards.training_reward`), then a start from the solver
     (`start`: "jump" or "reverse", with `curriculum` the length of the reverse curriculum in training steps), then
     dead-end termination. With the defaults it is the plain environment."""
-    env = rewards.training_reward(environment.plain(layout, observation), term, strength, joint_exit_only, discount)
+    env = environment.plain(layout)
+    if dead_end_termination:
+        env = _NothingForTheDeadEnd(env)
+    env = rewards.training_reward(env, term, strength, joint_exit_only, discount)
     if start is not None:
         env = SolverStart(env, start, curriculum)
     if dead_end_termination:

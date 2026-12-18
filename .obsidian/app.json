@@ -2,5 +2,5 @@
   "useMarkdownLinks": true,
   "newLinkFormat": "relative",
   "alwaysUpdateLinks": true,
-  "attachmentFolderPath": "docs/attachments"
+  "attachmentFolderPath": "figures"
 }

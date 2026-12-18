@@ -47,9 +47,6 @@ No tested result yet.
 
 `SolverStart` with `mode="reverse"` in [`sgl/episodes.py`](../../sgl/episodes.py).
 
-## References
-
-- **Florensa et al. (2017).** Carlos Florensa, David Held, Markus Wulfmeier, Michael Zhang, Pieter Abbeel. *Reverse Curriculum Generation for Reinforcement Learning*. Proceedings of the 1st Conference on Robot Learning (CoRL).
 
 ## See also
 

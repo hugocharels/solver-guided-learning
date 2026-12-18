@@ -10,7 +10,7 @@ COLOR = {
     "plain": "#555555", "plain, dead-end termination": "#008000",
     "T* shaping": "#2a78d6", "crossings potential": "#1aa37a", "cooperation bonus": "#e8a000", "step penalty": "#e879a8", "PBRS": "#8c564b",
     "jump-start": "#f0622d", "reverse curriculum": "#e8454a",
-    "demonstration replay": "#8e44ad", "imitation loss": "#8e44ad", "data": "#8e44ad",
+    "demonstration replay": "#8e44ad", "imitation loss": "#8e44ad", "demonstrations": "#8e44ad",
 }
 ENVIRONMENT, JOINT_ONLY = "environment reward", "joint exit only"
 

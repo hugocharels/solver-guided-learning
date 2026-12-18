@@ -7,7 +7,7 @@ from sgl import statistics
 
 def test_holm_by_hand():
     assert statistics.holm([0.01, 0.04, 0.03]) == pytest.approx([0.03, 0.06, 0.06])  # 3 x 0.01, then 2 x 0.03, then at least that
-    assert statistics.holm([0.01], size=10) == pytest.approx([0.1])  # the tests left out count in the family
+    assert statistics.holm([0.01] + [1.0] * 9) == pytest.approx([0.1] + [1.0] * 9)  # pending comparisons count with p = 1
 
 
 def test_permutation_test_by_hand():
@@ -42,3 +42,10 @@ def test_a_family_of_paired_comparisons():
     rows = statistics.paired_family({"better": (better, plain), "same": (same, plain), "late": (late, plain), "two": (two, plain)}, {"better": 30, "same": 30, "late": 30, "two": 20})
     assert {k: r["verdict"] for k, r in rows.items()} == {"better": "better", "same": "not separated", "late": "pending", "two": "better"}
     assert rows["better"]["pairs"] == 30 and rows["two"]["pairs"] == 20 and 0.09 < rows["better"]["a_low"] < rows["better"]["a_high"] < 0.11
+
+
+def test_the_verdict_follows_the_tested_difference():
+    # one large outlier: the mean says B is higher, the interquartile mean says A is
+    row = dict(p_holm=0.001, diff_iqm=0.2, diff_mean=-0.05)
+    assert statistics.decide(row, margin=0.1) == "not separated"
+    assert statistics.decide(dict(row, diff_mean=0.05), margin=0.1) == "better"

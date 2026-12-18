@@ -18,9 +18,6 @@ Each agent receives the "perspective" observation of LLE. No setting of a learne
 
 Built in [`sgl/learners.py`](../../sgl/learners.py), which also lists its default settings; trained by [`sgl/training.py`](../../sgl/training.py).
 
-## References
-
-- **Rashid et al. (2018).** Tabish Rashid, Mikayel Samvelyan, Christian Schroeder de Witt, Gregory Farquhar, Jakob Foerster, Shimon Whiteson. *QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning*. Proceedings of the 35th International Conference on Machine Learning (ICML).
 
 ## See also
 

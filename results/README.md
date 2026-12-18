@@ -2,15 +2,17 @@
 
 [Home](../README.md)
 
-One folder per experiment. Each holds the table of its runs, the script that draws its figures from that table, and the figures.
+One folder per experiment. Each holds the tables of its runs, the scripts that compute its numbers or draw its figures from them, and the figures.
 
-| Folder | Experiment | Tables | Figures |
-| --- | --- | --- | --- |
-| [`dead-end-study/`](dead-end-study) | [Dead-end termination study](../docs/experiments/dead-end-study.md) | `curves.csv`, `tests.csv` | `learning.png`, `curves.png` |
-| [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `mean-joint.png`, `mean-exit.png` |
-| [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz` | `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
+| Folder | Experiment | Tables | Scripts | Figures |
+| --- | --- | --- | --- | --- |
+| [`dead-end-study/`](dead-end-study) | [Dead-end termination study](../docs/experiments/dead-end-study.md) | `curves.csv`; `tests.csv`; `training-steps.csv` and `first-version.csv` (training steps played after a dead end, and the first version in its one seed) | `plot.py`, `tests.py` | `learning.png`, `curves.png` |
+| [`tuning/`](tuning) | [Tuning](../docs/setup/tuning.md) | `curves.csv`, `ranking.csv` | `rank.py` | |
+| [`short-run-settings/`](short-run-settings) | [Short-run settings check](../docs/setup/tuning.md#short-runs-keep-the-hand-set-settings) | `curves.csv`, `summary.csv` | `summary.py` | |
+| [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
+| [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz` | `plot.py` | `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
 
-## Draw the figures again
+## Compute and draw again
 
 From the root of the repository, with [uv](https://docs.astral.sh/uv/) (each script names the packages it needs):
 
@@ -18,14 +20,21 @@ From the root of the repository, with [uv](https://docs.astral.sh/uv/) (each scr
 uv run results/dead-end-study/plot.py
 uv run results/level-6/plot.py
 uv run results/rq2-short-runs/plot.py
+uv run python results/dead-end-study/tests.py
+uv run python results/tuning/rank.py
+uv run python results/short-run-settings/summary.py
 ```
 
 The top of each `plot.py` says what the columns of its table are and what each figure shows. `common.py` holds what the three scripts share: the colour of each method and learner, and how steps are written.
 
 ## The tables
 
-A table has one row per run and evaluation: the learner, the method, the seed, the training step, and `joint`, which is 1 when the greedy policy solves the layout at that evaluation. They are copies of the tables written by the training code, with readable names and only the columns the figures use. The table of the short runs is compressed because it has 498,600 rows.
+A table has one row per run and evaluation: the learner, the method, the seed, the training step, and `joint`, which is 1 when the greedy policy solves the layout at that evaluation. They are copies of the tables written by the training code of the earlier repository, with readable names, the evaluation columns `joint`, `exit_rate` and `death`, and without what no script needs. The table of the short runs is compressed because it has 498,600 rows.
+
+The table of level 6 also has runs made with one seed in its first round (IPPO and MAPPO, the data interventions, "plain, dead-end termination", the crossings potential on joint exit only). `plot.py` draws only the methods with five seeds, and these runs cannot be made with this repository.
+
+`dead-end-study/training-steps.csv` and `first-version.csv` come from the training logs of the earlier repository, which are not here.
 
 `dead-end-study/tests.csv` is the result of the statistical test of that study ([statistics](../docs/setup/statistics.md)). It is written by `dead-end-study/tests.py` from `curves.csv`: `uv run python results/dead-end-study/tests.py`.
 
-New runs made with this repository are turned into such tables by [`sgl/results.py`](../sgl/results.py).
+New runs made with this repository are turned into such tables by [`sgl/results.py`](../sgl/results.py) (in `results/<experiment>/`: `curves.csv`, `final-<split>.csv`, `per-layout-<split>.csv`, `tests.csv`).

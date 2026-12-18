@@ -9,6 +9,11 @@ from sgl import experiments, layouts, learners
 def test_the_number_of_runs_of_each_experiment():
     count = {name: len(experiments.runs(name, experiments.SEEDS[name][0])) for name in experiments.SEEDS}
     assert count == {"tuning": 100, "rq1": 53, "rq2-short-runs": 800, "dead-end-study": 60, "level-6": 27}
+    assert len(experiments.runs("tuning", 101)) == len(experiments.runs("tuning", 102)) == 15  # the three best of each learner
+
+
+def test_the_setting_kept_is_one_of_the_three_best():
+    assert all(experiments.KEPT[learner] in experiments.BEST_THREE[learner] for learner in experiments.KEPT)
 
 
 def test_rq1_gives_each_seed_its_own_layouts_and_every_method_the_same():
@@ -45,6 +50,12 @@ def test_what_a_method_changes():
     assert short["hazard/vdn/crossings potential"].method == {"term": "crossings potential", "discount": 0.99}  # made before discount 1 became the rule
     assert short["hazard/vdn/demonstration replay"].data["kind"] == "demonstration replay" and short["hazard/ippo/imitation loss, joint exit only"].data["kind"] == "imitation loss"
     assert experiments.runs("level-6", 0)["vdn/step penalty"].method == {"term": "step penalty", "strength": 0.0008}
+
+
+def test_the_folders_of_two_runs_never_coincide():
+    for name in experiments.SEEDS:
+        names = experiments.runs(name, experiments.SEEDS[name][0])
+        assert len({experiments.folder(name, n, 0) for n in names}) == len(names)
 
 
 def test_the_command_runs_what_is_left_and_skips_what_is_finished(tmp_path, monkeypatch, capsys):

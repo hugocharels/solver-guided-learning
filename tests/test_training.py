@@ -48,3 +48,20 @@ def test_an_unknown_setting_is_refused():
         learners.resolve("vdn", {"entropy_coef": 0.1})
     with pytest.raises(ValueError):
         learners.resolve("sarsa", {})
+
+
+def test_a_stopped_run_starts_again(tmp_path):
+    run = short("vdn")
+    training.run(run, tmp_path)
+    (tmp_path / "eval-final.csv").unlink()  # as if the run had been killed after saving its networks
+    assert training.run(run, tmp_path)["n_episodes"] == 1
+
+
+def test_the_evaluation_environment_has_no_intervention():
+    env = pool.make(layouts.split("train", size=2))
+    layer, names = env, []
+    while hasattr(layer, "wrapped"):
+        names.append(type(layer).__name__)
+        layer = layer.wrapped
+    inner = [type(e).__name__ for e in layer.envs]
+    assert set(names) <= {"TimeLimit", "AgentId"} and inner == ["LLE", "LLE"]

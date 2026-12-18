@@ -95,11 +95,6 @@ def solver_action(world: World, table: Table) -> list[int] | None:
     raise AssertionError("a state with a finite T* has a step that lowers it")
 
 
-def is_dead_end_or_death(table, k: Key) -> bool:
-    """Joint success is no longer possible from the state: a dead end, or an agent is dead."""
-    return table[k] == math.inf
-
-
 def plan(world: World, table: Table) -> list[list[int]]:
     """The joint actions of the solver's shortest way to joint success from the start state. The world is reset after."""
     world.reset()
@@ -144,10 +139,21 @@ def crossings_left(world: World, table: Table) -> Table:
 
 # ---- for any layout
 
-@functools.cache
+def start(layout: str) -> Key:
+    """The key of the start state of a layout."""
+    world = World(layout)
+    world.reset()
+    return key(world.get_state())
+
+
 def t_star_of(layout: str):
     """T* of a layout, computed once per process: the table of `t_star` for a small layout, the array of
     `dense_solver.py` for a layout with more than two agents or more than 25 tiles. Both answer `table[key]`."""
+    return _t_star_of(World(layout).world_string)  # one entry per layout, whether it comes from a file or from LLE
+
+
+@functools.cache
+def _t_star_of(layout: str):
     world = World(layout)
     if world.n_agents > 2 or world.width * world.height > 25:
         from .dense_solver import DenseTable
@@ -156,9 +162,13 @@ def t_star_of(layout: str):
     return t_star(world)
 
 
-@functools.cache
 def crossings_left_of(layout: str):
     """The crossings left of a layout, computed once per process (see `t_star_of`). Answers `crossings[key]`."""
+    return _crossings_left_of(World(layout).world_string)
+
+
+@functools.cache
+def _crossings_left_of(layout: str):
     table = t_star_of(layout)
     world = World(layout)
     if isinstance(table, dict):

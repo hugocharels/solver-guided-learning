@@ -26,9 +26,6 @@ At joint success, when an agent dies, or at the time limit (25 steps on a 5x5 la
 
 Layouts that require cooperation, 5x5, two agents and one laser. Two exceptions: one hand-written layout has two lasers ([the layouts](layouts.md)), and [level 6](../experiments/level-6.md) is 13x12 with four agents and three lasers.
 
-## References
-
-- **Molinghen et al. (2025).** Yannick Molinghen, Raphaël Avalos, Mark Van Achter, Ann Nowé, Tom Lenaerts. *Laser Learning Environment: A New Environment for Coordination-Critical Multi-agent Tasks*. Artificial Intelligence and Machine Learning (BNAIC/Benelearn 2023). <https://doi.org/10.1007/978-3-031-74650-5_8>
 
 ## See also
 

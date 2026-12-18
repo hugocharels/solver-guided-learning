@@ -174,13 +174,13 @@ The diagram is not specific to LLE. In general terms an agent _provides_ a condi
             columns: (25%, 1fr),
             column-gutter: 5pt,
             align: horizon,
-            image("/figures/kinds/" + str(i) + "-" + name + ".png", width: 100%),
-            image("/figures/kinds-graph/" + str(i) + "-" + name + ".png", width: 100%),
+            image("/figures/hand-written/" + str(i) + "-" + name.replace("_", "-") + ".png", width: 100%),
+            image("/figures/hand-written-diagrams/" + str(i) + "-" + name.replace("_", "-") + ".png", width: 100%),
           )
         ]),
     )
     #v(4pt)
-    #image("/figures/kinds-graph/legend.png", width: 100%)
+    #image("/figures/hand-written-diagrams/legend.png", width: 100%)
   ],
   caption: [The eight layouts of RQ2 at the start of an episode, as LLE draws them, one per type of layout, each with its cooperation sequence diagram. In the layouts, agent 0 is red and agent 1 yellow; an agent blocks a beam of its own colour and dies in a beam of the other colour; outlined squares are exits, black tiles are walls, and each beam starts from its source tile. In the diagrams, time goes from left to right and the events are in their order, not on a scale; two events one above the other happen on the same step. The diagrams come from the solver's shortest solution. The text form of the layouts, as LLE reads it, is in `sgl/envs/kinds/`.],
 ) <fig-kinds-layouts>
@@ -628,9 +628,9 @@ A first experiment, before the questions, shows what dead-end termination change
   grid(
     columns: 6,
     column-gutter: 6pt,
-    ..("0-beside_exit", "1-between_exits", "2-three_exits", "3-exit_on_path", "4-hold_the_beam", "5-door").map(name => align(center)[
-      #image("/figures/dead_ends/" + name + ".png", width: 100%)
-      #text(size: 8pt, name.slice(2).replace("_", " "))
+    ..("0-beside-exit", "1-between-exits", "2-three-exits", "3-exit-on-path", "4-hold-the-beam", "5-door").map(name => align(center)[
+      #image("/figures/dead-end-study/" + name + ".png", width: 100%)
+      #text(size: 8pt, name.slice(2).replace("-", " "))
     ]),
   ),
   caption: [The six layouts of the dead-end termination experiment. Beside exit: the helper starts one step from an exit, and the solution has 7 steps. Between exits: it starts between the two exits. Three exits: three of its four moves end the layout. Exit on path: an exit lies on its straight way to the beam. Hold the beam: it starts in the beam, next to an exit, and must wait. Door: the beam closes the only door of a wall.],
@@ -748,7 +748,7 @@ RQ4 asks whether the interventions still help on larger layouts, with more agent
 Next to these pools we train on one layout taken from earlier work: level 6 of the LLE article @molinghen_laser_2024 (@fig-level6), a $13 times 12$ grid with four agents and three lasers. The level of LLE also has four gems, each paying $+1$ when collected; we remove them, as the other layouts of this study have none: a gem rewards something other than joint success and adds steps to an episode. The solver's shortest joint solution has 21 steps, with six crossings of a blocked beam. The time limit is that of LLE for this level, 78 steps.
 
 #figure(
-  image("/figures/level6.png", width: 55%),
+  image("/figures/level-6.png", width: 55%),
   caption: [Level 6 of LLE, without its gems, at the start of an episode: four agents (top), three lasers, and the four exits at the bottom right.],
 ) <fig-level6>
 

@@ -10,7 +10,7 @@ A training episode stops as soon as joint success can no longer be reached, and 
 
 ## What it does
 
-A training episode ends as soon as it enters a dead end (both agents alive, $T^*$ infinite). The step that enters the dead end is the last of its episode, and **its reward is exactly 0**: the learner receives neither the +1 of the exit nor any term an intervention adds or charges on that step. A step on which an agent dies is not changed.
+A training episode ends as soon as it enters a dead end (both agents alive, $T^*$ infinite). The step that enters the dead end is the last of its episode, and **the environment pays nothing for it**: the learner does not receive the +1 of the exit that makes the level impossible. A reward term added on top keeps its own amount on that step ($T^*$ shaping still charges the dead end). A step on which an agent dies is not changed. No run of the article combines termination with a reward term.
 
 ## What it uses from the solver
 

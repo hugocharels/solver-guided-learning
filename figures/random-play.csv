@@ -1,0 +1,15 @@
+study,layout,dead_end,death
+hand-written,reference,0.097,0.797
+hand-written,temptation,0.658,0.221
+hand-written,exposure,0.0,0.994
+hand-written,detour,0.535,0.423
+hand-written,hazard,0.001,0.986
+hand-written,late-help,0.211,0.472
+hand-written,mutual-dependence,0.004,0.937
+hand-written,crossed-exit,0.149,0.706
+dead-end study,beside-exit,0.589,0.342
+dead-end study,between-exits,0.808,0.171
+dead-end study,three-exits,0.882,0.103
+dead-end study,exit-on-path,0.776,0.211
+dead-end study,hold-the-beam,0.65,0.256
+dead-end study,door,0.596,0.303

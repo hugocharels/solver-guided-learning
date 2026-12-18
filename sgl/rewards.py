@@ -19,13 +19,7 @@ from marlenv.wrappers import PotentialShaping
 
 from . import solver
 from .environment import Wrapper
-
-TIME_LIMIT = 25  # the value T* takes in the potential when joint success is impossible, on a 5x5 layout
-
-
-def _world(env):
-    return env.world  # LLE's world, also through the wrappers below
-
+from .layouts import LEVEL_6_TIME_LIMIT, TIME_LIMIT
 
 class JointExitOnly(Wrapper):
     """The environment reward replaced by +1 on the step of joint success and 0 otherwise: nothing for an agent that
@@ -61,12 +55,14 @@ class _Potential(PotentialShaping):
 
 class TStarShaping(_Potential):
     """phi(s) = -c min(T*(s), H): a step closer to joint success is paid c, a step away is charged c, and a step into
-    a dead end is charged c (H - T). H is the time limit of the layout."""
+    a dead end is charged c (H - T). H is the time limit: 25 on a 5x5 layout, 78 on level 6 (LLE's: width x height / 2).
+    A step on which an agent dies has no term (see `_Potential`), so under this shaping a death costs less than entering
+    a dead end: a choice of the design, stated in the note of T* shaping."""
 
     def __init__(self, env, strength: float = 0.2, discount: float = 1.0):
-        world = _world(env)
+        world = env.world
         self._table = solver.t_star_of(world.world_string)
-        self.limit = max(TIME_LIMIT, world.width * world.height // 2)
+        self.limit = TIME_LIMIT if world.width * world.height <= 25 else LEVEL_6_TIME_LIMIT
         super().__init__(env, strength, discount)
 
     def value(self, state) -> float:
@@ -77,7 +73,7 @@ class CrossingsPotential(_Potential):
     """phi(s) = -c n(s): a crossing is paid c, and the pay is taken back if the crossing is undone."""
 
     def __init__(self, env, strength: float = 0.5, discount: float = 1.0):
-        self._crossings = solver.crossings_left_of(_world(env).world_string)
+        self._crossings = solver.crossings_left_of(env.world.world_string)
         super().__init__(env, strength, discount)
 
     def value(self, state) -> float:
@@ -91,7 +87,7 @@ class PBRS(_Potential):
     is not paid."""
 
     def __init__(self, env, strength: float = 1.0, discount: float = 1.0):
-        world = _world(env)
+        world = env.world
         self._beams = [{laser.pos for laser in world.lasers if laser.laser_id == source.laser_id} for source in world.laser_sources]
         self._entered = np.zeros((world.n_agents, len(self._beams)), dtype=bool)
         super().__init__(env, strength, discount)

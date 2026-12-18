@@ -52,3 +52,24 @@ def test_with_the_learners_discount_a_step_that_changes_nothing_is_still_paid():
     wait = [[STAY, STAY]]
     assert play(wait, term="T* shaping") == [0]
     assert play(wait, term="T* shaping", discount=0.99) == pytest.approx([0.2 * 0.01 * 8])  # c (T - 0.99 T) with T* = 8
+
+
+def test_the_bonus_and_pbrs_by_hand():
+    """Independent of the table above: on the solution of late help the helper enters its beam at step 3 and the helped
+    agent crosses at step 7. The bonus pays 0.5 once, at the crossing; PBRS pays 1 for each agent's first step in the beam."""
+    plan = episodes()["solution"]
+    bonus = [round(a - b, 6) for a, b in zip(play(plan, term="cooperation bonus"), play(plan))]
+    pbrs = [round(a - b, 6) for a, b in zip(play(plan, term="PBRS"), play(plan))]
+    assert bonus == [0, 0, 0, 0, 0, 0, 0.5, 0] and pbrs == [0, 0, 1, 0, 0, 0, 1, 0]
+
+
+def test_joint_exit_only_pays_nothing_for_a_death():
+    death = [[STAY, S]]  # on hazard the helped agent starts above the beam, which nobody blocks
+    env = environment.plain(layouts.hand_written("hazard"))
+    assert play_on("hazard", death) == [-1] and play_on("hazard", death, joint_exit_only=True) == [0]
+
+
+def play_on(layout: str, actions, **reward) -> list[float]:
+    env = rewards.training_reward(environment.plain(layouts.hand_written(layout)), **reward)
+    env.reset()
+    return [float(np.sum(env.step(a).reward)) for a in actions]

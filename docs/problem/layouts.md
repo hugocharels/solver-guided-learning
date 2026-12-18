@@ -20,24 +20,24 @@ Layouts that require cooperation differ in what the agents must do to solve them
 
 | Reference | Temptation | Exposure | Detour |
 | --- | --- | --- | --- |
-| ![reference](../../figures/kinds/0-reference.png) | ![temptation](../../figures/kinds/1-temptation.png) | ![exposure](../../figures/kinds/2-exposure.png) | ![detour](../../figures/kinds/3-detour.png) |
+| ![reference](../../figures/hand-written/0-reference.png) | ![temptation](../../figures/hand-written/1-temptation.png) | ![exposure](../../figures/hand-written/2-exposure.png) | ![detour](../../figures/hand-written/3-detour.png) |
 
 | Hazard | Late help | Mutual dependence | Crossed exit |
 | --- | --- | --- | --- |
-| ![hazard](../../figures/kinds/4-hazard.png) | ![late help](../../figures/kinds/5-late_help.png) | ![mutual dependence](../../figures/kinds/6-mutual_dependence.png) | ![crossed exit](../../figures/kinds/7-crossed_exit.png) |
+| ![hazard](../../figures/hand-written/4-hazard.png) | ![late help](../../figures/hand-written/5-late-help.png) | ![mutual dependence](../../figures/hand-written/6-mutual-dependence.png) | ![crossed exit](../../figures/hand-written/7-crossed-exit.png) |
 
 | Layout | Shortest solution | What the agents must do | Random play enters a dead end |
 | --- | --- | --- | --- |
-| Reference | 4 steps | one agent blocks the beam and the other crosses; nothing else | 10% |
-| Temptation | 4 steps | the helper starts next to an exit and must not leave before its teammate has crossed | 67% |
+| Reference | 4 steps | one agent blocks the beam and the other crosses; nothing else | 9.7% |
+| Temptation | 4 steps | the helper starts next to an exit and must not leave before its teammate has crossed | 66% |
 | Exposure | 12 steps | the helper must keep blocking while its teammate walks several steps inside the beam | 0.0% |
-| Detour | 5 steps | the helper must walk away from the exit next to it to block the beam | 53% |
-| Hazard | 5 steps | the helped agent starts next to the beam and must wait until it is blocked | 0.0% |
+| Detour | 5 steps | the helper must walk away from the exit next to it to block the beam | 54% |
+| Hazard | 5 steps | the helped agent starts next to the beam and must wait until it is blocked | 0.1% |
 | Late help | 8 steps | the helper must first walk to a beam that is far from it | 21% |
 | Mutual dependence | 4 steps | two lasers: each agent blocks a beam for the other | 0.4% |
 | Crossed exit | 6 steps | the helper must block on its teammate's side | 15% |
 
-Last column: the share of episodes that enter a dead end when both agents act uniformly at random (20,000 episodes of 25 steps per layout).
+Last column: the share of episodes that enter a dead end when both agents act uniformly at random, 20,000 episodes of 25 steps per layout: [`figures/random-play.csv`](../../figures/random-play.csv), written by [`figures/random_play.py`](../../figures/random_play.py).
 
 One layout stands for each difficulty, so a result on it says how fast *that layout* is learned, not how a whole type of layout behaves.
 
@@ -45,11 +45,11 @@ Used in [the short runs of RQ2](../experiments/rq2-short-runs.md).
 
 ## The six layouts of the dead-end study
 
-Six hand-written 5x5 layouts with one laser: both exits are behind the beam for the helped agent, and the helper is drawn to an exit in its own way. With random actions 59% to 89% of the episodes enter a dead end, against 10% on the reference layout.
+Six hand-written 5x5 layouts with one laser: both exits are behind the beam for the helped agent, and the helper is drawn to an exit in its own way. With random actions 59% to 88% of the episodes enter a dead end, against 10% on the reference layout ([`figures/random-play.csv`](../../figures/random-play.csv)).
 
 | Beside exit | Between exits | Three exits | Exit on path | Hold the beam | Door |
 | --- | --- | --- | --- | --- | --- |
-| ![beside exit](../../figures/dead_ends/0-beside_exit.png) | ![between exits](../../figures/dead_ends/1-between_exits.png) | ![three exits](../../figures/dead_ends/2-three_exits.png) | ![exit on path](../../figures/dead_ends/3-exit_on_path.png) | ![hold the beam](../../figures/dead_ends/4-hold_the_beam.png) | ![door](../../figures/dead_ends/5-door.png) |
+| ![beside exit](../../figures/dead-end-study/0-beside-exit.png) | ![between exits](../../figures/dead-end-study/1-between-exits.png) | ![three exits](../../figures/dead-end-study/2-three-exits.png) | ![exit on path](../../figures/dead-end-study/3-exit-on-path.png) | ![hold the beam](../../figures/dead-end-study/4-hold-the-beam.png) | ![door](../../figures/dead-end-study/5-door.png) |
 
 - **Beside exit**: the helper starts one step from an exit.
 - **Between exits**: it starts between the two exits.

@@ -12,9 +12,10 @@ from lle.env import LLE, SingleObjective
 from marlenv.wrappers import RLEnvWrapper
 
 
-def plain(layout: str, observation: str = "perspective") -> LLE:
+def plain(layout: str) -> LLE:
+    """Each agent observes the grid from its own point of view ("perspective"); the state is flattened."""
     world = World(layout)
-    return LLE(world, SingleObjective(world.n_agents), ObservationType.from_str(observation), ObservationType.from_str("flattened"))
+    return LLE(world, SingleObjective(world.n_agents), ObservationType.from_str("perspective"), ObservationType.from_str("flattened"))
 
 
 class Wrapper(RLEnvWrapper):

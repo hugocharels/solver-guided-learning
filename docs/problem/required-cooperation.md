@@ -22,10 +22,6 @@ The certification article of the group ([Molinghen, Charels and Lenaerts (2026)]
 
 Use [the solver](solver.md) during training only, so that agents learn to cooperate and keep that skill where no solver is available. Evaluation is never changed ([metrics](../setup/metrics.md)), so an intervention cannot win by changing what is measured.
 
-## References
-
-- **Molinghen and Lenaerts (2025).** Yannick Molinghen, Tom Lenaerts. *Zero-Incentive Dynamics: a look at reward sparsity through the lens of unrewarded subgoals*. arXiv preprint. <https://doi.org/10.48550/arXiv.2507.01470>
-- **Molinghen, Charels and Lenaerts (2026).** Yannick Molinghen, Hugo Charels, Tom Lenaerts. *Certifying Cooperation: A Novel Approach to Cooperative Multi-Agent Task Generation*. arXiv preprint. <https://arxiv.org/abs/2609.06586>
 
 ## See also
 
