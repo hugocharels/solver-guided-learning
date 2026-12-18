@@ -64,6 +64,10 @@ Used in [the dead-end termination study](../experiments/dead-end-study.md).
 
 13x12, four agents, three lasers, without its gems. See [level 6](../experiments/level-6.md).
 
+## Files and code
+
+The layouts are text files in [`layouts/`](../../layouts/README.md), read by [`src/sgl/layouts.py`](../../src/sgl/layouts.py). Their pictures are drawn by [`figures/draw_layouts.py`](../../figures/draw_layouts.py).
+
 ## See also
 
 - [Required cooperation](required-cooperation.md)

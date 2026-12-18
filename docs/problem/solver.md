@@ -29,6 +29,10 @@ This information exists only for layouts that were solved, with full access to t
 
 The exhaustive solver lists the states reached from the start by playing every joint action, which takes too long with four agents. On [level 6](../experiments/level-6.md) $T^*$ is computed once for every placement of the four agents, backwards from the goal states, and kept in a file the runs share.
 
+## Code
+
+[`src/sgl/solver.py`](../../src/sgl/solver.py): the exact solver of a small layout. The solver of level 6 is not in the repository yet.
+
 ## See also
 
 - [Required cooperation](required-cooperation.md)
