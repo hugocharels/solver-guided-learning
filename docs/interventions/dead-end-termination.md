@@ -42,6 +42,10 @@ The plain learner is run without and with it, so there are two baselines: "plain
 
 Tested, on layouts made so that dead ends are frequent: the share of the run during which the layout is solved is 0.32 with termination against 0.08 for the plain learner, better in 13 of 30 pairs of layout and learner and worse in none. Details in [the dead-end termination study](../experiments/dead-end-study.md).
 
+## Code
+
+`DeadEndTermination` in [`sgl/episodes.py`](../../sgl/episodes.py).
+
 ## See also
 
 - [The solver](../problem/solver.md)

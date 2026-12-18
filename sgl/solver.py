@@ -81,6 +81,8 @@ def solver_action(world: World, table: Table) -> list[int] | None:
     """The first joint action, in LLE's order, that brings joint success one step closer from the current state.
     None when the state is a goal or joint success is impossible. The world is left in its current state."""
     state = world.get_state()
+    if not isinstance(table, dict):  # the array of dense_solver.py has its own rule
+        return table.action(key(state))
     t = table[key(state)]
     if not 0 < t < math.inf:
         return None
@@ -91,6 +93,11 @@ def solver_action(world: World, table: Table) -> list[int] | None:
             _set(world, state)
             return [action.value for action in joint_action]
     raise AssertionError("a state with a finite T* has a step that lowers it")
+
+
+def is_dead_end_or_death(table, k: Key) -> bool:
+    """Joint success is no longer possible from the state: a dead end, or an agent is dead."""
+    return table[k] == math.inf
 
 
 def plan(world: World, table: Table) -> list[list[int]]:

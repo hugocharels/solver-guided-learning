@@ -43,6 +43,10 @@ The same layouts as jump-start, with no mismatch between training and evaluation
 
 No tested result yet.
 
+## Code
+
+`SolverStart` with `mode="reverse"` in [`sgl/episodes.py`](../../sgl/episodes.py).
+
 ## References
 
 - **Florensa et al. (2017).** Carlos Florensa, David Held, Markus Wulfmeier, Michael Zhang, Pieter Abbeel. *Reverse Curriculum Generation for Reinforcement Learning*. Proceedings of the 1st Conference on Robot Learning (CoRL).

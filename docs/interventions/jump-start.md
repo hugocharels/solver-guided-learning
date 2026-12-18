@@ -36,6 +36,10 @@ Layouts where joint success is far from the start or needs a long coordinated se
 
 No tested result yet.
 
+## Code
+
+`SolverStart` with `mode="jump"` in [`sgl/episodes.py`](../../sgl/episodes.py).
+
 ## References
 
 - **Uchendu et al. (2023).** Ikechukwu Uchendu, Ted Xiao, Yao Lu, Banghua Zhu, Mengyuan Yan, Joséphine Simon, Matthew Bennice, Chuyuan Fu, Cong Ma, Jiantao Jiao, Sergey Levine, Karol Hausman. *Jump-Start Reinforcement Learning*. Proceedings of the 40th International Conference on Machine Learning.

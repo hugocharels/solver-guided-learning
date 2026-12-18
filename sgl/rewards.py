@@ -15,9 +15,10 @@ The five reward interventions, each a wrapper that adds its term to the reward o
 """
 
 import numpy as np
-from marlenv.wrappers import PotentialShaping, RLEnvWrapper
+from marlenv.wrappers import PotentialShaping
 
 from . import solver
+from .environment import Wrapper
 
 TIME_LIMIT = 25  # the value T* takes in the potential when joint success is impossible, on a 5x5 layout
 
@@ -26,13 +27,7 @@ def _world(env):
     return env.world  # LLE's world, also through the wrappers below
 
 
-class _Wrapper(RLEnvWrapper):
-    @property
-    def world(self):
-        return self.wrapped.world
-
-
-class JointExitOnly(_Wrapper):
+class JointExitOnly(Wrapper):
     """The environment reward replaced by +1 on the step of joint success and 0 otherwise: nothing for an agent that
     exits alone, nothing for a death."""
 
@@ -113,7 +108,7 @@ class PBRS(_Potential):
         return float(self._entered.size - self._entered.sum())
 
 
-class CooperationBonus(_Wrapper):
+class CooperationBonus(Wrapper):
     """b once per laser and per episode, on the first step in which an agent stands in its beam while a teammate
     blocks it. No solver: that the beam is blocked is read from the state."""
 
@@ -134,7 +129,7 @@ class CooperationBonus(_Wrapper):
         return step
 
 
-class StepPenalty(_Wrapper):
+class StepPenalty(Wrapper):
     """-p n(s') every step: a small cost as long as a crossing is still to make."""
 
     def __init__(self, env, strength: float = 0.015):
