@@ -23,6 +23,10 @@ About 10,000 runs are finished; the 20 seeds are not.
 
 None reported here: the comparisons are tested only when every seed is finished.
 
+## Tables and figures
+
+The table of the runs, the script that draws the figures and the figures are in [`results/rq2-short-runs/`](../../results/rq2-short-runs).
+
 ## See also
 
 - [RQ2: where](../questions/rq2-where.md)

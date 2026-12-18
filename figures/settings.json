@@ -1,0 +1,310 @@
+{
+ "short-value": {
+  "title": "DQN, VDN and QMIX on the 5x5 layouts",
+  "learners": [
+   "DQN",
+   "VDN",
+   "QMIX"
+  ],
+  "rows": [
+   [
+    "hidden layers",
+    "64, 64, 64",
+    "64, 64, 64",
+    "64, 64, 64"
+   ],
+   [
+    "one network per agent",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "discount",
+    "0.99",
+    "0.99",
+    "0.99"
+   ],
+   [
+    "duelling",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "double Q-learning",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "replay memory, transitions",
+    "50,000",
+    "50,000",
+    "50,000"
+   ],
+   [
+    "batch",
+    "64",
+    "64",
+    "64"
+   ],
+   [
+    "environment steps per update",
+    "5",
+    "5",
+    "5"
+   ],
+   [
+    "learning rate",
+    "0.0005",
+    "0.0005",
+    "0.0005"
+   ],
+   [
+    "optimiser",
+    "adam",
+    "adam",
+    "adam"
+   ],
+   [
+    "target network, rate of update",
+    "0.01",
+    "0.01",
+    "0.01"
+   ],
+   [
+    "random actions, probability",
+    "1 to 0.05",
+    "1 to 0.05",
+    "1 to 0.05"
+   ],
+   [
+    "random actions fall over",
+    "5,000 steps (0.1 of the run)",
+    "5,000 steps (0.1 of the run)",
+    "5,000 steps (0.1 of the run)"
+   ],
+   [
+    "mixer, embedding",
+    "",
+    "",
+    "64"
+   ],
+   [
+    "mixer, hypernetwork",
+    "",
+    "",
+    "64"
+   ]
+  ]
+ },
+ "short-ppo": {
+  "title": "IPPO and MAPPO on the 5x5 layouts",
+  "learners": [
+   "IPPO",
+   "MAPPO"
+  ],
+  "rows": [
+   [
+    "hidden layers",
+    "256, 128",
+    "256, 128"
+   ],
+   [
+    "one network per agent",
+    "yes",
+    "yes"
+   ],
+   [
+    "discount",
+    "0.99",
+    "0.99"
+   ],
+   [
+    "steps per update",
+    "64",
+    "64"
+   ],
+   [
+    "passes per update",
+    "20",
+    "20"
+   ],
+   [
+    "minibatch",
+    "32",
+    "32"
+   ],
+   [
+    "learning rate, actor",
+    "0.0005",
+    "0.0005"
+   ],
+   [
+    "learning rate, critic",
+    "0.001",
+    "0.001"
+   ],
+   [
+    "clipping of the policy ratio",
+    "0.2",
+    "0.2"
+   ],
+   [
+    "weight of the value loss",
+    "0.5",
+    "0.5"
+   ],
+   [
+    "entropy coefficient",
+    "0.01",
+    "0.01"
+   ],
+   [
+    "GAE lambda",
+    "0.95",
+    "0.95"
+   ],
+   [
+    "value loss",
+    "huber",
+    "huber"
+   ],
+   [
+    "mixer of the critics",
+    "",
+    "vdn"
+   ]
+  ]
+ },
+ "level6-value": {
+  "title": "DQN, VDN and QMIX on level 6",
+  "learners": [
+   "DQN",
+   "VDN",
+   "QMIX"
+  ],
+  "rows": [
+   [
+    "hidden layers",
+    "256, 128",
+    "256, 128",
+    "256, 128"
+   ],
+   [
+    "one network per agent",
+    "no",
+    "no",
+    "no"
+   ],
+   [
+    "discount",
+    "0.95",
+    "0.95",
+    "0.95"
+   ],
+   [
+    "duelling",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "double Q-learning",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "replay memory, transitions",
+    "50,000",
+    "50,000",
+    "50,000"
+   ],
+   [
+    "batch",
+    "64",
+    "64",
+    "64"
+   ],
+   [
+    "environment steps per update",
+    "5",
+    "5",
+    "5"
+   ],
+   [
+    "learning rate",
+    "0.0005",
+    "0.0005",
+    "0.0005"
+   ],
+   [
+    "optimiser",
+    "adam",
+    "adam",
+    "adam"
+   ],
+   [
+    "target network, rate of update",
+    "0.01",
+    "0.01",
+    "0.01"
+   ],
+   [
+    "gradient clipping",
+    "10",
+    "10",
+    "10"
+   ],
+   [
+    "random actions, probability",
+    "1 to 0.05",
+    "1 to 0.05",
+    "1 to 0.05"
+   ],
+   [
+    "random actions fall over",
+    "200,000 steps",
+    "200,000 steps",
+    "200,000 steps"
+   ],
+   [
+    "mixer, embedding",
+    "",
+    "",
+    "64"
+   ],
+   [
+    "mixer, hypernetwork",
+    "",
+    "",
+    "64"
+   ]
+  ]
+ },
+ "runs": [
+  [
+   "RQ2, hand-written layouts",
+   "50,000",
+   "1,000",
+   "25",
+   "perspective"
+  ],
+  [
+   "Dead-end termination",
+   "100,000",
+   "1,000",
+   "25",
+   "perspective"
+  ],
+  [
+   "Level 6",
+   "1,000,000",
+   "10,000",
+   "78",
+   "perspective"
+  ]
+ ]
+}

@@ -1,0 +1,1091 @@
+#import "style.typ": *
+
+
+#let title = "Solver-Guided Training for Required Cooperation in Multi-Agent Reinforcement Learning"
+#show: article.with(title: title)
+
+#align(center)[
+  #text(size: 16pt, weight: "bold", hyphenate: false, title)
+  #v(8pt)
+  #text(size: 11pt)[Hugo Charels]
+  #v(1pt)
+  #text(size: 9.5pt)[Université libre de Bruxelles, Brussels, Belgium]
+]
+#v(10pt)
+
+#block(inset: (x: 0.9cm))[
+  #set text(size: 9.2pt)
+  #set par(leading: 0.55em)
+  *Abstract.* In some multi-agent tasks an agent cannot reach its goal unless a teammate first helps it, and the teammate gains nothing by helping. Learners rarely find this cooperation by themselves: a successful episode is rare, and the reward of the environment can pay an agent that leaves its teammate behind. For the layouts of the Laser Learning Environment that are certified to require cooperation, a solver knows how to solve each layout. We study how to use what this solver computes, in training only. We define twelve interventions in four groups, on the reward, on the state in which an episode starts, on the moment it ends and on the data, two of which use no solver and serve as controls, and we add each of them to five learners. We ask which interventions improve generalization to layouts never seen in training, on which layouts each one helps, whether they can be put together, and whether they still help on larger layouts; each question is asked on the reward of the environment and on a reward paid at joint exit only. #later[Results: to write when the runs of this design are made. Tested so far: ending an episode when joint success has become impossible is better than the plain learner in 13 of 30 pairs of layout and learner, and worse in none.]
+
+  *Keywords:* multi-agent reinforcement learning, required cooperation, reward shaping, curriculum learning, learning from demonstrations, generalization, Laser Learning Environment
+]
+
+#block(width: 100%, stroke: 0.5pt + rgb("#888"), inset: 9pt, radius: 2pt)[
+  #set text(size: 8.8pt)
+  #set par(leading: 0.5em)
+  *State of this draft, 14 December 2026.* @sec-setup describes the study as it is to be run, and most of it is not run yet. Grey italic text marks a choice that is still open. A figure with a red caption is an example drawn with invented values (@app-examples). _Tested_ means compared with the plain learner by the statistical test of @sec-setup-stats, which says whether a difference could come from the seeds alone.
+  #table(
+    columns: (auto, 1fr, auto),
+    align: left,
+    inset: (x: 5pt, y: 3pt),
+    table.header([Part], [State], [Where]),
+    [Settings of the learners], [not run], [@sec-setup-tuning],
+    [Dead-end termination], [run and tested: 600 runs, 10 seeds, settings set by hand], [@sec-results-deadend],
+    [Strength of each intervention], [not run in this design], [@sec-setup-conditions],
+    [RQ1, generalization], [not run], [@sec-setup-rq1],
+    [RQ2, properties of the layouts of RQ1], [not run], [@sec-setup-rq2],
+    [RQ2, eight hand-written layouts], [run, not tested: 12 seeds of 20, settings set by hand], [@sec-results-rq2],
+    [RQ2, 60 generated layouts], [not run], [@sec-setup-rq2],
+    [RQ3, interventions put together], [not run], [@sec-setup-rq3],
+    [RQ4, $7 times 7$ layouts with three agents], [not run], [@sec-setup-rq4],
+    [Level 6], [run, not tested: 5 seeds, three learners, settings of earlier work], [@sec-results-level6],
+    bottomrule,
+  )
+  *Still open.* The rule that chooses a strength (@sec-setup-conditions). The ranges of the tuning (@sec-setup-tuning). The size of RQ4 (@sec-setup-rq4).
+
+  *Size of the runs.* The tuning is 130 runs of 2,000,000 steps, RQ1 is 870, the pilot of RQ3 is 60, and RQ4 repeats RQ1. The short runs of RQ2 are 28,000 runs of 50,000 steps. From the earlier rounds on four GPUs, about two weeks for RQ1 and nine days for the short runs of RQ2: an estimate (@sec-setup-order).
+]
+
+= Introduction <sec-intro>
+
+In some multi-agent tasks, an agent cannot reach its goal unless a teammate first helps it, and the teammate gains nothing by helping. We say that such a task _requires_ cooperation. The Laser Learning Environment (LLE) is built around such tasks @molinghen_laser_2024 (@fig-lle). A laser beam kills any agent of another colour that enters it, unless an agent of the beam's colour stands in the beam and blocks it. The blocking agent receives no reward for this step. The transition is necessary for the team and unrewarded, a _zero-incentive_ transition @molinghen_zero_2025.
+
+#figure(
+  image("/figures/lle-layout.png", width: 80%),
+  caption: [A layout of LLE @molinghen_laser_2024. An agent can cross a beam of another colour only while an agent of the beam's colour stands in it.],
+) <fig-lle>
+
+Earlier work of our group gives a way to generate many such layouts and to know that each one requires cooperation @molinghen_certifying_2026. An exact solver decides whether a layout can be solved only if one agent crosses a beam that a teammate blocks. The same article trains learners on diverse pools of certified layouts and reports that they rarely reach joint success on layouts they were not trained on @molinghen_certifying_2026. The difficulty is therefore not one layout that a hand-written reward could fix: it is thousands of generated layouts.
+
+The solver that certifies a layout also knows how to solve it. For every state it gives the number of joint steps left to joint success on a shortest way, which we write #Ts, and so an optimal joint policy, the states from which success is no longer possible, and the beam crossings that remain. This information exists only for layouts that have been solved, and only with full access to the layout. Deployed agents do not have it. The question of this paper is how to use it _during training only_, so that agents learn to cooperate and keep that skill on layouts they have never seen, where no solver is available.
+
+We call _intervention_ any change to training that uses the layout and the solver's output, and that leaves the evaluated task unchanged. Interventions differ in the part of training they change: the reward, the state in which a training episode starts, the moment it ends, or the data the learner trains on.
+
+== Research questions
+
+The paper asks four questions. _Fit_ is joint success on the training layouts; _generalization_ is joint success on layouts never seen in training.
+
+One choice runs through all of them: the reward under an intervention. The environment reward of LLE pays each agent's exit, which also pays an agent that leaves its teammate behind. Each reward intervention is therefore run twice, on top of the environment reward and on a reward paid at joint exit only, and every question is answered for both.
+
+#rq[RQ1][Which interventions improve generalization after a fixed number of training steps, and on which reward?] Learners train on a pool of generated layouts and are evaluated on layouts they never saw. For each learner we report its generalization, its fit and how fast it learns, with each intervention alone and without any.
+
+#rq[RQ2][On which layouts does each intervention help or hurt, and on which reward?] Layouts differ in what the agents must do to solve them. We describe each layout by properties computed without training, by the solver and by random play, and set what each intervention gains on a layout against these properties: on the layouts of RQ1, and in short runs that train on one layout at a time, where we compare how fast the layout is learned. Eight hand-written $5 times 5$ layouts, one per named type of layout, add cases that the generator does not produce.
+
+#rq[RQ3][Can interventions be put together to do better than the best one alone?] In two ways. _On the same layout_: combinations of interventions of different groups, and of reward terms, such as #Ts shaping with the crossings potential. _One per layout_: each training layout of the pool is given the intervention that its properties predict to be the best for it. In both, we compare fit and generalization with the best single intervention, given to every layout.
+
+#rq[RQ4][Do the interventions still help to learn a larger layout, with more agents and more lasers?] The first questions are asked on $5 times 5$ layouts with two agents. We repeat the design of RQ1 on generated $7 times 7$ layouts with three agents and two lasers. As a case study we also train on level 6 of the LLE article @molinghen_laser_2024, a $13 times 12$ layout with four agents and three lasers.
+
+== Contributions
+
+- *Interventions that put a solver's output into training*, in four groups: the reward, the start state, the end of an episode and the data. Each is defined so that it can be added to any of five learners and leaves the evaluated task unchanged, and two reward terms that use no solver serve as controls (@sec-interventions).
+- *A description of a layout that requires cooperation, made without training on it*: properties computed by the solver and by random play, and the cooperation sequence diagram, which shows what each agent must do and when (@sec-kinds, @sec-setup-rq2).
+- *A design that separates what an intervention changes from what the reward under it changes*: each reward intervention and the plain learner are run on two rewards, every method of a seed trains on the same layouts, and the layouts used for the choices are not those used for the numbers reported (@sec-setup).
+- #later[The results: to write when the runs are made. Tested so far: dead-end termination (@sec-results-deadend).]
+
+The study is on LLE only. The first three questions are asked on $5 times 5$ layouts with two agents, where the solver lists every state; RQ4 goes to larger layouts.
+
+
+= Related work <sec-related>
+
+*A centralized or privileged teacher for decentralized agents.* The closest work is that of #cite(<lee_improved_2019>, form: "prose"). An exact solution of the centralized version of a Dec-POMDP (value iteration on the MMDP, or the MPOMDP) generates demonstrations, which are mixed into the policy update of a decentralized actor-critic learner with a share that decays over training; the solution is not used at execution. Our interventions on the data (@sec-data) therefore follow an existing idea, and we do not present them as new. #cite(<lee_improved_2019>, form: "prose") evaluate it on small fixed Dec-POMDP benchmarks; they do not study held-out layouts or other interventions. Other work learns the teacher instead of solving the task exactly: a centralized controller imitated by decentralized agents @lin_decentralized_2022, a teacher with global observations distilled into local students @zhao_ctds_2022, global information distilled into local inputs @chen_ptde_2024, and a centralized guider kept close to the decentralized learners @li_multiagent_2026. #cite(<cai_provable_2024>, form: "prose") analyse expert distillation with privileged information and show that it can fail under partial observation without a condition on the environment (their deterministic filter condition); a solver that sees the whole layout is such a privileged expert.
+
+*Planners and demonstrations.* In multi-agent path finding, demonstrations from a centralized planner train decentralized policies together with reinforcement learning and shaping @sartoretti_primal_2019, or alone, by imitation of a large set of solver solutions @andreychuk_mapf_2025. In other work a planner is part of the policy at execution @skrynnik_learn_2024. Path finding needs agents to avoid conflicts but has no step that one agent must take for another at no gain. A planner can also be a partner rather than a teacher, as in human-AI coordination @carroll_utility_2019. Demonstrations in cooperative multi-agent learning have been given per agent @yu_beyond_2024, as sub-optimal team demonstrations @peng_hybrid_2020, or as single-agent demonstrations @wang_solo_2025. In single-agent value-based learning, DQfD adds demonstrations to the replay with a margin loss and pre-training @hester_deep_2018, and demonstrations in the replay with a cloning loss have been used to overcome exploration in a sparse-reward robot task @nair_overcoming_2018. Pre-training on demonstrations followed by online multi-agent learning has been applied to flocking @qiu_sample_2022. Imitating the solver online, on the states the learner visits, is the idea of DAgger @ross_reduction_2011.
+
+*Start states and curricula.* Starting episodes near the goal and moving the start back is the idea of reverse curriculum generation @florensa_reverse_2017 and of Backplay, which starts from the end of one demonstration @resnick_backplay_2018. Starting from states of one demonstration is used by #cite(<salimans_learning_2018>, form: "prose"), and a guide policy that plays the first steps of an episode by #cite(<uchendu_jump_2023>, form: "prose"); reverse and forward curricula from demonstrations are combined by #cite(<tao_reverse_2024>, form: "prose"). In multi-agent learning, start states have been generated by a learned model @liu_imagine_2024, tasks have been ordered by a curriculum over configurations @chen_variational_2021, and, in multi-agent path finding, a reverse curriculum has been placed on the goal, which is drawn near each agent's start and then further from it @phan_confidence_2024.
+
+*Shaping, subgoals and exploration without a solver.* Exploration bonuses @burda_exploration_2019 @pathak_curiosity_2017, committed exploration @mahajan_maven_2019, a curiosity reward from the prediction error of the agents' values @zheng_episodic_2021, diversity between agents that share parameters @li_celebrating_2021, a hierarchy of policies @xu_haven_2023 and subgoals @jeon_maser_2022 address the same lack of successful episodes without a solver. Reward machines give the structure of a team task by hand @neary_reward_2021. None of these methods is run in this study (@sec-limitations). Potential-based shaping leaves the optimal policy unchanged under its conditions @ng_policy_1999; it has been combined with difference rewards @devlin_potential_2014, and potentials have been computed from symbolic plans in multi-agent learning @devlin_plan_2016. The LLE library has its own shaping of this form (`pbrs`), which pays an agent the first time it enters each beam and uses no solver; we run it as an intervention (@sec-interventions). #Ts shaping is of this family: its potential comes from an exact solver over the full layout instead of a symbolic plan. We do not claim it as new, and it is not policy-invariant here (@sec-interventions).
+
+*One intervention per layout, and withdrawal.* One of our questions gives each training layout the intervention that suits its type. Earlier work chooses which layout to train on next, from the agent's errors on each layout @jiang_prioritized_2021, or generates the layouts themselves as a curriculum @dennis_emergent_2020. Here the layouts are sampled uniformly from a fixed pool, and the choice is which intervention to apply to each. A question this paper does not ask is the withdrawal of the interventions before the end of training. When a student is trained with the help of a teacher policy, the weight of the teacher can be lowered during training so that the student ends on its own objective @schmitt_kickstarting_2018, or the teacher can be followed only as long as doing so is better than learning from the reward alone @shenfeld_tgrl_2023.
+
+*Generalization to held-out layouts.* Training on a pool of generated levels and testing on unseen ones is the protocol of #cite(<cobbe_quantifying_2019>, form: "prose") and #cite(<cobbe_leveraging_2020>, form: "prose"); #cite(<kirk_survey_2023>, form: "prose") survey this setting and the limits of benchmarks built only on procedural generation. In multi-agent learning, held-out evaluation has also been done along another axis, new co-players @leibo_scalable_2021.
+
+*What we did not find.* We found no work that compares several solver-derived interventions on a benchmark where cooperation is required and unrewarded: each alone and put together, on two rewards, by type of layout and on a larger layout, evaluated without the solver on held-out generated layouts. We also found no work on LLE that uses a solver, a curriculum or demonstrations; the follow-up we read is a diagnosis of zero-incentive transitions @molinghen_zero_2025. These are statements about the papers we read, not claims that no such work exists.
+
+
+= Background <sec-background>
+
+This section describes the $5 times 5$ layouts with two agents, on which the first three questions are asked. The larger layouts of RQ4 have more agents and more lasers, a longer time limit and another way to compute #Ts. They are described in @sec-setup.
+
+== The Laser Learning Environment
+
+LLE is a cooperative grid world @molinghen_laser_2024 @molinghen_laser_arxiv_2024 (@fig-lle-annotated). Each agent has a colour, and so does each laser. A beam kills an agent of another colour that enters it. An agent of the beam's colour can stand in it: the beam is then blocked beyond that agent, and its teammates can cross. All steps are joint: the agents act at the same time.
+
+#figure(
+  image("/figures/lle-annotated.png", width: 58%),
+  caption: [The elements of a layout of LLE, from the environment's documentation @molinghen_laser_2024. The red agent stands in the red beam and blocks it; the yellow agent can then cross.],
+) <fig-lle-annotated>
+
+The reward is paid to the team: $+1$ when an agent exits, $+1$ more when all agents have exited, $-1$ when an agent dies, and $+1$ when an agent collects a gem. The layouts of this study have no gems, so nothing is paid before an exit, and nothing is paid for blocking a beam. We call this the _environment reward_: it pays each exit and the joint exit. Each reward intervention is also trained on a second reward, _joint exit only_, which pays $+1$ at joint success and nothing else (@sec-setup). An episode ends at joint success, when an agent dies, or after 25 steps. The time limit is terminal: the learner does not count anything after it. The elapsed fraction of the time is part of each agent's observation. Each agent observes the grid from its own position (the "perspective" observation of LLE), the same input for every learner and method.
+
+_Joint success_ is an episode in which all agents exit before the time limit. The _exit rate_ is the share of agents that exit.
+
+== Cooperative learning and the five learners
+
+The task is cooperative: the agents share one reward, and each agent chooses its action from its own observation. The five learners differ in how they train the agents on the shared reward. They are those of the certification article @molinghen_certifying_2026.
+
+- *DQN* learns one value per agent with deep Q-learning @mnih_human_2015, each agent on its own, trained on the team reward. Nothing links the agents' values.
+- *VDN* learns one value per agent and sums them into a team value, trained on the team reward @sunehag_value_2018.
+- *QMIX* mixes the agents' values with a monotonic function conditioned on the state @rashid_qmix_2018 @rashid_monotonic_2020.
+- *IPPO* is independent PPO: one actor and one critic per agent, each on the agent's own observation @dewitt_independent_2020.
+- *MAPPO* on the $5 times 5$ layouts is PPO with one actor and one critic per agent, whose values are summed into a team value by a VDN mixer and trained on the team reward, as in the certification article @molinghen_certifying_2026. It is not the variant whose critic sees the global state @yu_surprising_2022; that variant is the one used in the case study of level 6 (@sec-setup-level6).
+
+These learners have been benchmarked together on other cooperative tasks @papoudakis_benchmarking_2021.
+
+== Certified layouts
+
+The layouts come from the generator of the certification article @molinghen_certifying_2026: $5 times 5$ grids with two agents and one laser. Each layout is certified to require cooperation: joint success is impossible unless an agent crosses a beam that its teammate blocks. Such a crossing is a _required crossing_. With one laser, every crossing of a blocked beam is required.
+
+Three words are used throughout. The _helper_ is the agent of the colour of the beam: it can stand in the beam, and it blocks the beam from its tile on. The _helped agent_ is the other one: it dies in the beam, unless the helper blocks it. A _crossing_ is the step in which the helped agent enters the blocked beam.
+
+== The solver and #Ts
+
+The solver is exhaustive. A state is the positions of the two agents and which of them are alive; a layout has a few hundred reachable states. For each training layout, the solver lists them all and gives each one #Ts, the number of joint steps left to joint success on a shortest way. #Ts is infinite in a _dead end_ (both agents alive, joint success no longer possible, for example after an agent has exited alone while its teammate still needed it) and after a death. #Ts does not count the time limit. From the same table the solver gives $n(s)$, the fewest required crossings still to make on a shortest way to joint success. On a layout with one laser, $n$ is 1 before the crossing and 0 once it is made; it is 1 again if the helped agent goes back to the side it came from, and in a dead end.
+
+The solver's plan is, from any state, the first joint action, in the order of LLE's available actions, that leads to a state whose #Ts is one lower. So the plan of a layout is always the same path. Every method that uses the solver's actions uses this one rule (@sec-interventions). The solver is run once per training layout, before training or when the layout is first used. Training never calls it on a layout outside the training pool, and the evaluation of a policy never calls it.
+
+== Types of layout <sec-kinds>
+
+Layouts that require cooperation differ in what the agents must do to solve them. The study names eight types of layout, each shown by one hand-written $5 times 5$ layout (@fig-kinds-layouts, @tab-strata). These layouts are used in RQ2. Mutual dependence is the only one with two lasers.
+
+These layouts all have the same cooperation graph in the sense of the certification article @molinghen_certifying_2026: one edge from the helper to the helped agent (two on mutual dependence). That graph says who helps whom and when, not what each agent has to do before, during and after the help, which is what separates the types. We therefore draw next to each layout a _cooperation sequence diagram_, computed from the solver's shortest solution. Like a sequence diagram of software engineering, it has one lifeline per agent, and on it the events of that agent in their order: the step at which it _blocks_ (it first stands in the beam of its colour), _crosses_ (it enters the blocked beam) and is _out_ (it reaches an exit). Two signs link the events of the two agents: an arrow, the block must come _before_ the crossing; and a band, the helper must _hold_ its place in the beam until the other agent has left it. Above a lifeline the diagram carries what the solution alone does not show: a bracket over the steps during which one wrong move of that agent kills an agent (marked with a cross) or makes the level impossible, a dead end (marked with a barred circle). The events are placed in their order and not on a scale of steps, so two layouts that differ only in the number of steps between two events have the same diagram; a duration is written where it is longer than one step. The cooperation graph of the certification article is what remains when the lifeline of each agent is merged into one vertex.
+
+The diagram is not specific to LLE. In general terms an agent _provides_ a condition that another agent _uses_, either for as long as it keeps it (a blocked beam) or once and for all (a switch, an object handed over), and each agent _finishes_; the constraints are on the order of these events, so time can be continuous. #later[The general definition, and the types of layout as predicates on the events and constraints of this diagram: to write.]
+
+#let kinds = (
+  "reference",
+  "temptation",
+  "exposure",
+  "detour",
+  "hazard",
+  "late_help",
+  "mutual_dependence",
+  "crossed_exit",
+)
+#page(margin: 1.3cm)[
+#figure(
+  [
+    #grid(
+      columns: 2, column-gutter: 14pt, row-gutter: 8pt,
+      ..kinds
+        .enumerate()
+        .map(((i, name)) => [
+          #text(size: 8.6pt, weight: "bold", name.replace("_", " "))         #grid(
+            columns: (25%, 1fr),
+            column-gutter: 5pt,
+            align: horizon,
+            image("/figures/kinds/" + str(i) + "-" + name + ".png", width: 100%),
+            image("/figures/kinds-graph/" + str(i) + "-" + name + ".png", width: 100%),
+          )
+        ]),
+    )
+    #v(4pt)
+    #image("/figures/kinds-graph/legend.png", width: 100%)
+  ],
+  caption: [The eight layouts of RQ2 at the start of an episode, as LLE draws them, one per type of layout, each with its cooperation sequence diagram. In the layouts, agent 0 is red and agent 1 yellow; an agent blocks a beam of its own colour and dies in a beam of the other colour; outlined squares are exits, black tiles are walls, and each beam starts from its source tile. In the diagrams, time goes from left to right and the events are in their order, not on a scale; two events one above the other happen on the same step. The diagrams come from the solver's shortest solution. The text form of the layouts, as LLE reads it, is in `sgl/envs/kinds/`.],
+) <fig-kinds-layouts>
+]
+
+#figure(
+  table(
+    columns: 3,
+    align: (left, right, left),
+    table.header([Type], [Shortest joint solution], [What the agents must do]),
+    [Reference], [4 steps], [one agent blocks the beam and the other crosses; nothing else],
+    [Temptation], [4 steps], [the helper starts next to an exit and must not leave before its teammate has crossed],
+    [Exposure], [12 steps], [the helper must keep blocking while its teammate walks several steps inside the beam],
+    [Detour], [5 steps], [the helper must walk away from the exit next to it to block the beam],
+    [Hazard], [5 steps], [the helped agent starts next to the beam and must wait until it is blocked],
+    [Late help], [8 steps], [the helper must first walk to a beam that is far from it],
+    [Mutual dependence], [4 steps], [two lasers: each agent blocks a beam for the other],
+    [Crossed exit], [6 steps], [the helper must block on its teammate's side],
+    bottomrule,
+  ),
+  caption: [The types of layout and the length of the shortest joint solution of each layout, from the solver.],
+) <tab-strata>
+
+A generated layout is not given one of these eight types: it is described by properties that the solver computes (@tab-properties).
+
+
+
+= Interventions <sec-interventions>
+
+An intervention changes training and nothing else. It uses only the training layout and what the solver computed for it. Two reward terms use nothing from the solver, the cooperation bonus and PBRS: they are the controls of the group, what a reward for crossing gives without a solver. Evaluation is the same for every method: greedy policy, environment reward, true start state, the time limit of the layout and no solver (@sec-setup).
+
+The interventions fall in four groups, by the part of training they change (@tab-interventions): the reward, the state in which an episode starts, the moment it ends, and the data the learner trains on. #later[Number of interventions: to set at the end.] Most interventions have one number that sets how strong they are, for example how much a reward term pays. We call it the _strength_ of the intervention; the values, and the way they are chosen, are in @sec-setup.
+
+#figure(
+  table(
+    columns: 4,
+    align: (left, left, left, left),
+    table.header([Intervention], [What it does in training], [Uses from the solver], [Origin]),
+    table.cell(colspan: 4)[*Reward*],
+    [#Ts shaping],
+    [pays every step that brings the team closer to joint success],
+    [#Ts],
+    [this study; form of @ng_policy_1999],
+    [Crossings potential],
+    [pays the step in which the required crossing is made, and takes the pay back if the crossing is to make again],
+    [crossings left],
+    [this study],
+    [Cooperation bonus],
+    [pays once, the first time an agent stands in a beam that a teammate blocks],
+    [nothing],
+    [this study],
+    [Step penalty], [costs a little at every step until the required crossing is made], [crossings left], [this study],
+    [PBRS],
+    [pays the first time each agent stands in each beam: the helper when it blocks, the helped agent when it crosses],
+    [nothing],
+    [the LLE library],
+    table.hline(stroke: 0.4pt),
+    table.cell(colspan: 4)[*Start state*],
+    [Jump-start], [the solver plays a random number of first steps], [#Ts and the plan], [after @uchendu_jump_2023],
+    [Reverse curriculum],
+    [episodes start near joint success, then further and further from it],
+    [#Ts and the plan],
+    [after @florensa_reverse_2017],
+    table.hline(stroke: 0.4pt),
+    table.cell(colspan: 4)[*Termination*],
+    [Dead-end termination], [ends an episode once joint success is impossible], [dead ends], [this study],
+    table.hline(stroke: 0.4pt),
+    table.cell(colspan: 4)[*Data*],
+    [Demonstration replay],
+    [the solver's transitions enter the replay memory at a fixed rate],
+    [the plan],
+    [after @lee_improved_2019],
+    [Imitation loss],
+    [a loss on the solver's actions is added to the learner's own],
+    [the plan],
+    [after @lee_improved_2019],
+    [DQfD],
+    [the solver's transitions are kept apart, with a margin loss and a pre-training],
+    [the plan],
+    [@hester_deep_2018],
+    [Imitation only],
+    [the learner copies the solver's actions and does nothing else: the control of the group],
+    [the plan],
+    [imitation, without reinforcement learning],
+    bottomrule,
+  ),
+  caption: [The interventions, by group. All act in training only. "Origin" is where the intervention comes from: "this study" means we defined it here and know no earlier paper that does the same; "after" means the idea is that paper's, with the solver in the place of its teacher or demonstration.],
+) <tab-interventions>
+
+== Reward <sec-reward>
+
+Five interventions add a term to the reward of each training step. Each has its own subsection below, which says on which steps the term pays, on which it charges, and on which it does nothing. @sec-reward-compare then puts the five side by side on one layout, in episodes chosen so that no two terms pay on the same steps; the step numbers given below are those of its table (@tab-reward-example).
+
+Two of the terms are potentials: they add
+$ F(s, s') = Phi(s') - Phi(s), $ <eq-shaping>
+where $s$ is the state before the step and $s'$ the state after it. Potential-based shaping multiplies $Phi(s')$ by the learner's discount $gamma$ @ng_policy_1999; we use 1, so that a step that changes nothing adds nothing. With $gamma$ below 1 and a negative potential such a step is paid $(1 - gamma)$ times the size of the potential. That is little when the solution is short, but when it is long it is as much as a step of progress adds, and a learner then earns more by waiting than by solving. On a step in which an agent dies, $F = 0$. Neither term is policy-invariant in the sense of #cite(<ng_policy_1999>, form: "prose"): the discount of the term is not the learner's, dropping the term on a death changes the return of dying, and the time limit ends an episode with a potential that is not zero. We call them shaping terms, not potential-based shaping that keeps the optimal policy.
+
+=== #Ts shaping
+
+#defn[#Ts shaping][@eq-shaping with $Phi(s) = -c min(#Ts (s), H)$, $H = 25$ the time limit and $c$ the strength. A dead end gets the finite value $-c H$.]
+
+The term added at a step from state $s$ to state $s'$ is therefore $c (T - T')$, with $T = min(#Ts (s), H)$ and $T' = min(#Ts (s'), H)$. It is the only term that says something at every step, and it looks at one thing: whether the step brought the team closer to joint success. Which agent moved, and whether a beam is involved, does not matter.
+
+- *A step closer* ($T' = T - 1$) is paid $+c$. Every step of the shortest solution is one, the steps in which an agent only waits for the other included (steps 1 to 8 of the first episode).
+- *A step that changes nothing* ($T' = T$) adds nothing.
+- *A step away* ($T' = T + 1$) is charged $-c$: the helped agent that steps back out of the beam (step 8 of the second episode).
+- *A step into a dead end* ($T' = H$) adds $c (T - H)$, a negative amount many times the pay of a good step: the helper that exits alone (step 7 of the third episode). The environment pays this step, and of the other terms only the step penalty charges it.
+- *On the step of a death* it adds nothing.
+
+It needs #Ts for every state of the layout.
+
+=== Crossings potential
+
+#defn[Crossings potential][@eq-shaping with $Phi(s) = -c thin n(s)$, where $n(s)$ is the number of required crossings left and $c$ the strength.]
+
+The term added at a step is therefore $c (n - n')$, with $n$ the crossings left before the step and $n'$ after it. It looks at one thing: whether the required crossing is made.
+
+- *The crossing* ($n = 1$, $n' = 0$) is paid $+c$ (step 7).
+- *The crossing undone* ($n = 0$, $n' = 1$) is charged $-c$: when the helped agent steps back to the side it came from, the crossing is to make again, $n$ is 1 again and the pay is taken back (step 8 of the second episode). The same happens if the team enters a dead end after the crossing.
+- *The crossing made again* is paid $+c$ again (step 9 of the second episode). Over an episode the crossing is therefore paid once, however many times it is made.
+- *Every other step* ($n' = n$) adds nothing.
+- It does *not* pay the helper for stepping into its beam (step 3), and it does *not* charge a dead end entered before the crossing (step 7 of the third episode).
+- *On the step of a death* it adds nothing.
+
+It needs $n$ for every state of the layout.
+
+=== Cooperation bonus
+
+#defn[Cooperation bonus][A bonus $b$ paid once per laser and per episode, on the first step in which an agent stands in a beam of another colour that a teammate blocks. $b$ is the strength. It is not a potential.]
+
+It pays for the same event as the crossings potential, but once and for all.
+
+- *The first crossing* of the episode is paid $+b$ (step 7).
+- *Nothing is ever taken back*: not when the helped agent steps back (step 8 of the second episode), and not when a dead end follows.
+- *A second crossing* in the same episode is not paid (step 9 of the second episode).
+- It does *not* pay the helper for stepping into its own beam (step 3): an agent in a beam of its own colour is not helped by anyone.
+- It never charges anything.
+
+It uses no table from the solver: that a teammate blocks the beam is read from the state. On the layouts of this study the certificate is what makes every such crossing required. When a start-state intervention is on, a crossing made during the solver's steps is not paid.
+
+=== Step penalty
+
+#defn[Step penalty][At every step the reward is lowered by $p thin n(s')$, with $n$ the required crossings left in the state after the step and $p$ the strength. It is not a potential.]
+
+It never pays. It does not look at what the step does, only at whether the crossing is still to make.
+
+- *Every step before the crossing* ($n' = 1$) costs $-p$, whatever the agents do: a step of the shortest solution costs the same as a wasted step (steps 1 to 6).
+- *From the step of the crossing on* ($n' = 0$) it costs nothing (steps 7 and 8).
+- *If the crossing is to make again*, the cost comes back (step 8 of the second episode).
+- *In a dead end* the cost goes on at every step until the time limit (third episode), and the step of a death costs $-p$ too.
+
+It needs $n$ for every state of the layout.
+
+=== PBRS
+
+#defn[PBRS][The potential-based reward shaping that the LLE library provides: $+c$ the first time each agent stands on a tile of each beam in an episode, the beam of its own colour included, with discount 1. $c$ is the strength. An agent that dies in a beam is not paid. The observation is not changed here, whereas the library's version can add to it which beams each agent has entered. It is written as a potential but does not keep the optimal policy: the potential depends on the history of the episode and does not return to zero.]
+
+It pays for entering a beam, not for a crossing. With two agents and one laser it can pay twice in an episode.
+
+- *The helper steps into its own beam* for the first time: $+c$ (step 3). This is the step that blocks the beam, and no other term pays it.
+- *The helped agent enters the blocked beam* for the first time, the crossing: $+c$ (step 7).
+- *Later entries* of the same agent in the same beam are not paid: the helper that moves along its beam (steps 4 to 6), the second crossing (step 9 of the second episode).
+- *An agent that starts the episode in a beam* is not paid for it: on the temptation layout the helper starts in its beam, and only the crossing is paid.
+- *Nothing is ever taken back*, and it never charges anything.
+- It pays the helper for walking through its own beam also when no teammate needs the beam blocked.
+
+It uses nothing from the solver.
+
+=== The five terms on one layout <sec-reward-compare>
+
+@fig-reward-example shows three episodes on the late-help layout (@fig-kinds-layouts), and @tab-reward-example what each term adds to the reward at each of their steps. On this layout the helper has to walk to its beam, and blocks it four steps before the crossing. The first episode is the shortest solution. In the second the helped agent crosses, steps back, and crosses again. In the third the helper exits alone before the crossing, which is a dead end.
+
+#let example = json("/figures/reward-example/table.json")
+#let state(file, label) = align(center)[#image("/figures/reward-example/" + file + ".png", width: 100%) #v(
+    -4pt,
+  ) #text(size: 8pt, label)]
+#figure(
+  grid(
+    columns: 5,
+    column-gutter: 8pt,
+    row-gutter: 10pt,
+    grid.cell(colspan: 5, align(left, text(size: 8.6pt, style: "italic")[The shortest solution])),
+    state("solution-0", [start]), ..range(1, 9).map(i => state("solution-" + str(i), [after step #i])), [],
+    grid.cell(colspan: 5, align(left, text(
+      size: 8.6pt,
+      style: "italic",
+    )[The helped agent steps back: steps 1 to 7 as above, then])),
+    ..range(8, 11).map(i => state("back-" + str(i), [after step #i])), [], [],
+    grid.cell(colspan: 5, align(left, text(
+      size: 8.6pt,
+      style: "italic",
+    )[The helper leaves alone: steps 1 to 6 as above, then])),
+    ..range(7, 9).map(i => state("alone-" + str(i), [after step #i])),
+  ),
+  caption: [The states of the three episodes of @tab-reward-example, on the late-help layout. The red agent is the helper: the beam is red, and it is blocked from the helper's tile on. The yellow agent is the helped agent: its exit is on the other side of the beam. In the first episode the helper steps into its beam (step 3) and moves along it, the yellow agent crosses behind it (step 7) and both exit (step 8). In the second the yellow agent steps back after the crossing (step 8), crosses again (step 9) and both exit (step 10). In the third the helper exits before the crossing (step 7): the beam is no longer blocked and the yellow agent cannot cross it any more.],
+) <fig-reward-example>
+
+#figure(
+  table(
+    columns: (auto, 1fr, auto, auto, auto, auto, auto, auto, auto),
+    align: (left, left, right, right, right, right, right, right, right),
+    table.header([Step], [What happens], [#Ts, $n$], [Env.], [#Ts shaping], [Crossings], [Bonus], [Penalty], [PBRS]),
+    ..example
+      .episodes
+      .enumerate()
+      .map(((i, e)) => (
+        ..if i > 0 { (table.hline(stroke: 0.4pt),) } else { () },
+        table.cell(colspan: 9)[#emph(e.title)#if (
+            i == 0
+          ) [ (at the start #Ts $=$ #example.start.T and $n =$ #example.start.n)]],
+        ..e
+          .rows
+          .map(r => (
+            [#r.step],
+            [#r.what],
+            [#r.T, #r.n],
+            [#r.env],
+            [#r.tstar],
+            [#r.stages],
+            [#r.help_bonus],
+            [#r.step_penalty],
+            [#r.pbrs],
+          ))
+          .flatten(),
+      ))
+      .flatten(),
+    bottomrule,
+  ),
+  caption: [What each reward intervention adds to the environment reward ("Env."), step by step, on the late-help layout. #Ts and $n$ are given after each step. The values are not computed by hand: each episode is played in the training environment of each method, and the term is the difference with the reward of the plain environment. No two columns pay on the same steps: #Ts shaping at every step; the crossings potential at each crossing, taken back in between; the bonus at the first crossing only; the penalty at every step where the crossing is still to make; PBRS when the helper blocks and at the first crossing.],
+) <tab-reward-example>
+
+*Formulas of @tab-reward-example.* Write $T$ and $n$ for #Ts and the crossings left before a step, and $T'$ and $n'$ for their values after it, with #Ts replaced by $H$ in a dead end. The term added at a step is:
+
+#figure(
+  table(
+    columns: 3,
+    align: (left, left, left),
+    table.header([Term], [Added at a step], [Strength]),
+    [#Ts shaping], [$c (T - T')$], [$c = #example.strengths.tstar$],
+    [Crossings potential], [$c (n - n')$], [$c = #example.strengths.stages$],
+    [Cooperation bonus],
+    [$b$ on the step of the first crossing of the episode, 0 otherwise],
+    [$b = #example.strengths.help_bonus$],
+
+    [Step penalty], [$-p thin n'$], [$p = #example.strengths.step_penalty$],
+    [PBRS],
+    [$c$ for each agent that stands in the beam for the first time in the episode, 0 otherwise],
+    [$c = #example.strengths.pbrs$],
+
+    bottomrule,
+  ),
+  caption: [The formula of each reward term, with the strengths used in @tab-reward-example. The time limit is $H = #example.strengths.H$. The environment pays $+1$ for each agent that exits and $+1$ more when both have exited.],
+) <tab-reward-formulas>
+
+@tab-reward-events gives the same comparison in words, by kind of step.
+
+#figure(
+  table(
+    columns: (1.5fr, 1fr, 1fr, 1fr, 1fr, 1fr),
+    align: (left, left, left, left, left, left),
+    table.header([Step], [#Ts shaping], [Crossings potential], [Cooperation bonus], [Step penalty], [PBRS]),
+    [A step closer to joint success, no beam involved],
+    [pays],
+    [nothing],
+    [nothing],
+    [charges, before the crossing],
+    [nothing],
+
+    [The helper steps into its own beam],
+    [pays if the step is closer, like any step],
+    [nothing],
+    [nothing],
+    [charges],
+    [pays, the first time],
+
+    [The crossing],
+    [pays, like any step closer],
+    [pays],
+    [pays, the first time],
+    [stops charging],
+    [pays, the first time],
+
+    [The helped agent steps back, the crossing is to make again],
+    [charges],
+    [takes its pay back],
+    [nothing],
+    [charges again],
+    [nothing],
+
+    [The crossing made a second time], [pays], [pays again], [nothing], [stops charging], [nothing],
+    [The helper exits alone before the crossing (dead end)],
+    [charges heavily],
+    [nothing],
+    [nothing],
+    [charges, until the time limit],
+    [nothing],
+
+    [Uses the solver], [#Ts], [crossings left], [no], [crossings left], [no],
+    bottomrule,
+  ),
+  caption: [What each reward term does on each kind of step.],
+) <tab-reward-events>
+
+With one laser, three of the terms meet at the crossing, and what separates them is small. In an episode without a step back, the crossings potential and the bonus pay on the same step. PBRS pays on that step too, and once more when the helper steps into its beam; on a layout where the helper starts in its beam, such as temptation, PBRS and the bonus pay on the same single step. The terms differ more with several lasers: the crossings potential and the step penalty count only the crossings that the solver finds required, while the bonus and PBRS pay for every beam.
+
+*The two rewards: the environment reward and joint exit only.* The term of a reward intervention can be added to either of two rewards. The _environment reward_ of @sec-background pays each exit and the joint exit, and charges a death. _Joint exit only_ pays $+1$ on the step of joint success and nothing else: an agent that exits alone is not paid and a death is not charged.
+
+== Start state
+
+In both start-state interventions the solver plays the first $h$ steps of its plan from the true start state $s_0$, and the learner acts from the state reached. The solver's steps are not seen by the learner, not stored and not paid. The learner then has the full time limit.
+
+=== Jump-start
+
+#defn[Jump-start][$h$ is drawn uniformly in ${0, dots, #Ts (s_0) - 1}$ for each training episode, so at least one step is left to the learner and the true start remains possible. The distribution does not change during training.]
+
+=== Reverse curriculum
+
+#defn[Reverse curriculum][$h = "round"((#Ts (s_0) - 1)(1 - t slash L))$, and $h = 0$ for $t >= L$, where $t$ is the number of training steps so far and $L$ the length of the curriculum. Training first starts one step before joint success and moves back to the true start, which it reaches at $t = L$. The strength is $L$, given as a share of the run.]
+
+== Termination
+
+#defn[Dead-end termination][A training episode ends as soon as it enters a state from which joint success is no longer possible while both agents are alive (infinite #Ts). The step that enters the dead end is the last of its episode, and its reward is exactly $0$: the learner receives neither what the environment pays on that step (the $+1$ of an exit) nor any term an intervention adds or charges on it (shaping, bonus, step penalty). Nothing is charged for the dead end either: there is no penalty. What the learner loses is what the rest of the episode could have paid, since the episode ends there. A step on which an agent dies is not changed: it keeps the reward of the environment, $-1$ for the death.]
+
+Dead-end termination is an optimization more than a way to teach: it does not tell the learner what to do, it stops spending training steps on an episode that can no longer succeed.
+
+The cut step has to pay nothing. The most common dead end is the helper that leaves through its exit before the other agent has crossed, and the environment pays an agent $+1$ for an exit. If the cut step keeps that reward, an episode can be one step long, pay $+1$ and end; the learner then repeats it and never plays a second step, so it never meets the higher return of joint success.
+
+== Data <sec-data>
+
+The solver's solutions of the training layouts can be given to the learner as data. Four interventions do it. In all four the data are the solver's solutions, played from the true start states; they differ in how much the learner still learns by itself (@tab-demonstrations).
+
+#defn[Demonstration replay][On the learners with a replay memory (DQN, VDN, QMIX). The solver plays the training layouts one after another, as an endless stream that does not count as training steps, and one transition of this stream enters the replay memory every $k$ environment steps; $k$ is the strength. There is no separate memory and no fixed share: demonstrations leave the memory like any other transition, and they carry the training reward of the method. The loss is the learner's own; there is no margin loss and no pre-training.]
+
+#defn[Imitation loss][On IPPO and MAPPO, which have no replay memory. The solver plays the same endless stream, and the actor gets a cross-entropy loss on the solver's actions, added to the PPO loss with a constant weight, which is the strength.]
+
+#defn[DQfD][The published way to learn from demonstrations with a replay memory @hester_deep_2018, on VDN and QMIX. The solver's transitions are kept in a buffer of their own for the whole run and make a fixed share of every batch; a margin loss makes the solver's action worth more than the others; and the learner is first trained on the demonstrations alone, before its first environment step. This pre-training is not counted in the steps of the run. Its settings are in @sec-setup.]
+
+#defn[Imitation only][On the five learners. The learner is trained to take the solver's action in the states of the solver's solutions, and on nothing else. It gets no reward and makes no environment step; it gets as many updates as the plain learner makes in its run. It is the control of the group: what copying the solver gives without reinforcement learning.]
+
+Demonstration replay and the imitation loss are the same idea on two families of learners: the solver's solutions are added to a learner that still learns from its own play. They are not the same method, so we name them separately and never report them under one name. DQfD gives the solutions more weight than demonstration replay does, with its own buffer, its margin loss and its pre-training. Imitation only removes the learner's own play.
+
+#figure(
+  table(
+    columns: 5,
+    align: (left, left, left, left, left),
+    table.header([], [Demonstration replay], [Imitation loss], [DQfD], [Imitation only]),
+    [Learners], [DQN, VDN, QMIX], [IPPO, MAPPO], [VDN, QMIX], [all five],
+    [Plays in the environment], [yes], [yes], [yes], [no],
+    [Uses the reward], [yes], [yes], [yes], [no],
+    [The solver's episodes are],
+    [mixed into the replay memory like any transition],
+    [the target of a loss added to the learner's],
+    [kept apart for the whole run, a fixed share of each batch, with a margin loss],
+    [the only thing the learner is trained on],
+
+    [Before the first step], [nothing], [nothing], [training on the demonstrations alone], [nothing],
+    [Strength], [environment steps per demonstration transition], [weight of the loss], [none], [none],
+    bottomrule,
+  ),
+  caption: [The four interventions that give the solver's solutions to the learner as data.],
+) <tab-demonstrations>
+
+None of the four is a new method. Demonstration replay and the imitation loss follow #cite(<lee_improved_2019>, form: "prose"): a centralized exact solution gives demonstrations to a decentralized learner in training only. DQfD is used as published, with the solver in the place of its demonstrator.
+
+== Combinations
+
+Interventions can be combined freely: any set of them acts in the same run, in training only. Examples are demonstration replay with #Ts shaping, demonstration replay with the reverse curriculum, or #Ts shaping, PBRS, the cooperation bonus and demonstration replay together. Two things cannot be combined: the two start-state interventions, which both decide where an episode starts, and imitation only with anything, since it makes no environment step.
+
+When several reward terms are on, they are added, and each is first scaled so that no term hides the others. For each layout and each term, we compute what the term pays in total along the solver's shortest solution with a strength of 1, and divide by the size of that total. Each term then pays 1 in total along that solution (the step penalty costs 1), whatever the layout. A weight per term can make one count more than another: a term of weight 2 pays 2. The weights are 1 here. For example, on the late-help layout of @tab-reward-example, #Ts shaping with strength 1 pays 8 along the solution, so it is divided by 8; PBRS pays 2 and is divided by 2; the cooperation bonus pays 1 and is left as it is. A term that pays nothing along the solution is not scaled.
+
+With demonstration replay, the stream starts from the true start state whatever the start rule, carries the reward of the combination, and never meets a dead end, since the solver does not enter one. The imitation loss has no reward, so the reward terms do not enter it.
+
+== One intervention per layout
+
+Each training layout is trained, within one run, with one intervention, chosen from the properties of the layout (@sec-setup-rq3).
+
+
+= Experimental setup <sec-setup>
+
+This section gives the layouts, the learners, the methods, the design of each question and the way results are compared. The settings of the runs shown in @sec-results are in @app-settings.
+
+== Layouts <sec-setup-splits>
+
+The layouts of RQ1 come from the generator of the certification article @molinghen_certifying_2026: $5 times 5$ grids with two agents and one laser, each certified to require cooperation. A run trains on 500 of them and is tested on 500 others.
+
+- *The 500 test layouts* are the same for every run. They are used for nothing else: no setting of a learner and no strength of an intervention is chosen on them.
+- *The training layouts* change with the seed. 5,000 generated layouts, none of which is a test layout, are cut in ten pools of 500, one per seed. The pool of a seed is the same for every learner and every method, so two methods of the same seed train on the same layouts.
+- *500 validation layouts*, different from all of these, are the layouts on which the choices are made: the settings of the learners, and every choice that RQ2 and RQ3 draw from the runs of RQ1. The strengths of the interventions are chosen in short runs on single layouts (@sec-setup-conditions).
+
+*What a seed changes*: the 500 training layouts, the starting weights of the networks, the random exploration, and the order in which the layouts are drawn in training.
+
+No test layout may equal a training or validation layout up to a rotation, a mirror or the exchange of the two agents: #todo
+
+The other experiments have their own layouts: six hand-written layouts for dead-end termination (@fig-deadend-layouts), generated layouts and the eight hand-written layouts of @fig-kinds-layouts for the short runs of RQ2, and larger generated layouts for RQ4.
+
+== Learners and their settings <sec-setup-tuning>
+
+The five learners are those of @sec-background: DQN, VDN, QMIX, IPPO and MAPPO. Each agent receives the "perspective" observation of LLE.
+
+The settings of each learner are chosen once, on the plain learner on the environment reward, before any intervention is run, and every learner gets the same budget. First, 20 settings drawn from the same ranges are each tried in one run of the RQ1 design and scored by joint success on the validation layouts. One run says little about a setting: three seeds of the plain VDN of the first runs give 0.21, 0.15 and 0.07. So the three best settings are run on two more seeds, and the setting with the best mean over its three seeds is kept: 26 runs a learner, 130 in all. If the plain version of a learner reaches no joint success in any trial, its settings are ranked by the share of the agents that exit, and the learner is reported as one whose plain version does not learn in this budget. The setting kept is used in every run of that learner on the $5 times 5$ layouts, on both rewards. In the short runs on one layout (@sec-setup-rq2) the schedules are scaled to the length of the run: the fall of the random actions and of the entropy coefficient takes the same share of the run, and nothing else changes. No setting of a learner depends on the method added to it, so every method is compared on the same learner; an intervention might do better with settings of its own, which this design does not look for. #later[The ranges, and the layouts of the tuning runs (a pool of their own, so that no pool of RQ1 is seen before): to set.]
+
+== Methods <sec-setup-methods>
+
+A method is what is added to a learner in a run.
+
+*The plain learner* has nothing added. It is the baseline of every comparison.
+
+*The interventions* (@sec-interventions), each alone: the five reward terms (#Ts shaping, the crossings potential, the cooperation bonus, the step penalty, PBRS), the two start-state interventions (jump-start, the reverse curriculum) and the four interventions on the data. Demonstration replay is run on DQN, VDN and QMIX, the imitation loss on IPPO and MAPPO, DQfD on VDN and QMIX, and imitation only on the five learners. #later[Number of interventions: to set at the end.]
+
+*Dead-end termination* is added to the plain learner only: "plain, dead-end termination" is a second baseline, and no other intervention has it. So each intervention is compared with the plain learner as it is, and termination is measured on its own. It also has an experiment of its own (@sec-setup-deadend).
+
+*The two rewards: the environment reward and joint exit only.* In every question each of the five reward interventions is run on both rewards (@sec-reward), and so is the plain learner, so that an intervention is always compared with the plain learner on its own reward. On joint exit only, the team is paid $+1$ on the step of joint success and nothing else; the term of the intervention is added to this. On the environment reward, the term is added to the reward of LLE, which pays each exit and the joint exit (@sec-background). The strengths are the same on both rewards. The start-state interventions and the interventions on the data do not change the reward; they are run on the environment reward, and in the short runs of RQ2 on joint exit only too. Imitation only uses no reward.
+
+*Strengths.* The values are the same on every learner and on both rewards (@tab-params). Each is chosen among three values (@sec-setup-conditions); PBRS keeps the value of the LLE library. DQfD has no strength but three settings: the solver's transitions are a quarter of every batch; its margin loss has margin 0.8 and weight 1; and its pre-training lasts a quarter of the updates of the run, at most 100,000.
+
+#figure(
+  table(
+    columns: 4,
+    align: (left, left, left, left),
+    table.header([Intervention], [Strength], [Hand value], [Values checked]),
+    [#Ts shaping], [$c$, what a step closer pays], [0.2], [0.1, 0.2, 0.5],
+    [Crossings potential], [$c$, what the crossing pays], [0.5], [0.25, 0.5, 1],
+    [Cooperation bonus], [$b$, the bonus], [0.5], [0.25, 0.5, 1],
+    [Step penalty], [$p$, the cost of a step], [0.015], [0.005, 0.015, 0.05],
+    [PBRS], [$c$, what entering a beam pays], [1], [not checked],
+    [Reverse curriculum], [$L$, as a share of the run], [0.5], [0.25, 0.5, 0.75],
+    [Demonstration replay], [$k$, environment steps per demonstration transition], [4], [2, 4, 8],
+    [Imitation loss], [weight of the loss], [1], [0.3, 1, 3],
+    bottomrule,
+  ),
+  caption: [The strength of each intervention: the hand value, and the three values among which it is chosen (@sec-setup-conditions). Jump-start, dead-end termination, DQfD and imitation only have no strength. On level 6 the strength of the step penalty is changed (@sec-setup-level6).],
+) <tab-params>
+
+*Other methods from the literature* (exploration without a solver, online imitation) are not run in this study; the comparison with them is left to later work (@sec-limitations).
+
+== The strength of each intervention <sec-setup-conditions>
+
+The strength of an intervention is chosen like the settings of a learner: before the questions, and not on the test layouts. Each intervention that has a strength is run at three values, the hand value, one lower and one higher (@tab-params), on both rewards, in short runs on single layouts. These layouts and seeds are not those of RQ2, so that the runs that choose a strength are not the runs that test it. #later[The rule that chooses a value, and the number of layouts: to set.]
+
+== Dead-end termination: design <sec-setup-deadend>
+
+A first experiment, before the questions, shows what dead-end termination changes. Six hand-written $5 times 5$ layouts with one laser where a dead end is easy to reach (@fig-deadend-layouts): the exits are behind the beam and the helper starts near one of them, so with random actions 59% to 89% of the episodes enter a dead end, against about 10% on the reference layout of @fig-kinds-layouts. Each run trains one learner on one layout for 100,000 steps, without and with dead-end termination: 60 pairs of layout, learner and method, with ten seeds.
+
+#figure(
+  grid(
+    columns: 6,
+    column-gutter: 6pt,
+    ..("0-beside_exit", "1-between_exits", "2-three_exits", "3-exit_on_path", "4-hold_the_beam", "5-door").map(name => align(center)[
+      #image("/figures/dead_ends/" + name + ".png", width: 100%)
+      #text(size: 8pt, name.slice(2).replace("_", " "))
+    ]),
+  ),
+  caption: [The six layouts of the dead-end termination experiment. Beside exit: the helper starts one step from an exit, and the solution has 7 steps. Between exits: it starts between the two exits. Three exits: three of its four moves end the layout. Exit on path: an exit lies on its straight way to the beam. Hold the beam: it starts in the beam, next to an exit, and must wait. Door: the beam closes the only door of a wall.],
+) <fig-deadend-layouts>
+
+Two things are measured: the steps a plain episode plays after it has entered a dead end, which are those termination removes, and the share of the run during which the layout is solved (@sec-setup-rq2). The same comparison on ordinary layouts is part of RQ1.
+
+== RQ1: design <sec-setup-rq1>
+
+RQ1 asks which interventions improve generalization after a fixed number of training steps, and on which reward. Every run trains on the 500 layouts of its seed for 2,000,000 environment steps and is evaluated on the 500 test layouts. There are 10 seeds.
+
+On each learner the methods are: the plain learner on both rewards; the plain learner with dead-end termination; the five reward interventions, each on both rewards; jump-start and the reverse curriculum; demonstration replay or the imitation loss, by the learner; and imitation only. DQfD is added on VDN and QMIX. That is 17 methods on each learner and 87 runs a seed. No intervention has dead-end termination.
+
+Each run is measured on fit, on generalization and on learning speed (@sec-setup-metrics). At the end of a run, the result of the greedy policy is also kept layout by layout, on its 500 training layouts, on the 500 validation layouts and on the 500 test layouts: RQ2 and RQ3 use it.
+
+== RQ2: design <sec-setup-rq2>
+
+RQ2 asks on which layouts each intervention helps or hurts, and on which reward. A layout is described by properties computed without any training, by the solver and by random play (@tab-properties). The question is answered in two ways.
+
+#figure(
+  table(
+    columns: 3,
+    align: (left, left, left),
+    table.header([Property], [What it is], [Range]),
+    [Length of the solution], [the fewest joint steps from the start to joint success, #Ts of the start], [3 to 20],
+    [Way to the beam], [the fewest steps before the helper stands in its beam], [1 to 11],
+    [Early exit], [the fewest steps before the helper can exit alone, which is a dead end], [1 to 10],
+    [Temptation], [how many steps before joint success the helper could already have exited alone], [0 to 19],
+    [Delay], [the fewest steps, over all the shortest solutions, that come after the last step an agent spends inside the blocked beam], [1 to 10],
+    [Waiting], [the fewest steps of a shortest solution in which an agent that has not exited keeps its tile], [0 to 7],
+    [Dead ends], [the number of reachable dead ends], [2 to 36],
+    [Dead ends in random play], [the share of episodes that enter a dead end when both agents act at random], [0.00 to 0.96],
+    [Deaths in random play], [the share of episodes in which an agent dies when both agents act at random], [0.11 to 1.00],
+    bottomrule,
+  ),
+  caption: [The properties of a layout, all computed from the layout without training: the first seven by the solver, the last two by random play. Range: lowest and highest value over 600 of the training layouts (200 for random play, 300 episodes a layout).],
+) <tab-properties>
+
+@fig-layout-example shows one generated layout, the solver's shortest solution step by step, and the properties of the layout. The red agent is the helper: the beam is red, and the yellow agent must cross it to reach an exit.
+- Both agents are out after 5 steps: the _length of the solution_ is 5.
+- The helper stands in its beam after step 2: the _way to the beam_ is 2.
+- The yellow agent enters the blocked beam at step 3, the crossing. Two steps come after it, steps 4 and 5: the _delay_ is 2. No other solution of 5 steps has fewer steps after the crossing: the delay is the fewest over all the shortest solutions, not the value of the one shown.
+- At the start the helper is one step from an exit. If it takes it, the yellow agent can never cross: the _early exit_ is 1.
+- The _temptation_ is the difference between the first and the last of these, $5 - 1 = 4$: during 4 of the 5 steps of the solution, the helper could already have left.
+In general,
+$ "temptation" = max(0, "length of the solution" - "early exit"), $
+so it is 0 on a layout where the helper cannot leave before the team is done. It counts the steps up to the end of the solution, those after the crossing included, when the helper is free to leave. The hand-written layout called temptation (@fig-kinds-layouts) is built around this property: its helper starts in its beam, one step from an exit.
+
+#let properties-table = csv("/figures/layout-properties.csv")
+#let example-layout = properties-table.find(r => r.at(0) == "generated" and r.at(1) == "151")
+#figure(
+  [
+    #grid(
+      columns: 6,
+      column-gutter: 6pt,
+      ..range(6).map(i => align(center)[
+        #image("/figures/layout-example/step-" + str(i) + ".png", width: 100%)
+        #v(-4pt)
+        #text(size: 8pt, if i == 0 [start] else [after step #i])
+      ]),
+    )
+    #v(4pt)
+    #table(
+      columns: 9,
+      align: center,
+      table.header(..range(2, 11).map(i => [#properties-table.first().at(i)])),
+      ..range(2, 11).map(i => [#calc.round(float(example-layout.at(i)), digits: 2)]),
+      bottomrule,
+    )
+  ],
+  caption: [One generated layout, the solver's shortest solution, and the properties of the layout. The helper is red, like the beam. It steps into its beam (step 2) and moves along it; the yellow agent crosses behind it (step 3) and exits (step 4); the helper exits last (step 5). Outlined squares are exits and black tiles are walls.],
+) <fig-layout-example>
+
+The generated layouts differ a lot from one another (@fig-layout-properties): the shortest solution has 3 to 20 steps, and random play enters a dead end in none of its episodes on some layouts and in almost all of them on others. On most layouts random play ends with a death (median 0.93 of the episodes).
+
+#figure(
+  image("/figures/layout-properties.png", width: 100%),
+  caption: [Four properties of the generated layouts. Each chart counts layouts: the height of a bar is the number of layouts that have the value under it. The first two are computed by the solver on 600 training layouts; the last two come from 300 episodes of random play on each of 200 of them.],
+) <fig-layout-properties>
+
+*On the layouts of RQ1.* Every run of RQ1 gives, for each of its 500 training layouts and each of the validation and test layouts, whether its final policy solves the layout. For an intervention and a layout, the _gain_ is the share of the runs that solve the layout with the intervention minus the same share for the plain learner on the same reward. The properties are not read one at a time: they go together (rank correlation over the 600 layouts: temptation and length of the solution 0.70, delay and length of the solution 0.62), and a gain cannot be larger than what the plain learner leaves unsolved. For each intervention and each learner we fit one logistic model of whether a layout is solved, with three kinds of terms: the method (the intervention, or the plain learner on the same reward), the properties, and the product of the method with each property. A product term says whether the intervention gains more where the property is high. Temptation is left out of the model, since it is the difference of two properties that are in it. The terms are reported with 95% bootstrap intervals over seeds and layouts, and not tested. The model is built on the validation layouts and reported once on the test layouts; for fit it is fitted on the training layouts, where a layout is in the pool of one seed. This part needs no run of its own.
+
+*Learning one layout.* How fast a layout is learned cannot be read from the runs of RQ1, which train on 500 layouts at once. So short runs train on one layout only, for 50,000 environment steps. They use 60 generated layouts, chosen among the training layouts so that they span the properties of @tab-properties and so that, among the 60, the properties vary as independently of one another as possible, and the eight hand-written layouts of @fig-kinds-layouts. The hand-written layouts are cases that the generator does not produce: a helper that starts in its beam, a helped agent that walks several steps inside the beam, two lasers. On the four properties of @fig-layout-properties they lie inside the ranges of the generated layouts (@tab-hand-written). Ten methods are run on each layout and each learner, each on both rewards: the plain learner, the plain learner with dead-end termination, the five reward interventions, jump-start, the reverse curriculum, and demonstration replay or the imitation loss, by the learner. DQfD and imitation only are not run here: on a single layout, imitation only amounts to learning the solver's plan by heart. A generated layout has two seeds, since the layouts are the repetitions; a hand-written layout has 20. #later[The procedure that chooses the 60 layouts, and the correlation between properties that it reaches: to set.]
+
+#let hand-written = csv("/figures/layout-properties.csv").filter(r => r.at(0) == "hand-written")
+#figure(
+  table(
+    columns: 5,
+    align: (left, right, right, right, right),
+    table.header([Layout], [Length of the solution], [Temptation], [Dead ends in random play], [Deaths in random play]),
+    ..hand-written.map(r => ([#r.at(1)], [#r.at(2)], [#r.at(5)], [#calc.round(float(r.at(9)), digits: 2)], [#calc.round(float(r.at(10)), digits: 2)])).flatten(),
+    bottomrule,
+  ),
+  caption: [The eight hand-written layouts on the four properties of @fig-layout-properties. A layout is named after what it was built to show, not after its highest value: the detour layout has a higher temptation than the temptation layout, because its solution is one step longer.],
+) <tab-hand-written>
+
+Every 1,000 steps training is paused and the learner is evaluated on the layout it trains on: its greedy policy plays the layout once, from the true start state, with the environment reward, no solver and no intervention. Policy and environment are deterministic, so the layout is solved or not at that evaluation. The learning curve of a method on a layout is the share of the seeds that solve the layout at each evaluation. Two numbers summarize a run. The first is whether the layout is solved at the last evaluation, at the end of the run. The second is the _share of the run during which the layout is solved_, that is the share of its evaluations at which the greedy policy solves it. It is the area under the run's curve: 1 when the layout is solved from the first evaluation on, 0 when it is never solved. A method that learns faster, or loses the solution less often, has a larger share. A run that never solves the layout counts as 0, so the mean over seeds is always defined.
+
+== RQ3: design <sec-setup-rq3>
+
+RQ3 asks whether interventions put together do better than the best one alone. Before any run, the runs of RQ1 give a first indication. For each learner we count the validation layouts that at least one single intervention solves, and compare this count with the layouts that the best single intervention solves. The difference says how much the interventions complement one another. It is not a limit: a combination can solve a layout that no single intervention solves, and the count joins networks trained apart, while one network has to learn all its layouts. The count decides nothing. A pilot does: three combinations and the method that gives one intervention per layout, on the five learners with three seeds, 60 runs of the RQ1 design. A way of putting interventions together gets the ten seeds only if, in the pilot, its generalization on the validation layouts is above that of the best single intervention on the same seeds.
+
+*On the same layout.* Any set of interventions can be combined (@sec-interventions): interventions of different groups, and reward terms with one another, such as #Ts shaping with the crossings potential, each term scaled to the same total along the solver's shortest solution. #later[The three combinations of the pilot: to choose from the results of RQ1 on the validation layouts.]
+
+*One per layout.* Each training layout is given the intervention that the properties of @tab-properties predict to be the best for it, from the relation found in RQ2 on the validation layouts. #later[The rule that gives a layout its intervention: to set from RQ2, before any run.]
+
+In both, fit and generalization are measured as in RQ1 and compared with the best single intervention of RQ1, chosen on the validation layouts.
+
+== RQ4: design <sec-setup-rq4>
+
+RQ4 asks whether the interventions still help on larger layouts, with more agents and more lasers. It repeats the design of RQ1 on layouts made by the same generator at a larger size: $7 times 7$ grids with three agents and two lasers, certified to require cooperation. A run trains on 500 of them and is evaluated on 500 others, with the training layouts of its seed, as in RQ1. The methods and the two rewards are those of RQ1. With three agents the solver computes #Ts for every placement of the agents on the free cells, before training. #later[The time limit, the number of seeds, and whether the settings of the learners are chosen again at this size: to set.]
+
+=== A case study: level 6 of LLE <sec-setup-level6>
+
+Next to these pools we train on one layout taken from earlier work: level 6 of the LLE article @molinghen_laser_2024 (@fig-level6), a $13 times 12$ grid with four agents and three lasers. The level of LLE also has four gems, each paying $+1$ when collected; we remove them, as the other layouts of this study have none: a gem rewards something other than joint success and adds steps to an episode. The solver's shortest joint solution has 21 steps, with six crossings of a blocked beam. The time limit is that of LLE for this level, 78 steps.
+
+#figure(
+  image("/figures/level6.png", width: 55%),
+  caption: [Level 6 of LLE, without its gems, at the start of an episode: four agents (top), three lasers, and the four exits at the bottom right.],
+) <fig-level6>
+
+*The solver on level 6.* The solver of the $5 times 5$ layouts lists the states that can be reached from the start, by playing every joint action (@sec-background). On level 6 that search is too long. Instead, #Ts is computed once for every placement of the four agents on the free cells, about $3.6 times 10^8$ states, one byte each, backwards from the states where all agents are on an exit: a state is one step further than its nearest successor, and the minimum over joint moves is taken one agent at a time. The rule of LLE that an agent cannot move into a cell another agent stands on is checked separately on the states where two agents are side by side. During training #Ts is read from this array. On every reachable state of the eight layouts of RQ2 and of 40 generated layouts it gives the same #Ts as the exhaustive solver, dead ends and deaths included. It differs in three ways. Joint success is searched within the time limit of the level, so a dead end is a state with no solution that short. The solver's action is the first joint move, in a fixed order, that brings joint success one step closer. The crossings left are counted on the solution these actions give, not as the fewest over all shortest solutions. #later[Time to build the array and its check on level 6: to report with the results.]
+
+*Runs.* The methods of RQ1 on the five learners, on both rewards as in RQ1: 87 runs a seed. As in RQ1, no intervention has dead-end termination. The learners do not use the settings of RQ1 here: they use those of an earlier experiment on level 6 #missing[the thesis of Y. Molinghen, section 3.4], where no learner gets the four agents out: runs of 1,000,000 steps, networks of three convolutions followed by two layers of 256 and 128 shared by the agents, a discount of 0.95 and random actions falling over the first 200,000 steps for DQN, VDN and QMIX, and for IPPO and MAPPO the values that work selected on level 6, with a centralised critic on the state for MAPPO. Two things differ from that experiment: the gems are removed, and the observation is the perspective observation of the rest of this study. The strengths of the interventions are those of RQ1, with one change. The two potentials have discount 1 as everywhere in this study (@sec-reward); the choice comes from this layout, where with the learner's discount ($gamma = 0.95$, $T$ near 20) a step that changes nothing was paid as much as a step of progress adds, and doing nothing for a whole episode paid more than the solution (@tab-level6-problems). The step penalty is scaled to the layout: with the strength of RQ1 an episode in which nothing is done would cost 7.0 here (six crossings left during 78 steps), seven times a death, and the learner would do best to die at once; its strength is set so that such an episode costs what it does on a $5 times 5$ layout, 0.375. #later[Number of seeds: to set.]
+
+*What did not carry over from the $5 times 5$ layouts.* The design above is not the one we started from. We first ran level 6 as we run a $5 times 5$ layout, and four things failed (@tab-level6-problems). We report them because each is a way in which a design fixed on small layouts breaks on a larger one.
+
+#figure(
+  table(
+    columns: (auto, 1.2fr, 1fr),
+    align: (left, left, left),
+    table.header([What was kept from $5 times 5$], [What happened on level 6], [What we changed]),
+    [The solver called for each new state],
+    [The interventions that need #Ts or the crossings left at every step ran four to ten times slower than the others.],
+    [#Ts computed once for every state, before training.],
+
+    [The learner settings (and the gems of the level)],
+    [In one unfinished seed on DQN, VDN and QMIX, only demonstration replay and jump-start solved training episodes; the plain learner and every reward intervention solved none.],
+    [The settings of the earlier experiment on the level; the gems removed. Both at once, so their effects are not separated.],
+
+    [The learner's discount in #Ts shaping and the crossings potential],
+    [With $gamma = 0.95$ and $T$ near 20, waiting was paid as much as progress. The runs learned to stay alive and did worse than the plain learner.],
+    [Discount 1 in the two potentials.],
+
+    [The strength of the step penalty],
+    [An episode in which nothing is done cost seven times a death. The runs died within 4 to 15 steps.],
+    [The strength divided so that such an episode costs what it does on $5 times 5$.],
+  ),
+  caption: [What failed when level 6 was run with the design of the $5 times 5$ layouts, and what was changed. The second row is an indication from one unfinished seed.],
+) <tab-level6-problems>
+
+#later[IPPO and MAPPO, with the settings selected for them on this level, did not get an agent out in training in the seed that was started; they are not in the results yet.]
+
+*Measure.* Level 6 is a case study: its results are described and not tested, since its settings come from other work and two of its reward terms were changed after the first seed. Every 10,000 steps the greedy policy plays the layout once, from the true start state, with the environment reward and no solver. There is one layout and the policy is deterministic, so this evaluation is passed or not. #later[The score of a run and the test against the plain learner: to set. The share of the training episodes that end in joint success is logged too and changes more smoothly than the single test.]
+
+The case study is about one layout: it measures how the layout is learned, not generalization. Level 6 differs from the layouts of RQ1 by its size, its number of agents and its number of lasers at once, so it does not say which of the three makes it harder.
+
+== Metrics and evaluation <sec-setup-metrics>
+
+*Joint success* is the primary metric. A policy is evaluated greedily, with the environment reward, from the true start state, with the time limit of the layout (25 steps on a $5 times 5$ layout, 78 on level 6) and no solver, one episode per layout. Ties between actions go to the lowest action index.
+
+In RQ1 a run is evaluated every 50,000 steps on its 500 training layouts and on the 500 validation layouts. The _run score_ is the mean over the last five evaluations (1.80 to 2.00 million steps). _Fit_ is the run score on the training layouts. _Generalization_ is the run score on layouts never trained on: the validation layouts during the study, the test layouts for the numbers reported, computed once from the saved networks. _Learning speed_ is the number of steps before a run reaches a fixed level of joint success on the validation layouts; the level is fixed before the runs. The _gap_ is fit minus generalization. Every run has the same number of steps, and in the first runs the curves still rise at 2,000,000 steps, so a higher generalization can come from a learner that is only faster. We therefore also report _generalization at equal fit_: the generalization of a method at the first evaluation where its fit reaches the final fit of the plain learner, on the same learner and reward; a method that never reaches it has none. #later[If compute allows: the plain learner and the three best methods run three times longer, on three seeds.] For each run we also report how its evaluation episodes end: all agents exit, some exit while others are still in, an agent dies, or time runs out.
+
+== Statistics and "better" <sec-setup-stats>
+
+For a pair of learner and method we report the mean with a 95% bootstrap interval over seeds @agarwal_deep_2021, the interquartile mean (IQM), every seed, and the range over seeds. A run is never dropped for a bad score. A run killed by the machine is run again with the same seed.
+
+A comparison of method A with method B uses a permutation test on the difference of mean run scores, exact when the number of arrangements allows it and with 100,000 random permutations otherwise. A is *better* than B only if both hold:
++ the $p$-value, corrected for the number of tests of its family (Holm), is below 0.05;
++ the IQM of A is at least 0.03 above that of B.
+The first condition says the difference is unlikely to come from the seeds; the second that it is large enough to matter. We also report the probability that a run of A beats a run of B, with a bootstrap interval. Otherwise the result is "not separated", which does not mean "equal". A test is made only when all seeds of both methods are finished; until then it counts in its family as not passed, so that reading the figures seed by seed does not make any test easier. Choices of test, seed count and reporting follow #cite(<colas_how_2018>, form: "prose"), #cite(<colas_hitchhikers_2019>, form: "prose"), #cite(<patterson_empirical_2024>, form: "prose") and #cite(<gorsane_towards_2022>, form: "prose"); results over few seeds vary a lot @henderson_deep_2018, and comparisons are reported with intervals @jordan_evaluating_2020.
+
+In RQ1 two methods of the same learner and seed train on the same 500 layouts. The difference between two methods is therefore taken run by run, for each learner and each seed, and the test permutes the sign of these differences. The learners are taken together: a method that runs on the five learners has 50 differences, demonstration replay 30, the imitation loss and DQfD 20. A test on each learner would make 77 tests and could not pass: with the 10 differences of one learner the smallest $p$-value is $2 \/ 2^(10) approx 0.002$, and the correction over 77 tests asks for less than $0.05 \/ 77 approx 0.00065$. For each learner alone we report the mean difference with its 95% bootstrap interval, as a number and not as a test. RQ4 is tested the same way.
+
+The baseline of a comparison is the plain learner on the same reward as the method: the plain learner on joint exit only for an intervention on joint exit only.
+
+#figure(
+  table(
+    columns: 3,
+    align: (left, left, right),
+    table.header([Family], [Comparisons], [Tests]),
+    [Dead-end termination],
+    [The plain learner with termination against the plain learner, on each of the six layouts and each learner, on the share of the run with the layout solved.],
+    [30],
+
+    [RQ1],
+    [Each method other than plain against the plain learner on its reward (imitation only, which uses no reward, against the plain learner on the environment reward), the learners together, paired by learner and seed; on generalization. The methods: the plain learner with termination, the five reward interventions on each reward, jump-start, the reverse curriculum, demonstration replay, the imitation loss, imitation only and DQfD.],
+    [17],
+
+    [The two rewards],
+    [The plain learner and each of the five reward interventions on joint exit only against the same on the environment reward, the learners together, paired by learner and seed; on generalization.],
+    [6],
+
+    [RQ2, hand-written layouts],
+    [Each of the methods other than plain against the plain learner on its reward, on each of the eight layouts, for the value-based learners together and for the policy-gradient learners together, on the share of the run with the layout solved.],
+    [288],
+
+    [RQ2, properties], [The terms of the model of each intervention.], [intervals, no test],
+    [RQ3],
+    [Each way of putting interventions together that passes the pilot against the best single intervention, the learners together.],
+    [#later[to set]],
+
+    [RQ4], [As RQ1, on the larger layouts.], [17],
+    bottomrule,
+  ),
+  caption: [The comparisons that are decided by the rule. Each family is corrected for multiple tests on its own.],
+) <tab-families>
+
+An intervention "improves generalization" only if its test against plain passes, the learners taken together; for one learner we say what the interval of its difference shows. An intervention "does better on joint exit only" only if its test in the family of the two rewards passes. "Putting interventions together helps" only if the best way of doing it is better than the best single intervention; an intervention "hurts" only if plain is better than it. Fit, the gap and learning speed are reported as numbers with intervals.
+
+On the hand-written layouts of RQ2 the same rule decides whether a method does better than the plain learner on a layout. The score of a run is the share of the run during which its layout is solved. The learners are taken together in two groups, the value-based learners (DQN, VDN, QMIX) and the policy-gradient learners (IPPO, MAPPO), since the two groups did not react alike in the first runs. The runs of a method and of the plain learner are pooled over the learners of a group and the seeds, and the labels are permuted within each learner only, so that a learner that learns more in general does not count as an effect. Demonstration replay is a method of the first group and the imitation loss of the second. The test uses 100,000 random permutations, and the margin of the second condition is 0.1, a tenth of a run. On each layout, each reward and each group there are nine methods other than plain; with eight layouts, two rewards and two groups the family is 288 tests. The dead-end termination experiment uses the same score and the same margin, on each learner.
+
+== Order of the study <sec-setup-order>
+
+The runs are made in rounds: one round is one seed of one experiment, so that every figure can be drawn after the first seed and completed seed by seed. In order: the settings of the learners; the dead-end termination experiment; the strength of each intervention; RQ1; RQ2, from the runs of RQ1 and from its short runs; RQ3, first as a count from the runs of RQ1 and a pilot; and the larger layouts of RQ4. Every choice between these steps is made on the validation layouts; the test layouts are used once, for the numbers reported.
+
+*Compute.* The runs are made on a shared workstation with eight GPUs, of which we use at most five. A run is one process, and seven to nine runs share a GPU. The settings of the learners take 130 runs of 2,000,000 steps, RQ1 870, the pilot of RQ3 60, and RQ4 repeats RQ1; the short runs of RQ2 are 28,000 runs of 50,000 steps. In the earlier rounds on four GPUs, 60 runs of 2,000,000 steps took about 22 hours and 600 runs of 50,000 steps about four and a half hours. At that pace RQ1 takes about two weeks and the short runs of RQ2 about nine days. #later[The GPUs, and the time measured on the runs of this design: to add.]
+
+= Results <sec-results>
+
+The settings of the learners are not chosen yet (@sec-setup-tuning), so every run below uses settings set by hand (@app-settings) and is to be run again. RQ1, the properties part of RQ2, RQ3 and the larger layouts of RQ4 have no result yet; the figures planned for them are drawn with invented values in @app-examples.
+
+== Dead-end termination <sec-results-deadend>
+
+Over the 30 pairs of layout and learner and the ten seeds, the layout is solved during 0.32 of the run with dead-end termination, against 0.08 for the plain learner (@fig-deadend-learning, @fig-deadend-curves). The mean is higher with termination in 24 pairs and lower in none; in the six others neither version ever solves the layout. By the rule of @sec-setup-stats termination is better than the plain learner in 13 pairs and worse in none. #later[Settings set by hand: to run again with the settings chosen in @sec-setup-tuning.]
+
+#figure(
+  image("/results/dead-end-study/learning.png", width: 100%),
+  caption: [Dead-end termination, ten seeds per bar. Share of the run during which the layout is solved, for each layout and learner: the plain learner (filled bars) and the plain learner with termination (hatched bars). Dots are seeds; the number above a pair of bars is the change of the mean, with a star when termination is better by the rule of @sec-setup-stats.],
+) <fig-deadend-learning>
+
+#figure(
+  image("/results/dead-end-study/curves.png", width: 92%),
+  caption: [Dead-end termination: the learning curves of the plain learner and of the plain learner with termination, for each layout and learner. Share of the ten seeds that solve the training layout at each evaluation, every 1,000 steps.],
+) <fig-deadend-curves>
+
+== RQ1 <sec-results-rq1>
+
+No run of this design exists yet. Four figures are planned (@app-examples): fit against generalization (@fig-example-rq1-fit), the learning curves on the validation layouts (@fig-example-rq1-curves), every method on every learner (@fig-example-rq1), and the two rewards against each other (@fig-example-rq1-rewards).
+
+
+== RQ2 <sec-results-rq2>
+
+Only the short runs on the eight hand-written layouts exist (@fig-rq2-solved, @fig-rq2-curves; each learner alone in @app-results). At the end of the run, over the eight layouts and the five learners, the layout is solved in 0.19 of the runs of the plain learner on the environment reward and in 0.30 on joint exit only. Four methods are far above it on both rewards: demonstrations (0.99 and 0.99), jump-start (0.70 and 0.84), #Ts shaping (0.65 and 0.80) and the reverse curriculum (0.52 and 0.70). The four other reward terms are between 0.22 and 0.33 on the environment reward, PBRS the highest, and between 0.44 and 0.53 on joint exit only. #later[12 seeds of 20, 11 for most methods on IPPO and MAPPO; settings set by hand; no test yet. The row "demonstrations" of the figures is demonstration replay on DQN, VDN and QMIX and the imitation loss on IPPO and MAPPO: to split. The 60 generated layouts and the relation with the properties: not run.]
+
+For the parts that are not run, three figures are planned (@app-examples): the gain of an intervention on a layout against a property of the layout (@fig-example-rq2), the relation of every intervention with every property (@fig-example-rq2-relation), and how fast the generated layouts are learned one at a time (@fig-example-rq2-speed).
+
+
+#page(margin: 1.3cm)[
+#figure(
+  image("/results/rq2-short-runs/solved-mean.png", width: 100%),
+  caption: [RQ2, hand-written layouts: share of the seeds whose last evaluation, at 50,000 steps, solves the layout, mean of the five learners, for each method (rows) and layout (columns). Left: on the environment reward. Middle: on joint exit only. Right: joint exit only minus environment reward.],
+) <fig-rq2-solved>
+
+#figure(
+  image("/results/rq2-short-runs/curves-mean.png", width: 100%),
+  caption: [RQ2, hand-written layouts: learning curves, mean of the five learners. One column per layout. Rows one and two: the reward terms, then the start-state interventions and demonstrations, on the environment reward; rows three and four: the same on joint exit only. The two thick lines of a panel are the plain learner (grey) and the plain learner with dead-end termination (green) on the reward of that row.],
+) <fig-rq2-curves>
+]
+
+
+
+== RQ3 <sec-results-rq3>
+
+No run exists yet. Two figures are planned (@app-examples): what putting interventions together reaches (@fig-example-rq3), and whether two interventions solve the same layouts (@fig-example-rq3-complement).
+
+
+== RQ4 <sec-results-rq4>
+
+The larger generated layouts are not run; @fig-example-rq4 is the figure planned for them (@app-examples).
+
+=== Level 6 <sec-results-level6>
+
+
+In the case study of level 6, the plain learner never passes an evaluation: it gets at most two of the four agents out (@tab-level6, @fig-level6-exit). #Ts shaping and the crossings potential end by solving the level on the three learners. Jump-start and the reverse curriculum depend on the learner, in opposite ways; the cooperation bonus and the step penalty never pass an evaluation. #later[Five seeds, DQN, VDN and QMIX only, no test. Missing: IPPO and MAPPO; the four other reward terms and the plain learner on joint exit only; more than one seed of the interventions on the data.]
+
+#figure(
+  table(
+    columns: 4,
+    align: (left, center, center, center),
+    table.header([Method], [DQN], [VDN], [QMIX]),
+    [#Ts shaping, joint exit only], [67 (5)], [64 (5)], [70 (5)],
+    [#Ts shaping], [41 (5)], [62 (5)], [61 (5)],
+    [Crossings potential], [57 (5)], [63 (5)], [56 (4)],
+    [Reverse curriculum], [12 (1)], [60 (5)], [59 (5)],
+    [Jump-start], [65 (5)], [26 (4)], [1 (0)],
+    [PBRS], [7 (1)], [43 (3)], [14 (1)],
+    [Plain], [0 (0)], [0 (0)], [0 (0)],
+    [Cooperation bonus], [0 (0)], [0 (0)], [0 (0)],
+    [Step penalty], [0 (0)], [0 (0)], [0 (0)],
+    bottomrule,
+  ),
+  caption: [Level 6: evaluations passed of 100, mean of five seeds; in brackets, the seeds of five that pass at least nine of their last ten evaluations. The reward terms are on the environment reward unless said otherwise.],
+) <tab-level6>
+
+#figure(
+  image("/results/level-6/mean-exit.png", width: 100%),
+  caption: [Level 6: share of the four agents that are out at the end of the greedy evaluation, against training steps, mean of five seeds; band from the lowest to the highest seed. Each point of a seed is the mean of its last five evaluations. One row per learner; left, the reward terms, some of them also on joint exit only; right, the start-state interventions.],
+) <fig-level6-exit>
+
+= Discussion <sec-discussion>
+
+The runs of the four questions are still to make, so this section says what the existing runs establish, what they only suggest, and what the design will and will not be able to say.
+
+*What is established.* One comparison is tested: ending an episode when joint success has become impossible is better than the plain learner in 13 of 30 pairs of layout and learner, and worse in none (@sec-results-deadend). The six layouts of that experiment were built so that a dead end is easy to reach. The result therefore says that termination helps where dead ends are met often, not that it helps on every layout.
+
+*What the runs on one layout suggest.* These runs have settings set by hand and no test (@sec-results-rq2), so what follows is a reading to check. The interventions that give the learner the way to the solution, through the solver's plan or through #Ts, are far above the plain learner on both rewards: demonstrations, jump-start, #Ts shaping and the reverse curriculum. The four terms that only pay or charge around the crossing are close to the plain learner on the environment reward, and above it on joint exit only. The plain learner itself solves more layouts on joint exit only. One reading fits the three: the environment reward pays an agent that exits alone, and a term that pays the crossing helps once that pay is gone.
+
+*One layout is not generalization.* A learner that solves the layout it trains on may have learned one plan by heart; demonstrations at 0.99 on a single layout say little about a layout never seen. Which of these interventions still helps on unseen layouts is the question of RQ1, and none of the runs shown answers it.
+
+*A larger layout.* On level 6 the plain learner never passes an evaluation, and the two terms computed from the solver, #Ts shaping and the crossings potential, end by solving the level on the three learners (@sec-results-level6). The cooperation bonus and the step penalty never do, and jump-start and the reverse curriculum depend on the learner. Level 6 is one layout, with settings from other work and five seeds: a case study. It gave the study one rule, the discount of the two potentials (@sec-reward).
+
+*What the design can say.* The settings of a learner are chosen on its plain version. An intervention that beats the plain learner therefore beats a tuned baseline, which makes "it helps" a careful claim; "it hurts" and the order between two interventions are weaker claims, since an intervention might do better with settings of its own. The tests take the learners together, so a tested claim is about the five learners as a group, and what holds for one learner is reported as a number with its interval. Every run has the same number of steps, so the claims are about that number of steps (@sec-limitations).
+
+#later[To write with the results: the answer to each of the four questions.]
+
+= Limitations <sec-limitations>
+
+*One environment.* Every layout is a layout of LLE: a grid, lasers, and one way of requiring cooperation. Whether the interventions carry over to another task that requires cooperation is not tested.
+
+*The solver lists states.* On a $5 times 5$ layout with two agents it lists a few hundred states. For three agents on a $7 times 7$ layout it stores one value per placement of the agents, and for level 6, 363 million. A larger task needs another kind of solver, and the interventions need what this one gives: #Ts for every state met in training.
+
+*One plan per layout.* The solver gives one shortest solution. Layouts with several shortest solutions, and what a learner gains from seeing more than one, are not explored.
+
+*Generalization inside one generator.* The test layouts come from the same generator as the training layouts, with the same size, number of agents and number of lasers. RQ4 changes the size for training and for evaluation together; no run trains on one size and is evaluated on another.
+
+*A fixed number of steps.* Every method gets the same number of environment steps. A method that is ahead at that number may only be faster; the gap and generalization at equal fit say part of it (@sec-setup-metrics), and longer runs would say the rest.
+
+*Settings chosen on the plain learner.* The settings of a learner are chosen on its plain version, on the environment reward. An intervention is compared on these settings and not on the best settings for it.
+
+*No method without a solver.* Exploration methods that use no solver, and imitation with an expert queried during training, are not run. The two reward terms that use no solver are the only controls of this kind.
+
+*One greedy episode per layout.* A policy is evaluated by its greedy actions, once per layout. A learner whose policy is random by design, such as IPPO and MAPPO, may do better when its actions are sampled.
+
+= Conclusion <sec-conclusion>
+
+A solver that certifies that a layout requires cooperation also knows how to solve it. This paper asks what that knowledge is worth in training, when the trained policy must act without it. It defines twelve interventions on the reward, the start state, the end of an episode and the data, describes a layout by properties computed without training, and sets a design in which each intervention is compared with the plain learner on two rewards, on layouts kept apart for the choices and for the numbers reported.
+
+One result is tested so far: dead-end termination helps where dead ends are met often. Runs on single layouts and on one larger layout suggest that the interventions that give the way to the solution help the most, and that the reward under an intervention matters. Whether this holds for layouts never seen in training is what the runs of this design are to say. #later[To rewrite with the results.]
+
+#bibliography("refs.bib", style: "apa", title: "References")
+
+#counter(heading).update(0)
+#set heading(numbering: "A.1", supplement: [Appendix])
+
+= Settings of the runs shown <app-settings>
+
+The results of @sec-results were obtained with the settings below. They were set by hand, and will be replaced by the settings chosen as in @sec-setup-tuning. The tables are read from the configuration files of the runs.
+
+#let settings = json("/figures/settings.json")
+#let settings-table(key, caption) = figure(
+  table(
+    columns: settings.at(key).learners.len() + 1,
+    align: left,
+    table.header([Setting], ..settings.at(key).learners.map(l => [#l])),
+    ..settings.at(key).rows.flatten().map(x => [#x]),
+    bottomrule,
+  ),
+  caption: caption,
+)
+
+#figure(
+  table(
+    columns: 5,
+    align: (left, right, right, right, left),
+    table.header([Runs], [Steps], [Evaluated every], [Time limit], [Observation]),
+    ..settings.runs.flatten().map(x => [#x]),
+    bottomrule,
+  ),
+  caption: [The runs shown in the results. Seeds: 0 to 11 for the hand-written layouts of RQ2 (most methods lack seed 0 on IPPO and MAPPO), 0 to 9 for dead-end termination, 0 to 4 for level 6.],
+) <tab-settings-runs>
+
+#settings-table("short-value", [DQN, VDN and QMIX on the $5 times 5$ layouts: the hand-written layouts of RQ2 and the dead-end termination experiment. In the dead-end termination experiment the runs are twice as long, so the random actions fall over 10,000 steps.]) <tab-settings-short-value>
+
+#settings-table("short-ppo", [IPPO and MAPPO on the $5 times 5$ layouts: the hand-written layouts of RQ2 and the dead-end termination experiment.]) <tab-settings-short-ppo>
+
+#settings-table("level6-value", [DQN, VDN and QMIX on level 6. The hidden layers come after three convolutions on the observation.]) <tab-settings-level6>
+
+*Interventions.* The strengths are the hand values of @tab-params. In the runs on the $5 times 5$ layouts shown here, #Ts shaping and the crossings potential were still computed with the learner's discount, 0.99; discount 1 was chosen after them (@sec-reward). On level 6 they are computed with discount 1, and the step penalty has a strength of 0.0008 (@sec-setup-level6).
+
+= Results per learner <app-results>
+
+The figures of @sec-results-rq2 are means over the five learners. The same results follow for each learner alone, with the same limits: 12 seeds (11 for most methods on IPPO and MAPPO), settings set by hand, no test, and one row "demonstrations" that is demonstration replay on DQN, VDN and QMIX and the imitation loss on IPPO and MAPPO. For level 6 and for dead-end termination, the figures of @sec-results already show each learner; @fig-app-rq2-solved has the layouts solved at the end of the run, @fig-app-level6-joint joint success on level 6, and the five figures that follow them the learning curves of each learner.
+
+#page(margin: 1.3cm)[
+#figure(
+  image("/results/rq2-short-runs/solved.png", width: 100%, height: 88%, fit: "contain"),
+  caption: [RQ2, hand-written layouts, one row per learner: share of the seeds whose last evaluation, at 50,000 steps, solves the layout. Left: on the environment reward. Middle: on joint exit only. Right: joint exit only minus environment reward.],
+) <fig-app-rq2-solved>
+]
+
+#figure(
+  image("/results/level-6/mean-joint.png", width: 100%),
+  caption: [Level 6: joint success of the greedy evaluation against training steps, for each learner, mean of five seeds (each seed averaged over its last five evaluations); band from the lowest to the highest seed.],
+) <fig-app-level6-joint>
+
+#page(margin: 1.3cm)[
+  #for learner in ("DQN", "VDN", "QMIX", "IPPO", "MAPPO") [
+    #figure(
+      image("/results/rq2-short-runs/curves-" + learner + ".png", width: 100%),
+      caption: [RQ2, hand-written layouts: learning curves of #learner. Share of the seeds that solve the training layout at each evaluation, every 1,000 steps. One column per layout; rows one and two on the environment reward, rows three and four on joint exit only; the thick lines are the plain learner (grey) and the plain learner with dead-end termination (green).],
+    )
+  ]
+]
+
+= Planned figures, drawn with invented values <app-examples>
+
+No figure of this appendix shows a result. Each one shows the form of a figure that the runs of @sec-setup are to fill, drawn with random values, and says so in red on the picture and in its caption.
+
+#figure(
+  image("/figures/examples/rq1-fit-generalization.png", width: 100%),
+  caption: [#invented Fit against generalization at the end of training, one dot per method and one panel per learner. Under the dashed line a method solves more of its training layouts than of the test layouts.],
+) <fig-example-rq1-fit>
+
+#figure(
+  image("/figures/examples/rq1-curves.png", width: 100%),
+  caption: [#invented Joint success on the validation layouts against training steps, by group of interventions, mean of the learners that have the method. The thick line is the plain learner on the reward of the panel.],
+) <fig-example-rq1-curves>
+
+#figure(
+  image("/figures/examples/rq1-final.png", width: 100%),
+  caption: [#invented Joint success at the end of training for each method (rows) and learner (panels): on the test layouts, with the range of the seeds, and on the training layouts.],
+) <fig-example-rq1>
+
+#figure(
+  image("/figures/examples/rq1-rewards.png", width: 58%),
+  caption: [#invented The two rewards: generalization of the plain learner and of each reward intervention on the environment reward, against the same on joint exit only. One dot per method and learner.],
+) <fig-example-rq1-rewards>
+
+#figure(
+  image("/figures/examples/rq2-properties.png", width: 100%),
+  caption: [#invented The gain of an intervention on a test layout against a property of that layout, for three interventions (rows) and three properties (columns). One dot per layout; the line is the mean gain around a value of the property.],
+) <fig-example-rq2>
+
+#figure(
+  image("/figures/examples/rq2-relation.png", width: 100%),
+  caption: [#invented How the gain of each intervention (rows) on a layout goes with each property of the layout (columns), over the test layouts: blue, the intervention gains more where the property is high; red, where it is low.],
+) <fig-example-rq2-relation>
+
+#figure(
+  image("/figures/examples/rq2-speed.png", width: 100%),
+  caption: [#invented Learning one layout: the share of the run during which the layout is solved, over the 60 generated layouts, for each method of the short runs, on the two rewards.],
+) <fig-example-rq2-speed>
+
+#figure(
+  image("/figures/examples/rq3-together.png", width: 100%),
+  caption: [#invented The share of the test layouts solved, per learner: by the plain learner, by the best single intervention, by the best combination, by the method that gives one intervention per layout, and by at least one single intervention.],
+) <fig-example-rq3>
+
+#figure(
+  image("/figures/examples/rq3-complement.png", width: 78%),
+  caption: [#invented The share of the test layouts that one intervention solves (rows) and another does not (columns). Large values mean the two solve different layouts, which is what a choice per layout needs.],
+) <fig-example-rq3-complement>
+
+#figure(
+  image("/figures/examples/rq4-scale.png", width: 62%),
+  caption: [#invented The gain of each intervention over the plain learner on the $5 times 5$ layouts with two agents, against its gain on the $7 times 7$ layouts with three agents. One dot per intervention and learner; squares are on joint exit only.],
+) <fig-example-rq4>

@@ -14,7 +14,7 @@ The Laser Learning Environment (LLE, [Molinghen et al. (2025)](../references.md)
 - Each agent has five actions (stay, north, south, east, west) and observes the grid from its own point of view (the "perspective" observation of LLE).
 - LLE also has gems that pay a reward when collected; no layout of this study has any.
 
-![The elements of a layout of LLE](../assets/lle-annotated.png)
+![The elements of a layout of LLE](../../figures/lle-annotated.png)
 
 *The elements of a layout (from the environment's documentation). The red agent stands in the red beam and blocks it; the yellow agent can then cross.*
 

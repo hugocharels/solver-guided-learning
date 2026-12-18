@@ -1,6 +1,6 @@
 # Solver-guided learning
 
-Notes on the article _Solver-Guided Learning for Required Cooperation_, which is in progress. The code and the paper will follow.
+Notes and paper of the article _Solver-Guided Learning for Required Cooperation_, which is in progress: [the current draft](pdf/main.pdf). The code will follow.
 
 Two agents in the [Laser Learning Environment](https://github.com/yamoling/lle) (LLE) must both reach an exit, and one has to block a laser so the other can cross. A [solver](docs/problem/solver.md) knows, for every state, how many steps are left to joint success. This project uses that knowledge **during training only** to help multi-agent reinforcement learning: the trained agents are then evaluated on their own, without the solver or any intervention.
 
@@ -82,9 +82,23 @@ No result is reported before its runs are finished, and a comparison is called "
 | Path | What it is |
 | --- | --- |
 | `README.md` | This file, the home note. |
-| `docs/` | The notes, one per thing, in one folder per group. Each folder has a note of its own name that lists its notes (`docs/problem/problem.md`, ...). Pictures are in `docs/assets/`. |
+| `docs/` | The notes, one per thing, in one folder per group. Each folder has a note of its own name that lists its notes (`docs/problem/problem.md`, ...). Their pictures are the article's own files. |
+| `paper/` | The article in [Typst](https://typst.app): `main.typ`, `style.typ`, `refs.bib`. It reads its pictures from `figures/` and `results/`. |
+| `figures/` | The pictures that are not drawn from results: the layouts, the diagrams, the worked examples. Used by the article and by the notes. |
+| `pdf/` | `main.pdf`, the compiled article. |
+| [`results/`](results/README.md) | One folder per experiment: the table of its runs, the script that draws its figures, and the figures. |
 | [`src/`](src/README.md) | The code. Not here yet. |
 | `.obsidian/` | The settings of the vault, shared so that everyone sees the same thing. The files that describe one person's open tabs are not in git. |
+
+## Compile the article
+
+From the root of the repository, with Typst 0.14:
+
+```
+typst compile --root . paper/main.typ pdf/main.pdf
+```
+
+The draft has a box "State of this draft" on its first page. The figures of its last appendix are drawn from invented values, to show the planned figures; each is marked in red.
 
 ## Author
 

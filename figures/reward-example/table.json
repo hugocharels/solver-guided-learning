@@ -1,0 +1,283 @@
+{
+ "layout": "late_help",
+ "start": {
+  "T": "8",
+  "n": "1"
+ },
+ "strengths": {
+  "tstar": "0.2",
+  "stages": "0.5",
+  "help_bonus": "0.5",
+  "step_penalty": "0.015",
+  "pbrs": "1",
+  "gamma": "1",
+  "H": "25"
+ },
+ "episodes": [
+  {
+   "name": "solution",
+   "title": "The shortest solution",
+   "rows": [
+    {
+     "step": 1,
+     "what": "the helper walks to its beam",
+     "T": "7",
+     "n": "1",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "8 → 7",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (8 − 7) = +0.200",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 2,
+     "what": "the same",
+     "T": "6",
+     "n": "1",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "7 → 6",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (7 − 6) = +0.200",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 3,
+     "what": "the helper steps into its beam",
+     "T": "5",
+     "n": "1",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "+1",
+     "T_change": "6 → 5",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (6 − 5) = +0.200",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 4,
+     "what": "both walk, the helper in its beam",
+     "T": "4",
+     "n": "1",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "5 → 4",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (5 − 4) = +0.200",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 5,
+     "what": "the same",
+     "T": "3",
+     "n": "1",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "4 → 3",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (4 − 3) = +0.200",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 6,
+     "what": "the same",
+     "T": "2",
+     "n": "1",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "3 → 2",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (3 − 2) = +0.200",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 7,
+     "what": "the helped agent crosses",
+     "T": "1",
+     "n": "0",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "+0.500",
+     "help_bonus": "+0.5",
+     "step_penalty": "0",
+     "pbrs": "+1",
+     "T_change": "2 → 1",
+     "n_change": "1 → 0",
+     "calc": {
+      "tstar": "0.2 × (2 − 1) = +0.200",
+      "stages": "0.5 × (1 − 0) = +0.500",
+      "step_penalty": "−0.015 × 0 = 0"
+     }
+    },
+    {
+     "step": 8,
+     "what": "both exit",
+     "T": "0",
+     "n": "0",
+     "env": "+3",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "0",
+     "pbrs": "0",
+     "T_change": "1 → 0",
+     "n_change": "0 → 0",
+     "calc": {
+      "tstar": "0.2 × (1 − 0) = +0.200",
+      "stages": "0.5 × (0 − 0) = 0",
+      "step_penalty": "−0.015 × 0 = 0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "back",
+   "title": "The helped agent steps back (steps 1 to 7 as above)",
+   "rows": [
+    {
+     "step": 8,
+     "what": "the helped agent steps back",
+     "T": "2",
+     "n": "1",
+     "env": "0",
+     "tstar": "−0.200",
+     "stages": "−0.500",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "1 → 2",
+     "n_change": "0 → 1",
+     "calc": {
+      "tstar": "0.2 × (1 − 2) = −0.200",
+      "stages": "0.5 × (0 − 1) = −0.500",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 9,
+     "what": "it crosses again",
+     "T": "1",
+     "n": "0",
+     "env": "0",
+     "tstar": "+0.200",
+     "stages": "+0.500",
+     "help_bonus": "0",
+     "step_penalty": "0",
+     "pbrs": "0",
+     "T_change": "2 → 1",
+     "n_change": "1 → 0",
+     "calc": {
+      "tstar": "0.2 × (2 − 1) = +0.200",
+      "stages": "0.5 × (1 − 0) = +0.500",
+      "step_penalty": "−0.015 × 0 = 0"
+     }
+    },
+    {
+     "step": 10,
+     "what": "both exit",
+     "T": "0",
+     "n": "0",
+     "env": "+3",
+     "tstar": "+0.200",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "0",
+     "pbrs": "0",
+     "T_change": "1 → 0",
+     "n_change": "0 → 0",
+     "calc": {
+      "tstar": "0.2 × (1 − 0) = +0.200",
+      "stages": "0.5 × (0 − 0) = 0",
+      "step_penalty": "−0.015 × 0 = 0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "alone",
+   "title": "The helper leaves alone (steps 1 to 6 as above)",
+   "rows": [
+    {
+     "step": 7,
+     "what": "the helper exits alone",
+     "T": "∞",
+     "n": "1",
+     "env": "+1",
+     "tstar": "−4.600",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "2 → 25",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (2 − 25) = −4.600",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    },
+    {
+     "step": 8,
+     "what": "the other agent waits",
+     "T": "∞",
+     "n": "1",
+     "env": "0",
+     "tstar": "0",
+     "stages": "0",
+     "help_bonus": "0",
+     "step_penalty": "−0.015",
+     "pbrs": "0",
+     "T_change": "25 → 25",
+     "n_change": "1 → 1",
+     "calc": {
+      "tstar": "0.2 × (25 − 25) = 0",
+      "stages": "0.5 × (1 − 1) = 0",
+      "step_penalty": "−0.015 × 1 = −0.015"
+     }
+    }
+   ]
+  }
+ ]
+}

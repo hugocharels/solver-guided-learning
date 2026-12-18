@@ -33,13 +33,17 @@ Each run trains one learner on one layout for 100,000 steps with the hand-set se
 - By learner, over the six layouts: VDN 0.56 against 0.18, DQN 0.45 against 0.11, QMIX 0.30 against 0.08, MAPPO 0.15 against 0.00, IPPO 0.13 against 0.00.
 - Of the 17 other pairs, 6 are never solved by either version; the 11 others are not separated.
 
-![Dead-end termination: share of the run solved, plain against termination](../assets/deadend-learning.png)
+![Dead-end termination: share of the run solved, plain against termination](../../results/dead-end-study/learning.png)
 
 *10 seeds per bar. The plain learner (filled bars) and the plain learner with termination (hatched bars). Dots are seeds; the number above a pair of bars is the change of the mean, with a star when termination is better by the rule of the test.*
 
 ## What it does not show
 
 These layouts were made so that dead ends are frequent. On ordinary layouts the learner enters a dead end less often, and termination may save little.
+
+## Tables and figures
+
+The table of the runs, the script that draws the figures and the figures are in [`results/dead-end-study/`](../../results/dead-end-study).
 
 ## See also
 

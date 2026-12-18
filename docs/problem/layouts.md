@@ -20,11 +20,11 @@ Layouts that require cooperation differ in what the agents must do to solve them
 
 | Reference | Temptation | Exposure | Detour |
 | --- | --- | --- | --- |
-| ![reference](../assets/kinds/0-reference.png) | ![temptation](../assets/kinds/1-temptation.png) | ![exposure](../assets/kinds/2-exposure.png) | ![detour](../assets/kinds/3-detour.png) |
+| ![reference](../../figures/kinds/0-reference.png) | ![temptation](../../figures/kinds/1-temptation.png) | ![exposure](../../figures/kinds/2-exposure.png) | ![detour](../../figures/kinds/3-detour.png) |
 
 | Hazard | Late help | Mutual dependence | Crossed exit |
 | --- | --- | --- | --- |
-| ![hazard](../assets/kinds/4-hazard.png) | ![late help](../assets/kinds/5-late_help.png) | ![mutual dependence](../assets/kinds/6-mutual_dependence.png) | ![crossed exit](../assets/kinds/7-crossed_exit.png) |
+| ![hazard](../../figures/kinds/4-hazard.png) | ![late help](../../figures/kinds/5-late_help.png) | ![mutual dependence](../../figures/kinds/6-mutual_dependence.png) | ![crossed exit](../../figures/kinds/7-crossed_exit.png) |
 
 | Layout | Shortest solution | What the agents must do | Random play enters a dead end |
 | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Six hand-written 5x5 layouts with one laser: both exits are behind the beam for 
 
 | Beside exit | Between exits | Three exits | Exit on path | Hold the beam | Door |
 | --- | --- | --- | --- | --- | --- |
-| ![beside exit](../assets/dead_ends/0-beside_exit.png) | ![between exits](../assets/dead_ends/1-between_exits.png) | ![three exits](../assets/dead_ends/2-three_exits.png) | ![exit on path](../assets/dead_ends/3-exit_on_path.png) | ![hold the beam](../assets/dead_ends/4-hold_the_beam.png) | ![door](../assets/dead_ends/5-door.png) |
+| ![beside exit](../../figures/dead_ends/0-beside_exit.png) | ![between exits](../../figures/dead_ends/1-between_exits.png) | ![three exits](../../figures/dead_ends/2-three_exits.png) | ![exit on path](../../figures/dead_ends/3-exit_on_path.png) | ![hold the beam](../../figures/dead_ends/4-hold_the_beam.png) | ![door](../../figures/dead_ends/5-door.png) |
 
 - **Beside exit**: the helper starts one step from an exit.
 - **Between exits**: it starts between the two exits.
