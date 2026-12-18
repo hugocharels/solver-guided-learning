@@ -43,6 +43,10 @@ The check behind this choice, an indication and not a test: VDN on 10 validation
 | Plain | 0.18 | 0.00 |
 | Plain, joint exit only | 0.16 | 0.01 |
 
+## Code
+
+`SEARCH`, `setting`, `KEPT` and `HAND_SET` in [`sgl/experiments.py`](../../sgl/experiments.py); the defaults of each learner are in [`sgl/learners.py`](../../sgl/learners.py).
+
 ## See also
 
 - [The tuning runs](../experiments/tuning.md)

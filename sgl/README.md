@@ -16,9 +16,10 @@ The package `sgl` (`from sgl import solver, layouts`). It is added piece by piec
 | [`evaluation.py`](evaluation.py) | The plain evaluation of a policy (greedy, no solver, no intervention), and the saved networks of a run. | [Metrics](../docs/setup/metrics.md) |
 | [`training.py`](training.py) | One training run: one learner, one method, one seed, with its logs and evaluations. | |
 | [`demonstrations.py`](demonstrations.py) | The solver's stream of episodes and the four data interventions: demonstration replay, the imitation loss, DQfD, imitation only. | [Demonstration replay](../docs/interventions/demonstration-replay.md) |
+| [`experiments.py`](experiments.py) | The experiments of the article: the runs each one is made of, the settings of the learners, and the command that runs them. | [Experiments](../docs/experiments/experiments.md), [tuning](../docs/setup/tuning.md) |
 | [`layouts.py`](layouts.py) | Reads the layout files, cuts the generated ones in training, validation and test, and can draw them again. | [The layouts](../docs/problem/layouts.md) |
 
-Not here yet: MAPPO with a critic on the state (level 6), the launcher of the experiments with their settings, the evaluation of saved runs on other layouts, and the statistical tests.
+Not here yet: MAPPO with a critic on the state (level 6), the evaluation of saved runs on other layouts, and the statistical tests.
 
 ## Run it
 
@@ -31,6 +32,16 @@ uv run python -m sgl.dense_solver layouts/level-6.txt   # builds the array of le
 uv run figures/draw_layouts.py     # the pictures of the hand-written layouts and of level 6
 uv run figures/reward_example.py   # the worked example of the reward terms: its table and pictures
 ```
+
+## Run an experiment
+
+```
+uv run python -m sgl.experiments list rq1                                   # the runs of one seed, and which are finished
+uv run python -m sgl.experiments run rq1 --seed 0 --jobs 20 --gpus 4,5,6,7  # runs what is left, 20 at a time
+uv run python -m sgl.experiments run rq2-short-runs --only "reference/vdn/*" --jobs 4
+```
+
+The experiments are `tuning`, `rq1`, `rq2-short-runs`, `dead-end-study` and `level-6`. A run is written in `runs/<experiment>/<name>/seed-<seed>/` (not in git) and skipped when it is finished there.
 
 ## A training run
 

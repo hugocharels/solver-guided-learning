@@ -44,6 +44,10 @@ An indication only (five seeds, no test). Evaluations passed of the 100 made dur
 
 IPPO and MAPPO are not in these seeds: in a first seed (an indication) their plain learner almost never got an agent out in training.
 
+## Code
+
+Experiment `level-6` in [`sgl/experiments.py`](../../sgl/experiments.py). List its runs with `uv run python -m sgl.experiments list level-6`.
+
 ## Tables and figures
 
 The table of the runs, the script that draws the figures and the figures are in [`results/level-6/`](../../results/level-6).

@@ -25,6 +25,10 @@ The score is on the validation layouts for now; the evaluation of the final poli
 
 None yet. No number is reported before a seed is finished, and no test before the ten seeds are.
 
+## Code
+
+Experiment `rq1` in [`sgl/experiments.py`](../../sgl/experiments.py). List its runs with `uv run python -m sgl.experiments list rq1`.
+
 ## See also
 
 - [RQ1: effect](../questions/rq1-effect.md)

@@ -41,6 +41,10 @@ Each run trains one learner on one layout for 100,000 steps with the hand-set se
 
 These layouts were made so that dead ends are frequent. On ordinary layouts the learner enters a dead end less often, and termination may save little.
 
+## Code
+
+Experiment `dead-end-study` in [`sgl/experiments.py`](../../sgl/experiments.py). List its runs with `uv run python -m sgl.experiments list dead-end-study`.
+
 ## Tables and figures
 
 The table of the runs, the script that draws the figures and the figures are in [`results/dead-end-study/`](../../results/dead-end-study).

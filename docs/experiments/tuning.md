@@ -20,6 +20,10 @@ Finished for the five learners.
 
 The settings kept and their scores are in [tuning of the learners](../setup/tuning.md). They are a choice of settings, not a result of the study.
 
+## Code
+
+Experiment `tuning` in [`sgl/experiments.py`](../../sgl/experiments.py). List its runs with `uv run python -m sgl.experiments list tuning`.
+
 ## See also
 
 - [Tuning of the learners](../setup/tuning.md)

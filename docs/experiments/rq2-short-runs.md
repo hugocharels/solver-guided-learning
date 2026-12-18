@@ -23,6 +23,10 @@ About 10,000 runs are finished; the 20 seeds are not.
 
 None reported here: the comparisons are tested only when every seed is finished.
 
+## Code
+
+Experiment `rq2-short-runs` in [`sgl/experiments.py`](../../sgl/experiments.py). List its runs with `uv run python -m sgl.experiments list rq2-short-runs`.
+
 ## Tables and figures
 
 The table of the runs, the script that draws the figures and the figures are in [`results/rq2-short-runs/`](../../results/rq2-short-runs).
