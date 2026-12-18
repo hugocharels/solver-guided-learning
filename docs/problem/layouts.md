@@ -31,10 +31,10 @@ Layouts that require cooperation differ in what the agents must do to solve them
 | Reference | 4 steps | one agent blocks the beam and the other crosses; nothing else | 9.7% |
 | Temptation | 4 steps | the helper starts next to an exit and must not leave before its teammate has crossed | 66% |
 | Exposure | 12 steps | the helper must keep blocking while its teammate walks several steps inside the beam | 0.0% |
-| Detour | 5 steps | the helper must walk away from the exit next to it to block the beam | 54% |
+| Detour | 5 steps | the helper must walk away from the exit next to it to block the beam | 53% |
 | Hazard | 5 steps | the helped agent starts next to the beam and must wait until it is blocked | 0.1% |
 | Late help | 8 steps | the helper must first walk to a beam that is far from it | 21% |
-| Mutual dependence | 4 steps | two lasers: each agent blocks a beam for the other | 0.4% |
+| Mutual dependence | 4 steps | two lasers: each agent blocks a beam for the other | 0.3% |
 | Crossed exit | 6 steps | the helper must block on its teammate's side | 15% |
 
 Last column: the share of episodes that enter a dead end when both agents act uniformly at random, 20,000 episodes of 25 steps per layout: [`figures/random-play.csv`](../../figures/random-play.csv), written by [`figures/random_play.py`](../../figures/random_play.py).
@@ -45,7 +45,7 @@ Used in [the short runs of RQ2](../experiments/rq2-short-runs.md).
 
 ## The six layouts of the dead-end study
 
-Six hand-written 5x5 layouts with one laser: both exits are behind the beam for the helped agent, and the helper is drawn to an exit in its own way. With random actions 59% to 88% of the episodes enter a dead end, against 10% on the reference layout ([`figures/random-play.csv`](../../figures/random-play.csv)).
+Six hand-written 5x5 layouts with one laser: both exits are behind the beam for the helped agent, and the helper is drawn to an exit in its own way. With random actions 59% to 89% of the episodes enter a dead end, against 10% on the reference layout ([`figures/random-play.csv`](../../figures/random-play.csv)).
 
 | Beside exit | Between exits | Three exits | Exit on path | Hold the beam | Door |
 | --- | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Used in [the dead-end termination study](../experiments/dead-end-study.md).
 
 ## Files and code
 
-The layouts are text files in [`layouts/`](../../layouts/README.md), read by [`sgl/layouts.py`](../../sgl/layouts.py). Their pictures are drawn by [`figures/draw_layouts.py`](../../figures/draw_layouts.py).
+The layouts are text files in [`layouts/`](../../layouts/README.md), read by [`sgl/layouts.py`](../../sgl/layouts.py). Their pictures are drawn by [`figures/draw_layouts.py`](../../figures/draw_layouts.py), their cooperation sequence diagrams by [`figures/cooperation_diagrams.py`](../../figures/cooperation_diagrams.py), and their properties computed by [`sgl/properties.py`](../../sgl/properties.py).
 
 ## See also
 
