@@ -1,6 +1,6 @@
 # Imitation only
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 The policy learns only to copy the solver's actions: no reward and no step in the environment. The control of the data group.
 

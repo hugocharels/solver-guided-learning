@@ -1,6 +1,6 @@
 # Step penalty
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Charges a small amount each step for each crossing still to make.
 

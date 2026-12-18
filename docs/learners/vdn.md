@@ -1,6 +1,6 @@
 # VDN
 
-[Home](../../README.md) / [Learners](README.md)
+[Home](../../README.md) / [Learners](learners.md)
 
 Value decomposition networks: the team value is the sum of the agents' values.
 

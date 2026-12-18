@@ -1,6 +1,6 @@
 # DQN
 
-[Home](../../README.md) / [Learners](README.md)
+[Home](../../README.md) / [Learners](learners.md)
 
 Independent deep Q-learning: each agent learns its own action values.
 

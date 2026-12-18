@@ -1,6 +1,6 @@
 # The two rewards
 
-[Home](../../README.md) / [Problem](README.md)
+[Home](../../README.md) / [Problem](problem.md)
 
 Every method is trained on one of two rewards. **Environment reward**: +1 for each agent that exits, +1 more when all have exited, -1 for a death. **Joint exit only**: +1 when all agents have exited, nothing else.
 

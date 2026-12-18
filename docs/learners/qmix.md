@@ -1,6 +1,6 @@
 # QMIX
 
-[Home](../../README.md) / [Learners](README.md)
+[Home](../../README.md) / [Learners](learners.md)
 
 The team value is a monotonic mix of the agents' values, computed from the state.
 

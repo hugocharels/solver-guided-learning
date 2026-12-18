@@ -1,6 +1,6 @@
 # PBRS
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 LLE's own potential-based reward shaping: pays the first time an agent steps into a beam. A control of the reward group: it does not use the solver.
 

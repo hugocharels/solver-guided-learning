@@ -14,9 +14,10 @@ This repository is also an [Obsidian](https://obsidian.md) vault: open the folde
 | [Required cooperation](docs/problem/required-cooperation.md) | A layout requires cooperation when joint success is impossible unless one agent blocks a beam for the other. |
 | [The two rewards](docs/problem/rewards.md) | Every method is trained on one of two rewards. |
 | [The solver](docs/problem/solver.md) | Gives, for a state of a layout, $T^*$: the fewest steps left to joint success, or that joint success can no longer be reached. |
+| [Related work](docs/problem/related-work.md) | What exists already: a privileged teacher for decentralized agents, demonstrations, start-state curricula, shaping, and generalization to unseen layouts. |
 | [The layouts](docs/problem/layouts.md) | 5x5 grids with two agents and one laser, generated and certified to require cooperation, split into training, validation and test layouts. |
 
-Words used everywhere are in the [glossary](docs/glossary.md), and the works cited in the [references](docs/references.md).
+Words used everywhere are in the [glossary](docs/glossary.md), and the works cited in the [references](docs/references.md). What the study does not show is in the [limitations](docs/limitations.md).
 
 ## Questions
 
@@ -36,7 +37,7 @@ Words used everywhere are in the [glossary](docs/glossary.md), and the works cit
 | Data | [Demonstration replay](docs/interventions/demonstration-replay.md), [Imitation loss](docs/interventions/imitation-loss.md), [DQfD](docs/interventions/dqfd.md), [Imitation only](docs/interventions/imitation-only.md) |
 | Episode | [Dead-end termination](docs/interventions/dead-end-termination.md) |
 
-All of them, one line each: [interventions](docs/interventions/README.md).
+All of them, one line each: [interventions](docs/interventions/interventions.md).
 
 ## Learners
 
@@ -81,7 +82,7 @@ No result is reported before its runs are finished, and a comparison is called "
 | Path | What it is |
 | --- | --- |
 | `README.md` | This file, the home note. |
-| `docs/` | The notes, one per thing, in one folder per group. Each folder has a `README.md` that lists its notes. Pictures are in `docs/assets/`. |
+| `docs/` | The notes, one per thing, in one folder per group. Each folder has a note of its own name that lists its notes (`docs/problem/problem.md`, ...). Pictures are in `docs/assets/`. |
 | [`src/`](src/README.md) | The code. Not here yet. |
 | `.obsidian/` | The settings of the vault, shared so that everyone sees the same thing. The files that describe one person's open tabs are not in git. |
 

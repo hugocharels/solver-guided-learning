@@ -1,6 +1,6 @@
 # Cooperation bonus
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Pays a bonus when an agent crosses a beam that another agent blocks. A control of the reward group: it does not use the solver.
 

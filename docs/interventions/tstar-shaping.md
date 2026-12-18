@@ -1,6 +1,6 @@
 # $T^*$ shaping
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Adds $c(T - T')$ to the reward of each step, where $T$ and $T'$ are the solver's steps left to joint success before and after the step.
 

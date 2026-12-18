@@ -1,6 +1,6 @@
 # Tuning of the learners
 
-[Home](../../README.md) / [Experimental setup](README.md)
+[Home](../../README.md) / [Experimental setup](setup.md)
 
 The settings of the plain learner are searched first, scored on the validation layouts; every method of a learner then runs with the setting kept.
 

@@ -1,6 +1,6 @@
 # Reverse curriculum
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Training episodes start near the end of the solver's solution, and the start moves back towards the beginning as training goes on.
 

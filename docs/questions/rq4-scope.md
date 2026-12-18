@@ -1,6 +1,6 @@
 # RQ4: scope
 
-[Home](../../README.md) / [Questions](README.md)
+[Home](../../README.md) / [Questions](questions.md)
 
 Do the interventions still help on larger layouts, with more agents and more lasers?
 

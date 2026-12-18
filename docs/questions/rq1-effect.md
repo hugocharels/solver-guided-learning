@@ -1,6 +1,6 @@
 # RQ1: effect
 
-[Home](../../README.md) / [Questions](README.md)
+[Home](../../README.md) / [Questions](questions.md)
 
 Which interventions improve generalization to unseen layouts, and on which reward?
 

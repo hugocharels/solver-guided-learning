@@ -1,6 +1,6 @@
 # Metrics
 
-[Home](../../README.md) / [Experimental setup](README.md)
+[Home](../../README.md) / [Experimental setup](setup.md)
 
 The score of a policy is joint success: the share of evaluation episodes in which every agent exits, with the greedy policy and without the solver or any intervention.
 

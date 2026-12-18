@@ -1,6 +1,6 @@
 # DQfD
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Deep Q-learning from Demonstrations: the solver's transitions stay in the replay memory for the whole run, with a margin loss and a pre-training phase.
 
@@ -10,7 +10,7 @@ Deep Q-learning from Demonstrations: the solver's transitions stay in the replay
 
 ## What it does
 
-After the published method ([Hester et al. (2018)](../references.md)), without its n-step loss and its L2 term, and with a fixed share of the batch in place of its prioritized replay: the solver's transitions are kept apart for the whole run as a quarter of every batch, with a margin loss that makes the solver's action worth more than the others, and a pre-training on the demonstrations alone before the first step. The pre-training is outside the steps of the run.
+After the published method ([Hester et al. (2018)](../references.md)), without its n-step loss and its L2 term, and with a fixed share of the batch in place of its prioritized replay: the solver's transitions are kept apart for the whole run as a quarter of every batch, with a margin loss that makes the solver's action worth more than the others, and a pre-training on the demonstrations alone before the first step. The pre-training is outside the steps of the run. It is coded for VDN and QMIX; it is not run on DQN.
 
 **Strength used:** a quarter of each batch, margin 0.8, weight 1, pre-training of a quarter of the updates (at most 100,000)
 

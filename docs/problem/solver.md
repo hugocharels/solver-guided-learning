@@ -1,6 +1,6 @@
 # The solver
 
-[Home](../../README.md) / [Problem](README.md)
+[Home](../../README.md) / [Problem](problem.md)
 
 Gives, for a state of a layout, $T^*$: the fewest steps left to joint success, or that joint success can no longer be reached.
 

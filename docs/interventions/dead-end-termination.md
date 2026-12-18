@@ -1,6 +1,6 @@
 # Dead-end termination
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 A training episode stops as soon as joint success can no longer be reached, and that last step pays nothing.
 

@@ -1,6 +1,6 @@
 # RQ1: generalization
 
-[Home](../../README.md) / [Experiments](README.md)
+[Home](../../README.md) / [Experiments](experiments.md)
 
 Each method trained on a pool of layouts and evaluated on layouts it has never seen.
 

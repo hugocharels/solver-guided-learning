@@ -1,6 +1,6 @@
 # Statistics
 
-[Home](../../README.md) / [Experimental setup](README.md)
+[Home](../../README.md) / [Experimental setup](setup.md)
 
 Each method is compared with the plain learner on the same reward, paired by learner and seed, with a correction over the family of comparisons.
 

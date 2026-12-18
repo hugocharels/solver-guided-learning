@@ -1,6 +1,6 @@
 # Jump-start
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 The solver plays the first steps of a training episode, then the learner takes over.
 

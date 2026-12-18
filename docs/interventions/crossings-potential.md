@@ -1,6 +1,6 @@
 # Crossings potential
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Adds $c(n - n')$ to the reward of each step, where $n$ and $n'$ are the crossings left on the solver's solution before and after the step.
 

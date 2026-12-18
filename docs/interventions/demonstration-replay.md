@@ -1,6 +1,6 @@
 # Demonstration replay
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 Transitions of the solver's solutions are put in the replay memory, with no extra loss.
 

@@ -1,6 +1,6 @@
 # RQ2: short runs on one layout
 
-[Home](../../README.md) / [Experiments](README.md)
+[Home](../../README.md) / [Experiments](experiments.md)
 
 Each method trained on one layout in a short run, to see how fast that layout is learned.
 

@@ -1,6 +1,6 @@
 # The environment (LLE)
 
-[Home](../../README.md) / [Problem](README.md)
+[Home](../../README.md) / [Problem](problem.md)
 
 The Laser Learning Environment: a grid world where agents of a colour block the laser of their colour, and die in a laser of another colour.
 

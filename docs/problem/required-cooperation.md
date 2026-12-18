@@ -1,6 +1,6 @@
 # Required cooperation
 
-[Home](../../README.md) / [Problem](README.md)
+[Home](../../README.md) / [Problem](problem.md)
 
 A layout requires cooperation when joint success is impossible unless one agent blocks a beam for the other.
 

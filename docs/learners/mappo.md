@@ -1,6 +1,6 @@
 # MAPPO
 
-[Home](../../README.md) / [Learners](README.md)
+[Home](../../README.md) / [Learners](learners.md)
 
 PPO with a critic shared by the team.
 
@@ -8,7 +8,7 @@ PPO with a critic shared by the team.
 
 ## What it is
 
-PPO with a critic for the team ([Yu et al. (2022)](../references.md)). On the 5x5 layouts it is PPO with a VDN mixer, as in the certification article; on [level 6](../experiments/level-6.md) it has a critic on the global state (MAPPO is not in the seeds reported there).
+PPO ([Schulman et al. (2017)](../references.md)) with a critic for the team ([Yu et al. (2022)](../references.md)). On the 5x5 layouts it is PPO with a VDN mixer, as in the certification article; on [level 6](../experiments/level-6.md) it has a critic on the global state (MAPPO is not in the seeds reported there).
 
 ## In this study
 
@@ -18,6 +18,7 @@ MAPPO has no replay memory, so its data intervention is the [imitation loss](../
 
 ## References
 
+- **Schulman et al. (2017).** John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov. *Proximal Policy Optimization Algorithms*. arXiv preprint. <https://arxiv.org/abs/1707.06347>
 - **Yu et al. (2022).** Chao Yu, Akash Velu, Eugene Vinitsky, Jiaxuan Gao, Yu Wang, Alexandre Bayen, Yi Wu. *The Surprising Effectiveness of PPO in Cooperative Multi-Agent Games*. Advances in Neural Information Processing Systems, Datasets and Benchmarks Track.
 
 ## See also

@@ -1,6 +1,6 @@
 # The layouts
 
-[Home](../../README.md) / [Problem](README.md)
+[Home](../../README.md) / [Problem](problem.md)
 
 5x5 grids with two agents and one laser, generated and certified to require cooperation, split into training, validation and test layouts.
 

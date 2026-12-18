@@ -1,6 +1,6 @@
 # Level 6
 
-[Home](../../README.md) / [Experiments](README.md)
+[Home](../../README.md) / [Experiments](experiments.md)
 
 The methods on level 6 of LLE: a larger layout with four agents and several lasers.
 

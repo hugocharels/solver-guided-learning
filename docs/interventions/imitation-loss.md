@@ -1,6 +1,6 @@
 # Imitation loss
 
-[Home](../../README.md) / [Interventions](README.md)
+[Home](../../README.md) / [Interventions](interventions.md)
 
 A cross-entropy term on the solver's action is added to the PPO loss.
 

@@ -1,6 +1,6 @@
 # Dead-end termination study
 
-[Home](../../README.md) / [Experiments](README.md)
+[Home](../../README.md) / [Experiments](experiments.md)
 
 The plain learner with and without dead-end termination, on layouts where a dead end is easy to reach.
 

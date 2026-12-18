@@ -1,6 +1,6 @@
 # RQ2: where
 
-[Home](../../README.md) / [Questions](README.md)
+[Home](../../README.md) / [Questions](questions.md)
 
 On which layouts does each intervention help or hurt, and on which reward?
 

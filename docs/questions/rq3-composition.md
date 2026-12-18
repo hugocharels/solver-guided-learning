@@ -1,6 +1,6 @@
 # RQ3: composition
 
-[Home](../../README.md) / [Questions](README.md)
+[Home](../../README.md) / [Questions](questions.md)
 
 Do interventions put together beat the best one alone?
 
