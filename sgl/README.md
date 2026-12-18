@@ -11,9 +11,13 @@ The package `sgl` (`from sgl import solver, layouts`). It is added piece by piec
 | [`environment.py`](environment.py) | The plain environment of a layout: LLE with its own reward, the one of every evaluation. | [The environment](../docs/problem/environment.md) |
 | [`rewards.py`](rewards.py) | The two rewards and the five reward interventions, as wrappers around the environment. | [The two rewards](../docs/problem/rewards.md), [interventions](../docs/interventions/interventions.md) |
 | [`episodes.py`](episodes.py) | Jump-start, the reverse curriculum and dead-end termination, and `training`, the training environment of a layout with its reward and interventions. | [Jump-start](../docs/interventions/jump-start.md), [reverse curriculum](../docs/interventions/reverse-curriculum.md), [dead-end termination](../docs/interventions/dead-end-termination.md) |
+| [`pool.py`](pool.py) | The environment a learner sees: several layouts, one per episode, with the time limit. | |
+| [`learners.py`](learners.py) | The five learners, built from `marl` with the settings of a run. | [Learners](../docs/learners/learners.md) |
+| [`evaluation.py`](evaluation.py) | The plain evaluation of a policy (greedy, no solver, no intervention), and the saved networks of a run. | [Metrics](../docs/setup/metrics.md) |
+| [`training.py`](training.py) | One training run: one learner, one method, one seed, with its logs and evaluations. | |
 | [`layouts.py`](layouts.py) | Reads the layout files, cuts the generated ones in training, validation and test, and can draw them again. | [The layouts](../docs/problem/layouts.md) |
 
-Not here yet: the data interventions, the learners and the training code, the launcher of the experiments, the evaluation and the statistical tests.
+Not here yet: the four data interventions, MAPPO with a critic on the state (level 6), the launcher of the experiments with their settings, the evaluation of saved runs on other layouts, and the statistical tests.
 
 ## Run it
 
@@ -27,7 +31,24 @@ uv run figures/draw_layouts.py     # the pictures of the hand-written layouts an
 uv run figures/reward_example.py   # the worked example of the reward terms: its table and pictures
 ```
 
-## An example
+## A training run
+
+```python
+from sgl import layouts, training
+
+run = training.Run(
+    learner="vdn",
+    train=layouts.split("train", size=500),            # the training layouts
+    evaluation=layouts.split("validation"),            # layouts never trained on
+    steps=2_000_000,
+    method=dict(term="T* shaping", joint_exit_only=True),   # empty: the plain learner
+)
+training.run(run, "runs/vdn-tstar-seed0")              # writes train.csv, eval.csv and the last five networks there
+```
+
+The keys of `method` are the arguments of `episodes.training`: `term`, `strength`, `joint_exit_only`, `discount`, `start`, `curriculum`, `dead_end_termination`.
+
+## The solver, an example
 
 ```python
 from lle import World

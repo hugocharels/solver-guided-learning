@@ -16,6 +16,10 @@ Each agent receives the "perspective" observation of LLE. No setting of a learne
 
 MAPPO has no replay memory, so its data intervention is the [imitation loss](../interventions/imitation-loss.md).
 
+## Code
+
+Built in [`sgl/learners.py`](../../sgl/learners.py), which also lists its default settings; trained by [`sgl/training.py`](../../sgl/training.py).
+
 ## References
 
 - **Schulman et al. (2017).** John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov. *Proximal Policy Optimization Algorithms*. arXiv preprint. <https://arxiv.org/abs/1707.06347>

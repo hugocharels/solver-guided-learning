@@ -14,6 +14,10 @@ Value decomposition networks ([Sunehag et al. (2018)](../references.md)): the ag
 
 Each agent receives the "perspective" observation of LLE. No setting of a learner depends on the method added to it: the plain learner and every intervention run with the same learner settings ([tuning](../setup/tuning.md)).
 
+## Code
+
+Built in [`sgl/learners.py`](../../sgl/learners.py), which also lists its default settings; trained by [`sgl/training.py`](../../sgl/training.py).
+
 ## References
 
 - **Sunehag et al. (2018).** Peter Sunehag, Guy Lever, Audrunas Gruslys, Wojciech Marian Czarnecki, Vinicius Zambaldi, Max Jaderberg, Marc Lanctot, Nicolas Sonnerat, Joel Z. Leibo, Karl Tuyls, Thore Graepel. *Value-Decomposition Networks For Cooperative Multi-Agent Learning Based On Team Reward*. Proceedings of the 17th International Conference on Autonomous Agents and Multiagent Systems (AAMAS).

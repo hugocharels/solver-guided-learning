@@ -32,6 +32,10 @@ An evaluation is one episode of the greedy policy on the level. Reported: the ev
 
 "Evaluation" is the greedy policy playing a layout. "Test" is kept for the test layouts and for the [statistical test](statistics.md).
 
+## Code
+
+`evaluate` in [`sgl/evaluation.py`](../../sgl/evaluation.py).
+
 ## See also
 
 - [The two rewards](../problem/rewards.md)
