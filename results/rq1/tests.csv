@@ -1,0 +1,23 @@
+family,method,reward,baseline,learners,score,pairs,p,p_holm,verdict
+interventions,"plain, dead-end termination",environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,T* shaping,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,T* shaping,joint exit only,"plain, joint exit only",DQN VDN QMIX,validation,3,1,1,pending
+interventions,crossings potential,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,crossings potential,joint exit only,"plain, joint exit only",DQN VDN QMIX,validation,3,1,1,pending
+interventions,cooperation bonus,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,cooperation bonus,joint exit only,"plain, joint exit only",DQN VDN QMIX,validation,3,1,1,pending
+interventions,step penalty,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,step penalty,joint exit only,"plain, joint exit only",DQN VDN QMIX,validation,3,1,1,pending
+interventions,PBRS,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,PBRS,joint exit only,"plain, joint exit only",DQN VDN QMIX,validation,3,1,1,pending
+interventions,jump-start,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,reverse curriculum,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,demonstration replay,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,imitation only,environment reward,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+interventions,DQfD,environment reward,"plain, environment reward",VDN QMIX,validation,2,1,1,pending
+rewards,plain,joint exit only,"plain, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+rewards,T* shaping,joint exit only,"T* shaping, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+rewards,crossings potential,joint exit only,"crossings potential, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+rewards,cooperation bonus,joint exit only,"cooperation bonus, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+rewards,step penalty,joint exit only,"step penalty, environment reward",DQN VDN QMIX,validation,3,1,1,pending
+rewards,PBRS,joint exit only,"PBRS, environment reward",DQN VDN QMIX,validation,3,1,1,pending

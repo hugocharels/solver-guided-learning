@@ -11,6 +11,7 @@ COLOR = {
     "T* shaping": "#2a78d6", "crossings potential": "#1aa37a", "cooperation bonus": "#e8a000", "step penalty": "#e879a8", "PBRS": "#8c564b",
     "jump-start": "#f0622d", "reverse curriculum": "#e8454a",
     "demonstration replay": "#8e44ad", "imitation loss": "#8e44ad", "demonstrations": "#8e44ad",
+    "imitation only": "#c39bd3", "DQfD": "#4a235a",
 }
 ENVIRONMENT, JOINT_ONLY = "environment reward", "joint exit only"
 

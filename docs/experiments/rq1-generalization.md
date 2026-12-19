@@ -17,13 +17,52 @@ Each method trained on a pool of layouts and evaluated on layouts it has never s
 
 ## State
 
-Running since 18 December 2026, seed 0 first. IPPO and MAPPO are left out for now: their plain learner learns almost nothing with any setting tried ([tuning](../setup/tuning.md)).
+Running since 18 December 2026 on the workstation, one seed after the other. Seed 0 is finished (53 runs, none failed); seed 1 is running (19 December). IPPO and MAPPO are left out for now: their plain learner learns almost nothing with any setting tried ([tuning](../setup/tuning.md)).
 
 The score is on the validation layouts for now. The final policy of each run is evaluated on the test layouts once the ten seeds are finished (`final --on test` in [`sgl/results.py`](../../sgl/results.py)).
 
 ## Results
 
-None yet. No number is reported before a seed is finished, and no test before the ten seeds are.
+**One seed, so indications only.** No test is made before the ten seeds are finished ([`tests.csv`](../../results/rq1/tests.csv) says "pending" for the 22 comparisons).
+
+![Joint success at the end of training, seed 0](../../results/rq1/final.png)
+
+Joint success of seed 0 on the 500 validation layouts, mean of the last five evaluations, with the same on the 500 layouts it trains on in brackets. Sorted by the mean of the learners.
+
+| Method | DQN | VDN | QMIX | Mean |
+| --- | --- | --- | --- | --- |
+| reverse curriculum | 0.66 (0.93) | 0.69 (0.93) | 0.62 (0.88) | 0.65 |
+| crossings potential, joint exit only | 0.60 (0.92) | 0.67 (0.95) | 0.69 (0.93) | 0.65 |
+| jump-start | 0.62 (0.87) | 0.59 (0.80) | 0.60 (0.82) | 0.60 |
+| T* shaping | 0.60 (0.93) | 0.52 (0.93) | 0.63 (0.94) | 0.58 |
+| step penalty, joint exit only | 0.53 (0.84) | 0.58 (0.93) | 0.61 (0.94) | 0.57 |
+| PBRS | 0.53 (0.89) | 0.58 (0.93) | 0.60 (0.91) | 0.57 |
+| crossings potential | 0.56 (0.87) | 0.50 (0.87) | 0.63 (0.90) | 0.56 |
+| cooperation bonus | 0.53 (0.88) | 0.50 (0.88) | 0.58 (0.88) | 0.54 |
+| plain, dead-end termination | 0.51 (0.87) | 0.48 (0.89) | 0.57 (0.89) | 0.52 |
+| cooperation bonus, joint exit only | 0.43 (0.89) | 0.48 (0.91) | 0.59 (0.92) | 0.50 |
+| T* shaping, joint exit only | 0.40 (0.90) | 0.45 (0.94) | 0.60 (0.93) | 0.48 |
+| step penalty | 0.54 (0.86) | 0.56 (0.87) | 0.27 (0.47) | 0.46 |
+| demonstration replay | 0.62 (0.92) | 0.06 (0.15) | 0.62 (0.92) | 0.43 |
+| DQfD | not run | 0.44 (1.00) | 0.35 (1.00) | 0.39 |
+| plain | 0.48 (0.81) | 0.37 (0.73) | 0.26 (0.40) | 0.37 |
+| PBRS, joint exit only | 0.23 (0.51) | 0.34 (0.85) | 0.32 (0.53) | 0.30 |
+| imitation only | 0.18 (1.00) | 0.21 (1.00) | 0.25 (1.00) | 0.21 |
+| plain, joint exit only | 0.00 (0.00) | 0.30 (0.71) | 0.00 (0.00) | 0.10 |
+
+What this seed shows, to check on the next ones:
+
+- Every method learns its training layouts better than the validation layouts: most are near 0.9 on the first and 0.5 to 0.7 on the second.
+- On the environment reward every intervention is above the plain learner on the three learners, except imitation only, and demonstration replay on VDN.
+- Demonstration replay on VDN stays at 0.06, and at 0.15 on its own training layouts, while it reaches 0.62 on DQN and QMIX. One run: a seed or a problem, not known.
+- Imitation only and DQfD solve all their training layouts (1.00) and generalize least.
+- The plain learner on joint exit only learns nothing on DQN and QMIX.
+
+![Joint success on the validation layouts along training, seed 0](../../results/rq1/curves.png)
+
+![Fit against generalization, seed 0](../../results/rq1/fit-vs-generalization.png)
+
+Tables, script and figures: [`results/rq1/`](../../results/rq1). Draw again with `uv run results/rq1/plot.py`.
 
 ## Code
 

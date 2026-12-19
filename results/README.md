@@ -10,6 +10,7 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | [`tuning/`](tuning) | [Tuning](../docs/setup/tuning.md) | `curves.csv`, `ranking.csv` | `rank.py` | |
 | [`short-run-settings/`](short-run-settings) | [Short-run settings check](../docs/setup/tuning.md#short-runs-keep-the-hand-set-settings) | `curves.csv`, `summary.csv` | `summary.py` | |
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
+| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv` (seed 0 so far), `tests.csv` (pending until the ten seeds) | `plot.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz` | `plot.py` | `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
 
 ## Compute and draw again
@@ -19,13 +20,14 @@ From the root of the repository, with [uv](https://docs.astral.sh/uv/) (each scr
 ```
 uv run results/dead-end-study/plot.py
 uv run results/level-6/plot.py
+uv run results/rq1/plot.py
 uv run results/rq2-short-runs/plot.py
 uv run python results/dead-end-study/tests.py
 uv run python results/tuning/rank.py
 uv run python results/short-run-settings/summary.py
 ```
 
-The top of each `plot.py` says what the columns of its table are and what each figure shows. `common.py` holds what the three scripts share: the colour of each method and learner, and how steps are written.
+The top of each `plot.py` says what the columns of its table are and what each figure shows. `common.py` holds what the plot scripts share: the colour of each method and learner, and how steps are written.
 
 ## The tables
 
