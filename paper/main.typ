@@ -33,7 +33,7 @@
     [Settings of the learners], [not run], [@sec-setup-tuning],
     [Dead-end termination], [run and tested: 600 runs, 10 seeds, settings set by hand], [@sec-results-deadend],
     [Strength of each intervention], [not run in this design], [@sec-setup-conditions],
-    [RQ1, generalization], [running: seed 0 of 10, DQN, VDN and QMIX, not tested], [@sec-results-rq1],
+    [RQ1, generalization], [running: 2 seeds of 10, DQN, VDN and QMIX, not tested], [@sec-results-rq1],
     [RQ2, properties of the layouts of RQ1], [not run], [@sec-setup-rq2],
     [RQ2, eight hand-written layouts], [run, not tested: 12 seeds of 20, settings set by hand], [@sec-results-rq2],
     [RQ2, 60 generated layouts], [not run], [@sec-setup-rq2],
@@ -869,21 +869,21 @@ Over the 30 pairs of layout and learner and the ten seeds, the layout is solved 
 
 == RQ1 <sec-results-rq1>
 
-The first seed is finished on DQN, VDN and QMIX, with the settings chosen for each learner and on the validation layouts: 53 runs (@fig-rq1-final, @fig-rq1-curves, @fig-rq1-fit). On the environment reward the plain learner ends at 0.48, 0.37 and 0.26 on the validation layouts, and every intervention is above it on the three learners, except imitation only, and demonstration replay on VDN (0.06, and 0.15 on its own training layouts, against 0.62 on DQN and QMIX). The highest means over the three learners are the reverse curriculum and the crossings potential on joint exit only (0.65), then jump-start (0.60) and #Ts shaping (0.58). Most methods solve about 0.9 of their training layouts and 0.5 to 0.7 of the validation layouts; imitation only and DQfD solve all their training layouts and generalize least. The plain learner on joint exit only learns nothing on DQN and QMIX. #later[One seed of ten, so indications only: no test, and nothing on the test layouts. Missing: seeds 1 to 9; IPPO and MAPPO, whose plain learner learns almost nothing with any setting tried. The two rewards against each other are planned as @fig-example-rq1-rewards.]
+Two seeds of ten are finished on DQN, VDN and QMIX, with the settings chosen for each learner and on the validation layouts: 106 runs (@fig-rq1-final, @fig-rq1-curves, @fig-rq1-fit). On the environment reward the plain learner ends at 0.52, 0.46 and 0.31 on the validation layouts. The reverse curriculum, jump-start, #Ts shaping, the crossings potential, the cooperation bonus and the step penalty are above it on the three learners; PBRS and the plain learner with dead-end termination are within 0.02 below it on one learner. The highest means over the three learners are the reverse curriculum and the crossings potential on joint exit only (0.65), then jump-start (0.60) and the crossings potential on the environment reward (0.59). Most methods solve about 0.9 of their training layouts and 0.5 to 0.7 of the validation layouts; imitation only solves all its training layouts and 0.21 of the validation layouts. The interventions on the data fail in some runs: demonstration replay ends near 0, on its own training layouts too, in three of its six runs (VDN in both seeds, QMIX in one), and DQfD on VDN in one seed of two, while replay on DQN is at 0.62 in both seeds. The plain learner on joint exit only learns almost nothing (at most 0.02 in five of its six runs). #later[Two seeds of ten, so indications only: no test, and nothing on the test layouts. Missing: seeds 2 to 9; IPPO and MAPPO, whose plain learner learns almost nothing with any setting tried. Why demonstration replay and DQfD fail in some runs: not known. The two rewards against each other are planned as @fig-example-rq1-rewards.]
 
 #figure(
   image("/results/rq1/final.png", width: 100%),
-  caption: [RQ1, seed 0. Joint success at the end of training (mean of the last five evaluations) for each method and learner: on the 500 validation layouts (bars) and on the 500 layouts the run trains on (black marks). The dotted line is the plain learner on the environment reward.],
+  caption: [RQ1, mean of two seeds. Joint success at the end of training (mean of the last five evaluations) for each method and learner: on the 500 validation layouts (bars; dots are the seeds) and on the 500 layouts the run trains on (black marks). The dotted line is the plain learner on the environment reward.],
 ) <fig-rq1-final>
 
 #figure(
   image("/results/rq1/curves.png", width: 100%),
-  caption: [RQ1, seed 0. Joint success on the validation layouts against training steps, for each learner (rows) and group of interventions (columns). The grey line is the plain learner on the reward of the panel.],
+  caption: [RQ1, mean of two seeds. Joint success on the validation layouts against training steps, for each learner (rows) and group of interventions (columns); the band goes from the lower seed to the higher. The grey line is the plain learner on the reward of the panel.],
 ) <fig-rq1-curves>
 
 #figure(
   image("/results/rq1/fit-vs-generalization.png", width: 100%),
-  caption: [RQ1, seed 0. Fit against generalization at the end of training, one mark per method and one panel per learner; squares are on joint exit only. Under the grey line a method solves more of its training layouts than of the validation layouts.],
+  caption: [RQ1, mean of two seeds. Fit against generalization at the end of training, one mark per method and one panel per learner; squares are on joint exit only. Under the grey line a method solves more of its training layouts than of the validation layouts.],
 ) <fig-rq1-fit>
 
 
@@ -954,7 +954,7 @@ The runs of the four questions are still to make, so this section says what the 
 
 *What the runs on one layout suggest.* These runs have settings set by hand and no test (@sec-results-rq2), so what follows is a reading to check. The interventions that give the learner the way to the solution, through the solver's plan or through #Ts, are far above the plain learner on both rewards: demonstrations, jump-start, #Ts shaping and the reverse curriculum. The four terms that only pay or charge around the crossing are close to the plain learner on the environment reward, and above it on joint exit only. The plain learner itself solves more layouts on joint exit only. One reading fits the three: the environment reward pays an agent that exits alone, and a term that pays the crossing helps once that pay is gone.
 
-*One layout is not generalization.* A learner that solves the layout it trains on may have learned one plan by heart; demonstrations at 0.99 on a single layout say little about a layout never seen. Which of these interventions still helps on unseen layouts is the question of RQ1, of which one seed is run so far (@sec-results-rq1).
+*One layout is not generalization.* A learner that solves the layout it trains on may have learned one plan by heart; demonstrations at 0.99 on a single layout say little about a layout never seen. Which of these interventions still helps on unseen layouts is the question of RQ1, of which two seeds are run so far (@sec-results-rq1).
 
 *A larger layout.* On level 6 the plain learner never passes an evaluation, and the two terms computed from the solver, #Ts shaping and the crossings potential, end by solving the level on the three learners (@sec-results-level6). The cooperation bonus and the step penalty never do, and jump-start and the reverse curriculum depend on the learner. Level 6 is one layout, with settings from other work and five seeds: a case study. It gave the study one rule, the discount of the two potentials (@sec-reward).
 

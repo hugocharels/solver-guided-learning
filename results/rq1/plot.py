@@ -16,6 +16,7 @@ when there are several.
 final.png                  the score of each method on the validation layouts (bar) and on its training layouts (mark).
 curves.png                 joint success on the validation layouts along training.
 fit-vs-generalization.png  the score on the training layouts against the score on the validation layouts.
+summary.csv                the numbers of final.png.
 """
 import sys
 from pathlib import Path
@@ -132,6 +133,14 @@ def fit_generalization():
     save(fig, HERE / "fit-vs-generalization.png")
 
 
+def summary():
+    """summary.csv: the mean of the seeds, per method and learner, on the validation layouts and on the training layouts."""
+    table = score.groupby(["method", "reward", "learner"], as_index=False).agg(seeds=("seed", "count"), validation=("joint", "mean"), training=("fit_joint", "mean"))
+    table.round(4).to_csv(HERE / "summary.csv", index=False, lineterminator="\n")
+    print("written", HERE / "summary.csv")
+
+
+summary()
 final()
 learning()
 fit_generalization()
