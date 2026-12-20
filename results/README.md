@@ -10,7 +10,7 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | [`tuning/`](tuning) | [Tuning](../docs/setup/tuning.md) | `curves.csv`, `ranking.csv` | `rank.py` | |
 | [`short-run-settings/`](short-run-settings) | [Short-run settings check](../docs/setup/tuning.md#short-runs-keep-the-hand-set-settings) | `curves.csv`, `summary.csv` | `summary.py` | |
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
-| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv` (seeds 0 to 2 so far), `summary.csv`, `tests.csv` (pending until the ten seeds) | `plot.py`, `import_table.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
+| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv` (seeds 0 to 3 so far), `summary.csv`, `tests.csv` (pending until the ten seeds) | `plot.py`, `import_table.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz` | `plot.py` | `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
 
 ## Compute and draw again
