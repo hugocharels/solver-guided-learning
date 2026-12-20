@@ -79,6 +79,46 @@ DQN,PBRS,environment reward,1,1850000,0.468,0.616,0.134,0.85
 DQN,PBRS,environment reward,1,1900000,0.468,0.635,0.092,0.884
 DQN,PBRS,environment reward,1,1950000,0.512,0.653,0.108,0.904
 DQN,PBRS,environment reward,1,2000000,0.526,0.678,0.068,0.9
+DQN,PBRS,environment reward,2,50000,0.0,0.006,0.004,0.0
+DQN,PBRS,environment reward,2,100000,0.0,0.017,0.0,0.0
+DQN,PBRS,environment reward,2,150000,0.0,0.045,0.004,0.0
+DQN,PBRS,environment reward,2,200000,0.0,0.036,0.014,0.0
+DQN,PBRS,environment reward,2,250000,0.0,0.09,0.028,0.002
+DQN,PBRS,environment reward,2,300000,0.0,0.119,0.022,0.0
+DQN,PBRS,environment reward,2,350000,0.002,0.202,0.02,0.002
+DQN,PBRS,environment reward,2,400000,0.02,0.299,0.044,0.016
+DQN,PBRS,environment reward,2,450000,0.032,0.357,0.036,0.044
+DQN,PBRS,environment reward,2,500000,0.074,0.413,0.074,0.086
+DQN,PBRS,environment reward,2,550000,0.122,0.449,0.054,0.18
+DQN,PBRS,environment reward,2,600000,0.194,0.481,0.096,0.27
+DQN,PBRS,environment reward,2,650000,0.252,0.518,0.076,0.382
+DQN,PBRS,environment reward,2,700000,0.322,0.557,0.09,0.504
+DQN,PBRS,environment reward,2,750000,0.342,0.56,0.09,0.58
+DQN,PBRS,environment reward,2,800000,0.35,0.564,0.092,0.642
+DQN,PBRS,environment reward,2,850000,0.41,0.599,0.096,0.724
+DQN,PBRS,environment reward,2,900000,0.412,0.604,0.088,0.712
+DQN,PBRS,environment reward,2,950000,0.408,0.614,0.088,0.754
+DQN,PBRS,environment reward,2,1000000,0.444,0.616,0.086,0.798
+DQN,PBRS,environment reward,2,1050000,0.426,0.601,0.084,0.812
+DQN,PBRS,environment reward,2,1100000,0.42,0.608,0.096,0.848
+DQN,PBRS,environment reward,2,1150000,0.412,0.585,0.118,0.834
+DQN,PBRS,environment reward,2,1200000,0.424,0.611,0.102,0.836
+DQN,PBRS,environment reward,2,1250000,0.394,0.575,0.09,0.81
+DQN,PBRS,environment reward,2,1300000,0.386,0.565,0.114,0.834
+DQN,PBRS,environment reward,2,1350000,0.446,0.636,0.072,0.822
+DQN,PBRS,environment reward,2,1400000,0.436,0.623,0.12,0.87
+DQN,PBRS,environment reward,2,1450000,0.428,0.601,0.084,0.846
+DQN,PBRS,environment reward,2,1500000,0.448,0.605,0.098,0.818
+DQN,PBRS,environment reward,2,1550000,0.432,0.606,0.134,0.866
+DQN,PBRS,environment reward,2,1600000,0.474,0.639,0.082,0.866
+DQN,PBRS,environment reward,2,1650000,0.43,0.603,0.09,0.872
+DQN,PBRS,environment reward,2,1700000,0.468,0.624,0.098,0.846
+DQN,PBRS,environment reward,2,1750000,0.478,0.649,0.06,0.872
+DQN,PBRS,environment reward,2,1800000,0.492,0.634,0.102,0.894
+DQN,PBRS,environment reward,2,1850000,0.48,0.639,0.08,0.894
+DQN,PBRS,environment reward,2,1900000,0.464,0.63,0.074,0.876
+DQN,PBRS,environment reward,2,1950000,0.456,0.624,0.084,0.844
+DQN,PBRS,environment reward,2,2000000,0.472,0.638,0.1,0.884
 DQN,PBRS,joint exit only,0,50000,0.0,0.0,0.032,0.0
 DQN,PBRS,joint exit only,0,100000,0.0,0.0,0.23,0.0
 DQN,PBRS,joint exit only,0,150000,0.0,0.009,0.262,0.0
@@ -159,6 +199,46 @@ DQN,PBRS,joint exit only,1,1850000,0.01,0.207,0.406,0.008
 DQN,PBRS,joint exit only,1,1900000,0.034,0.209,0.464,0.058
 DQN,PBRS,joint exit only,1,1950000,0.03,0.203,0.616,0.054
 DQN,PBRS,joint exit only,1,2000000,0.03,0.208,0.53,0.03
+DQN,PBRS,joint exit only,2,50000,0.0,0.001,0.04,0.0
+DQN,PBRS,joint exit only,2,100000,0.0,0.003,0.126,0.0
+DQN,PBRS,joint exit only,2,150000,0.0,0.002,0.258,0.0
+DQN,PBRS,joint exit only,2,200000,0.0,0.0,0.384,0.0
+DQN,PBRS,joint exit only,2,250000,0.0,0.0,0.372,0.0
+DQN,PBRS,joint exit only,2,300000,0.0,0.002,0.286,0.0
+DQN,PBRS,joint exit only,2,350000,0.0,0.006,0.376,0.0
+DQN,PBRS,joint exit only,2,400000,0.0,0.005,0.322,0.0
+DQN,PBRS,joint exit only,2,450000,0.0,0.007,0.316,0.0
+DQN,PBRS,joint exit only,2,500000,0.002,0.02,0.434,0.0
+DQN,PBRS,joint exit only,2,550000,0.0,0.027,0.52,0.002
+DQN,PBRS,joint exit only,2,600000,0.004,0.076,0.53,0.002
+DQN,PBRS,joint exit only,2,650000,0.026,0.127,0.548,0.034
+DQN,PBRS,joint exit only,2,700000,0.004,0.092,0.484,0.006
+DQN,PBRS,joint exit only,2,750000,0.012,0.12,0.64,0.012
+DQN,PBRS,joint exit only,2,800000,0.018,0.135,0.486,0.016
+DQN,PBRS,joint exit only,2,850000,0.008,0.163,0.622,0.016
+DQN,PBRS,joint exit only,2,900000,0.016,0.142,0.456,0.01
+DQN,PBRS,joint exit only,2,950000,0.034,0.165,0.57,0.03
+DQN,PBRS,joint exit only,2,1000000,0.012,0.175,0.556,0.028
+DQN,PBRS,joint exit only,2,1050000,0.02,0.148,0.482,0.04
+DQN,PBRS,joint exit only,2,1100000,0.034,0.184,0.492,0.052
+DQN,PBRS,joint exit only,2,1150000,0.034,0.197,0.498,0.052
+DQN,PBRS,joint exit only,2,1200000,0.022,0.166,0.462,0.032
+DQN,PBRS,joint exit only,2,1250000,0.02,0.17,0.398,0.03
+DQN,PBRS,joint exit only,2,1300000,0.02,0.178,0.476,0.038
+DQN,PBRS,joint exit only,2,1350000,0.034,0.229,0.432,0.082
+DQN,PBRS,joint exit only,2,1400000,0.054,0.228,0.504,0.088
+DQN,PBRS,joint exit only,2,1450000,0.046,0.208,0.48,0.118
+DQN,PBRS,joint exit only,2,1500000,0.048,0.219,0.328,0.078
+DQN,PBRS,joint exit only,2,1550000,0.064,0.243,0.44,0.152
+DQN,PBRS,joint exit only,2,1600000,0.074,0.279,0.478,0.21
+DQN,PBRS,joint exit only,2,1650000,0.12,0.33,0.494,0.254
+DQN,PBRS,joint exit only,2,1700000,0.124,0.328,0.526,0.294
+DQN,PBRS,joint exit only,2,1750000,0.146,0.366,0.432,0.306
+DQN,PBRS,joint exit only,2,1800000,0.17,0.36,0.486,0.418
+DQN,PBRS,joint exit only,2,1850000,0.17,0.381,0.338,0.424
+DQN,PBRS,joint exit only,2,1900000,0.258,0.449,0.372,0.526
+DQN,PBRS,joint exit only,2,1950000,0.25,0.448,0.394,0.578
+DQN,PBRS,joint exit only,2,2000000,0.266,0.473,0.396,0.582
 DQN,T* shaping,environment reward,0,50000,0.0,0.003,0.262,0.0
 DQN,T* shaping,environment reward,0,100000,0.0,0.002,0.198,0.0
 DQN,T* shaping,environment reward,0,150000,0.0,0.002,0.314,0.0
@@ -239,6 +319,46 @@ DQN,T* shaping,environment reward,1,1850000,0.558,0.624,0.072,0.91
 DQN,T* shaping,environment reward,1,1900000,0.546,0.629,0.054,0.914
 DQN,T* shaping,environment reward,1,1950000,0.56,0.624,0.09,0.93
 DQN,T* shaping,environment reward,1,2000000,0.578,0.653,0.064,0.93
+DQN,T* shaping,environment reward,2,50000,0.0,0.0,0.384,0.0
+DQN,T* shaping,environment reward,2,100000,0.0,0.002,0.222,0.0
+DQN,T* shaping,environment reward,2,150000,0.0,0.006,0.312,0.0
+DQN,T* shaping,environment reward,2,200000,0.0,0.003,0.218,0.0
+DQN,T* shaping,environment reward,2,250000,0.002,0.025,0.362,0.006
+DQN,T* shaping,environment reward,2,300000,0.006,0.043,0.178,0.006
+DQN,T* shaping,environment reward,2,350000,0.002,0.053,0.09,0.014
+DQN,T* shaping,environment reward,2,400000,0.026,0.11,0.028,0.03
+DQN,T* shaping,environment reward,2,450000,0.042,0.155,0.028,0.086
+DQN,T* shaping,environment reward,2,500000,0.074,0.187,0.026,0.138
+DQN,T* shaping,environment reward,2,550000,0.184,0.296,0.072,0.308
+DQN,T* shaping,environment reward,2,600000,0.234,0.35,0.084,0.456
+DQN,T* shaping,environment reward,2,650000,0.314,0.416,0.074,0.564
+DQN,T* shaping,environment reward,2,700000,0.358,0.457,0.104,0.642
+DQN,T* shaping,environment reward,2,750000,0.368,0.452,0.07,0.728
+DQN,T* shaping,environment reward,2,800000,0.412,0.492,0.08,0.776
+DQN,T* shaping,environment reward,2,850000,0.428,0.499,0.072,0.826
+DQN,T* shaping,environment reward,2,900000,0.43,0.522,0.08,0.796
+DQN,T* shaping,environment reward,2,950000,0.454,0.532,0.112,0.854
+DQN,T* shaping,environment reward,2,1000000,0.448,0.561,0.094,0.86
+DQN,T* shaping,environment reward,2,1050000,0.498,0.584,0.09,0.896
+DQN,T* shaping,environment reward,2,1100000,0.496,0.578,0.076,0.878
+DQN,T* shaping,environment reward,2,1150000,0.494,0.577,0.1,0.884
+DQN,T* shaping,environment reward,2,1200000,0.47,0.555,0.09,0.902
+DQN,T* shaping,environment reward,2,1250000,0.506,0.576,0.076,0.922
+DQN,T* shaping,environment reward,2,1300000,0.512,0.577,0.062,0.912
+DQN,T* shaping,environment reward,2,1350000,0.506,0.566,0.082,0.9
+DQN,T* shaping,environment reward,2,1400000,0.49,0.562,0.078,0.868
+DQN,T* shaping,environment reward,2,1450000,0.516,0.587,0.084,0.886
+DQN,T* shaping,environment reward,2,1500000,0.566,0.637,0.072,0.914
+DQN,T* shaping,environment reward,2,1550000,0.5,0.587,0.092,0.932
+DQN,T* shaping,environment reward,2,1600000,0.506,0.582,0.102,0.91
+DQN,T* shaping,environment reward,2,1650000,0.516,0.591,0.082,0.908
+DQN,T* shaping,environment reward,2,1700000,0.484,0.562,0.088,0.92
+DQN,T* shaping,environment reward,2,1750000,0.528,0.598,0.088,0.93
+DQN,T* shaping,environment reward,2,1800000,0.53,0.606,0.096,0.924
+DQN,T* shaping,environment reward,2,1850000,0.53,0.593,0.092,0.892
+DQN,T* shaping,environment reward,2,1900000,0.528,0.598,0.08,0.872
+DQN,T* shaping,environment reward,2,1950000,0.522,0.587,0.07,0.908
+DQN,T* shaping,environment reward,2,2000000,0.532,0.599,0.06,0.896
 DQN,T* shaping,joint exit only,0,50000,0.0,0.0,0.584,0.0
 DQN,T* shaping,joint exit only,0,100000,0.0,0.0,0.736,0.0
 DQN,T* shaping,joint exit only,0,150000,0.0,0.0,0.7,0.0
@@ -319,6 +439,46 @@ DQN,T* shaping,joint exit only,1,1850000,0.404,0.463,0.148,0.886
 DQN,T* shaping,joint exit only,1,1900000,0.42,0.475,0.146,0.906
 DQN,T* shaping,joint exit only,1,1950000,0.414,0.471,0.156,0.9
 DQN,T* shaping,joint exit only,1,2000000,0.4,0.456,0.164,0.878
+DQN,T* shaping,joint exit only,2,50000,0.0,0.0,0.576,0.0
+DQN,T* shaping,joint exit only,2,100000,0.0,0.0,0.666,0.0
+DQN,T* shaping,joint exit only,2,150000,0.0,0.0,0.612,0.0
+DQN,T* shaping,joint exit only,2,200000,0.0,0.0,0.59,0.0
+DQN,T* shaping,joint exit only,2,250000,0.0,0.0,0.532,0.0
+DQN,T* shaping,joint exit only,2,300000,0.0,0.001,0.376,0.0
+DQN,T* shaping,joint exit only,2,350000,0.0,0.007,0.348,0.0
+DQN,T* shaping,joint exit only,2,400000,0.0,0.0,0.268,0.0
+DQN,T* shaping,joint exit only,2,450000,0.0,0.01,0.296,0.006
+DQN,T* shaping,joint exit only,2,500000,0.0,0.014,0.26,0.018
+DQN,T* shaping,joint exit only,2,550000,0.018,0.069,0.282,0.036
+DQN,T* shaping,joint exit only,2,600000,0.026,0.102,0.308,0.078
+DQN,T* shaping,joint exit only,2,650000,0.07,0.147,0.298,0.15
+DQN,T* shaping,joint exit only,2,700000,0.066,0.151,0.256,0.21
+DQN,T* shaping,joint exit only,2,750000,0.144,0.231,0.238,0.352
+DQN,T* shaping,joint exit only,2,800000,0.17,0.283,0.202,0.45
+DQN,T* shaping,joint exit only,2,850000,0.156,0.253,0.196,0.45
+DQN,T* shaping,joint exit only,2,900000,0.25,0.354,0.18,0.57
+DQN,T* shaping,joint exit only,2,950000,0.272,0.38,0.172,0.608
+DQN,T* shaping,joint exit only,2,1000000,0.264,0.358,0.202,0.682
+DQN,T* shaping,joint exit only,2,1050000,0.298,0.41,0.166,0.748
+DQN,T* shaping,joint exit only,2,1100000,0.312,0.413,0.174,0.802
+DQN,T* shaping,joint exit only,2,1150000,0.318,0.43,0.164,0.822
+DQN,T* shaping,joint exit only,2,1200000,0.338,0.425,0.196,0.814
+DQN,T* shaping,joint exit only,2,1250000,0.338,0.434,0.204,0.858
+DQN,T* shaping,joint exit only,2,1300000,0.352,0.448,0.2,0.868
+DQN,T* shaping,joint exit only,2,1350000,0.358,0.441,0.208,0.856
+DQN,T* shaping,joint exit only,2,1400000,0.366,0.456,0.188,0.844
+DQN,T* shaping,joint exit only,2,1450000,0.34,0.436,0.212,0.886
+DQN,T* shaping,joint exit only,2,1500000,0.374,0.458,0.164,0.854
+DQN,T* shaping,joint exit only,2,1550000,0.334,0.422,0.22,0.856
+DQN,T* shaping,joint exit only,2,1600000,0.35,0.44,0.21,0.838
+DQN,T* shaping,joint exit only,2,1650000,0.422,0.502,0.19,0.87
+DQN,T* shaping,joint exit only,2,1700000,0.402,0.488,0.178,0.892
+DQN,T* shaping,joint exit only,2,1750000,0.374,0.46,0.186,0.866
+DQN,T* shaping,joint exit only,2,1800000,0.368,0.438,0.208,0.896
+DQN,T* shaping,joint exit only,2,1850000,0.42,0.492,0.182,0.882
+DQN,T* shaping,joint exit only,2,1900000,0.44,0.51,0.202,0.888
+DQN,T* shaping,joint exit only,2,1950000,0.434,0.51,0.16,0.896
+DQN,T* shaping,joint exit only,2,2000000,0.384,0.447,0.18,0.872
 DQN,cooperation bonus,environment reward,0,50000,0.0,0.165,0.002,0.0
 DQN,cooperation bonus,environment reward,0,100000,0.0,0.277,0.002,0.002
 DQN,cooperation bonus,environment reward,0,150000,0.0,0.29,0.002,0.0
@@ -399,6 +559,46 @@ DQN,cooperation bonus,environment reward,1,1850000,0.542,0.676,0.084,0.892
 DQN,cooperation bonus,environment reward,1,1900000,0.578,0.716,0.054,0.88
 DQN,cooperation bonus,environment reward,1,1950000,0.5,0.648,0.092,0.844
 DQN,cooperation bonus,environment reward,1,2000000,0.54,0.683,0.066,0.882
+DQN,cooperation bonus,environment reward,2,50000,0.0,0.181,0.0,0.0
+DQN,cooperation bonus,environment reward,2,100000,0.0,0.252,0.0,0.0
+DQN,cooperation bonus,environment reward,2,150000,0.0,0.304,0.004,0.0
+DQN,cooperation bonus,environment reward,2,200000,0.0,0.298,0.0,0.0
+DQN,cooperation bonus,environment reward,2,250000,0.002,0.195,0.008,0.002
+DQN,cooperation bonus,environment reward,2,300000,0.0,0.139,0.0,0.0
+DQN,cooperation bonus,environment reward,2,350000,0.01,0.216,0.006,0.004
+DQN,cooperation bonus,environment reward,2,400000,0.048,0.282,0.014,0.046
+DQN,cooperation bonus,environment reward,2,450000,0.064,0.337,0.044,0.092
+DQN,cooperation bonus,environment reward,2,500000,0.244,0.482,0.038,0.322
+DQN,cooperation bonus,environment reward,2,550000,0.404,0.611,0.058,0.512
+DQN,cooperation bonus,environment reward,2,600000,0.502,0.655,0.038,0.674
+DQN,cooperation bonus,environment reward,2,650000,0.554,0.691,0.076,0.736
+DQN,cooperation bonus,environment reward,2,700000,0.582,0.73,0.044,0.77
+DQN,cooperation bonus,environment reward,2,750000,0.618,0.741,0.046,0.846
+DQN,cooperation bonus,environment reward,2,800000,0.572,0.703,0.046,0.8
+DQN,cooperation bonus,environment reward,2,850000,0.582,0.723,0.038,0.786
+DQN,cooperation bonus,environment reward,2,900000,0.546,0.691,0.058,0.832
+DQN,cooperation bonus,environment reward,2,950000,0.566,0.708,0.066,0.862
+DQN,cooperation bonus,environment reward,2,1000000,0.588,0.726,0.046,0.854
+DQN,cooperation bonus,environment reward,2,1050000,0.596,0.737,0.04,0.87
+DQN,cooperation bonus,environment reward,2,1100000,0.584,0.709,0.052,0.892
+DQN,cooperation bonus,environment reward,2,1150000,0.564,0.698,0.066,0.86
+DQN,cooperation bonus,environment reward,2,1200000,0.588,0.724,0.048,0.894
+DQN,cooperation bonus,environment reward,2,1250000,0.59,0.732,0.052,0.868
+DQN,cooperation bonus,environment reward,2,1300000,0.584,0.717,0.05,0.902
+DQN,cooperation bonus,environment reward,2,1350000,0.524,0.688,0.046,0.812
+DQN,cooperation bonus,environment reward,2,1400000,0.56,0.703,0.048,0.838
+DQN,cooperation bonus,environment reward,2,1450000,0.528,0.681,0.034,0.88
+DQN,cooperation bonus,environment reward,2,1500000,0.528,0.698,0.054,0.906
+DQN,cooperation bonus,environment reward,2,1550000,0.584,0.722,0.034,0.894
+DQN,cooperation bonus,environment reward,2,1600000,0.546,0.696,0.034,0.902
+DQN,cooperation bonus,environment reward,2,1650000,0.6,0.738,0.044,0.91
+DQN,cooperation bonus,environment reward,2,1700000,0.566,0.694,0.076,0.898
+DQN,cooperation bonus,environment reward,2,1750000,0.544,0.698,0.056,0.872
+DQN,cooperation bonus,environment reward,2,1800000,0.586,0.719,0.058,0.908
+DQN,cooperation bonus,environment reward,2,1850000,0.596,0.733,0.056,0.902
+DQN,cooperation bonus,environment reward,2,1900000,0.61,0.728,0.07,0.932
+DQN,cooperation bonus,environment reward,2,1950000,0.558,0.704,0.038,0.892
+DQN,cooperation bonus,environment reward,2,2000000,0.568,0.713,0.074,0.888
 DQN,cooperation bonus,joint exit only,0,50000,0.0,0.095,0.28,0.0
 DQN,cooperation bonus,joint exit only,0,100000,0.0,0.035,0.136,0.0
 DQN,cooperation bonus,joint exit only,0,150000,0.0,0.002,0.1,0.0
@@ -479,6 +679,46 @@ DQN,cooperation bonus,joint exit only,1,1850000,0.46,0.604,0.152,0.852
 DQN,cooperation bonus,joint exit only,1,1900000,0.406,0.536,0.254,0.838
 DQN,cooperation bonus,joint exit only,1,1950000,0.45,0.577,0.218,0.852
 DQN,cooperation bonus,joint exit only,1,2000000,0.436,0.576,0.194,0.862
+DQN,cooperation bonus,joint exit only,2,50000,0.0,0.084,0.24,0.0
+DQN,cooperation bonus,joint exit only,2,100000,0.0,0.0,0.016,0.0
+DQN,cooperation bonus,joint exit only,2,150000,0.0,0.0,0.006,0.0
+DQN,cooperation bonus,joint exit only,2,200000,0.0,0.0,0.054,0.0
+DQN,cooperation bonus,joint exit only,2,250000,0.0,0.001,0.104,0.0
+DQN,cooperation bonus,joint exit only,2,300000,0.0,0.002,0.036,0.0
+DQN,cooperation bonus,joint exit only,2,350000,0.0,0.009,0.12,0.0
+DQN,cooperation bonus,joint exit only,2,400000,0.004,0.019,0.104,0.004
+DQN,cooperation bonus,joint exit only,2,450000,0.0,0.039,0.076,0.002
+DQN,cooperation bonus,joint exit only,2,500000,0.0,0.035,0.198,0.0
+DQN,cooperation bonus,joint exit only,2,550000,0.006,0.113,0.296,0.014
+DQN,cooperation bonus,joint exit only,2,600000,0.004,0.12,0.242,0.012
+DQN,cooperation bonus,joint exit only,2,650000,0.054,0.268,0.352,0.068
+DQN,cooperation bonus,joint exit only,2,700000,0.094,0.34,0.406,0.124
+DQN,cooperation bonus,joint exit only,2,750000,0.132,0.397,0.31,0.34
+DQN,cooperation bonus,joint exit only,2,800000,0.236,0.457,0.188,0.478
+DQN,cooperation bonus,joint exit only,2,850000,0.292,0.476,0.124,0.606
+DQN,cooperation bonus,joint exit only,2,900000,0.312,0.48,0.16,0.67
+DQN,cooperation bonus,joint exit only,2,950000,0.39,0.549,0.176,0.734
+DQN,cooperation bonus,joint exit only,2,1000000,0.354,0.509,0.216,0.752
+DQN,cooperation bonus,joint exit only,2,1050000,0.402,0.553,0.196,0.79
+DQN,cooperation bonus,joint exit only,2,1100000,0.416,0.565,0.186,0.852
+DQN,cooperation bonus,joint exit only,2,1150000,0.452,0.587,0.17,0.834
+DQN,cooperation bonus,joint exit only,2,1200000,0.478,0.597,0.168,0.866
+DQN,cooperation bonus,joint exit only,2,1250000,0.434,0.561,0.182,0.848
+DQN,cooperation bonus,joint exit only,2,1300000,0.438,0.572,0.152,0.876
+DQN,cooperation bonus,joint exit only,2,1350000,0.422,0.551,0.182,0.86
+DQN,cooperation bonus,joint exit only,2,1400000,0.446,0.592,0.19,0.882
+DQN,cooperation bonus,joint exit only,2,1450000,0.506,0.622,0.154,0.848
+DQN,cooperation bonus,joint exit only,2,1500000,0.44,0.568,0.138,0.892
+DQN,cooperation bonus,joint exit only,2,1550000,0.454,0.581,0.168,0.904
+DQN,cooperation bonus,joint exit only,2,1600000,0.47,0.589,0.164,0.908
+DQN,cooperation bonus,joint exit only,2,1650000,0.468,0.599,0.138,0.884
+DQN,cooperation bonus,joint exit only,2,1700000,0.452,0.563,0.174,0.89
+DQN,cooperation bonus,joint exit only,2,1750000,0.546,0.651,0.18,0.914
+DQN,cooperation bonus,joint exit only,2,1800000,0.508,0.624,0.13,0.894
+DQN,cooperation bonus,joint exit only,2,1850000,0.514,0.639,0.158,0.912
+DQN,cooperation bonus,joint exit only,2,1900000,0.488,0.615,0.19,0.872
+DQN,cooperation bonus,joint exit only,2,1950000,0.482,0.588,0.126,0.854
+DQN,cooperation bonus,joint exit only,2,2000000,0.47,0.588,0.17,0.938
 DQN,crossings potential,environment reward,0,50000,0.0,0.21,0.004,0.0
 DQN,crossings potential,environment reward,0,100000,0.0,0.253,0.0,0.0
 DQN,crossings potential,environment reward,0,150000,0.0,0.284,0.002,0.0
@@ -559,6 +799,46 @@ DQN,crossings potential,environment reward,1,1850000,0.592,0.704,0.062,0.906
 DQN,crossings potential,environment reward,1,1900000,0.606,0.726,0.042,0.884
 DQN,crossings potential,environment reward,1,1950000,0.614,0.731,0.032,0.886
 DQN,crossings potential,environment reward,1,2000000,0.574,0.681,0.076,0.908
+DQN,crossings potential,environment reward,2,50000,0.0,0.225,0.002,0.0
+DQN,crossings potential,environment reward,2,100000,0.0,0.302,0.0,0.0
+DQN,crossings potential,environment reward,2,150000,0.0,0.395,0.0,0.0
+DQN,crossings potential,environment reward,2,200000,0.0,0.384,0.0,0.0
+DQN,crossings potential,environment reward,2,250000,0.0,0.342,0.0,0.0
+DQN,crossings potential,environment reward,2,300000,0.004,0.27,0.0,0.006
+DQN,crossings potential,environment reward,2,350000,0.018,0.282,0.008,0.018
+DQN,crossings potential,environment reward,2,400000,0.072,0.334,0.01,0.088
+DQN,crossings potential,environment reward,2,450000,0.162,0.401,0.032,0.216
+DQN,crossings potential,environment reward,2,500000,0.288,0.513,0.05,0.434
+DQN,crossings potential,environment reward,2,550000,0.444,0.625,0.05,0.546
+DQN,crossings potential,environment reward,2,600000,0.488,0.668,0.036,0.668
+DQN,crossings potential,environment reward,2,650000,0.506,0.66,0.054,0.7
+DQN,crossings potential,environment reward,2,700000,0.554,0.701,0.034,0.746
+DQN,crossings potential,environment reward,2,750000,0.55,0.688,0.052,0.776
+DQN,crossings potential,environment reward,2,800000,0.588,0.729,0.054,0.828
+DQN,crossings potential,environment reward,2,850000,0.504,0.657,0.088,0.828
+DQN,crossings potential,environment reward,2,900000,0.56,0.696,0.052,0.85
+DQN,crossings potential,environment reward,2,950000,0.564,0.692,0.046,0.838
+DQN,crossings potential,environment reward,2,1000000,0.6,0.723,0.046,0.896
+DQN,crossings potential,environment reward,2,1050000,0.574,0.71,0.052,0.826
+DQN,crossings potential,environment reward,2,1100000,0.558,0.677,0.072,0.852
+DQN,crossings potential,environment reward,2,1150000,0.598,0.724,0.042,0.854
+DQN,crossings potential,environment reward,2,1200000,0.598,0.731,0.052,0.894
+DQN,crossings potential,environment reward,2,1250000,0.592,0.727,0.05,0.896
+DQN,crossings potential,environment reward,2,1300000,0.604,0.736,0.036,0.904
+DQN,crossings potential,environment reward,2,1350000,0.604,0.714,0.038,0.89
+DQN,crossings potential,environment reward,2,1400000,0.636,0.752,0.042,0.884
+DQN,crossings potential,environment reward,2,1450000,0.6,0.713,0.048,0.908
+DQN,crossings potential,environment reward,2,1500000,0.614,0.719,0.066,0.906
+DQN,crossings potential,environment reward,2,1550000,0.662,0.756,0.052,0.92
+DQN,crossings potential,environment reward,2,1600000,0.606,0.72,0.046,0.922
+DQN,crossings potential,environment reward,2,1650000,0.576,0.708,0.044,0.86
+DQN,crossings potential,environment reward,2,1700000,0.608,0.73,0.048,0.902
+DQN,crossings potential,environment reward,2,1750000,0.586,0.719,0.03,0.916
+DQN,crossings potential,environment reward,2,1800000,0.648,0.76,0.036,0.928
+DQN,crossings potential,environment reward,2,1850000,0.664,0.771,0.044,0.92
+DQN,crossings potential,environment reward,2,1900000,0.572,0.721,0.036,0.912
+DQN,crossings potential,environment reward,2,1950000,0.632,0.755,0.04,0.94
+DQN,crossings potential,environment reward,2,2000000,0.602,0.74,0.03,0.89
 DQN,crossings potential,joint exit only,0,50000,0.0,0.131,0.366,0.0
 DQN,crossings potential,joint exit only,0,100000,0.0,0.096,0.226,0.0
 DQN,crossings potential,joint exit only,0,150000,0.0,0.04,0.076,0.0
@@ -639,6 +919,46 @@ DQN,crossings potential,joint exit only,1,1850000,0.65,0.724,0.076,0.914
 DQN,crossings potential,joint exit only,1,1900000,0.582,0.674,0.076,0.892
 DQN,crossings potential,joint exit only,1,1950000,0.604,0.68,0.1,0.9
 DQN,crossings potential,joint exit only,1,2000000,0.58,0.676,0.076,0.884
+DQN,crossings potential,joint exit only,2,50000,0.0,0.088,0.216,0.0
+DQN,crossings potential,joint exit only,2,100000,0.0,0.067,0.256,0.0
+DQN,crossings potential,joint exit only,2,150000,0.0,0.0,0.004,0.0
+DQN,crossings potential,joint exit only,2,200000,0.0,0.004,0.03,0.0
+DQN,crossings potential,joint exit only,2,250000,0.0,0.004,0.114,0.0
+DQN,crossings potential,joint exit only,2,300000,0.0,0.021,0.174,0.0
+DQN,crossings potential,joint exit only,2,350000,0.006,0.083,0.178,0.0
+DQN,crossings potential,joint exit only,2,400000,0.028,0.173,0.23,0.068
+DQN,crossings potential,joint exit only,2,450000,0.12,0.31,0.186,0.192
+DQN,crossings potential,joint exit only,2,500000,0.248,0.454,0.162,0.344
+DQN,crossings potential,joint exit only,2,550000,0.364,0.52,0.084,0.53
+DQN,crossings potential,joint exit only,2,600000,0.446,0.569,0.124,0.678
+DQN,crossings potential,joint exit only,2,650000,0.5,0.601,0.1,0.748
+DQN,crossings potential,joint exit only,2,700000,0.506,0.617,0.09,0.824
+DQN,crossings potential,joint exit only,2,750000,0.548,0.634,0.096,0.848
+DQN,crossings potential,joint exit only,2,800000,0.564,0.665,0.1,0.868
+DQN,crossings potential,joint exit only,2,850000,0.546,0.642,0.088,0.862
+DQN,crossings potential,joint exit only,2,900000,0.538,0.639,0.076,0.884
+DQN,crossings potential,joint exit only,2,950000,0.546,0.649,0.08,0.914
+DQN,crossings potential,joint exit only,2,1000000,0.572,0.67,0.096,0.87
+DQN,crossings potential,joint exit only,2,1050000,0.638,0.716,0.068,0.902
+DQN,crossings potential,joint exit only,2,1100000,0.616,0.694,0.082,0.912
+DQN,crossings potential,joint exit only,2,1150000,0.582,0.674,0.086,0.878
+DQN,crossings potential,joint exit only,2,1200000,0.646,0.728,0.058,0.934
+DQN,crossings potential,joint exit only,2,1250000,0.636,0.696,0.09,0.912
+DQN,crossings potential,joint exit only,2,1300000,0.634,0.704,0.08,0.936
+DQN,crossings potential,joint exit only,2,1350000,0.616,0.69,0.076,0.898
+DQN,crossings potential,joint exit only,2,1400000,0.644,0.706,0.09,0.906
+DQN,crossings potential,joint exit only,2,1450000,0.618,0.69,0.066,0.914
+DQN,crossings potential,joint exit only,2,1500000,0.638,0.717,0.078,0.918
+DQN,crossings potential,joint exit only,2,1550000,0.656,0.729,0.056,0.926
+DQN,crossings potential,joint exit only,2,1600000,0.654,0.744,0.066,0.94
+DQN,crossings potential,joint exit only,2,1650000,0.664,0.739,0.052,0.932
+DQN,crossings potential,joint exit only,2,1700000,0.642,0.728,0.066,0.932
+DQN,crossings potential,joint exit only,2,1750000,0.62,0.709,0.048,0.912
+DQN,crossings potential,joint exit only,2,1800000,0.666,0.742,0.064,0.908
+DQN,crossings potential,joint exit only,2,1850000,0.668,0.738,0.07,0.926
+DQN,crossings potential,joint exit only,2,1900000,0.592,0.701,0.066,0.922
+DQN,crossings potential,joint exit only,2,1950000,0.648,0.723,0.07,0.95
+DQN,crossings potential,joint exit only,2,2000000,0.672,0.744,0.088,0.952
 DQN,demonstration replay,environment reward,0,50000,0.0,0.005,0.05,0.0
 DQN,demonstration replay,environment reward,0,100000,0.0,0.063,0.106,0.0
 DQN,demonstration replay,environment reward,0,150000,0.002,0.049,0.204,0.002
@@ -719,6 +1039,46 @@ DQN,demonstration replay,environment reward,1,1850000,0.604,0.712,0.05,0.902
 DQN,demonstration replay,environment reward,1,1900000,0.612,0.726,0.034,0.9
 DQN,demonstration replay,environment reward,1,1950000,0.612,0.736,0.056,0.912
 DQN,demonstration replay,environment reward,1,2000000,0.66,0.761,0.044,0.916
+DQN,demonstration replay,environment reward,2,50000,0.0,0.006,0.014,0.0
+DQN,demonstration replay,environment reward,2,100000,0.0,0.123,0.028,0.002
+DQN,demonstration replay,environment reward,2,150000,0.004,0.064,0.068,0.01
+DQN,demonstration replay,environment reward,2,200000,0.0,0.084,0.15,0.004
+DQN,demonstration replay,environment reward,2,250000,0.068,0.23,0.138,0.09
+DQN,demonstration replay,environment reward,2,300000,0.154,0.385,0.104,0.21
+DQN,demonstration replay,environment reward,2,350000,0.274,0.484,0.08,0.404
+DQN,demonstration replay,environment reward,2,400000,0.238,0.459,0.036,0.45
+DQN,demonstration replay,environment reward,2,450000,0.31,0.529,0.058,0.658
+DQN,demonstration replay,environment reward,2,500000,0.396,0.594,0.042,0.694
+DQN,demonstration replay,environment reward,2,550000,0.424,0.635,0.042,0.748
+DQN,demonstration replay,environment reward,2,600000,0.53,0.693,0.056,0.878
+DQN,demonstration replay,environment reward,2,650000,0.536,0.682,0.046,0.88
+DQN,demonstration replay,environment reward,2,700000,0.52,0.687,0.056,0.912
+DQN,demonstration replay,environment reward,2,750000,0.526,0.685,0.058,0.87
+DQN,demonstration replay,environment reward,2,800000,0.524,0.671,0.048,0.864
+DQN,demonstration replay,environment reward,2,850000,0.516,0.683,0.034,0.858
+DQN,demonstration replay,environment reward,2,900000,0.556,0.704,0.052,0.908
+DQN,demonstration replay,environment reward,2,950000,0.536,0.691,0.06,0.908
+DQN,demonstration replay,environment reward,2,1000000,0.57,0.704,0.05,0.894
+DQN,demonstration replay,environment reward,2,1050000,0.606,0.715,0.034,0.902
+DQN,demonstration replay,environment reward,2,1100000,0.566,0.704,0.042,0.854
+DQN,demonstration replay,environment reward,2,1150000,0.574,0.707,0.038,0.91
+DQN,demonstration replay,environment reward,2,1200000,0.596,0.722,0.04,0.898
+DQN,demonstration replay,environment reward,2,1250000,0.588,0.719,0.04,0.908
+DQN,demonstration replay,environment reward,2,1300000,0.586,0.724,0.038,0.908
+DQN,demonstration replay,environment reward,2,1350000,0.626,0.733,0.058,0.92
+DQN,demonstration replay,environment reward,2,1400000,0.604,0.733,0.058,0.888
+DQN,demonstration replay,environment reward,2,1450000,0.6,0.732,0.06,0.912
+DQN,demonstration replay,environment reward,2,1500000,0.588,0.703,0.058,0.9
+DQN,demonstration replay,environment reward,2,1550000,0.604,0.708,0.03,0.908
+DQN,demonstration replay,environment reward,2,1600000,0.596,0.707,0.056,0.902
+DQN,demonstration replay,environment reward,2,1650000,0.594,0.716,0.06,0.92
+DQN,demonstration replay,environment reward,2,1700000,0.6,0.736,0.044,0.882
+DQN,demonstration replay,environment reward,2,1750000,0.594,0.713,0.048,0.9
+DQN,demonstration replay,environment reward,2,1800000,0.626,0.735,0.072,0.912
+DQN,demonstration replay,environment reward,2,1850000,0.612,0.743,0.048,0.918
+DQN,demonstration replay,environment reward,2,1900000,0.538,0.671,0.068,0.84
+DQN,demonstration replay,environment reward,2,1950000,0.604,0.74,0.052,0.958
+DQN,demonstration replay,environment reward,2,2000000,0.592,0.707,0.066,0.92
 DQN,imitation only,environment reward,0,50000,0.15,0.34,0.364,0.578
 DQN,imitation only,environment reward,0,100000,0.172,0.346,0.362,0.996
 DQN,imitation only,environment reward,0,150000,0.19,0.361,0.384,0.998
@@ -799,6 +1159,46 @@ DQN,imitation only,environment reward,1,1850000,0.238,0.445,0.372,1.0
 DQN,imitation only,environment reward,1,1900000,0.232,0.438,0.4,1.0
 DQN,imitation only,environment reward,1,1950000,0.232,0.435,0.378,1.0
 DQN,imitation only,environment reward,1,2000000,0.24,0.438,0.364,1.0
+DQN,imitation only,environment reward,2,50000,0.178,0.409,0.32,0.626
+DQN,imitation only,environment reward,2,100000,0.188,0.414,0.32,0.982
+DQN,imitation only,environment reward,2,150000,0.198,0.405,0.306,0.998
+DQN,imitation only,environment reward,2,200000,0.176,0.397,0.256,0.85
+DQN,imitation only,environment reward,2,250000,0.21,0.436,0.318,0.998
+DQN,imitation only,environment reward,2,300000,0.212,0.433,0.342,1.0
+DQN,imitation only,environment reward,2,350000,0.212,0.425,0.35,1.0
+DQN,imitation only,environment reward,2,400000,0.206,0.421,0.342,1.0
+DQN,imitation only,environment reward,2,450000,0.206,0.43,0.338,1.0
+DQN,imitation only,environment reward,2,500000,0.208,0.434,0.34,1.0
+DQN,imitation only,environment reward,2,550000,0.176,0.404,0.332,1.0
+DQN,imitation only,environment reward,2,600000,0.206,0.43,0.306,1.0
+DQN,imitation only,environment reward,2,650000,0.208,0.424,0.322,1.0
+DQN,imitation only,environment reward,2,700000,0.196,0.426,0.348,1.0
+DQN,imitation only,environment reward,2,750000,0.194,0.421,0.358,1.0
+DQN,imitation only,environment reward,2,800000,0.21,0.442,0.324,1.0
+DQN,imitation only,environment reward,2,850000,0.214,0.439,0.326,1.0
+DQN,imitation only,environment reward,2,900000,0.226,0.444,0.334,1.0
+DQN,imitation only,environment reward,2,950000,0.212,0.432,0.338,1.0
+DQN,imitation only,environment reward,2,1000000,0.18,0.409,0.344,1.0
+DQN,imitation only,environment reward,2,1050000,0.18,0.396,0.398,1.0
+DQN,imitation only,environment reward,2,1100000,0.198,0.417,0.354,1.0
+DQN,imitation only,environment reward,2,1150000,0.214,0.437,0.326,1.0
+DQN,imitation only,environment reward,2,1200000,0.208,0.436,0.324,1.0
+DQN,imitation only,environment reward,2,1250000,0.19,0.412,0.346,1.0
+DQN,imitation only,environment reward,2,1300000,0.19,0.408,0.356,1.0
+DQN,imitation only,environment reward,2,1350000,0.224,0.443,0.344,1.0
+DQN,imitation only,environment reward,2,1400000,0.202,0.419,0.364,1.0
+DQN,imitation only,environment reward,2,1450000,0.206,0.415,0.366,1.0
+DQN,imitation only,environment reward,2,1500000,0.2,0.423,0.352,1.0
+DQN,imitation only,environment reward,2,1550000,0.19,0.409,0.352,1.0
+DQN,imitation only,environment reward,2,1600000,0.206,0.415,0.38,1.0
+DQN,imitation only,environment reward,2,1650000,0.208,0.426,0.328,1.0
+DQN,imitation only,environment reward,2,1700000,0.208,0.417,0.352,1.0
+DQN,imitation only,environment reward,2,1750000,0.208,0.434,0.312,1.0
+DQN,imitation only,environment reward,2,1800000,0.222,0.439,0.334,1.0
+DQN,imitation only,environment reward,2,1850000,0.236,0.439,0.352,1.0
+DQN,imitation only,environment reward,2,1900000,0.236,0.446,0.344,1.0
+DQN,imitation only,environment reward,2,1950000,0.224,0.442,0.348,1.0
+DQN,imitation only,environment reward,2,2000000,0.198,0.408,0.352,0.986
 DQN,jump-start,environment reward,0,50000,0.0,0.06,0.0,0.0
 DQN,jump-start,environment reward,0,100000,0.0,0.002,0.0,0.0
 DQN,jump-start,environment reward,0,150000,0.0,0.107,0.0,0.0
@@ -879,6 +1279,46 @@ DQN,jump-start,environment reward,1,1850000,0.552,0.679,0.054,0.87
 DQN,jump-start,environment reward,1,1900000,0.608,0.725,0.036,0.862
 DQN,jump-start,environment reward,1,1950000,0.622,0.728,0.028,0.874
 DQN,jump-start,environment reward,1,2000000,0.582,0.704,0.046,0.882
+DQN,jump-start,environment reward,2,50000,0.0,0.003,0.002,0.0
+DQN,jump-start,environment reward,2,100000,0.0,0.0,0.004,0.0
+DQN,jump-start,environment reward,2,150000,0.0,0.022,0.0,0.0
+DQN,jump-start,environment reward,2,200000,0.0,0.219,0.0,0.0
+DQN,jump-start,environment reward,2,250000,0.0,0.279,0.004,0.0
+DQN,jump-start,environment reward,2,300000,0.0,0.371,0.004,0.0
+DQN,jump-start,environment reward,2,350000,0.004,0.435,0.006,0.004
+DQN,jump-start,environment reward,2,400000,0.026,0.404,0.02,0.026
+DQN,jump-start,environment reward,2,450000,0.056,0.374,0.03,0.062
+DQN,jump-start,environment reward,2,500000,0.156,0.475,0.028,0.188
+DQN,jump-start,environment reward,2,550000,0.242,0.531,0.052,0.304
+DQN,jump-start,environment reward,2,600000,0.268,0.537,0.062,0.366
+DQN,jump-start,environment reward,2,650000,0.314,0.565,0.068,0.482
+DQN,jump-start,environment reward,2,700000,0.354,0.594,0.056,0.498
+DQN,jump-start,environment reward,2,750000,0.352,0.59,0.088,0.572
+DQN,jump-start,environment reward,2,800000,0.4,0.604,0.092,0.614
+DQN,jump-start,environment reward,2,850000,0.42,0.609,0.076,0.63
+DQN,jump-start,environment reward,2,900000,0.41,0.602,0.07,0.632
+DQN,jump-start,environment reward,2,950000,0.444,0.614,0.086,0.688
+DQN,jump-start,environment reward,2,1000000,0.444,0.621,0.084,0.674
+DQN,jump-start,environment reward,2,1050000,0.462,0.632,0.062,0.734
+DQN,jump-start,environment reward,2,1100000,0.46,0.628,0.076,0.748
+DQN,jump-start,environment reward,2,1150000,0.468,0.634,0.1,0.764
+DQN,jump-start,environment reward,2,1200000,0.476,0.642,0.07,0.752
+DQN,jump-start,environment reward,2,1250000,0.484,0.641,0.106,0.75
+DQN,jump-start,environment reward,2,1300000,0.522,0.677,0.062,0.78
+DQN,jump-start,environment reward,2,1350000,0.52,0.659,0.07,0.788
+DQN,jump-start,environment reward,2,1400000,0.55,0.69,0.062,0.82
+DQN,jump-start,environment reward,2,1450000,0.528,0.677,0.06,0.806
+DQN,jump-start,environment reward,2,1500000,0.548,0.668,0.082,0.818
+DQN,jump-start,environment reward,2,1550000,0.564,0.695,0.052,0.822
+DQN,jump-start,environment reward,2,1600000,0.556,0.691,0.058,0.834
+DQN,jump-start,environment reward,2,1650000,0.566,0.694,0.074,0.85
+DQN,jump-start,environment reward,2,1700000,0.596,0.703,0.064,0.826
+DQN,jump-start,environment reward,2,1750000,0.534,0.674,0.062,0.844
+DQN,jump-start,environment reward,2,1800000,0.582,0.698,0.058,0.828
+DQN,jump-start,environment reward,2,1850000,0.572,0.696,0.06,0.848
+DQN,jump-start,environment reward,2,1900000,0.578,0.703,0.064,0.868
+DQN,jump-start,environment reward,2,1950000,0.594,0.706,0.076,0.862
+DQN,jump-start,environment reward,2,2000000,0.524,0.658,0.066,0.828
 DQN,plain,environment reward,0,50000,0.0,0.185,0.0,0.0
 DQN,plain,environment reward,0,100000,0.0,0.319,0.0,0.0
 DQN,plain,environment reward,0,150000,0.0,0.313,0.0,0.0
@@ -959,6 +1399,46 @@ DQN,plain,environment reward,1,1850000,0.572,0.703,0.048,0.85
 DQN,plain,environment reward,1,1900000,0.528,0.693,0.038,0.798
 DQN,plain,environment reward,1,1950000,0.588,0.72,0.056,0.846
 DQN,plain,environment reward,1,2000000,0.55,0.704,0.04,0.854
+DQN,plain,environment reward,2,50000,0.0,0.218,0.0,0.0
+DQN,plain,environment reward,2,100000,0.0,0.302,0.002,0.0
+DQN,plain,environment reward,2,150000,0.0,0.343,0.002,0.0
+DQN,plain,environment reward,2,200000,0.0,0.395,0.0,0.0
+DQN,plain,environment reward,2,250000,0.0,0.384,0.0,0.0
+DQN,plain,environment reward,2,300000,0.0,0.338,0.0,0.002
+DQN,plain,environment reward,2,350000,0.002,0.328,0.0,0.0
+DQN,plain,environment reward,2,400000,0.016,0.312,0.012,0.026
+DQN,plain,environment reward,2,450000,0.044,0.333,0.024,0.072
+DQN,plain,environment reward,2,500000,0.106,0.417,0.034,0.14
+DQN,plain,environment reward,2,550000,0.2,0.498,0.044,0.25
+DQN,plain,environment reward,2,600000,0.194,0.505,0.048,0.288
+DQN,plain,environment reward,2,650000,0.29,0.567,0.042,0.386
+DQN,plain,environment reward,2,700000,0.296,0.572,0.03,0.45
+DQN,plain,environment reward,2,750000,0.352,0.615,0.024,0.504
+DQN,plain,environment reward,2,800000,0.356,0.612,0.032,0.558
+DQN,plain,environment reward,2,850000,0.454,0.632,0.068,0.656
+DQN,plain,environment reward,2,900000,0.462,0.657,0.068,0.69
+DQN,plain,environment reward,2,950000,0.536,0.715,0.048,0.732
+DQN,plain,environment reward,2,1000000,0.488,0.674,0.058,0.734
+DQN,plain,environment reward,2,1050000,0.516,0.697,0.046,0.752
+DQN,plain,environment reward,2,1100000,0.542,0.706,0.044,0.788
+DQN,plain,environment reward,2,1150000,0.538,0.69,0.054,0.796
+DQN,plain,environment reward,2,1200000,0.524,0.688,0.036,0.804
+DQN,plain,environment reward,2,1250000,0.512,0.676,0.046,0.792
+DQN,plain,environment reward,2,1300000,0.548,0.693,0.054,0.808
+DQN,plain,environment reward,2,1350000,0.57,0.726,0.046,0.826
+DQN,plain,environment reward,2,1400000,0.528,0.695,0.054,0.806
+DQN,plain,environment reward,2,1450000,0.528,0.676,0.07,0.812
+DQN,plain,environment reward,2,1500000,0.546,0.697,0.046,0.828
+DQN,plain,environment reward,2,1550000,0.534,0.704,0.028,0.79
+DQN,plain,environment reward,2,1600000,0.56,0.713,0.042,0.832
+DQN,plain,environment reward,2,1650000,0.544,0.698,0.06,0.854
+DQN,plain,environment reward,2,1700000,0.6,0.723,0.054,0.892
+DQN,plain,environment reward,2,1750000,0.548,0.707,0.036,0.852
+DQN,plain,environment reward,2,1800000,0.59,0.73,0.044,0.872
+DQN,plain,environment reward,2,1850000,0.596,0.718,0.058,0.888
+DQN,plain,environment reward,2,1900000,0.55,0.693,0.038,0.844
+DQN,plain,environment reward,2,1950000,0.534,0.691,0.052,0.854
+DQN,plain,environment reward,2,2000000,0.55,0.705,0.052,0.848
 DQN,plain,joint exit only,0,50000,0.0,0.102,0.218,0.0
 DQN,plain,joint exit only,0,100000,0.0,0.1,0.258,0.0
 DQN,plain,joint exit only,0,150000,0.0,0.114,0.15,0.002
@@ -1039,6 +1519,46 @@ DQN,plain,joint exit only,1,1850000,0.026,0.172,0.408,0.068
 DQN,plain,joint exit only,1,1900000,0.022,0.163,0.376,0.086
 DQN,plain,joint exit only,1,1950000,0.026,0.126,0.334,0.088
 DQN,plain,joint exit only,1,2000000,0.018,0.146,0.36,0.09
+DQN,plain,joint exit only,2,50000,0.0,0.096,0.112,0.0
+DQN,plain,joint exit only,2,100000,0.0,0.142,0.132,0.0
+DQN,plain,joint exit only,2,150000,0.0,0.081,0.044,0.0
+DQN,plain,joint exit only,2,200000,0.0,0.086,0.16,0.0
+DQN,plain,joint exit only,2,250000,0.0,0.068,0.048,0.0
+DQN,plain,joint exit only,2,300000,0.0,0.07,0.03,0.002
+DQN,plain,joint exit only,2,350000,0.002,0.157,0.092,0.002
+DQN,plain,joint exit only,2,400000,0.0,0.074,0.088,0.0
+DQN,plain,joint exit only,2,450000,0.0,0.064,0.05,0.0
+DQN,plain,joint exit only,2,500000,0.0,0.104,0.094,0.002
+DQN,plain,joint exit only,2,550000,0.0,0.04,0.014,0.0
+DQN,plain,joint exit only,2,600000,0.0,0.139,0.228,0.0
+DQN,plain,joint exit only,2,650000,0.0,0.087,0.266,0.002
+DQN,plain,joint exit only,2,700000,0.0,0.093,0.278,0.002
+DQN,plain,joint exit only,2,750000,0.0,0.065,0.188,0.0
+DQN,plain,joint exit only,2,800000,0.0,0.104,0.14,0.0
+DQN,plain,joint exit only,2,850000,0.0,0.162,0.236,0.0
+DQN,plain,joint exit only,2,900000,0.002,0.176,0.328,0.0
+DQN,plain,joint exit only,2,950000,0.002,0.189,0.288,0.0
+DQN,plain,joint exit only,2,1000000,0.0,0.107,0.332,0.0
+DQN,plain,joint exit only,2,1050000,0.0,0.131,0.25,0.0
+DQN,plain,joint exit only,2,1100000,0.0,0.092,0.312,0.0
+DQN,plain,joint exit only,2,1150000,0.0,0.117,0.292,0.0
+DQN,plain,joint exit only,2,1200000,0.0,0.118,0.352,0.0
+DQN,plain,joint exit only,2,1250000,0.0,0.122,0.36,0.0
+DQN,plain,joint exit only,2,1300000,0.0,0.125,0.234,0.0
+DQN,plain,joint exit only,2,1350000,0.0,0.107,0.286,0.0
+DQN,plain,joint exit only,2,1400000,0.0,0.085,0.228,0.0
+DQN,plain,joint exit only,2,1450000,0.0,0.092,0.348,0.0
+DQN,plain,joint exit only,2,1500000,0.0,0.067,0.198,0.0
+DQN,plain,joint exit only,2,1550000,0.0,0.071,0.18,0.0
+DQN,plain,joint exit only,2,1600000,0.0,0.108,0.29,0.0
+DQN,plain,joint exit only,2,1650000,0.0,0.078,0.236,0.0
+DQN,plain,joint exit only,2,1700000,0.0,0.144,0.334,0.004
+DQN,plain,joint exit only,2,1750000,0.0,0.035,0.076,0.0
+DQN,plain,joint exit only,2,1800000,0.0,0.118,0.358,0.0
+DQN,plain,joint exit only,2,1850000,0.0,0.119,0.336,0.0
+DQN,plain,joint exit only,2,1900000,0.0,0.098,0.224,0.0
+DQN,plain,joint exit only,2,1950000,0.0,0.149,0.42,0.0
+DQN,plain,joint exit only,2,2000000,0.0,0.14,0.392,0.0
 DQN,"plain, dead-end termination",environment reward,0,50000,0.002,0.259,0.03,0.0
 DQN,"plain, dead-end termination",environment reward,0,100000,0.0,0.294,0.0,0.0
 DQN,"plain, dead-end termination",environment reward,0,150000,0.0,0.269,0.0,0.0
@@ -1119,6 +1639,46 @@ DQN,"plain, dead-end termination",environment reward,1,1850000,0.516,0.62,0.056,
 DQN,"plain, dead-end termination",environment reward,1,1900000,0.536,0.638,0.076,0.876
 DQN,"plain, dead-end termination",environment reward,1,1950000,0.556,0.648,0.068,0.888
 DQN,"plain, dead-end termination",environment reward,1,2000000,0.556,0.656,0.068,0.88
+DQN,"plain, dead-end termination",environment reward,2,50000,0.0,0.208,0.002,0.0
+DQN,"plain, dead-end termination",environment reward,2,100000,0.0,0.23,0.0,0.0
+DQN,"plain, dead-end termination",environment reward,2,150000,0.0,0.256,0.0,0.0
+DQN,"plain, dead-end termination",environment reward,2,200000,0.0,0.206,0.004,0.004
+DQN,"plain, dead-end termination",environment reward,2,250000,0.0,0.159,0.0,0.0
+DQN,"plain, dead-end termination",environment reward,2,300000,0.012,0.129,0.0,0.014
+DQN,"plain, dead-end termination",environment reward,2,350000,0.012,0.154,0.02,0.022
+DQN,"plain, dead-end termination",environment reward,2,400000,0.038,0.193,0.012,0.038
+DQN,"plain, dead-end termination",environment reward,2,450000,0.1,0.278,0.038,0.168
+DQN,"plain, dead-end termination",environment reward,2,500000,0.256,0.414,0.03,0.374
+DQN,"plain, dead-end termination",environment reward,2,550000,0.378,0.497,0.08,0.486
+DQN,"plain, dead-end termination",environment reward,2,600000,0.418,0.545,0.082,0.588
+DQN,"plain, dead-end termination",environment reward,2,650000,0.464,0.576,0.08,0.666
+DQN,"plain, dead-end termination",environment reward,2,700000,0.442,0.541,0.076,0.698
+DQN,"plain, dead-end termination",environment reward,2,750000,0.474,0.594,0.064,0.804
+DQN,"plain, dead-end termination",environment reward,2,800000,0.492,0.611,0.092,0.818
+DQN,"plain, dead-end termination",environment reward,2,850000,0.528,0.643,0.074,0.812
+DQN,"plain, dead-end termination",environment reward,2,900000,0.526,0.644,0.096,0.87
+DQN,"plain, dead-end termination",environment reward,2,950000,0.534,0.651,0.08,0.862
+DQN,"plain, dead-end termination",environment reward,2,1000000,0.558,0.674,0.066,0.88
+DQN,"plain, dead-end termination",environment reward,2,1050000,0.55,0.665,0.072,0.86
+DQN,"plain, dead-end termination",environment reward,2,1100000,0.52,0.645,0.06,0.838
+DQN,"plain, dead-end termination",environment reward,2,1150000,0.536,0.657,0.068,0.86
+DQN,"plain, dead-end termination",environment reward,2,1200000,0.528,0.637,0.054,0.878
+DQN,"plain, dead-end termination",environment reward,2,1250000,0.478,0.59,0.082,0.842
+DQN,"plain, dead-end termination",environment reward,2,1300000,0.544,0.658,0.074,0.898
+DQN,"plain, dead-end termination",environment reward,2,1350000,0.55,0.666,0.07,0.894
+DQN,"plain, dead-end termination",environment reward,2,1400000,0.592,0.698,0.058,0.906
+DQN,"plain, dead-end termination",environment reward,2,1450000,0.6,0.709,0.048,0.9
+DQN,"plain, dead-end termination",environment reward,2,1500000,0.556,0.658,0.058,0.874
+DQN,"plain, dead-end termination",environment reward,2,1550000,0.582,0.682,0.06,0.928
+DQN,"plain, dead-end termination",environment reward,2,1600000,0.58,0.681,0.074,0.902
+DQN,"plain, dead-end termination",environment reward,2,1650000,0.548,0.652,0.068,0.88
+DQN,"plain, dead-end termination",environment reward,2,1700000,0.608,0.7,0.056,0.906
+DQN,"plain, dead-end termination",environment reward,2,1750000,0.542,0.643,0.1,0.886
+DQN,"plain, dead-end termination",environment reward,2,1800000,0.568,0.674,0.094,0.93
+DQN,"plain, dead-end termination",environment reward,2,1850000,0.628,0.719,0.052,0.932
+DQN,"plain, dead-end termination",environment reward,2,1900000,0.58,0.681,0.056,0.926
+DQN,"plain, dead-end termination",environment reward,2,1950000,0.562,0.677,0.078,0.894
+DQN,"plain, dead-end termination",environment reward,2,2000000,0.594,0.701,0.068,0.93
 DQN,reverse curriculum,environment reward,0,50000,0.0,0.051,0.04,0.0
 DQN,reverse curriculum,environment reward,0,100000,0.0,0.292,0.006,0.0
 DQN,reverse curriculum,environment reward,0,150000,0.0,0.372,0.0,0.0
@@ -1199,6 +1759,46 @@ DQN,reverse curriculum,environment reward,1,1850000,0.682,0.789,0.028,0.916
 DQN,reverse curriculum,environment reward,1,1900000,0.682,0.771,0.034,0.936
 DQN,reverse curriculum,environment reward,1,1950000,0.676,0.784,0.03,0.924
 DQN,reverse curriculum,environment reward,1,2000000,0.668,0.765,0.024,0.928
+DQN,reverse curriculum,environment reward,2,50000,0.0,0.05,0.004,0.0
+DQN,reverse curriculum,environment reward,2,100000,0.0,0.302,0.026,0.0
+DQN,reverse curriculum,environment reward,2,150000,0.004,0.352,0.012,0.0
+DQN,reverse curriculum,environment reward,2,200000,0.0,0.349,0.002,0.0
+DQN,reverse curriculum,environment reward,2,250000,0.0,0.264,0.0,0.002
+DQN,reverse curriculum,environment reward,2,300000,0.004,0.108,0.002,0.014
+DQN,reverse curriculum,environment reward,2,350000,0.056,0.196,0.016,0.08
+DQN,reverse curriculum,environment reward,2,400000,0.152,0.352,0.024,0.156
+DQN,reverse curriculum,environment reward,2,450000,0.266,0.463,0.024,0.312
+DQN,reverse curriculum,environment reward,2,500000,0.356,0.54,0.032,0.358
+DQN,reverse curriculum,environment reward,2,550000,0.43,0.595,0.044,0.534
+DQN,reverse curriculum,environment reward,2,600000,0.444,0.615,0.048,0.5
+DQN,reverse curriculum,environment reward,2,650000,0.404,0.604,0.048,0.474
+DQN,reverse curriculum,environment reward,2,700000,0.52,0.682,0.022,0.606
+DQN,reverse curriculum,environment reward,2,750000,0.544,0.687,0.05,0.624
+DQN,reverse curriculum,environment reward,2,800000,0.572,0.709,0.038,0.7
+DQN,reverse curriculum,environment reward,2,850000,0.572,0.702,0.054,0.738
+DQN,reverse curriculum,environment reward,2,900000,0.53,0.662,0.068,0.692
+DQN,reverse curriculum,environment reward,2,950000,0.578,0.709,0.038,0.804
+DQN,reverse curriculum,environment reward,2,1000000,0.602,0.714,0.036,0.84
+DQN,reverse curriculum,environment reward,2,1050000,0.566,0.685,0.032,0.862
+DQN,reverse curriculum,environment reward,2,1100000,0.648,0.745,0.032,0.852
+DQN,reverse curriculum,environment reward,2,1150000,0.642,0.75,0.024,0.88
+DQN,reverse curriculum,environment reward,2,1200000,0.616,0.733,0.022,0.882
+DQN,reverse curriculum,environment reward,2,1250000,0.6,0.725,0.04,0.914
+DQN,reverse curriculum,environment reward,2,1300000,0.616,0.707,0.018,0.896
+DQN,reverse curriculum,environment reward,2,1350000,0.632,0.734,0.018,0.932
+DQN,reverse curriculum,environment reward,2,1400000,0.632,0.72,0.052,0.922
+DQN,reverse curriculum,environment reward,2,1450000,0.59,0.688,0.04,0.88
+DQN,reverse curriculum,environment reward,2,1500000,0.668,0.776,0.036,0.906
+DQN,reverse curriculum,environment reward,2,1550000,0.608,0.719,0.044,0.878
+DQN,reverse curriculum,environment reward,2,1600000,0.646,0.746,0.04,0.942
+DQN,reverse curriculum,environment reward,2,1650000,0.654,0.764,0.032,0.926
+DQN,reverse curriculum,environment reward,2,1700000,0.66,0.752,0.026,0.936
+DQN,reverse curriculum,environment reward,2,1750000,0.656,0.744,0.034,0.938
+DQN,reverse curriculum,environment reward,2,1800000,0.618,0.721,0.022,0.898
+DQN,reverse curriculum,environment reward,2,1850000,0.646,0.739,0.038,0.918
+DQN,reverse curriculum,environment reward,2,1900000,0.576,0.685,0.028,0.876
+DQN,reverse curriculum,environment reward,2,1950000,0.652,0.738,0.036,0.92
+DQN,reverse curriculum,environment reward,2,2000000,0.662,0.756,0.036,0.936
 DQN,step penalty,environment reward,0,50000,0.0,0.209,0.0,0.0
 DQN,step penalty,environment reward,0,100000,0.0,0.326,0.002,0.0
 DQN,step penalty,environment reward,0,150000,0.0,0.371,0.0,0.0
@@ -1279,6 +1879,46 @@ DQN,step penalty,environment reward,1,1850000,0.506,0.669,0.038,0.814
 DQN,step penalty,environment reward,1,1900000,0.528,0.686,0.072,0.834
 DQN,step penalty,environment reward,1,1950000,0.512,0.668,0.066,0.81
 DQN,step penalty,environment reward,1,2000000,0.58,0.726,0.064,0.888
+DQN,step penalty,environment reward,2,50000,0.0,0.242,0.004,0.0
+DQN,step penalty,environment reward,2,100000,0.0,0.337,0.0,0.0
+DQN,step penalty,environment reward,2,150000,0.0,0.371,0.0,0.0
+DQN,step penalty,environment reward,2,200000,0.0,0.363,0.0,0.0
+DQN,step penalty,environment reward,2,250000,0.0,0.352,0.0,0.0
+DQN,step penalty,environment reward,2,300000,0.004,0.375,0.004,0.008
+DQN,step penalty,environment reward,2,350000,0.008,0.337,0.0,0.016
+DQN,step penalty,environment reward,2,400000,0.016,0.307,0.018,0.036
+DQN,step penalty,environment reward,2,450000,0.082,0.35,0.042,0.138
+DQN,step penalty,environment reward,2,500000,0.124,0.375,0.048,0.192
+DQN,step penalty,environment reward,2,550000,0.264,0.502,0.078,0.384
+DQN,step penalty,environment reward,2,600000,0.346,0.58,0.05,0.48
+DQN,step penalty,environment reward,2,650000,0.398,0.614,0.042,0.596
+DQN,step penalty,environment reward,2,700000,0.398,0.612,0.036,0.642
+DQN,step penalty,environment reward,2,750000,0.428,0.626,0.056,0.696
+DQN,step penalty,environment reward,2,800000,0.474,0.659,0.05,0.744
+DQN,step penalty,environment reward,2,850000,0.438,0.632,0.054,0.726
+DQN,step penalty,environment reward,2,900000,0.448,0.637,0.072,0.756
+DQN,step penalty,environment reward,2,950000,0.462,0.652,0.052,0.784
+DQN,step penalty,environment reward,2,1000000,0.45,0.653,0.044,0.794
+DQN,step penalty,environment reward,2,1050000,0.5,0.667,0.042,0.812
+DQN,step penalty,environment reward,2,1100000,0.466,0.642,0.042,0.808
+DQN,step penalty,environment reward,2,1150000,0.486,0.655,0.074,0.818
+DQN,step penalty,environment reward,2,1200000,0.48,0.636,0.054,0.806
+DQN,step penalty,environment reward,2,1250000,0.526,0.677,0.06,0.838
+DQN,step penalty,environment reward,2,1300000,0.554,0.694,0.062,0.84
+DQN,step penalty,environment reward,2,1350000,0.518,0.679,0.054,0.822
+DQN,step penalty,environment reward,2,1400000,0.514,0.676,0.054,0.822
+DQN,step penalty,environment reward,2,1450000,0.528,0.683,0.086,0.826
+DQN,step penalty,environment reward,2,1500000,0.548,0.693,0.06,0.866
+DQN,step penalty,environment reward,2,1550000,0.518,0.664,0.062,0.816
+DQN,step penalty,environment reward,2,1600000,0.536,0.675,0.074,0.866
+DQN,step penalty,environment reward,2,1650000,0.53,0.672,0.074,0.85
+DQN,step penalty,environment reward,2,1700000,0.508,0.651,0.078,0.848
+DQN,step penalty,environment reward,2,1750000,0.536,0.679,0.046,0.858
+DQN,step penalty,environment reward,2,1800000,0.558,0.692,0.06,0.876
+DQN,step penalty,environment reward,2,1850000,0.512,0.665,0.072,0.842
+DQN,step penalty,environment reward,2,1900000,0.53,0.662,0.054,0.872
+DQN,step penalty,environment reward,2,1950000,0.554,0.689,0.058,0.896
+DQN,step penalty,environment reward,2,2000000,0.558,0.679,0.072,0.87
 DQN,step penalty,joint exit only,0,50000,0.0,0.07,0.942,0.0
 DQN,step penalty,joint exit only,0,100000,0.0,0.062,0.904,0.0
 DQN,step penalty,joint exit only,0,150000,0.0,0.054,0.962,0.0
@@ -1359,6 +1999,46 @@ DQN,step penalty,joint exit only,1,1850000,0.574,0.668,0.156,0.886
 DQN,step penalty,joint exit only,1,1900000,0.584,0.658,0.144,0.866
 DQN,step penalty,joint exit only,1,1950000,0.608,0.672,0.164,0.906
 DQN,step penalty,joint exit only,1,2000000,0.64,0.718,0.162,0.892
+DQN,step penalty,joint exit only,2,50000,0.002,0.065,0.894,0.004
+DQN,step penalty,joint exit only,2,100000,0.0,0.039,0.832,0.0
+DQN,step penalty,joint exit only,2,150000,0.0,0.06,0.966,0.0
+DQN,step penalty,joint exit only,2,200000,0.002,0.045,0.924,0.002
+DQN,step penalty,joint exit only,2,250000,0.002,0.051,0.86,0.002
+DQN,step penalty,joint exit only,2,300000,0.002,0.03,0.572,0.002
+DQN,step penalty,joint exit only,2,350000,0.006,0.068,0.542,0.01
+DQN,step penalty,joint exit only,2,400000,0.09,0.189,0.4,0.118
+DQN,step penalty,joint exit only,2,450000,0.202,0.319,0.298,0.302
+DQN,step penalty,joint exit only,2,500000,0.292,0.376,0.27,0.442
+DQN,step penalty,joint exit only,2,550000,0.398,0.477,0.26,0.558
+DQN,step penalty,joint exit only,2,600000,0.434,0.519,0.278,0.654
+DQN,step penalty,joint exit only,2,650000,0.474,0.557,0.226,0.724
+DQN,step penalty,joint exit only,2,700000,0.428,0.523,0.296,0.728
+DQN,step penalty,joint exit only,2,750000,0.514,0.607,0.244,0.77
+DQN,step penalty,joint exit only,2,800000,0.512,0.609,0.19,0.75
+DQN,step penalty,joint exit only,2,850000,0.494,0.595,0.186,0.8
+DQN,step penalty,joint exit only,2,900000,0.556,0.631,0.192,0.844
+DQN,step penalty,joint exit only,2,950000,0.54,0.618,0.146,0.836
+DQN,step penalty,joint exit only,2,1000000,0.554,0.633,0.156,0.838
+DQN,step penalty,joint exit only,2,1050000,0.548,0.634,0.176,0.878
+DQN,step penalty,joint exit only,2,1100000,0.558,0.652,0.162,0.87
+DQN,step penalty,joint exit only,2,1150000,0.604,0.679,0.152,0.898
+DQN,step penalty,joint exit only,2,1200000,0.548,0.638,0.174,0.844
+DQN,step penalty,joint exit only,2,1250000,0.618,0.687,0.136,0.898
+DQN,step penalty,joint exit only,2,1300000,0.622,0.7,0.138,0.914
+DQN,step penalty,joint exit only,2,1350000,0.652,0.723,0.112,0.902
+DQN,step penalty,joint exit only,2,1400000,0.648,0.723,0.098,0.908
+DQN,step penalty,joint exit only,2,1450000,0.63,0.708,0.142,0.882
+DQN,step penalty,joint exit only,2,1500000,0.62,0.69,0.138,0.932
+DQN,step penalty,joint exit only,2,1550000,0.646,0.719,0.114,0.912
+DQN,step penalty,joint exit only,2,1600000,0.622,0.692,0.104,0.9
+DQN,step penalty,joint exit only,2,1650000,0.678,0.739,0.114,0.922
+DQN,step penalty,joint exit only,2,1700000,0.638,0.71,0.132,0.924
+DQN,step penalty,joint exit only,2,1750000,0.658,0.732,0.132,0.926
+DQN,step penalty,joint exit only,2,1800000,0.636,0.697,0.108,0.924
+DQN,step penalty,joint exit only,2,1850000,0.63,0.706,0.116,0.892
+DQN,step penalty,joint exit only,2,1900000,0.61,0.686,0.122,0.892
+DQN,step penalty,joint exit only,2,1950000,0.644,0.712,0.126,0.944
+DQN,step penalty,joint exit only,2,2000000,0.642,0.708,0.154,0.94
 VDN,DQfD,environment reward,0,50000,0.074,0.255,0.068,0.158
 VDN,DQfD,environment reward,0,100000,0.1,0.308,0.08,0.388
 VDN,DQfD,environment reward,0,150000,0.162,0.369,0.076,0.632
@@ -1439,6 +2119,46 @@ VDN,DQfD,environment reward,1,1850000,0.0,0.011,0.146,0.0
 VDN,DQfD,environment reward,1,1900000,0.0,0.009,0.192,0.0
 VDN,DQfD,environment reward,1,1950000,0.0,0.006,0.114,0.0
 VDN,DQfD,environment reward,1,2000000,0.0,0.016,0.124,0.0
+VDN,DQfD,environment reward,2,50000,0.044,0.199,0.1,0.098
+VDN,DQfD,environment reward,2,100000,0.09,0.281,0.13,0.376
+VDN,DQfD,environment reward,2,150000,0.108,0.305,0.146,0.572
+VDN,DQfD,environment reward,2,200000,0.15,0.355,0.118,0.702
+VDN,DQfD,environment reward,2,250000,0.138,0.342,0.138,0.836
+VDN,DQfD,environment reward,2,300000,0.17,0.376,0.112,0.912
+VDN,DQfD,environment reward,2,350000,0.17,0.378,0.092,0.95
+VDN,DQfD,environment reward,2,400000,0.222,0.432,0.128,0.97
+VDN,DQfD,environment reward,2,450000,0.256,0.464,0.13,0.982
+VDN,DQfD,environment reward,2,500000,0.314,0.497,0.154,0.998
+VDN,DQfD,environment reward,2,550000,0.328,0.519,0.13,0.998
+VDN,DQfD,environment reward,2,600000,0.356,0.548,0.144,1.0
+VDN,DQfD,environment reward,2,650000,0.36,0.539,0.144,1.0
+VDN,DQfD,environment reward,2,700000,0.356,0.529,0.126,1.0
+VDN,DQfD,environment reward,2,750000,0.352,0.553,0.096,1.0
+VDN,DQfD,environment reward,2,800000,0.368,0.553,0.116,1.0
+VDN,DQfD,environment reward,2,850000,0.374,0.556,0.09,1.0
+VDN,DQfD,environment reward,2,900000,0.4,0.588,0.086,1.0
+VDN,DQfD,environment reward,2,950000,0.424,0.598,0.112,1.0
+VDN,DQfD,environment reward,2,1000000,0.398,0.584,0.118,1.0
+VDN,DQfD,environment reward,2,1050000,0.39,0.593,0.108,1.0
+VDN,DQfD,environment reward,2,1100000,0.426,0.599,0.094,1.0
+VDN,DQfD,environment reward,2,1150000,0.458,0.621,0.086,1.0
+VDN,DQfD,environment reward,2,1200000,0.414,0.604,0.1,1.0
+VDN,DQfD,environment reward,2,1250000,0.43,0.623,0.098,1.0
+VDN,DQfD,environment reward,2,1300000,0.434,0.611,0.1,1.0
+VDN,DQfD,environment reward,2,1350000,0.416,0.603,0.11,1.0
+VDN,DQfD,environment reward,2,1400000,0.472,0.636,0.106,1.0
+VDN,DQfD,environment reward,2,1450000,0.438,0.619,0.1,1.0
+VDN,DQfD,environment reward,2,1500000,0.416,0.596,0.108,1.0
+VDN,DQfD,environment reward,2,1550000,0.414,0.591,0.118,0.998
+VDN,DQfD,environment reward,2,1600000,0.434,0.596,0.104,1.0
+VDN,DQfD,environment reward,2,1650000,0.444,0.612,0.09,1.0
+VDN,DQfD,environment reward,2,1700000,0.45,0.611,0.1,1.0
+VDN,DQfD,environment reward,2,1750000,0.486,0.635,0.1,1.0
+VDN,DQfD,environment reward,2,1800000,0.47,0.629,0.108,1.0
+VDN,DQfD,environment reward,2,1850000,0.464,0.619,0.114,1.0
+VDN,DQfD,environment reward,2,1900000,0.43,0.594,0.118,1.0
+VDN,DQfD,environment reward,2,1950000,0.452,0.612,0.122,1.0
+VDN,DQfD,environment reward,2,2000000,0.476,0.625,0.122,1.0
 VDN,PBRS,environment reward,0,50000,0.0,0.126,0.038,0.0
 VDN,PBRS,environment reward,0,100000,0.0,0.095,0.02,0.0
 VDN,PBRS,environment reward,0,150000,0.0,0.115,0.048,0.0
@@ -1519,6 +2239,46 @@ VDN,PBRS,environment reward,1,1850000,0.54,0.672,0.07,0.91
 VDN,PBRS,environment reward,1,1900000,0.522,0.661,0.07,0.89
 VDN,PBRS,environment reward,1,1950000,0.518,0.664,0.064,0.912
 VDN,PBRS,environment reward,1,2000000,0.516,0.643,0.074,0.914
+VDN,PBRS,environment reward,2,50000,0.0,0.111,0.016,0.002
+VDN,PBRS,environment reward,2,100000,0.002,0.135,0.046,0.002
+VDN,PBRS,environment reward,2,150000,0.0,0.089,0.04,0.0
+VDN,PBRS,environment reward,2,200000,0.0,0.087,0.04,0.0
+VDN,PBRS,environment reward,2,250000,0.0,0.155,0.136,0.0
+VDN,PBRS,environment reward,2,300000,0.0,0.199,0.11,0.006
+VDN,PBRS,environment reward,2,350000,0.002,0.308,0.104,0.01
+VDN,PBRS,environment reward,2,400000,0.004,0.316,0.09,0.008
+VDN,PBRS,environment reward,2,450000,0.012,0.377,0.07,0.024
+VDN,PBRS,environment reward,2,500000,0.052,0.421,0.122,0.076
+VDN,PBRS,environment reward,2,550000,0.076,0.457,0.114,0.12
+VDN,PBRS,environment reward,2,600000,0.118,0.477,0.126,0.18
+VDN,PBRS,environment reward,2,650000,0.188,0.521,0.08,0.29
+VDN,PBRS,environment reward,2,700000,0.302,0.588,0.064,0.41
+VDN,PBRS,environment reward,2,750000,0.44,0.672,0.048,0.594
+VDN,PBRS,environment reward,2,800000,0.522,0.706,0.06,0.728
+VDN,PBRS,environment reward,2,850000,0.604,0.751,0.04,0.774
+VDN,PBRS,environment reward,2,900000,0.65,0.787,0.034,0.82
+VDN,PBRS,environment reward,2,950000,0.644,0.765,0.044,0.874
+VDN,PBRS,environment reward,2,1000000,0.638,0.767,0.048,0.89
+VDN,PBRS,environment reward,2,1050000,0.656,0.779,0.032,0.898
+VDN,PBRS,environment reward,2,1100000,0.686,0.793,0.024,0.912
+VDN,PBRS,environment reward,2,1150000,0.618,0.752,0.052,0.914
+VDN,PBRS,environment reward,2,1200000,0.674,0.778,0.046,0.932
+VDN,PBRS,environment reward,2,1250000,0.648,0.758,0.042,0.93
+VDN,PBRS,environment reward,2,1300000,0.66,0.781,0.042,0.912
+VDN,PBRS,environment reward,2,1350000,0.67,0.781,0.048,0.91
+VDN,PBRS,environment reward,2,1400000,0.658,0.765,0.076,0.93
+VDN,PBRS,environment reward,2,1450000,0.598,0.726,0.048,0.926
+VDN,PBRS,environment reward,2,1500000,0.652,0.763,0.042,0.95
+VDN,PBRS,environment reward,2,1550000,0.658,0.781,0.052,0.936
+VDN,PBRS,environment reward,2,1600000,0.658,0.783,0.036,0.938
+VDN,PBRS,environment reward,2,1650000,0.618,0.756,0.038,0.958
+VDN,PBRS,environment reward,2,1700000,0.642,0.764,0.048,0.938
+VDN,PBRS,environment reward,2,1750000,0.6,0.745,0.054,0.922
+VDN,PBRS,environment reward,2,1800000,0.616,0.74,0.06,0.96
+VDN,PBRS,environment reward,2,1850000,0.622,0.754,0.044,0.96
+VDN,PBRS,environment reward,2,1900000,0.662,0.767,0.058,0.958
+VDN,PBRS,environment reward,2,1950000,0.632,0.749,0.052,0.95
+VDN,PBRS,environment reward,2,2000000,0.608,0.734,0.078,0.934
 VDN,PBRS,joint exit only,0,50000,0.0,0.027,0.004,0.0
 VDN,PBRS,joint exit only,0,100000,0.0,0.007,0.014,0.0
 VDN,PBRS,joint exit only,0,150000,0.0,0.004,0.014,0.0
@@ -1599,6 +2359,46 @@ VDN,PBRS,joint exit only,1,1850000,0.42,0.59,0.156,0.828
 VDN,PBRS,joint exit only,1,1900000,0.374,0.557,0.168,0.856
 VDN,PBRS,joint exit only,1,1950000,0.364,0.533,0.164,0.838
 VDN,PBRS,joint exit only,1,2000000,0.34,0.539,0.19,0.826
+VDN,PBRS,joint exit only,2,50000,0.0,0.065,0.026,0.0
+VDN,PBRS,joint exit only,2,100000,0.0,0.051,0.02,0.0
+VDN,PBRS,joint exit only,2,150000,0.0,0.002,0.028,0.0
+VDN,PBRS,joint exit only,2,200000,0.0,0.004,0.06,0.0
+VDN,PBRS,joint exit only,2,250000,0.0,0.042,0.236,0.0
+VDN,PBRS,joint exit only,2,300000,0.0,0.065,0.336,0.0
+VDN,PBRS,joint exit only,2,350000,0.004,0.097,0.41,0.006
+VDN,PBRS,joint exit only,2,400000,0.0,0.098,0.484,0.01
+VDN,PBRS,joint exit only,2,450000,0.002,0.103,0.336,0.006
+VDN,PBRS,joint exit only,2,500000,0.008,0.1,0.314,0.006
+VDN,PBRS,joint exit only,2,550000,0.008,0.142,0.384,0.012
+VDN,PBRS,joint exit only,2,600000,0.018,0.179,0.362,0.016
+VDN,PBRS,joint exit only,2,650000,0.034,0.203,0.466,0.046
+VDN,PBRS,joint exit only,2,700000,0.056,0.244,0.46,0.064
+VDN,PBRS,joint exit only,2,750000,0.064,0.245,0.414,0.102
+VDN,PBRS,joint exit only,2,800000,0.098,0.327,0.472,0.158
+VDN,PBRS,joint exit only,2,850000,0.18,0.413,0.41,0.264
+VDN,PBRS,joint exit only,2,900000,0.22,0.452,0.372,0.384
+VDN,PBRS,joint exit only,2,950000,0.306,0.518,0.358,0.536
+VDN,PBRS,joint exit only,2,1000000,0.366,0.556,0.32,0.64
+VDN,PBRS,joint exit only,2,1050000,0.422,0.606,0.29,0.736
+VDN,PBRS,joint exit only,2,1100000,0.432,0.618,0.258,0.764
+VDN,PBRS,joint exit only,2,1150000,0.46,0.626,0.292,0.808
+VDN,PBRS,joint exit only,2,1200000,0.464,0.637,0.262,0.834
+VDN,PBRS,joint exit only,2,1250000,0.46,0.644,0.202,0.854
+VDN,PBRS,joint exit only,2,1300000,0.46,0.641,0.236,0.852
+VDN,PBRS,joint exit only,2,1350000,0.458,0.636,0.282,0.876
+VDN,PBRS,joint exit only,2,1400000,0.452,0.607,0.278,0.868
+VDN,PBRS,joint exit only,2,1450000,0.472,0.633,0.266,0.86
+VDN,PBRS,joint exit only,2,1500000,0.464,0.642,0.25,0.886
+VDN,PBRS,joint exit only,2,1550000,0.49,0.651,0.2,0.898
+VDN,PBRS,joint exit only,2,1600000,0.482,0.655,0.202,0.898
+VDN,PBRS,joint exit only,2,1650000,0.484,0.641,0.22,0.912
+VDN,PBRS,joint exit only,2,1700000,0.444,0.615,0.25,0.904
+VDN,PBRS,joint exit only,2,1750000,0.486,0.648,0.212,0.898
+VDN,PBRS,joint exit only,2,1800000,0.464,0.628,0.228,0.9
+VDN,PBRS,joint exit only,2,1850000,0.448,0.598,0.264,0.902
+VDN,PBRS,joint exit only,2,1900000,0.496,0.658,0.18,0.902
+VDN,PBRS,joint exit only,2,1950000,0.456,0.617,0.234,0.874
+VDN,PBRS,joint exit only,2,2000000,0.492,0.639,0.198,0.898
 VDN,T* shaping,environment reward,0,50000,0.0,0.0,0.006,0.0
 VDN,T* shaping,environment reward,0,100000,0.0,0.001,0.018,0.0
 VDN,T* shaping,environment reward,0,150000,0.0,0.0,0.064,0.0
@@ -1679,6 +2479,46 @@ VDN,T* shaping,environment reward,1,1850000,0.446,0.542,0.04,0.922
 VDN,T* shaping,environment reward,1,1900000,0.454,0.546,0.044,0.934
 VDN,T* shaping,environment reward,1,1950000,0.456,0.551,0.028,0.914
 VDN,T* shaping,environment reward,1,2000000,0.436,0.542,0.022,0.876
+VDN,T* shaping,environment reward,2,50000,0.0,0.007,0.026,0.0
+VDN,T* shaping,environment reward,2,100000,0.0,0.0,0.018,0.0
+VDN,T* shaping,environment reward,2,150000,0.0,0.003,0.032,0.0
+VDN,T* shaping,environment reward,2,200000,0.0,0.002,0.034,0.0
+VDN,T* shaping,environment reward,2,250000,0.0,0.001,0.018,0.0
+VDN,T* shaping,environment reward,2,300000,0.0,0.012,0.034,0.0
+VDN,T* shaping,environment reward,2,350000,0.006,0.048,0.022,0.0
+VDN,T* shaping,environment reward,2,400000,0.028,0.143,0.042,0.054
+VDN,T* shaping,environment reward,2,450000,0.148,0.292,0.012,0.22
+VDN,T* shaping,environment reward,2,500000,0.36,0.491,0.028,0.496
+VDN,T* shaping,environment reward,2,550000,0.416,0.522,0.028,0.632
+VDN,T* shaping,environment reward,2,600000,0.486,0.571,0.072,0.738
+VDN,T* shaping,environment reward,2,650000,0.524,0.61,0.04,0.814
+VDN,T* shaping,environment reward,2,700000,0.588,0.678,0.038,0.862
+VDN,T* shaping,environment reward,2,750000,0.594,0.673,0.042,0.856
+VDN,T* shaping,environment reward,2,800000,0.602,0.684,0.032,0.888
+VDN,T* shaping,environment reward,2,850000,0.654,0.728,0.048,0.916
+VDN,T* shaping,environment reward,2,900000,0.642,0.711,0.028,0.926
+VDN,T* shaping,environment reward,2,950000,0.634,0.705,0.042,0.936
+VDN,T* shaping,environment reward,2,1000000,0.662,0.72,0.036,0.944
+VDN,T* shaping,environment reward,2,1050000,0.678,0.739,0.032,0.95
+VDN,T* shaping,environment reward,2,1100000,0.65,0.72,0.07,0.946
+VDN,T* shaping,environment reward,2,1150000,0.656,0.732,0.042,0.948
+VDN,T* shaping,environment reward,2,1200000,0.606,0.673,0.04,0.944
+VDN,T* shaping,environment reward,2,1250000,0.65,0.731,0.032,0.964
+VDN,T* shaping,environment reward,2,1300000,0.608,0.689,0.06,0.904
+VDN,T* shaping,environment reward,2,1350000,0.682,0.742,0.038,0.958
+VDN,T* shaping,environment reward,2,1400000,0.662,0.728,0.05,0.958
+VDN,T* shaping,environment reward,2,1450000,0.648,0.726,0.032,0.942
+VDN,T* shaping,environment reward,2,1500000,0.654,0.722,0.036,0.972
+VDN,T* shaping,environment reward,2,1550000,0.644,0.726,0.04,0.948
+VDN,T* shaping,environment reward,2,1600000,0.654,0.724,0.024,0.956
+VDN,T* shaping,environment reward,2,1650000,0.658,0.729,0.024,0.968
+VDN,T* shaping,environment reward,2,1700000,0.682,0.748,0.03,0.938
+VDN,T* shaping,environment reward,2,1750000,0.656,0.731,0.024,0.966
+VDN,T* shaping,environment reward,2,1800000,0.67,0.733,0.018,0.964
+VDN,T* shaping,environment reward,2,1850000,0.634,0.712,0.022,0.966
+VDN,T* shaping,environment reward,2,1900000,0.656,0.728,0.024,0.96
+VDN,T* shaping,environment reward,2,1950000,0.656,0.724,0.02,0.956
+VDN,T* shaping,environment reward,2,2000000,0.676,0.751,0.03,0.97
 VDN,T* shaping,joint exit only,0,50000,0.0,0.004,0.028,0.0
 VDN,T* shaping,joint exit only,0,100000,0.0,0.001,0.04,0.0
 VDN,T* shaping,joint exit only,0,150000,0.0,0.0,0.038,0.0
@@ -1759,6 +2599,46 @@ VDN,T* shaping,joint exit only,1,1850000,0.418,0.491,0.094,0.906
 VDN,T* shaping,joint exit only,1,1900000,0.404,0.462,0.094,0.926
 VDN,T* shaping,joint exit only,1,1950000,0.418,0.478,0.11,0.898
 VDN,T* shaping,joint exit only,1,2000000,0.418,0.477,0.098,0.906
+VDN,T* shaping,joint exit only,2,50000,0.0,0.004,0.012,0.0
+VDN,T* shaping,joint exit only,2,100000,0.0,0.001,0.018,0.0
+VDN,T* shaping,joint exit only,2,150000,0.0,0.0,0.016,0.0
+VDN,T* shaping,joint exit only,2,200000,0.0,0.0,0.036,0.0
+VDN,T* shaping,joint exit only,2,250000,0.0,0.0,0.106,0.0
+VDN,T* shaping,joint exit only,2,300000,0.0,0.001,0.106,0.0
+VDN,T* shaping,joint exit only,2,350000,0.0,0.003,0.092,0.0
+VDN,T* shaping,joint exit only,2,400000,0.0,0.01,0.182,0.002
+VDN,T* shaping,joint exit only,2,450000,0.0,0.018,0.252,0.0
+VDN,T* shaping,joint exit only,2,500000,0.002,0.024,0.258,0.004
+VDN,T* shaping,joint exit only,2,550000,0.004,0.038,0.242,0.002
+VDN,T* shaping,joint exit only,2,600000,0.008,0.066,0.176,0.024
+VDN,T* shaping,joint exit only,2,650000,0.054,0.157,0.216,0.1
+VDN,T* shaping,joint exit only,2,700000,0.114,0.244,0.2,0.234
+VDN,T* shaping,joint exit only,2,750000,0.18,0.331,0.154,0.356
+VDN,T* shaping,joint exit only,2,800000,0.278,0.41,0.146,0.572
+VDN,T* shaping,joint exit only,2,850000,0.324,0.449,0.116,0.646
+VDN,T* shaping,joint exit only,2,900000,0.396,0.496,0.116,0.748
+VDN,T* shaping,joint exit only,2,950000,0.432,0.54,0.126,0.782
+VDN,T* shaping,joint exit only,2,1000000,0.404,0.497,0.132,0.818
+VDN,T* shaping,joint exit only,2,1050000,0.452,0.545,0.116,0.882
+VDN,T* shaping,joint exit only,2,1100000,0.42,0.508,0.096,0.9
+VDN,T* shaping,joint exit only,2,1150000,0.432,0.521,0.092,0.876
+VDN,T* shaping,joint exit only,2,1200000,0.456,0.55,0.088,0.916
+VDN,T* shaping,joint exit only,2,1250000,0.426,0.52,0.1,0.918
+VDN,T* shaping,joint exit only,2,1300000,0.42,0.524,0.096,0.914
+VDN,T* shaping,joint exit only,2,1350000,0.422,0.531,0.082,0.92
+VDN,T* shaping,joint exit only,2,1400000,0.44,0.544,0.08,0.884
+VDN,T* shaping,joint exit only,2,1450000,0.428,0.528,0.09,0.9
+VDN,T* shaping,joint exit only,2,1500000,0.454,0.55,0.106,0.95
+VDN,T* shaping,joint exit only,2,1550000,0.446,0.552,0.096,0.944
+VDN,T* shaping,joint exit only,2,1600000,0.432,0.532,0.08,0.932
+VDN,T* shaping,joint exit only,2,1650000,0.462,0.537,0.084,0.932
+VDN,T* shaping,joint exit only,2,1700000,0.434,0.521,0.098,0.914
+VDN,T* shaping,joint exit only,2,1750000,0.436,0.533,0.102,0.93
+VDN,T* shaping,joint exit only,2,1800000,0.528,0.597,0.072,0.948
+VDN,T* shaping,joint exit only,2,1850000,0.464,0.561,0.078,0.924
+VDN,T* shaping,joint exit only,2,1900000,0.44,0.542,0.074,0.934
+VDN,T* shaping,joint exit only,2,1950000,0.454,0.555,0.084,0.946
+VDN,T* shaping,joint exit only,2,2000000,0.468,0.557,0.086,0.938
 VDN,cooperation bonus,environment reward,0,50000,0.0,0.145,0.004,0.0
 VDN,cooperation bonus,environment reward,0,100000,0.0,0.116,0.0,0.0
 VDN,cooperation bonus,environment reward,0,150000,0.0,0.263,0.028,0.0
@@ -1839,6 +2719,46 @@ VDN,cooperation bonus,environment reward,1,1850000,0.564,0.68,0.044,0.908
 VDN,cooperation bonus,environment reward,1,1900000,0.566,0.702,0.04,0.926
 VDN,cooperation bonus,environment reward,1,1950000,0.524,0.667,0.048,0.902
 VDN,cooperation bonus,environment reward,1,2000000,0.528,0.672,0.06,0.9
+VDN,cooperation bonus,environment reward,2,50000,0.0,0.152,0.016,0.002
+VDN,cooperation bonus,environment reward,2,100000,0.0,0.107,0.008,0.0
+VDN,cooperation bonus,environment reward,2,150000,0.0,0.21,0.02,0.0
+VDN,cooperation bonus,environment reward,2,200000,0.002,0.317,0.02,0.0
+VDN,cooperation bonus,environment reward,2,250000,0.002,0.411,0.032,0.004
+VDN,cooperation bonus,environment reward,2,300000,0.004,0.436,0.026,0.006
+VDN,cooperation bonus,environment reward,2,350000,0.002,0.432,0.02,0.008
+VDN,cooperation bonus,environment reward,2,400000,0.012,0.424,0.014,0.022
+VDN,cooperation bonus,environment reward,2,450000,0.036,0.454,0.018,0.078
+VDN,cooperation bonus,environment reward,2,500000,0.052,0.441,0.044,0.126
+VDN,cooperation bonus,environment reward,2,550000,0.106,0.463,0.07,0.166
+VDN,cooperation bonus,environment reward,2,600000,0.136,0.494,0.044,0.222
+VDN,cooperation bonus,environment reward,2,650000,0.188,0.523,0.048,0.274
+VDN,cooperation bonus,environment reward,2,700000,0.206,0.529,0.054,0.346
+VDN,cooperation bonus,environment reward,2,750000,0.228,0.545,0.04,0.384
+VDN,cooperation bonus,environment reward,2,800000,0.232,0.544,0.048,0.382
+VDN,cooperation bonus,environment reward,2,850000,0.27,0.534,0.058,0.456
+VDN,cooperation bonus,environment reward,2,900000,0.392,0.618,0.034,0.572
+VDN,cooperation bonus,environment reward,2,950000,0.422,0.622,0.032,0.626
+VDN,cooperation bonus,environment reward,2,1000000,0.486,0.68,0.036,0.694
+VDN,cooperation bonus,environment reward,2,1050000,0.482,0.663,0.05,0.716
+VDN,cooperation bonus,environment reward,2,1100000,0.534,0.701,0.034,0.764
+VDN,cooperation bonus,environment reward,2,1150000,0.522,0.679,0.056,0.808
+VDN,cooperation bonus,environment reward,2,1200000,0.546,0.691,0.062,0.83
+VDN,cooperation bonus,environment reward,2,1250000,0.582,0.72,0.028,0.84
+VDN,cooperation bonus,environment reward,2,1300000,0.594,0.734,0.044,0.852
+VDN,cooperation bonus,environment reward,2,1350000,0.584,0.718,0.062,0.862
+VDN,cooperation bonus,environment reward,2,1400000,0.598,0.721,0.056,0.87
+VDN,cooperation bonus,environment reward,2,1450000,0.624,0.76,0.04,0.904
+VDN,cooperation bonus,environment reward,2,1500000,0.634,0.768,0.038,0.902
+VDN,cooperation bonus,environment reward,2,1550000,0.64,0.759,0.058,0.89
+VDN,cooperation bonus,environment reward,2,1600000,0.644,0.763,0.034,0.898
+VDN,cooperation bonus,environment reward,2,1650000,0.644,0.753,0.042,0.926
+VDN,cooperation bonus,environment reward,2,1700000,0.656,0.778,0.016,0.908
+VDN,cooperation bonus,environment reward,2,1750000,0.612,0.732,0.038,0.894
+VDN,cooperation bonus,environment reward,2,1800000,0.64,0.77,0.034,0.908
+VDN,cooperation bonus,environment reward,2,1850000,0.642,0.768,0.034,0.926
+VDN,cooperation bonus,environment reward,2,1900000,0.658,0.766,0.042,0.944
+VDN,cooperation bonus,environment reward,2,1950000,0.632,0.757,0.064,0.906
+VDN,cooperation bonus,environment reward,2,2000000,0.67,0.767,0.034,0.934
 VDN,cooperation bonus,joint exit only,0,50000,0.0,0.106,0.03,0.0
 VDN,cooperation bonus,joint exit only,0,100000,0.0,0.0,0.032,0.0
 VDN,cooperation bonus,joint exit only,0,150000,0.0,0.001,0.018,0.0
@@ -1919,6 +2839,46 @@ VDN,cooperation bonus,joint exit only,1,1850000,0.478,0.602,0.146,0.9
 VDN,cooperation bonus,joint exit only,1,1900000,0.444,0.588,0.184,0.898
 VDN,cooperation bonus,joint exit only,1,1950000,0.476,0.619,0.118,0.892
 VDN,cooperation bonus,joint exit only,1,2000000,0.442,0.571,0.15,0.9
+VDN,cooperation bonus,joint exit only,2,50000,0.0,0.017,0.004,0.0
+VDN,cooperation bonus,joint exit only,2,100000,0.0,0.004,0.002,0.0
+VDN,cooperation bonus,joint exit only,2,150000,0.0,0.014,0.008,0.0
+VDN,cooperation bonus,joint exit only,2,200000,0.0,0.039,0.084,0.0
+VDN,cooperation bonus,joint exit only,2,250000,0.0,0.028,0.068,0.0
+VDN,cooperation bonus,joint exit only,2,300000,0.002,0.082,0.146,0.002
+VDN,cooperation bonus,joint exit only,2,350000,0.002,0.091,0.09,0.002
+VDN,cooperation bonus,joint exit only,2,400000,0.004,0.092,0.164,0.002
+VDN,cooperation bonus,joint exit only,2,450000,0.016,0.159,0.24,0.016
+VDN,cooperation bonus,joint exit only,2,500000,0.076,0.27,0.294,0.084
+VDN,cooperation bonus,joint exit only,2,550000,0.274,0.504,0.222,0.356
+VDN,cooperation bonus,joint exit only,2,600000,0.452,0.661,0.144,0.582
+VDN,cooperation bonus,joint exit only,2,650000,0.562,0.712,0.144,0.764
+VDN,cooperation bonus,joint exit only,2,700000,0.584,0.725,0.132,0.848
+VDN,cooperation bonus,joint exit only,2,750000,0.592,0.731,0.138,0.846
+VDN,cooperation bonus,joint exit only,2,800000,0.59,0.737,0.12,0.85
+VDN,cooperation bonus,joint exit only,2,850000,0.568,0.714,0.154,0.902
+VDN,cooperation bonus,joint exit only,2,900000,0.568,0.71,0.156,0.916
+VDN,cooperation bonus,joint exit only,2,950000,0.54,0.679,0.142,0.878
+VDN,cooperation bonus,joint exit only,2,1000000,0.542,0.698,0.134,0.912
+VDN,cooperation bonus,joint exit only,2,1050000,0.546,0.698,0.134,0.91
+VDN,cooperation bonus,joint exit only,2,1100000,0.53,0.671,0.164,0.924
+VDN,cooperation bonus,joint exit only,2,1150000,0.546,0.682,0.154,0.928
+VDN,cooperation bonus,joint exit only,2,1200000,0.552,0.684,0.136,0.924
+VDN,cooperation bonus,joint exit only,2,1250000,0.534,0.664,0.138,0.928
+VDN,cooperation bonus,joint exit only,2,1300000,0.55,0.675,0.134,0.904
+VDN,cooperation bonus,joint exit only,2,1350000,0.576,0.689,0.15,0.916
+VDN,cooperation bonus,joint exit only,2,1400000,0.542,0.67,0.116,0.922
+VDN,cooperation bonus,joint exit only,2,1450000,0.584,0.707,0.124,0.928
+VDN,cooperation bonus,joint exit only,2,1500000,0.536,0.684,0.13,0.934
+VDN,cooperation bonus,joint exit only,2,1550000,0.528,0.656,0.14,0.916
+VDN,cooperation bonus,joint exit only,2,1600000,0.522,0.655,0.188,0.924
+VDN,cooperation bonus,joint exit only,2,1650000,0.578,0.695,0.098,0.932
+VDN,cooperation bonus,joint exit only,2,1700000,0.582,0.7,0.116,0.902
+VDN,cooperation bonus,joint exit only,2,1750000,0.536,0.667,0.158,0.928
+VDN,cooperation bonus,joint exit only,2,1800000,0.512,0.641,0.18,0.91
+VDN,cooperation bonus,joint exit only,2,1850000,0.55,0.674,0.164,0.932
+VDN,cooperation bonus,joint exit only,2,1900000,0.546,0.68,0.12,0.934
+VDN,cooperation bonus,joint exit only,2,1950000,0.55,0.678,0.142,0.902
+VDN,cooperation bonus,joint exit only,2,2000000,0.552,0.69,0.132,0.924
 VDN,crossings potential,environment reward,0,50000,0.0,0.117,0.004,0.0
 VDN,crossings potential,environment reward,0,100000,0.0,0.124,0.002,0.0
 VDN,crossings potential,environment reward,0,150000,0.0,0.323,0.006,0.0
@@ -1999,6 +2959,46 @@ VDN,crossings potential,environment reward,1,1850000,0.594,0.697,0.016,0.926
 VDN,crossings potential,environment reward,1,1900000,0.598,0.714,0.032,0.906
 VDN,crossings potential,environment reward,1,1950000,0.616,0.711,0.022,0.916
 VDN,crossings potential,environment reward,1,2000000,0.614,0.716,0.014,0.926
+VDN,crossings potential,environment reward,2,50000,0.0,0.092,0.028,0.0
+VDN,crossings potential,environment reward,2,100000,0.0,0.14,0.016,0.0
+VDN,crossings potential,environment reward,2,150000,0.002,0.276,0.008,0.0
+VDN,crossings potential,environment reward,2,200000,0.0,0.359,0.012,0.004
+VDN,crossings potential,environment reward,2,250000,0.0,0.427,0.024,0.002
+VDN,crossings potential,environment reward,2,300000,0.0,0.442,0.032,0.006
+VDN,crossings potential,environment reward,2,350000,0.008,0.434,0.038,0.002
+VDN,crossings potential,environment reward,2,400000,0.008,0.426,0.018,0.01
+VDN,crossings potential,environment reward,2,450000,0.018,0.443,0.02,0.036
+VDN,crossings potential,environment reward,2,500000,0.04,0.44,0.03,0.09
+VDN,crossings potential,environment reward,2,550000,0.088,0.458,0.052,0.142
+VDN,crossings potential,environment reward,2,600000,0.114,0.465,0.084,0.202
+VDN,crossings potential,environment reward,2,650000,0.152,0.482,0.072,0.252
+VDN,crossings potential,environment reward,2,700000,0.206,0.516,0.042,0.314
+VDN,crossings potential,environment reward,2,750000,0.286,0.546,0.056,0.438
+VDN,crossings potential,environment reward,2,800000,0.346,0.564,0.048,0.514
+VDN,crossings potential,environment reward,2,850000,0.436,0.642,0.04,0.606
+VDN,crossings potential,environment reward,2,900000,0.474,0.654,0.032,0.672
+VDN,crossings potential,environment reward,2,950000,0.522,0.69,0.026,0.724
+VDN,crossings potential,environment reward,2,1000000,0.58,0.714,0.03,0.802
+VDN,crossings potential,environment reward,2,1050000,0.586,0.722,0.028,0.808
+VDN,crossings potential,environment reward,2,1100000,0.578,0.709,0.036,0.834
+VDN,crossings potential,environment reward,2,1150000,0.546,0.69,0.046,0.836
+VDN,crossings potential,environment reward,2,1200000,0.578,0.712,0.032,0.874
+VDN,crossings potential,environment reward,2,1250000,0.618,0.734,0.034,0.868
+VDN,crossings potential,environment reward,2,1300000,0.598,0.724,0.048,0.88
+VDN,crossings potential,environment reward,2,1350000,0.592,0.723,0.042,0.9
+VDN,crossings potential,environment reward,2,1400000,0.596,0.729,0.03,0.9
+VDN,crossings potential,environment reward,2,1450000,0.646,0.754,0.024,0.914
+VDN,crossings potential,environment reward,2,1500000,0.58,0.715,0.03,0.906
+VDN,crossings potential,environment reward,2,1550000,0.622,0.746,0.018,0.898
+VDN,crossings potential,environment reward,2,1600000,0.68,0.769,0.032,0.928
+VDN,crossings potential,environment reward,2,1650000,0.688,0.788,0.038,0.902
+VDN,crossings potential,environment reward,2,1700000,0.618,0.723,0.05,0.92
+VDN,crossings potential,environment reward,2,1750000,0.676,0.764,0.036,0.936
+VDN,crossings potential,environment reward,2,1800000,0.644,0.748,0.032,0.926
+VDN,crossings potential,environment reward,2,1850000,0.69,0.784,0.026,0.952
+VDN,crossings potential,environment reward,2,1900000,0.676,0.766,0.026,0.958
+VDN,crossings potential,environment reward,2,1950000,0.688,0.78,0.03,0.94
+VDN,crossings potential,environment reward,2,2000000,0.67,0.766,0.036,0.94
 VDN,crossings potential,joint exit only,0,50000,0.0,0.115,0.216,0.0
 VDN,crossings potential,joint exit only,0,100000,0.0,0.007,0.036,0.0
 VDN,crossings potential,joint exit only,0,150000,0.0,0.0,0.028,0.0
@@ -2079,6 +3079,46 @@ VDN,crossings potential,joint exit only,1,1850000,0.642,0.723,0.052,0.924
 VDN,crossings potential,joint exit only,1,1900000,0.648,0.729,0.03,0.956
 VDN,crossings potential,joint exit only,1,1950000,0.654,0.731,0.034,0.96
 VDN,crossings potential,joint exit only,1,2000000,0.62,0.715,0.028,0.946
+VDN,crossings potential,joint exit only,2,50000,0.0,0.021,0.006,0.0
+VDN,crossings potential,joint exit only,2,100000,0.0,0.017,0.0,0.0
+VDN,crossings potential,joint exit only,2,150000,0.0,0.015,0.0,0.0
+VDN,crossings potential,joint exit only,2,200000,0.0,0.038,0.042,0.0
+VDN,crossings potential,joint exit only,2,250000,0.0,0.056,0.144,0.0
+VDN,crossings potential,joint exit only,2,300000,0.0,0.075,0.242,0.004
+VDN,crossings potential,joint exit only,2,350000,0.014,0.154,0.186,0.018
+VDN,crossings potential,joint exit only,2,400000,0.14,0.376,0.082,0.168
+VDN,crossings potential,joint exit only,2,450000,0.476,0.639,0.054,0.546
+VDN,crossings potential,joint exit only,2,500000,0.574,0.698,0.106,0.788
+VDN,crossings potential,joint exit only,2,550000,0.618,0.725,0.076,0.858
+VDN,crossings potential,joint exit only,2,600000,0.656,0.75,0.076,0.876
+VDN,crossings potential,joint exit only,2,650000,0.668,0.766,0.08,0.888
+VDN,crossings potential,joint exit only,2,700000,0.674,0.77,0.078,0.918
+VDN,crossings potential,joint exit only,2,750000,0.69,0.778,0.064,0.934
+VDN,crossings potential,joint exit only,2,800000,0.672,0.774,0.074,0.934
+VDN,crossings potential,joint exit only,2,850000,0.66,0.751,0.096,0.926
+VDN,crossings potential,joint exit only,2,900000,0.694,0.778,0.054,0.942
+VDN,crossings potential,joint exit only,2,950000,0.67,0.754,0.078,0.934
+VDN,crossings potential,joint exit only,2,1000000,0.706,0.794,0.074,0.946
+VDN,crossings potential,joint exit only,2,1050000,0.678,0.778,0.062,0.952
+VDN,crossings potential,joint exit only,2,1100000,0.662,0.757,0.06,0.952
+VDN,crossings potential,joint exit only,2,1150000,0.668,0.749,0.06,0.91
+VDN,crossings potential,joint exit only,2,1200000,0.654,0.758,0.056,0.936
+VDN,crossings potential,joint exit only,2,1250000,0.634,0.729,0.058,0.956
+VDN,crossings potential,joint exit only,2,1300000,0.636,0.725,0.064,0.936
+VDN,crossings potential,joint exit only,2,1350000,0.648,0.729,0.068,0.928
+VDN,crossings potential,joint exit only,2,1400000,0.644,0.738,0.074,0.944
+VDN,crossings potential,joint exit only,2,1450000,0.65,0.727,0.06,0.93
+VDN,crossings potential,joint exit only,2,1500000,0.634,0.726,0.052,0.914
+VDN,crossings potential,joint exit only,2,1550000,0.68,0.753,0.052,0.944
+VDN,crossings potential,joint exit only,2,1600000,0.702,0.777,0.054,0.966
+VDN,crossings potential,joint exit only,2,1650000,0.61,0.707,0.064,0.914
+VDN,crossings potential,joint exit only,2,1700000,0.656,0.722,0.074,0.954
+VDN,crossings potential,joint exit only,2,1750000,0.65,0.725,0.058,0.95
+VDN,crossings potential,joint exit only,2,1800000,0.614,0.711,0.044,0.944
+VDN,crossings potential,joint exit only,2,1850000,0.622,0.702,0.064,0.94
+VDN,crossings potential,joint exit only,2,1900000,0.714,0.781,0.048,0.958
+VDN,crossings potential,joint exit only,2,1950000,0.694,0.77,0.056,0.956
+VDN,crossings potential,joint exit only,2,2000000,0.662,0.747,0.068,0.938
 VDN,demonstration replay,environment reward,0,50000,0.0,0.005,0.034,0.0
 VDN,demonstration replay,environment reward,0,100000,0.0,0.004,0.06,0.0
 VDN,demonstration replay,environment reward,0,150000,0.0,0.004,0.094,0.0
@@ -2159,6 +3199,46 @@ VDN,demonstration replay,environment reward,1,1850000,0.0,0.002,0.112,0.0
 VDN,demonstration replay,environment reward,1,1900000,0.0,0.018,0.174,0.0
 VDN,demonstration replay,environment reward,1,1950000,0.0,0.022,0.214,0.0
 VDN,demonstration replay,environment reward,1,2000000,0.0,0.028,0.222,0.0
+VDN,demonstration replay,environment reward,2,50000,0.0,0.002,0.048,0.0
+VDN,demonstration replay,environment reward,2,100000,0.0,0.0,0.042,0.0
+VDN,demonstration replay,environment reward,2,150000,0.0,0.0,0.056,0.0
+VDN,demonstration replay,environment reward,2,200000,0.0,0.0,0.054,0.0
+VDN,demonstration replay,environment reward,2,250000,0.0,0.0,0.038,0.0
+VDN,demonstration replay,environment reward,2,300000,0.0,0.0,0.026,0.0
+VDN,demonstration replay,environment reward,2,350000,0.0,0.0,0.014,0.0
+VDN,demonstration replay,environment reward,2,400000,0.0,0.004,0.026,0.0
+VDN,demonstration replay,environment reward,2,450000,0.0,0.001,0.014,0.0
+VDN,demonstration replay,environment reward,2,500000,0.0,0.001,0.058,0.0
+VDN,demonstration replay,environment reward,2,550000,0.0,0.084,0.372,0.002
+VDN,demonstration replay,environment reward,2,600000,0.006,0.141,0.314,0.0
+VDN,demonstration replay,environment reward,2,650000,0.0,0.15,0.254,0.0
+VDN,demonstration replay,environment reward,2,700000,0.002,0.151,0.214,0.0
+VDN,demonstration replay,environment reward,2,750000,0.0,0.184,0.232,0.0
+VDN,demonstration replay,environment reward,2,800000,0.0,0.176,0.208,0.0
+VDN,demonstration replay,environment reward,2,850000,0.008,0.206,0.142,0.004
+VDN,demonstration replay,environment reward,2,900000,0.014,0.228,0.274,0.014
+VDN,demonstration replay,environment reward,2,950000,0.042,0.302,0.316,0.04
+VDN,demonstration replay,environment reward,2,1000000,0.042,0.302,0.25,0.044
+VDN,demonstration replay,environment reward,2,1050000,0.082,0.327,0.182,0.118
+VDN,demonstration replay,environment reward,2,1100000,0.096,0.354,0.254,0.136
+VDN,demonstration replay,environment reward,2,1150000,0.154,0.415,0.2,0.208
+VDN,demonstration replay,environment reward,2,1200000,0.09,0.355,0.256,0.19
+VDN,demonstration replay,environment reward,2,1250000,0.146,0.404,0.206,0.274
+VDN,demonstration replay,environment reward,2,1300000,0.214,0.444,0.196,0.404
+VDN,demonstration replay,environment reward,2,1350000,0.254,0.483,0.16,0.518
+VDN,demonstration replay,environment reward,2,1400000,0.29,0.507,0.14,0.574
+VDN,demonstration replay,environment reward,2,1450000,0.268,0.506,0.14,0.58
+VDN,demonstration replay,environment reward,2,1500000,0.308,0.524,0.124,0.664
+VDN,demonstration replay,environment reward,2,1550000,0.31,0.509,0.096,0.65
+VDN,demonstration replay,environment reward,2,1600000,0.37,0.554,0.088,0.792
+VDN,demonstration replay,environment reward,2,1650000,0.318,0.501,0.09,0.73
+VDN,demonstration replay,environment reward,2,1700000,0.368,0.543,0.078,0.806
+VDN,demonstration replay,environment reward,2,1750000,0.362,0.54,0.07,0.832
+VDN,demonstration replay,environment reward,2,1800000,0.348,0.526,0.066,0.84
+VDN,demonstration replay,environment reward,2,1850000,0.396,0.573,0.058,0.876
+VDN,demonstration replay,environment reward,2,1900000,0.412,0.569,0.052,0.89
+VDN,demonstration replay,environment reward,2,1950000,0.366,0.532,0.046,0.874
+VDN,demonstration replay,environment reward,2,2000000,0.402,0.576,0.056,0.886
 VDN,imitation only,environment reward,0,50000,0.13,0.38,0.416,0.206
 VDN,imitation only,environment reward,0,100000,0.176,0.378,0.418,0.592
 VDN,imitation only,environment reward,0,150000,0.196,0.377,0.426,0.968
@@ -2239,6 +3319,46 @@ VDN,imitation only,environment reward,1,1850000,0.19,0.43,0.332,1.0
 VDN,imitation only,environment reward,1,1900000,0.194,0.424,0.372,1.0
 VDN,imitation only,environment reward,1,1950000,0.19,0.423,0.374,1.0
 VDN,imitation only,environment reward,1,2000000,0.166,0.408,0.376,1.0
+VDN,imitation only,environment reward,2,50000,0.11,0.383,0.378,0.184
+VDN,imitation only,environment reward,2,100000,0.13,0.369,0.366,0.44
+VDN,imitation only,environment reward,2,150000,0.142,0.366,0.342,0.838
+VDN,imitation only,environment reward,2,200000,0.152,0.364,0.332,0.992
+VDN,imitation only,environment reward,2,250000,0.156,0.371,0.34,0.998
+VDN,imitation only,environment reward,2,300000,0.17,0.375,0.338,1.0
+VDN,imitation only,environment reward,2,350000,0.162,0.362,0.352,1.0
+VDN,imitation only,environment reward,2,400000,0.166,0.365,0.344,1.0
+VDN,imitation only,environment reward,2,450000,0.172,0.375,0.352,1.0
+VDN,imitation only,environment reward,2,500000,0.15,0.352,0.334,1.0
+VDN,imitation only,environment reward,2,550000,0.154,0.356,0.352,1.0
+VDN,imitation only,environment reward,2,600000,0.15,0.353,0.35,1.0
+VDN,imitation only,environment reward,2,650000,0.154,0.366,0.358,1.0
+VDN,imitation only,environment reward,2,700000,0.166,0.363,0.358,1.0
+VDN,imitation only,environment reward,2,750000,0.156,0.36,0.368,1.0
+VDN,imitation only,environment reward,2,800000,0.166,0.367,0.348,1.0
+VDN,imitation only,environment reward,2,850000,0.15,0.355,0.36,1.0
+VDN,imitation only,environment reward,2,900000,0.162,0.369,0.352,1.0
+VDN,imitation only,environment reward,2,950000,0.158,0.37,0.358,1.0
+VDN,imitation only,environment reward,2,1000000,0.166,0.364,0.336,1.0
+VDN,imitation only,environment reward,2,1050000,0.154,0.355,0.348,0.778
+VDN,imitation only,environment reward,2,1100000,0.15,0.352,0.352,1.0
+VDN,imitation only,environment reward,2,1150000,0.164,0.364,0.352,1.0
+VDN,imitation only,environment reward,2,1200000,0.17,0.371,0.348,1.0
+VDN,imitation only,environment reward,2,1250000,0.166,0.371,0.358,1.0
+VDN,imitation only,environment reward,2,1300000,0.16,0.362,0.36,1.0
+VDN,imitation only,environment reward,2,1350000,0.162,0.365,0.344,1.0
+VDN,imitation only,environment reward,2,1400000,0.154,0.369,0.34,1.0
+VDN,imitation only,environment reward,2,1450000,0.164,0.377,0.328,1.0
+VDN,imitation only,environment reward,2,1500000,0.168,0.373,0.324,1.0
+VDN,imitation only,environment reward,2,1550000,0.164,0.375,0.336,1.0
+VDN,imitation only,environment reward,2,1600000,0.17,0.377,0.352,1.0
+VDN,imitation only,environment reward,2,1650000,0.172,0.371,0.342,1.0
+VDN,imitation only,environment reward,2,1700000,0.168,0.374,0.346,1.0
+VDN,imitation only,environment reward,2,1750000,0.154,0.36,0.35,1.0
+VDN,imitation only,environment reward,2,1800000,0.162,0.365,0.35,1.0
+VDN,imitation only,environment reward,2,1850000,0.16,0.371,0.34,1.0
+VDN,imitation only,environment reward,2,1900000,0.164,0.378,0.328,1.0
+VDN,imitation only,environment reward,2,1950000,0.172,0.387,0.336,1.0
+VDN,imitation only,environment reward,2,2000000,0.158,0.363,0.338,1.0
 VDN,jump-start,environment reward,0,50000,0.0,0.027,0.008,0.0
 VDN,jump-start,environment reward,0,100000,0.0,0.023,0.0,0.0
 VDN,jump-start,environment reward,0,150000,0.0,0.017,0.0,0.0
@@ -2319,6 +3439,46 @@ VDN,jump-start,environment reward,1,1850000,0.588,0.713,0.038,0.842
 VDN,jump-start,environment reward,1,1900000,0.56,0.69,0.054,0.8
 VDN,jump-start,environment reward,1,1950000,0.566,0.712,0.04,0.818
 VDN,jump-start,environment reward,1,2000000,0.558,0.689,0.04,0.776
+VDN,jump-start,environment reward,2,50000,0.0,0.055,0.004,0.0
+VDN,jump-start,environment reward,2,100000,0.0,0.107,0.002,0.0
+VDN,jump-start,environment reward,2,150000,0.0,0.163,0.0,0.0
+VDN,jump-start,environment reward,2,200000,0.0,0.239,0.0,0.0
+VDN,jump-start,environment reward,2,250000,0.0,0.336,0.0,0.0
+VDN,jump-start,environment reward,2,300000,0.0,0.4,0.002,0.0
+VDN,jump-start,environment reward,2,350000,0.008,0.44,0.008,0.02
+VDN,jump-start,environment reward,2,400000,0.028,0.456,0.022,0.04
+VDN,jump-start,environment reward,2,450000,0.05,0.475,0.02,0.084
+VDN,jump-start,environment reward,2,500000,0.13,0.516,0.016,0.166
+VDN,jump-start,environment reward,2,550000,0.152,0.517,0.038,0.198
+VDN,jump-start,environment reward,2,600000,0.236,0.564,0.028,0.324
+VDN,jump-start,environment reward,2,650000,0.348,0.61,0.036,0.45
+VDN,jump-start,environment reward,2,700000,0.37,0.62,0.04,0.524
+VDN,jump-start,environment reward,2,750000,0.436,0.649,0.042,0.584
+VDN,jump-start,environment reward,2,800000,0.454,0.662,0.044,0.62
+VDN,jump-start,environment reward,2,850000,0.47,0.659,0.064,0.604
+VDN,jump-start,environment reward,2,900000,0.488,0.688,0.046,0.67
+VDN,jump-start,environment reward,2,950000,0.504,0.691,0.03,0.686
+VDN,jump-start,environment reward,2,1000000,0.514,0.68,0.044,0.68
+VDN,jump-start,environment reward,2,1050000,0.544,0.712,0.036,0.73
+VDN,jump-start,environment reward,2,1100000,0.534,0.709,0.016,0.72
+VDN,jump-start,environment reward,2,1150000,0.54,0.71,0.058,0.742
+VDN,jump-start,environment reward,2,1200000,0.536,0.701,0.02,0.732
+VDN,jump-start,environment reward,2,1250000,0.51,0.675,0.034,0.76
+VDN,jump-start,environment reward,2,1300000,0.572,0.73,0.046,0.772
+VDN,jump-start,environment reward,2,1350000,0.594,0.748,0.03,0.802
+VDN,jump-start,environment reward,2,1400000,0.542,0.698,0.038,0.762
+VDN,jump-start,environment reward,2,1450000,0.564,0.721,0.04,0.798
+VDN,jump-start,environment reward,2,1500000,0.574,0.732,0.024,0.814
+VDN,jump-start,environment reward,2,1550000,0.572,0.734,0.028,0.808
+VDN,jump-start,environment reward,2,1600000,0.556,0.697,0.016,0.816
+VDN,jump-start,environment reward,2,1650000,0.558,0.723,0.016,0.824
+VDN,jump-start,environment reward,2,1700000,0.632,0.757,0.018,0.82
+VDN,jump-start,environment reward,2,1750000,0.568,0.71,0.026,0.844
+VDN,jump-start,environment reward,2,1800000,0.584,0.731,0.016,0.82
+VDN,jump-start,environment reward,2,1850000,0.582,0.725,0.02,0.784
+VDN,jump-start,environment reward,2,1900000,0.596,0.737,0.024,0.836
+VDN,jump-start,environment reward,2,1950000,0.566,0.709,0.034,0.836
+VDN,jump-start,environment reward,2,2000000,0.55,0.691,0.016,0.816
 VDN,plain,environment reward,0,50000,0.0,0.127,0.002,0.0
 VDN,plain,environment reward,0,100000,0.0,0.093,0.006,0.0
 VDN,plain,environment reward,0,150000,0.0,0.301,0.01,0.0
@@ -2399,6 +3559,46 @@ VDN,plain,environment reward,1,1850000,0.514,0.66,0.032,0.878
 VDN,plain,environment reward,1,1900000,0.556,0.686,0.03,0.89
 VDN,plain,environment reward,1,1950000,0.58,0.711,0.024,0.898
 VDN,plain,environment reward,1,2000000,0.566,0.685,0.056,0.872
+VDN,plain,environment reward,2,50000,0.0,0.106,0.026,0.0
+VDN,plain,environment reward,2,100000,0.0,0.118,0.006,0.0
+VDN,plain,environment reward,2,150000,0.002,0.202,0.016,0.0
+VDN,plain,environment reward,2,200000,0.006,0.39,0.012,0.002
+VDN,plain,environment reward,2,250000,0.002,0.41,0.0,0.0
+VDN,plain,environment reward,2,300000,0.0,0.408,0.002,0.004
+VDN,plain,environment reward,2,350000,0.004,0.448,0.004,0.004
+VDN,plain,environment reward,2,400000,0.004,0.461,0.014,0.008
+VDN,plain,environment reward,2,450000,0.012,0.445,0.024,0.016
+VDN,plain,environment reward,2,500000,0.028,0.461,0.022,0.026
+VDN,plain,environment reward,2,550000,0.042,0.477,0.034,0.086
+VDN,plain,environment reward,2,600000,0.064,0.468,0.018,0.102
+VDN,plain,environment reward,2,650000,0.088,0.487,0.026,0.148
+VDN,plain,environment reward,2,700000,0.092,0.486,0.026,0.168
+VDN,plain,environment reward,2,750000,0.084,0.486,0.026,0.18
+VDN,plain,environment reward,2,800000,0.086,0.491,0.02,0.188
+VDN,plain,environment reward,2,850000,0.112,0.502,0.022,0.214
+VDN,plain,environment reward,2,900000,0.13,0.512,0.03,0.234
+VDN,plain,environment reward,2,950000,0.13,0.503,0.046,0.248
+VDN,plain,environment reward,2,1000000,0.148,0.497,0.034,0.31
+VDN,plain,environment reward,2,1050000,0.16,0.505,0.02,0.312
+VDN,plain,environment reward,2,1100000,0.166,0.509,0.026,0.368
+VDN,plain,environment reward,2,1150000,0.236,0.531,0.04,0.398
+VDN,plain,environment reward,2,1200000,0.226,0.54,0.018,0.412
+VDN,plain,environment reward,2,1250000,0.246,0.532,0.044,0.454
+VDN,plain,environment reward,2,1300000,0.298,0.577,0.03,0.52
+VDN,plain,environment reward,2,1350000,0.338,0.567,0.028,0.548
+VDN,plain,environment reward,2,1400000,0.356,0.579,0.026,0.584
+VDN,plain,environment reward,2,1450000,0.356,0.594,0.022,0.624
+VDN,plain,environment reward,2,1500000,0.378,0.599,0.032,0.67
+VDN,plain,environment reward,2,1550000,0.408,0.609,0.042,0.71
+VDN,plain,environment reward,2,1600000,0.424,0.622,0.018,0.764
+VDN,plain,environment reward,2,1650000,0.412,0.595,0.046,0.752
+VDN,plain,environment reward,2,1700000,0.494,0.655,0.028,0.77
+VDN,plain,environment reward,2,1750000,0.446,0.624,0.048,0.764
+VDN,plain,environment reward,2,1800000,0.486,0.657,0.034,0.776
+VDN,plain,environment reward,2,1850000,0.53,0.674,0.028,0.828
+VDN,plain,environment reward,2,1900000,0.554,0.705,0.036,0.842
+VDN,plain,environment reward,2,1950000,0.524,0.682,0.03,0.842
+VDN,plain,environment reward,2,2000000,0.554,0.693,0.024,0.854
 VDN,plain,joint exit only,0,50000,0.0,0.071,0.12,0.0
 VDN,plain,joint exit only,0,100000,0.0,0.104,0.01,0.0
 VDN,plain,joint exit only,0,150000,0.0,0.108,0.008,0.0
@@ -2479,6 +3679,46 @@ VDN,plain,joint exit only,1,1850000,0.0,0.026,0.166,0.0
 VDN,plain,joint exit only,1,1900000,0.0,0.033,0.242,0.0
 VDN,plain,joint exit only,1,1950000,0.0,0.043,0.214,0.0
 VDN,plain,joint exit only,1,2000000,0.0,0.031,0.288,0.0
+VDN,plain,joint exit only,2,50000,0.0,0.041,0.01,0.0
+VDN,plain,joint exit only,2,100000,0.0,0.01,0.004,0.0
+VDN,plain,joint exit only,2,150000,0.0,0.056,0.018,0.0
+VDN,plain,joint exit only,2,200000,0.0,0.085,0.02,0.0
+VDN,plain,joint exit only,2,250000,0.0,0.171,0.086,0.002
+VDN,plain,joint exit only,2,300000,0.0,0.11,0.098,0.002
+VDN,plain,joint exit only,2,350000,0.0,0.125,0.064,0.0
+VDN,plain,joint exit only,2,400000,0.0,0.155,0.048,0.004
+VDN,plain,joint exit only,2,450000,0.0,0.14,0.096,0.01
+VDN,plain,joint exit only,2,500000,0.006,0.111,0.188,0.004
+VDN,plain,joint exit only,2,550000,0.002,0.129,0.032,0.01
+VDN,plain,joint exit only,2,600000,0.004,0.153,0.076,0.014
+VDN,plain,joint exit only,2,650000,0.0,0.165,0.12,0.022
+VDN,plain,joint exit only,2,700000,0.002,0.116,0.13,0.014
+VDN,plain,joint exit only,2,750000,0.004,0.173,0.108,0.022
+VDN,plain,joint exit only,2,800000,0.01,0.153,0.108,0.034
+VDN,plain,joint exit only,2,850000,0.008,0.133,0.116,0.052
+VDN,plain,joint exit only,2,900000,0.01,0.108,0.086,0.062
+VDN,plain,joint exit only,2,950000,0.016,0.125,0.14,0.064
+VDN,plain,joint exit only,2,1000000,0.014,0.121,0.168,0.058
+VDN,plain,joint exit only,2,1050000,0.014,0.128,0.17,0.066
+VDN,plain,joint exit only,2,1100000,0.03,0.194,0.114,0.082
+VDN,plain,joint exit only,2,1150000,0.024,0.167,0.188,0.084
+VDN,plain,joint exit only,2,1200000,0.044,0.157,0.174,0.108
+VDN,plain,joint exit only,2,1250000,0.044,0.17,0.132,0.132
+VDN,plain,joint exit only,2,1300000,0.03,0.137,0.098,0.15
+VDN,plain,joint exit only,2,1350000,0.054,0.175,0.144,0.156
+VDN,plain,joint exit only,2,1400000,0.044,0.204,0.13,0.174
+VDN,plain,joint exit only,2,1450000,0.046,0.189,0.136,0.178
+VDN,plain,joint exit only,2,1500000,0.05,0.184,0.172,0.188
+VDN,plain,joint exit only,2,1550000,0.084,0.221,0.16,0.192
+VDN,plain,joint exit only,2,1600000,0.084,0.249,0.216,0.204
+VDN,plain,joint exit only,2,1650000,0.06,0.197,0.164,0.198
+VDN,plain,joint exit only,2,1700000,0.064,0.22,0.224,0.222
+VDN,plain,joint exit only,2,1750000,0.076,0.241,0.25,0.228
+VDN,plain,joint exit only,2,1800000,0.092,0.258,0.226,0.246
+VDN,plain,joint exit only,2,1850000,0.088,0.241,0.284,0.278
+VDN,plain,joint exit only,2,1900000,0.098,0.237,0.24,0.29
+VDN,plain,joint exit only,2,1950000,0.098,0.262,0.22,0.34
+VDN,plain,joint exit only,2,2000000,0.102,0.273,0.194,0.356
 VDN,"plain, dead-end termination",environment reward,0,50000,0.0,0.0,0.016,0.0
 VDN,"plain, dead-end termination",environment reward,0,100000,0.0,0.0,0.016,0.0
 VDN,"plain, dead-end termination",environment reward,0,150000,0.0,0.005,0.02,0.0
@@ -2559,6 +3799,46 @@ VDN,"plain, dead-end termination",environment reward,1,1850000,0.38,0.539,0.05,0
 VDN,"plain, dead-end termination",environment reward,1,1900000,0.41,0.548,0.058,0.83
 VDN,"plain, dead-end termination",environment reward,1,1950000,0.396,0.542,0.068,0.862
 VDN,"plain, dead-end termination",environment reward,1,2000000,0.412,0.558,0.068,0.838
+VDN,"plain, dead-end termination",environment reward,2,50000,0.0,0.0,0.03,0.0
+VDN,"plain, dead-end termination",environment reward,2,100000,0.0,0.0,0.012,0.0
+VDN,"plain, dead-end termination",environment reward,2,150000,0.0,0.01,0.0,0.0
+VDN,"plain, dead-end termination",environment reward,2,200000,0.0,0.037,0.0,0.0
+VDN,"plain, dead-end termination",environment reward,2,250000,0.0,0.036,0.006,0.0
+VDN,"plain, dead-end termination",environment reward,2,300000,0.0,0.043,0.0,0.0
+VDN,"plain, dead-end termination",environment reward,2,350000,0.0,0.052,0.0,0.0
+VDN,"plain, dead-end termination",environment reward,2,400000,0.0,0.029,0.0,0.0
+VDN,"plain, dead-end termination",environment reward,2,450000,0.004,0.048,0.014,0.006
+VDN,"plain, dead-end termination",environment reward,2,500000,0.012,0.072,0.032,0.026
+VDN,"plain, dead-end termination",environment reward,2,550000,0.018,0.09,0.022,0.046
+VDN,"plain, dead-end termination",environment reward,2,600000,0.02,0.107,0.02,0.058
+VDN,"plain, dead-end termination",environment reward,2,650000,0.028,0.101,0.026,0.094
+VDN,"plain, dead-end termination",environment reward,2,700000,0.07,0.215,0.028,0.13
+VDN,"plain, dead-end termination",environment reward,2,750000,0.074,0.245,0.052,0.148
+VDN,"plain, dead-end termination",environment reward,2,800000,0.082,0.237,0.032,0.168
+VDN,"plain, dead-end termination",environment reward,2,850000,0.084,0.267,0.042,0.21
+VDN,"plain, dead-end termination",environment reward,2,900000,0.112,0.296,0.038,0.252
+VDN,"plain, dead-end termination",environment reward,2,950000,0.14,0.3,0.038,0.3
+VDN,"plain, dead-end termination",environment reward,2,1000000,0.148,0.299,0.048,0.318
+VDN,"plain, dead-end termination",environment reward,2,1050000,0.148,0.311,0.056,0.384
+VDN,"plain, dead-end termination",environment reward,2,1100000,0.134,0.316,0.062,0.396
+VDN,"plain, dead-end termination",environment reward,2,1150000,0.172,0.339,0.064,0.444
+VDN,"plain, dead-end termination",environment reward,2,1200000,0.166,0.336,0.07,0.466
+VDN,"plain, dead-end termination",environment reward,2,1250000,0.182,0.354,0.062,0.488
+VDN,"plain, dead-end termination",environment reward,2,1300000,0.194,0.363,0.054,0.536
+VDN,"plain, dead-end termination",environment reward,2,1350000,0.232,0.413,0.072,0.562
+VDN,"plain, dead-end termination",environment reward,2,1400000,0.296,0.447,0.056,0.634
+VDN,"plain, dead-end termination",environment reward,2,1450000,0.286,0.471,0.05,0.674
+VDN,"plain, dead-end termination",environment reward,2,1500000,0.324,0.501,0.068,0.72
+VDN,"plain, dead-end termination",environment reward,2,1550000,0.302,0.478,0.074,0.752
+VDN,"plain, dead-end termination",environment reward,2,1600000,0.352,0.513,0.06,0.766
+VDN,"plain, dead-end termination",environment reward,2,1650000,0.366,0.524,0.072,0.798
+VDN,"plain, dead-end termination",environment reward,2,1700000,0.36,0.528,0.05,0.806
+VDN,"plain, dead-end termination",environment reward,2,1750000,0.404,0.559,0.062,0.818
+VDN,"plain, dead-end termination",environment reward,2,1800000,0.39,0.552,0.048,0.846
+VDN,"plain, dead-end termination",environment reward,2,1850000,0.432,0.573,0.07,0.886
+VDN,"plain, dead-end termination",environment reward,2,1900000,0.408,0.548,0.078,0.872
+VDN,"plain, dead-end termination",environment reward,2,1950000,0.438,0.582,0.044,0.846
+VDN,"plain, dead-end termination",environment reward,2,2000000,0.44,0.577,0.048,0.862
 VDN,reverse curriculum,environment reward,0,50000,0.0,0.073,0.014,0.0
 VDN,reverse curriculum,environment reward,0,100000,0.008,0.265,0.04,0.002
 VDN,reverse curriculum,environment reward,0,150000,0.0,0.394,0.014,0.0
@@ -2639,6 +3919,46 @@ VDN,reverse curriculum,environment reward,1,1850000,0.634,0.745,0.034,0.894
 VDN,reverse curriculum,environment reward,1,1900000,0.676,0.769,0.012,0.926
 VDN,reverse curriculum,environment reward,1,1950000,0.672,0.77,0.032,0.932
 VDN,reverse curriculum,environment reward,1,2000000,0.65,0.759,0.042,0.918
+VDN,reverse curriculum,environment reward,2,50000,0.0,0.025,0.02,0.0
+VDN,reverse curriculum,environment reward,2,100000,0.002,0.213,0.02,0.004
+VDN,reverse curriculum,environment reward,2,150000,0.0,0.339,0.006,0.002
+VDN,reverse curriculum,environment reward,2,200000,0.0,0.373,0.002,0.0
+VDN,reverse curriculum,environment reward,2,250000,0.0,0.426,0.002,0.0
+VDN,reverse curriculum,environment reward,2,300000,0.0,0.35,0.0,0.0
+VDN,reverse curriculum,environment reward,2,350000,0.012,0.368,0.006,0.01
+VDN,reverse curriculum,environment reward,2,400000,0.02,0.403,0.01,0.016
+VDN,reverse curriculum,environment reward,2,450000,0.072,0.434,0.012,0.108
+VDN,reverse curriculum,environment reward,2,500000,0.134,0.486,0.022,0.168
+VDN,reverse curriculum,environment reward,2,550000,0.18,0.483,0.028,0.274
+VDN,reverse curriculum,environment reward,2,600000,0.252,0.522,0.056,0.312
+VDN,reverse curriculum,environment reward,2,650000,0.31,0.557,0.022,0.414
+VDN,reverse curriculum,environment reward,2,700000,0.35,0.586,0.038,0.476
+VDN,reverse curriculum,environment reward,2,750000,0.412,0.614,0.02,0.558
+VDN,reverse curriculum,environment reward,2,800000,0.5,0.661,0.02,0.63
+VDN,reverse curriculum,environment reward,2,850000,0.508,0.664,0.028,0.666
+VDN,reverse curriculum,environment reward,2,900000,0.522,0.655,0.036,0.752
+VDN,reverse curriculum,environment reward,2,950000,0.554,0.698,0.032,0.77
+VDN,reverse curriculum,environment reward,2,1000000,0.548,0.7,0.04,0.802
+VDN,reverse curriculum,environment reward,2,1050000,0.568,0.706,0.022,0.83
+VDN,reverse curriculum,environment reward,2,1100000,0.578,0.709,0.032,0.832
+VDN,reverse curriculum,environment reward,2,1150000,0.556,0.7,0.046,0.826
+VDN,reverse curriculum,environment reward,2,1200000,0.606,0.743,0.048,0.862
+VDN,reverse curriculum,environment reward,2,1250000,0.578,0.709,0.024,0.888
+VDN,reverse curriculum,environment reward,2,1300000,0.614,0.756,0.026,0.882
+VDN,reverse curriculum,environment reward,2,1350000,0.626,0.743,0.014,0.89
+VDN,reverse curriculum,environment reward,2,1400000,0.6,0.725,0.036,0.89
+VDN,reverse curriculum,environment reward,2,1450000,0.612,0.742,0.022,0.888
+VDN,reverse curriculum,environment reward,2,1500000,0.614,0.726,0.028,0.884
+VDN,reverse curriculum,environment reward,2,1550000,0.604,0.716,0.034,0.884
+VDN,reverse curriculum,environment reward,2,1600000,0.616,0.739,0.036,0.896
+VDN,reverse curriculum,environment reward,2,1650000,0.604,0.722,0.03,0.918
+VDN,reverse curriculum,environment reward,2,1700000,0.652,0.756,0.026,0.898
+VDN,reverse curriculum,environment reward,2,1750000,0.64,0.755,0.022,0.912
+VDN,reverse curriculum,environment reward,2,1800000,0.634,0.748,0.03,0.942
+VDN,reverse curriculum,environment reward,2,1850000,0.624,0.731,0.032,0.932
+VDN,reverse curriculum,environment reward,2,1900000,0.664,0.762,0.018,0.92
+VDN,reverse curriculum,environment reward,2,1950000,0.668,0.77,0.028,0.93
+VDN,reverse curriculum,environment reward,2,2000000,0.67,0.765,0.024,0.912
 VDN,step penalty,environment reward,0,50000,0.002,0.146,0.018,0.0
 VDN,step penalty,environment reward,0,100000,0.002,0.23,0.012,0.0
 VDN,step penalty,environment reward,0,150000,0.0,0.349,0.014,0.0
@@ -2719,6 +4039,46 @@ VDN,step penalty,environment reward,1,1850000,0.522,0.666,0.05,0.892
 VDN,step penalty,environment reward,1,1900000,0.476,0.626,0.048,0.868
 VDN,step penalty,environment reward,1,1950000,0.532,0.665,0.076,0.878
 VDN,step penalty,environment reward,1,2000000,0.536,0.678,0.062,0.916
+VDN,step penalty,environment reward,2,50000,0.0,0.115,0.014,0.0
+VDN,step penalty,environment reward,2,100000,0.0,0.161,0.026,0.004
+VDN,step penalty,environment reward,2,150000,0.0,0.309,0.014,0.002
+VDN,step penalty,environment reward,2,200000,0.0,0.41,0.014,0.0
+VDN,step penalty,environment reward,2,250000,0.0,0.384,0.004,0.002
+VDN,step penalty,environment reward,2,300000,0.002,0.412,0.008,0.0
+VDN,step penalty,environment reward,2,350000,0.004,0.418,0.006,0.002
+VDN,step penalty,environment reward,2,400000,0.006,0.436,0.018,0.004
+VDN,step penalty,environment reward,2,450000,0.0,0.455,0.012,0.008
+VDN,step penalty,environment reward,2,500000,0.002,0.465,0.01,0.014
+VDN,step penalty,environment reward,2,550000,0.01,0.465,0.022,0.02
+VDN,step penalty,environment reward,2,600000,0.016,0.409,0.022,0.034
+VDN,step penalty,environment reward,2,650000,0.04,0.433,0.018,0.088
+VDN,step penalty,environment reward,2,700000,0.052,0.46,0.02,0.132
+VDN,step penalty,environment reward,2,750000,0.08,0.427,0.026,0.138
+VDN,step penalty,environment reward,2,800000,0.144,0.468,0.018,0.212
+VDN,step penalty,environment reward,2,850000,0.162,0.492,0.02,0.234
+VDN,step penalty,environment reward,2,900000,0.178,0.521,0.028,0.282
+VDN,step penalty,environment reward,2,950000,0.182,0.513,0.032,0.298
+VDN,step penalty,environment reward,2,1000000,0.21,0.514,0.02,0.334
+VDN,step penalty,environment reward,2,1050000,0.23,0.522,0.036,0.35
+VDN,step penalty,environment reward,2,1100000,0.296,0.551,0.036,0.426
+VDN,step penalty,environment reward,2,1150000,0.302,0.548,0.04,0.492
+VDN,step penalty,environment reward,2,1200000,0.364,0.587,0.042,0.58
+VDN,step penalty,environment reward,2,1250000,0.45,0.645,0.032,0.626
+VDN,step penalty,environment reward,2,1300000,0.454,0.628,0.042,0.694
+VDN,step penalty,environment reward,2,1350000,0.456,0.621,0.042,0.702
+VDN,step penalty,environment reward,2,1400000,0.498,0.648,0.022,0.754
+VDN,step penalty,environment reward,2,1450000,0.504,0.674,0.026,0.778
+VDN,step penalty,environment reward,2,1500000,0.54,0.685,0.028,0.792
+VDN,step penalty,environment reward,2,1550000,0.534,0.681,0.048,0.798
+VDN,step penalty,environment reward,2,1600000,0.568,0.704,0.05,0.846
+VDN,step penalty,environment reward,2,1650000,0.598,0.718,0.046,0.868
+VDN,step penalty,environment reward,2,1700000,0.562,0.685,0.048,0.896
+VDN,step penalty,environment reward,2,1750000,0.62,0.738,0.042,0.89
+VDN,step penalty,environment reward,2,1800000,0.634,0.745,0.026,0.908
+VDN,step penalty,environment reward,2,1850000,0.626,0.74,0.024,0.892
+VDN,step penalty,environment reward,2,1900000,0.656,0.761,0.038,0.904
+VDN,step penalty,environment reward,2,1950000,0.626,0.75,0.03,0.932
+VDN,step penalty,environment reward,2,2000000,0.622,0.728,0.042,0.936
 VDN,step penalty,joint exit only,0,50000,0.0,0.101,0.94,0.0
 VDN,step penalty,joint exit only,0,100000,0.0,0.068,0.786,0.0
 VDN,step penalty,joint exit only,0,150000,0.0,0.063,0.944,0.0
@@ -2799,6 +4159,46 @@ VDN,step penalty,joint exit only,1,1850000,0.596,0.686,0.09,0.962
 VDN,step penalty,joint exit only,1,1900000,0.604,0.695,0.1,0.962
 VDN,step penalty,joint exit only,1,1950000,0.642,0.729,0.096,0.962
 VDN,step penalty,joint exit only,1,2000000,0.634,0.703,0.114,0.952
+VDN,step penalty,joint exit only,2,50000,0.0,0.07,0.886,0.0
+VDN,step penalty,joint exit only,2,100000,0.0,0.058,0.938,0.0
+VDN,step penalty,joint exit only,2,150000,0.0,0.096,0.918,0.0
+VDN,step penalty,joint exit only,2,200000,0.0,0.126,0.48,0.0
+VDN,step penalty,joint exit only,2,250000,0.004,0.157,0.654,0.004
+VDN,step penalty,joint exit only,2,300000,0.016,0.131,0.61,0.014
+VDN,step penalty,joint exit only,2,350000,0.012,0.119,0.504,0.018
+VDN,step penalty,joint exit only,2,400000,0.042,0.161,0.588,0.064
+VDN,step penalty,joint exit only,2,450000,0.072,0.235,0.456,0.132
+VDN,step penalty,joint exit only,2,500000,0.088,0.261,0.542,0.21
+VDN,step penalty,joint exit only,2,550000,0.136,0.327,0.542,0.306
+VDN,step penalty,joint exit only,2,600000,0.164,0.339,0.442,0.33
+VDN,step penalty,joint exit only,2,650000,0.216,0.384,0.432,0.418
+VDN,step penalty,joint exit only,2,700000,0.218,0.395,0.388,0.478
+VDN,step penalty,joint exit only,2,750000,0.236,0.401,0.344,0.53
+VDN,step penalty,joint exit only,2,800000,0.27,0.432,0.312,0.598
+VDN,step penalty,joint exit only,2,850000,0.286,0.464,0.268,0.618
+VDN,step penalty,joint exit only,2,900000,0.29,0.449,0.274,0.656
+VDN,step penalty,joint exit only,2,950000,0.306,0.469,0.244,0.688
+VDN,step penalty,joint exit only,2,1000000,0.322,0.468,0.204,0.704
+VDN,step penalty,joint exit only,2,1050000,0.384,0.523,0.2,0.734
+VDN,step penalty,joint exit only,2,1100000,0.33,0.483,0.194,0.76
+VDN,step penalty,joint exit only,2,1150000,0.378,0.524,0.206,0.774
+VDN,step penalty,joint exit only,2,1200000,0.36,0.513,0.16,0.792
+VDN,step penalty,joint exit only,2,1250000,0.38,0.516,0.142,0.81
+VDN,step penalty,joint exit only,2,1300000,0.386,0.528,0.12,0.846
+VDN,step penalty,joint exit only,2,1350000,0.434,0.559,0.094,0.864
+VDN,step penalty,joint exit only,2,1400000,0.468,0.602,0.104,0.844
+VDN,step penalty,joint exit only,2,1450000,0.468,0.6,0.126,0.886
+VDN,step penalty,joint exit only,2,1500000,0.552,0.649,0.114,0.906
+VDN,step penalty,joint exit only,2,1550000,0.504,0.613,0.106,0.888
+VDN,step penalty,joint exit only,2,1600000,0.512,0.622,0.11,0.924
+VDN,step penalty,joint exit only,2,1650000,0.526,0.629,0.098,0.918
+VDN,step penalty,joint exit only,2,1700000,0.544,0.65,0.1,0.922
+VDN,step penalty,joint exit only,2,1750000,0.55,0.651,0.108,0.934
+VDN,step penalty,joint exit only,2,1800000,0.544,0.651,0.108,0.918
+VDN,step penalty,joint exit only,2,1850000,0.562,0.676,0.074,0.944
+VDN,step penalty,joint exit only,2,1900000,0.564,0.663,0.086,0.926
+VDN,step penalty,joint exit only,2,1950000,0.584,0.678,0.068,0.944
+VDN,step penalty,joint exit only,2,2000000,0.59,0.686,0.084,0.96
 QMIX,DQfD,environment reward,0,50000,0.218,0.443,0.206,0.94
 QMIX,DQfD,environment reward,0,100000,0.242,0.453,0.148,0.992
 QMIX,DQfD,environment reward,0,150000,0.234,0.458,0.11,0.992
@@ -2879,6 +4279,46 @@ QMIX,DQfD,environment reward,1,1850000,0.394,0.585,0.108,0.998
 QMIX,DQfD,environment reward,1,1900000,0.364,0.564,0.122,0.998
 QMIX,DQfD,environment reward,1,1950000,0.374,0.562,0.098,0.996
 QMIX,DQfD,environment reward,1,2000000,0.4,0.581,0.1,1.0
+QMIX,DQfD,environment reward,2,50000,0.21,0.443,0.194,0.958
+QMIX,DQfD,environment reward,2,100000,0.208,0.438,0.172,0.972
+QMIX,DQfD,environment reward,2,150000,0.23,0.452,0.126,0.972
+QMIX,DQfD,environment reward,2,200000,0.208,0.447,0.116,0.98
+QMIX,DQfD,environment reward,2,250000,0.232,0.472,0.11,0.994
+QMIX,DQfD,environment reward,2,300000,0.28,0.511,0.076,0.984
+QMIX,DQfD,environment reward,2,350000,0.248,0.477,0.08,0.992
+QMIX,DQfD,environment reward,2,400000,0.274,0.492,0.058,0.992
+QMIX,DQfD,environment reward,2,450000,0.296,0.521,0.052,0.988
+QMIX,DQfD,environment reward,2,500000,0.268,0.5,0.074,0.992
+QMIX,DQfD,environment reward,2,550000,0.29,0.504,0.09,0.996
+QMIX,DQfD,environment reward,2,600000,0.294,0.519,0.076,1.0
+QMIX,DQfD,environment reward,2,650000,0.308,0.516,0.086,0.994
+QMIX,DQfD,environment reward,2,700000,0.344,0.545,0.076,0.998
+QMIX,DQfD,environment reward,2,750000,0.34,0.534,0.1,0.992
+QMIX,DQfD,environment reward,2,800000,0.346,0.535,0.082,1.0
+QMIX,DQfD,environment reward,2,850000,0.32,0.525,0.086,0.996
+QMIX,DQfD,environment reward,2,900000,0.314,0.5,0.11,0.99
+QMIX,DQfD,environment reward,2,950000,0.338,0.532,0.14,0.996
+QMIX,DQfD,environment reward,2,1000000,0.326,0.528,0.084,1.0
+QMIX,DQfD,environment reward,2,1050000,0.346,0.541,0.09,0.998
+QMIX,DQfD,environment reward,2,1100000,0.352,0.567,0.102,1.0
+QMIX,DQfD,environment reward,2,1150000,0.336,0.543,0.118,0.998
+QMIX,DQfD,environment reward,2,1200000,0.366,0.556,0.082,0.998
+QMIX,DQfD,environment reward,2,1250000,0.332,0.541,0.1,0.996
+QMIX,DQfD,environment reward,2,1300000,0.36,0.55,0.08,1.0
+QMIX,DQfD,environment reward,2,1350000,0.354,0.555,0.092,0.996
+QMIX,DQfD,environment reward,2,1400000,0.37,0.561,0.102,0.998
+QMIX,DQfD,environment reward,2,1450000,0.368,0.546,0.092,1.0
+QMIX,DQfD,environment reward,2,1500000,0.348,0.548,0.084,0.998
+QMIX,DQfD,environment reward,2,1550000,0.362,0.537,0.094,1.0
+QMIX,DQfD,environment reward,2,1600000,0.354,0.535,0.122,0.998
+QMIX,DQfD,environment reward,2,1650000,0.354,0.532,0.158,1.0
+QMIX,DQfD,environment reward,2,1700000,0.338,0.536,0.112,0.986
+QMIX,DQfD,environment reward,2,1750000,0.376,0.551,0.112,1.0
+QMIX,DQfD,environment reward,2,1800000,0.404,0.564,0.116,0.998
+QMIX,DQfD,environment reward,2,1850000,0.41,0.573,0.082,1.0
+QMIX,DQfD,environment reward,2,1900000,0.39,0.558,0.08,0.998
+QMIX,DQfD,environment reward,2,1950000,0.372,0.548,0.092,0.998
+QMIX,DQfD,environment reward,2,2000000,0.386,0.55,0.09,1.0
 QMIX,PBRS,environment reward,0,50000,0.0,0.183,0.052,0.0
 QMIX,PBRS,environment reward,0,100000,0.0,0.053,0.028,0.0
 QMIX,PBRS,environment reward,0,150000,0.0,0.043,0.018,0.0
@@ -2959,6 +4399,46 @@ QMIX,PBRS,environment reward,1,1850000,0.596,0.73,0.082,0.88
 QMIX,PBRS,environment reward,1,1900000,0.624,0.746,0.054,0.888
 QMIX,PBRS,environment reward,1,1950000,0.546,0.689,0.092,0.874
 QMIX,PBRS,environment reward,1,2000000,0.574,0.717,0.06,0.906
+QMIX,PBRS,environment reward,2,50000,0.002,0.169,0.03,0.0
+QMIX,PBRS,environment reward,2,100000,0.0,0.1,0.004,0.0
+QMIX,PBRS,environment reward,2,150000,0.0,0.048,0.014,0.0
+QMIX,PBRS,environment reward,2,200000,0.0,0.039,0.002,0.0
+QMIX,PBRS,environment reward,2,250000,0.0,0.024,0.0,0.0
+QMIX,PBRS,environment reward,2,300000,0.0,0.034,0.006,0.0
+QMIX,PBRS,environment reward,2,350000,0.0,0.047,0.004,0.0
+QMIX,PBRS,environment reward,2,400000,0.002,0.074,0.002,0.0
+QMIX,PBRS,environment reward,2,450000,0.002,0.113,0.006,0.004
+QMIX,PBRS,environment reward,2,500000,0.01,0.194,0.04,0.016
+QMIX,PBRS,environment reward,2,550000,0.012,0.243,0.032,0.026
+QMIX,PBRS,environment reward,2,600000,0.02,0.262,0.02,0.054
+QMIX,PBRS,environment reward,2,650000,0.044,0.329,0.032,0.106
+QMIX,PBRS,environment reward,2,700000,0.102,0.377,0.03,0.218
+QMIX,PBRS,environment reward,2,750000,0.144,0.403,0.02,0.306
+QMIX,PBRS,environment reward,2,800000,0.206,0.461,0.032,0.396
+QMIX,PBRS,environment reward,2,850000,0.284,0.534,0.018,0.486
+QMIX,PBRS,environment reward,2,900000,0.356,0.568,0.016,0.62
+QMIX,PBRS,environment reward,2,950000,0.358,0.56,0.046,0.72
+QMIX,PBRS,environment reward,2,1000000,0.416,0.606,0.056,0.756
+QMIX,PBRS,environment reward,2,1050000,0.496,0.667,0.03,0.802
+QMIX,PBRS,environment reward,2,1100000,0.486,0.66,0.052,0.826
+QMIX,PBRS,environment reward,2,1150000,0.536,0.673,0.034,0.872
+QMIX,PBRS,environment reward,2,1200000,0.554,0.699,0.036,0.89
+QMIX,PBRS,environment reward,2,1250000,0.55,0.694,0.044,0.842
+QMIX,PBRS,environment reward,2,1300000,0.54,0.681,0.066,0.882
+QMIX,PBRS,environment reward,2,1350000,0.558,0.696,0.036,0.858
+QMIX,PBRS,environment reward,2,1400000,0.552,0.692,0.052,0.872
+QMIX,PBRS,environment reward,2,1450000,0.586,0.717,0.032,0.902
+QMIX,PBRS,environment reward,2,1500000,0.576,0.699,0.046,0.89
+QMIX,PBRS,environment reward,2,1550000,0.624,0.737,0.046,0.892
+QMIX,PBRS,environment reward,2,1600000,0.626,0.751,0.024,0.886
+QMIX,PBRS,environment reward,2,1650000,0.58,0.705,0.052,0.888
+QMIX,PBRS,environment reward,2,1700000,0.558,0.698,0.048,0.872
+QMIX,PBRS,environment reward,2,1750000,0.594,0.721,0.062,0.916
+QMIX,PBRS,environment reward,2,1800000,0.62,0.741,0.05,0.902
+QMIX,PBRS,environment reward,2,1850000,0.6,0.727,0.048,0.896
+QMIX,PBRS,environment reward,2,1900000,0.62,0.743,0.044,0.93
+QMIX,PBRS,environment reward,2,1950000,0.578,0.709,0.056,0.936
+QMIX,PBRS,environment reward,2,2000000,0.598,0.729,0.036,0.918
 QMIX,PBRS,joint exit only,0,50000,0.0,0.016,0.092,0.0
 QMIX,PBRS,joint exit only,0,100000,0.0,0.002,0.034,0.0
 QMIX,PBRS,joint exit only,0,150000,0.0,0.0,0.044,0.0
@@ -3039,6 +4519,46 @@ QMIX,PBRS,joint exit only,1,1850000,0.316,0.531,0.31,0.67
 QMIX,PBRS,joint exit only,1,1900000,0.356,0.55,0.328,0.7
 QMIX,PBRS,joint exit only,1,1950000,0.34,0.551,0.284,0.708
 QMIX,PBRS,joint exit only,1,2000000,0.366,0.564,0.256,0.734
+QMIX,PBRS,joint exit only,2,50000,0.0,0.029,0.022,0.0
+QMIX,PBRS,joint exit only,2,100000,0.0,0.002,0.042,0.0
+QMIX,PBRS,joint exit only,2,150000,0.0,0.0,0.012,0.0
+QMIX,PBRS,joint exit only,2,200000,0.0,0.0,0.024,0.0
+QMIX,PBRS,joint exit only,2,250000,0.0,0.0,0.02,0.0
+QMIX,PBRS,joint exit only,2,300000,0.0,0.0,0.002,0.0
+QMIX,PBRS,joint exit only,2,350000,0.0,0.0,0.02,0.0
+QMIX,PBRS,joint exit only,2,400000,0.0,0.002,0.022,0.0
+QMIX,PBRS,joint exit only,2,450000,0.0,0.003,0.024,0.0
+QMIX,PBRS,joint exit only,2,500000,0.0,0.0,0.046,0.0
+QMIX,PBRS,joint exit only,2,550000,0.0,0.004,0.064,0.0
+QMIX,PBRS,joint exit only,2,600000,0.0,0.005,0.064,0.0
+QMIX,PBRS,joint exit only,2,650000,0.0,0.006,0.07,0.0
+QMIX,PBRS,joint exit only,2,700000,0.0,0.006,0.05,0.0
+QMIX,PBRS,joint exit only,2,750000,0.0,0.008,0.108,0.0
+QMIX,PBRS,joint exit only,2,800000,0.0,0.005,0.068,0.0
+QMIX,PBRS,joint exit only,2,850000,0.0,0.011,0.09,0.0
+QMIX,PBRS,joint exit only,2,900000,0.0,0.012,0.068,0.0
+QMIX,PBRS,joint exit only,2,950000,0.0,0.008,0.114,0.0
+QMIX,PBRS,joint exit only,2,1000000,0.0,0.01,0.096,0.0
+QMIX,PBRS,joint exit only,2,1050000,0.0,0.009,0.08,0.0
+QMIX,PBRS,joint exit only,2,1100000,0.0,0.018,0.094,0.0
+QMIX,PBRS,joint exit only,2,1150000,0.0,0.007,0.062,0.0
+QMIX,PBRS,joint exit only,2,1200000,0.0,0.013,0.118,0.0
+QMIX,PBRS,joint exit only,2,1250000,0.0,0.018,0.078,0.0
+QMIX,PBRS,joint exit only,2,1300000,0.0,0.021,0.082,0.0
+QMIX,PBRS,joint exit only,2,1350000,0.0,0.02,0.144,0.0
+QMIX,PBRS,joint exit only,2,1400000,0.0,0.015,0.1,0.0
+QMIX,PBRS,joint exit only,2,1450000,0.0,0.016,0.11,0.0
+QMIX,PBRS,joint exit only,2,1500000,0.0,0.016,0.102,0.0
+QMIX,PBRS,joint exit only,2,1550000,0.0,0.022,0.114,0.0
+QMIX,PBRS,joint exit only,2,1600000,0.0,0.016,0.112,0.0
+QMIX,PBRS,joint exit only,2,1650000,0.0,0.018,0.114,0.0
+QMIX,PBRS,joint exit only,2,1700000,0.0,0.017,0.088,0.0
+QMIX,PBRS,joint exit only,2,1750000,0.0,0.017,0.086,0.0
+QMIX,PBRS,joint exit only,2,1800000,0.0,0.026,0.112,0.0
+QMIX,PBRS,joint exit only,2,1850000,0.0,0.023,0.094,0.0
+QMIX,PBRS,joint exit only,2,1900000,0.0,0.017,0.134,0.0
+QMIX,PBRS,joint exit only,2,1950000,0.0,0.022,0.168,0.0
+QMIX,PBRS,joint exit only,2,2000000,0.002,0.025,0.184,0.0
 QMIX,T* shaping,environment reward,0,50000,0.0,0.0,0.036,0.0
 QMIX,T* shaping,environment reward,0,100000,0.0,0.0,0.028,0.0
 QMIX,T* shaping,environment reward,0,150000,0.0,0.0,0.032,0.0
@@ -3119,6 +4639,46 @@ QMIX,T* shaping,environment reward,1,1850000,0.624,0.701,0.046,0.946
 QMIX,T* shaping,environment reward,1,1900000,0.636,0.724,0.032,0.96
 QMIX,T* shaping,environment reward,1,1950000,0.608,0.713,0.036,0.936
 QMIX,T* shaping,environment reward,1,2000000,0.574,0.666,0.046,0.89
+QMIX,T* shaping,environment reward,2,50000,0.0,0.0,0.032,0.0
+QMIX,T* shaping,environment reward,2,100000,0.0,0.0,0.044,0.0
+QMIX,T* shaping,environment reward,2,150000,0.0,0.0,0.054,0.0
+QMIX,T* shaping,environment reward,2,200000,0.0,0.0,0.07,0.0
+QMIX,T* shaping,environment reward,2,250000,0.0,0.0,0.012,0.0
+QMIX,T* shaping,environment reward,2,300000,0.0,0.002,0.048,0.0
+QMIX,T* shaping,environment reward,2,350000,0.002,0.007,0.022,0.002
+QMIX,T* shaping,environment reward,2,400000,0.0,0.001,0.006,0.002
+QMIX,T* shaping,environment reward,2,450000,0.0,0.017,0.012,0.008
+QMIX,T* shaping,environment reward,2,500000,0.02,0.067,0.014,0.052
+QMIX,T* shaping,environment reward,2,550000,0.1,0.18,0.036,0.136
+QMIX,T* shaping,environment reward,2,600000,0.15,0.262,0.026,0.222
+QMIX,T* shaping,environment reward,2,650000,0.23,0.339,0.012,0.424
+QMIX,T* shaping,environment reward,2,700000,0.42,0.519,0.02,0.614
+QMIX,T* shaping,environment reward,2,750000,0.506,0.601,0.014,0.736
+QMIX,T* shaping,environment reward,2,800000,0.544,0.63,0.038,0.814
+QMIX,T* shaping,environment reward,2,850000,0.556,0.627,0.028,0.834
+QMIX,T* shaping,environment reward,2,900000,0.546,0.624,0.022,0.882
+QMIX,T* shaping,environment reward,2,950000,0.546,0.628,0.018,0.888
+QMIX,T* shaping,environment reward,2,1000000,0.504,0.605,0.008,0.83
+QMIX,T* shaping,environment reward,2,1050000,0.608,0.675,0.028,0.93
+QMIX,T* shaping,environment reward,2,1100000,0.666,0.723,0.026,0.944
+QMIX,T* shaping,environment reward,2,1150000,0.6,0.667,0.03,0.936
+QMIX,T* shaping,environment reward,2,1200000,0.622,0.684,0.016,0.932
+QMIX,T* shaping,environment reward,2,1250000,0.624,0.683,0.032,0.934
+QMIX,T* shaping,environment reward,2,1300000,0.622,0.691,0.034,0.922
+QMIX,T* shaping,environment reward,2,1350000,0.65,0.718,0.018,0.952
+QMIX,T* shaping,environment reward,2,1400000,0.658,0.737,0.014,0.956
+QMIX,T* shaping,environment reward,2,1450000,0.692,0.765,0.03,0.948
+QMIX,T* shaping,environment reward,2,1500000,0.656,0.72,0.032,0.942
+QMIX,T* shaping,environment reward,2,1550000,0.692,0.755,0.014,0.944
+QMIX,T* shaping,environment reward,2,1600000,0.638,0.711,0.028,0.94
+QMIX,T* shaping,environment reward,2,1650000,0.63,0.702,0.016,0.948
+QMIX,T* shaping,environment reward,2,1700000,0.688,0.739,0.02,0.97
+QMIX,T* shaping,environment reward,2,1750000,0.582,0.662,0.022,0.918
+QMIX,T* shaping,environment reward,2,1800000,0.622,0.694,0.026,0.932
+QMIX,T* shaping,environment reward,2,1850000,0.648,0.707,0.038,0.954
+QMIX,T* shaping,environment reward,2,1900000,0.6,0.685,0.044,0.918
+QMIX,T* shaping,environment reward,2,1950000,0.618,0.683,0.048,0.942
+QMIX,T* shaping,environment reward,2,2000000,0.66,0.726,0.034,0.952
 QMIX,T* shaping,joint exit only,0,50000,0.0,0.002,0.06,0.0
 QMIX,T* shaping,joint exit only,0,100000,0.0,0.0,0.044,0.0
 QMIX,T* shaping,joint exit only,0,150000,0.0,0.0,0.038,0.0
@@ -3199,6 +4759,46 @@ QMIX,T* shaping,joint exit only,1,1850000,0.55,0.64,0.04,0.918
 QMIX,T* shaping,joint exit only,1,1900000,0.596,0.67,0.042,0.942
 QMIX,T* shaping,joint exit only,1,1950000,0.544,0.637,0.052,0.88
 QMIX,T* shaping,joint exit only,1,2000000,0.59,0.665,0.058,0.948
+QMIX,T* shaping,joint exit only,2,50000,0.0,0.064,0.198,0.0
+QMIX,T* shaping,joint exit only,2,100000,0.0,0.0,0.014,0.0
+QMIX,T* shaping,joint exit only,2,150000,0.0,0.0,0.052,0.0
+QMIX,T* shaping,joint exit only,2,200000,0.0,0.0,0.038,0.0
+QMIX,T* shaping,joint exit only,2,250000,0.0,0.0,0.054,0.0
+QMIX,T* shaping,joint exit only,2,300000,0.0,0.0,0.116,0.0
+QMIX,T* shaping,joint exit only,2,350000,0.0,0.0,0.084,0.0
+QMIX,T* shaping,joint exit only,2,400000,0.0,0.001,0.072,0.0
+QMIX,T* shaping,joint exit only,2,450000,0.0,0.009,0.096,0.004
+QMIX,T* shaping,joint exit only,2,500000,0.004,0.017,0.128,0.002
+QMIX,T* shaping,joint exit only,2,550000,0.004,0.018,0.124,0.018
+QMIX,T* shaping,joint exit only,2,600000,0.01,0.041,0.146,0.054
+QMIX,T* shaping,joint exit only,2,650000,0.078,0.156,0.132,0.152
+QMIX,T* shaping,joint exit only,2,700000,0.19,0.292,0.102,0.33
+QMIX,T* shaping,joint exit only,2,750000,0.294,0.383,0.06,0.522
+QMIX,T* shaping,joint exit only,2,800000,0.396,0.465,0.062,0.632
+QMIX,T* shaping,joint exit only,2,850000,0.434,0.512,0.088,0.716
+QMIX,T* shaping,joint exit only,2,900000,0.492,0.556,0.036,0.774
+QMIX,T* shaping,joint exit only,2,950000,0.54,0.597,0.038,0.884
+QMIX,T* shaping,joint exit only,2,1000000,0.5,0.563,0.056,0.866
+QMIX,T* shaping,joint exit only,2,1050000,0.546,0.607,0.054,0.896
+QMIX,T* shaping,joint exit only,2,1100000,0.57,0.632,0.03,0.92
+QMIX,T* shaping,joint exit only,2,1150000,0.618,0.681,0.046,0.926
+QMIX,T* shaping,joint exit only,2,1200000,0.6,0.651,0.046,0.944
+QMIX,T* shaping,joint exit only,2,1250000,0.582,0.651,0.042,0.95
+QMIX,T* shaping,joint exit only,2,1300000,0.584,0.655,0.036,0.926
+QMIX,T* shaping,joint exit only,2,1350000,0.596,0.667,0.02,0.904
+QMIX,T* shaping,joint exit only,2,1400000,0.638,0.688,0.034,0.982
+QMIX,T* shaping,joint exit only,2,1450000,0.596,0.656,0.018,0.93
+QMIX,T* shaping,joint exit only,2,1500000,0.572,0.639,0.048,0.928
+QMIX,T* shaping,joint exit only,2,1550000,0.638,0.699,0.034,0.96
+QMIX,T* shaping,joint exit only,2,1600000,0.59,0.663,0.05,0.92
+QMIX,T* shaping,joint exit only,2,1650000,0.608,0.679,0.066,0.942
+QMIX,T* shaping,joint exit only,2,1700000,0.63,0.691,0.068,0.958
+QMIX,T* shaping,joint exit only,2,1750000,0.622,0.679,0.056,0.956
+QMIX,T* shaping,joint exit only,2,1800000,0.614,0.672,0.062,0.952
+QMIX,T* shaping,joint exit only,2,1850000,0.626,0.687,0.036,0.956
+QMIX,T* shaping,joint exit only,2,1900000,0.59,0.655,0.046,0.944
+QMIX,T* shaping,joint exit only,2,1950000,0.6,0.673,0.038,0.936
+QMIX,T* shaping,joint exit only,2,2000000,0.63,0.694,0.052,0.914
 QMIX,cooperation bonus,environment reward,0,50000,0.0,0.314,0.0,0.0
 QMIX,cooperation bonus,environment reward,0,100000,0.002,0.308,0.004,0.0
 QMIX,cooperation bonus,environment reward,0,150000,0.0,0.321,0.002,0.0
@@ -3279,6 +4879,46 @@ QMIX,cooperation bonus,environment reward,1,1850000,0.646,0.772,0.018,0.886
 QMIX,cooperation bonus,environment reward,1,1900000,0.66,0.761,0.026,0.898
 QMIX,cooperation bonus,environment reward,1,1950000,0.656,0.754,0.034,0.898
 QMIX,cooperation bonus,environment reward,1,2000000,0.622,0.752,0.022,0.884
+QMIX,cooperation bonus,environment reward,2,50000,0.0,0.298,0.006,0.0
+QMIX,cooperation bonus,environment reward,2,100000,0.002,0.354,0.004,0.0
+QMIX,cooperation bonus,environment reward,2,150000,0.0,0.372,0.0,0.0
+QMIX,cooperation bonus,environment reward,2,200000,0.0,0.358,0.004,0.002
+QMIX,cooperation bonus,environment reward,2,250000,0.0,0.303,0.002,0.002
+QMIX,cooperation bonus,environment reward,2,300000,0.0,0.36,0.002,0.004
+QMIX,cooperation bonus,environment reward,2,350000,0.002,0.362,0.0,0.006
+QMIX,cooperation bonus,environment reward,2,400000,0.008,0.409,0.012,0.028
+QMIX,cooperation bonus,environment reward,2,450000,0.006,0.38,0.014,0.034
+QMIX,cooperation bonus,environment reward,2,500000,0.036,0.387,0.014,0.072
+QMIX,cooperation bonus,environment reward,2,550000,0.058,0.412,0.024,0.118
+QMIX,cooperation bonus,environment reward,2,600000,0.07,0.395,0.012,0.136
+QMIX,cooperation bonus,environment reward,2,650000,0.1,0.391,0.016,0.214
+QMIX,cooperation bonus,environment reward,2,700000,0.166,0.463,0.014,0.274
+QMIX,cooperation bonus,environment reward,2,750000,0.154,0.44,0.018,0.298
+QMIX,cooperation bonus,environment reward,2,800000,0.196,0.488,0.008,0.364
+QMIX,cooperation bonus,environment reward,2,850000,0.216,0.494,0.022,0.37
+QMIX,cooperation bonus,environment reward,2,900000,0.248,0.518,0.004,0.41
+QMIX,cooperation bonus,environment reward,2,950000,0.266,0.544,0.018,0.43
+QMIX,cooperation bonus,environment reward,2,1000000,0.276,0.549,0.024,0.458
+QMIX,cooperation bonus,environment reward,2,1050000,0.288,0.564,0.016,0.494
+QMIX,cooperation bonus,environment reward,2,1100000,0.298,0.555,0.02,0.508
+QMIX,cooperation bonus,environment reward,2,1150000,0.32,0.553,0.024,0.516
+QMIX,cooperation bonus,environment reward,2,1200000,0.304,0.551,0.032,0.52
+QMIX,cooperation bonus,environment reward,2,1250000,0.322,0.563,0.046,0.564
+QMIX,cooperation bonus,environment reward,2,1300000,0.336,0.567,0.026,0.61
+QMIX,cooperation bonus,environment reward,2,1350000,0.356,0.578,0.032,0.636
+QMIX,cooperation bonus,environment reward,2,1400000,0.39,0.608,0.032,0.658
+QMIX,cooperation bonus,environment reward,2,1450000,0.374,0.58,0.038,0.638
+QMIX,cooperation bonus,environment reward,2,1500000,0.442,0.616,0.056,0.744
+QMIX,cooperation bonus,environment reward,2,1550000,0.442,0.641,0.034,0.768
+QMIX,cooperation bonus,environment reward,2,1600000,0.456,0.637,0.048,0.798
+QMIX,cooperation bonus,environment reward,2,1650000,0.476,0.648,0.052,0.778
+QMIX,cooperation bonus,environment reward,2,1700000,0.51,0.67,0.038,0.838
+QMIX,cooperation bonus,environment reward,2,1750000,0.578,0.721,0.048,0.872
+QMIX,cooperation bonus,environment reward,2,1800000,0.554,0.689,0.046,0.894
+QMIX,cooperation bonus,environment reward,2,1850000,0.572,0.705,0.06,0.87
+QMIX,cooperation bonus,environment reward,2,1900000,0.564,0.701,0.052,0.898
+QMIX,cooperation bonus,environment reward,2,1950000,0.532,0.677,0.04,0.866
+QMIX,cooperation bonus,environment reward,2,2000000,0.572,0.711,0.046,0.904
 QMIX,cooperation bonus,joint exit only,0,50000,0.0,0.059,0.172,0.0
 QMIX,cooperation bonus,joint exit only,0,100000,0.0,0.067,0.226,0.0
 QMIX,cooperation bonus,joint exit only,0,150000,0.0,0.047,0.046,0.0
@@ -3359,6 +4999,46 @@ QMIX,cooperation bonus,joint exit only,1,1850000,0.692,0.78,0.08,0.922
 QMIX,cooperation bonus,joint exit only,1,1900000,0.62,0.721,0.086,0.92
 QMIX,cooperation bonus,joint exit only,1,1950000,0.634,0.749,0.058,0.934
 QMIX,cooperation bonus,joint exit only,1,2000000,0.636,0.734,0.088,0.936
+QMIX,cooperation bonus,joint exit only,2,50000,0.0,0.083,0.164,0.0
+QMIX,cooperation bonus,joint exit only,2,100000,0.0,0.063,0.128,0.0
+QMIX,cooperation bonus,joint exit only,2,150000,0.0,0.063,0.04,0.0
+QMIX,cooperation bonus,joint exit only,2,200000,0.0,0.009,0.006,0.0
+QMIX,cooperation bonus,joint exit only,2,250000,0.0,0.004,0.006,0.0
+QMIX,cooperation bonus,joint exit only,2,300000,0.0,0.002,0.0,0.0
+QMIX,cooperation bonus,joint exit only,2,350000,0.0,0.002,0.004,0.0
+QMIX,cooperation bonus,joint exit only,2,400000,0.0,0.0,0.002,0.0
+QMIX,cooperation bonus,joint exit only,2,450000,0.0,0.0,0.006,0.0
+QMIX,cooperation bonus,joint exit only,2,500000,0.0,0.003,0.022,0.0
+QMIX,cooperation bonus,joint exit only,2,550000,0.0,0.01,0.06,0.0
+QMIX,cooperation bonus,joint exit only,2,600000,0.0,0.012,0.05,0.0
+QMIX,cooperation bonus,joint exit only,2,650000,0.0,0.014,0.072,0.0
+QMIX,cooperation bonus,joint exit only,2,700000,0.0,0.02,0.078,0.0
+QMIX,cooperation bonus,joint exit only,2,750000,0.0,0.015,0.092,0.0
+QMIX,cooperation bonus,joint exit only,2,800000,0.0,0.011,0.1,0.0
+QMIX,cooperation bonus,joint exit only,2,850000,0.0,0.016,0.11,0.0
+QMIX,cooperation bonus,joint exit only,2,900000,0.004,0.022,0.084,0.002
+QMIX,cooperation bonus,joint exit only,2,950000,0.004,0.019,0.12,0.004
+QMIX,cooperation bonus,joint exit only,2,1000000,0.002,0.018,0.14,0.004
+QMIX,cooperation bonus,joint exit only,2,1050000,0.004,0.028,0.082,0.004
+QMIX,cooperation bonus,joint exit only,2,1100000,0.002,0.025,0.142,0.004
+QMIX,cooperation bonus,joint exit only,2,1150000,0.002,0.02,0.128,0.004
+QMIX,cooperation bonus,joint exit only,2,1200000,0.002,0.026,0.134,0.004
+QMIX,cooperation bonus,joint exit only,2,1250000,0.006,0.034,0.114,0.006
+QMIX,cooperation bonus,joint exit only,2,1300000,0.0,0.025,0.132,0.006
+QMIX,cooperation bonus,joint exit only,2,1350000,0.008,0.036,0.144,0.008
+QMIX,cooperation bonus,joint exit only,2,1400000,0.004,0.028,0.148,0.01
+QMIX,cooperation bonus,joint exit only,2,1450000,0.012,0.043,0.196,0.01
+QMIX,cooperation bonus,joint exit only,2,1500000,0.008,0.04,0.126,0.01
+QMIX,cooperation bonus,joint exit only,2,1550000,0.006,0.032,0.144,0.01
+QMIX,cooperation bonus,joint exit only,2,1600000,0.006,0.051,0.18,0.01
+QMIX,cooperation bonus,joint exit only,2,1650000,0.012,0.05,0.194,0.012
+QMIX,cooperation bonus,joint exit only,2,1700000,0.006,0.054,0.156,0.014
+QMIX,cooperation bonus,joint exit only,2,1750000,0.008,0.057,0.154,0.016
+QMIX,cooperation bonus,joint exit only,2,1800000,0.012,0.051,0.16,0.016
+QMIX,cooperation bonus,joint exit only,2,1850000,0.014,0.098,0.278,0.024
+QMIX,cooperation bonus,joint exit only,2,1900000,0.026,0.094,0.234,0.038
+QMIX,cooperation bonus,joint exit only,2,1950000,0.028,0.091,0.222,0.036
+QMIX,cooperation bonus,joint exit only,2,2000000,0.05,0.155,0.18,0.074
 QMIX,crossings potential,environment reward,0,50000,0.0,0.346,0.006,0.0
 QMIX,crossings potential,environment reward,0,100000,0.0,0.369,0.004,0.0
 QMIX,crossings potential,environment reward,0,150000,0.0,0.359,0.004,0.004
@@ -3439,6 +5119,46 @@ QMIX,crossings potential,environment reward,1,1850000,0.684,0.774,0.022,0.892
 QMIX,crossings potential,environment reward,1,1900000,0.626,0.746,0.02,0.88
 QMIX,crossings potential,environment reward,1,1950000,0.646,0.732,0.034,0.918
 QMIX,crossings potential,environment reward,1,2000000,0.632,0.737,0.046,0.918
+QMIX,crossings potential,environment reward,2,50000,0.0,0.301,0.002,0.0
+QMIX,crossings potential,environment reward,2,100000,0.0,0.401,0.006,0.002
+QMIX,crossings potential,environment reward,2,150000,0.0,0.369,0.004,0.006
+QMIX,crossings potential,environment reward,2,200000,0.0,0.381,0.002,0.002
+QMIX,crossings potential,environment reward,2,250000,0.0,0.324,0.0,0.002
+QMIX,crossings potential,environment reward,2,300000,0.002,0.332,0.0,0.0
+QMIX,crossings potential,environment reward,2,350000,0.002,0.313,0.004,0.008
+QMIX,crossings potential,environment reward,2,400000,0.004,0.332,0.014,0.02
+QMIX,crossings potential,environment reward,2,450000,0.028,0.403,0.016,0.068
+QMIX,crossings potential,environment reward,2,500000,0.04,0.397,0.01,0.112
+QMIX,crossings potential,environment reward,2,550000,0.098,0.417,0.01,0.174
+QMIX,crossings potential,environment reward,2,600000,0.166,0.437,0.022,0.28
+QMIX,crossings potential,environment reward,2,650000,0.164,0.438,0.008,0.316
+QMIX,crossings potential,environment reward,2,700000,0.248,0.504,0.03,0.414
+QMIX,crossings potential,environment reward,2,750000,0.322,0.527,0.03,0.484
+QMIX,crossings potential,environment reward,2,800000,0.348,0.542,0.028,0.556
+QMIX,crossings potential,environment reward,2,850000,0.456,0.611,0.032,0.638
+QMIX,crossings potential,environment reward,2,900000,0.502,0.656,0.022,0.722
+QMIX,crossings potential,environment reward,2,950000,0.568,0.709,0.034,0.784
+QMIX,crossings potential,environment reward,2,1000000,0.59,0.713,0.03,0.852
+QMIX,crossings potential,environment reward,2,1050000,0.622,0.73,0.032,0.852
+QMIX,crossings potential,environment reward,2,1100000,0.636,0.738,0.042,0.878
+QMIX,crossings potential,environment reward,2,1150000,0.636,0.749,0.03,0.872
+QMIX,crossings potential,environment reward,2,1200000,0.628,0.728,0.036,0.89
+QMIX,crossings potential,environment reward,2,1250000,0.646,0.759,0.034,0.896
+QMIX,crossings potential,environment reward,2,1300000,0.684,0.773,0.028,0.912
+QMIX,crossings potential,environment reward,2,1350000,0.644,0.743,0.048,0.844
+QMIX,crossings potential,environment reward,2,1400000,0.712,0.801,0.016,0.93
+QMIX,crossings potential,environment reward,2,1450000,0.56,0.684,0.034,0.804
+QMIX,crossings potential,environment reward,2,1500000,0.664,0.779,0.026,0.876
+QMIX,crossings potential,environment reward,2,1550000,0.68,0.786,0.032,0.888
+QMIX,crossings potential,environment reward,2,1600000,0.67,0.772,0.034,0.888
+QMIX,crossings potential,environment reward,2,1650000,0.688,0.791,0.018,0.922
+QMIX,crossings potential,environment reward,2,1700000,0.704,0.804,0.036,0.922
+QMIX,crossings potential,environment reward,2,1750000,0.702,0.796,0.03,0.91
+QMIX,crossings potential,environment reward,2,1800000,0.676,0.783,0.028,0.95
+QMIX,crossings potential,environment reward,2,1850000,0.662,0.752,0.044,0.938
+QMIX,crossings potential,environment reward,2,1900000,0.688,0.787,0.016,0.904
+QMIX,crossings potential,environment reward,2,1950000,0.704,0.801,0.02,0.932
+QMIX,crossings potential,environment reward,2,2000000,0.65,0.758,0.03,0.87
 QMIX,crossings potential,joint exit only,0,50000,0.0,0.081,0.204,0.0
 QMIX,crossings potential,joint exit only,0,100000,0.0,0.096,0.158,0.0
 QMIX,crossings potential,joint exit only,0,150000,0.0,0.035,0.022,0.0
@@ -3519,6 +5239,46 @@ QMIX,crossings potential,joint exit only,1,1850000,0.666,0.735,0.04,0.892
 QMIX,crossings potential,joint exit only,1,1900000,0.726,0.794,0.026,0.96
 QMIX,crossings potential,joint exit only,1,1950000,0.698,0.764,0.026,0.926
 QMIX,crossings potential,joint exit only,1,2000000,0.664,0.734,0.064,0.912
+QMIX,crossings potential,joint exit only,2,50000,0.0,0.071,0.172,0.0
+QMIX,crossings potential,joint exit only,2,100000,0.002,0.133,0.284,0.004
+QMIX,crossings potential,joint exit only,2,150000,0.0,0.062,0.052,0.0
+QMIX,crossings potential,joint exit only,2,200000,0.0,0.016,0.0,0.0
+QMIX,crossings potential,joint exit only,2,250000,0.0,0.024,0.008,0.0
+QMIX,crossings potential,joint exit only,2,300000,0.0,0.008,0.008,0.0
+QMIX,crossings potential,joint exit only,2,350000,0.0,0.012,0.018,0.0
+QMIX,crossings potential,joint exit only,2,400000,0.0,0.028,0.032,0.0
+QMIX,crossings potential,joint exit only,2,450000,0.0,0.029,0.074,0.008
+QMIX,crossings potential,joint exit only,2,500000,0.022,0.121,0.092,0.034
+QMIX,crossings potential,joint exit only,2,550000,0.09,0.282,0.058,0.17
+QMIX,crossings potential,joint exit only,2,600000,0.23,0.425,0.064,0.338
+QMIX,crossings potential,joint exit only,2,650000,0.454,0.608,0.044,0.66
+QMIX,crossings potential,joint exit only,2,700000,0.558,0.675,0.046,0.804
+QMIX,crossings potential,joint exit only,2,750000,0.574,0.666,0.066,0.836
+QMIX,crossings potential,joint exit only,2,800000,0.634,0.726,0.044,0.91
+QMIX,crossings potential,joint exit only,2,850000,0.598,0.694,0.036,0.87
+QMIX,crossings potential,joint exit only,2,900000,0.586,0.683,0.038,0.86
+QMIX,crossings potential,joint exit only,2,950000,0.628,0.713,0.044,0.91
+QMIX,crossings potential,joint exit only,2,1000000,0.662,0.737,0.05,0.912
+QMIX,crossings potential,joint exit only,2,1050000,0.666,0.743,0.052,0.916
+QMIX,crossings potential,joint exit only,2,1100000,0.656,0.736,0.052,0.918
+QMIX,crossings potential,joint exit only,2,1150000,0.58,0.668,0.036,0.854
+QMIX,crossings potential,joint exit only,2,1200000,0.7,0.771,0.044,0.91
+QMIX,crossings potential,joint exit only,2,1250000,0.67,0.751,0.04,0.924
+QMIX,crossings potential,joint exit only,2,1300000,0.668,0.741,0.058,0.896
+QMIX,crossings potential,joint exit only,2,1350000,0.682,0.749,0.05,0.91
+QMIX,crossings potential,joint exit only,2,1400000,0.684,0.758,0.042,0.926
+QMIX,crossings potential,joint exit only,2,1450000,0.688,0.748,0.034,0.91
+QMIX,crossings potential,joint exit only,2,1500000,0.67,0.748,0.034,0.936
+QMIX,crossings potential,joint exit only,2,1550000,0.72,0.786,0.028,0.93
+QMIX,crossings potential,joint exit only,2,1600000,0.61,0.705,0.058,0.86
+QMIX,crossings potential,joint exit only,2,1650000,0.658,0.744,0.024,0.898
+QMIX,crossings potential,joint exit only,2,1700000,0.698,0.771,0.03,0.938
+QMIX,crossings potential,joint exit only,2,1750000,0.708,0.759,0.04,0.958
+QMIX,crossings potential,joint exit only,2,1800000,0.71,0.774,0.028,0.956
+QMIX,crossings potential,joint exit only,2,1850000,0.672,0.731,0.058,0.932
+QMIX,crossings potential,joint exit only,2,1900000,0.698,0.766,0.042,0.946
+QMIX,crossings potential,joint exit only,2,1950000,0.678,0.746,0.034,0.914
+QMIX,crossings potential,joint exit only,2,2000000,0.662,0.741,0.024,0.92
 QMIX,demonstration replay,environment reward,0,50000,0.0,0.005,0.126,0.0
 QMIX,demonstration replay,environment reward,0,100000,0.0,0.04,0.084,0.0
 QMIX,demonstration replay,environment reward,0,150000,0.004,0.148,0.098,0.002
@@ -3599,6 +5359,46 @@ QMIX,demonstration replay,environment reward,1,1850000,0.0,0.041,0.112,0.0
 QMIX,demonstration replay,environment reward,1,1900000,0.0,0.041,0.112,0.0
 QMIX,demonstration replay,environment reward,1,1950000,0.0,0.041,0.112,0.0
 QMIX,demonstration replay,environment reward,1,2000000,0.0,0.041,0.112,0.0
+QMIX,demonstration replay,environment reward,2,50000,0.0,0.022,0.026,0.0
+QMIX,demonstration replay,environment reward,2,100000,0.002,0.114,0.082,0.0
+QMIX,demonstration replay,environment reward,2,150000,0.004,0.18,0.17,0.004
+QMIX,demonstration replay,environment reward,2,200000,0.024,0.237,0.102,0.024
+QMIX,demonstration replay,environment reward,2,250000,0.022,0.207,0.042,0.018
+QMIX,demonstration replay,environment reward,2,300000,0.06,0.299,0.042,0.094
+QMIX,demonstration replay,environment reward,2,350000,0.02,0.16,0.022,0.014
+QMIX,demonstration replay,environment reward,2,400000,0.128,0.381,0.05,0.192
+QMIX,demonstration replay,environment reward,2,450000,0.164,0.416,0.016,0.318
+QMIX,demonstration replay,environment reward,2,500000,0.272,0.469,0.026,0.456
+QMIX,demonstration replay,environment reward,2,550000,0.354,0.567,0.02,0.682
+QMIX,demonstration replay,environment reward,2,600000,0.434,0.617,0.02,0.83
+QMIX,demonstration replay,environment reward,2,650000,0.44,0.609,0.024,0.87
+QMIX,demonstration replay,environment reward,2,700000,0.484,0.626,0.026,0.906
+QMIX,demonstration replay,environment reward,2,750000,0.51,0.649,0.02,0.896
+QMIX,demonstration replay,environment reward,2,800000,0.518,0.66,0.042,0.92
+QMIX,demonstration replay,environment reward,2,850000,0.554,0.683,0.038,0.934
+QMIX,demonstration replay,environment reward,2,900000,0.562,0.695,0.024,0.924
+QMIX,demonstration replay,environment reward,2,950000,0.56,0.682,0.036,0.906
+QMIX,demonstration replay,environment reward,2,1000000,0.58,0.706,0.028,0.944
+QMIX,demonstration replay,environment reward,2,1050000,0.596,0.711,0.028,0.944
+QMIX,demonstration replay,environment reward,2,1100000,0.622,0.732,0.02,0.93
+QMIX,demonstration replay,environment reward,2,1150000,0.616,0.732,0.038,0.938
+QMIX,demonstration replay,environment reward,2,1200000,0.606,0.729,0.016,0.926
+QMIX,demonstration replay,environment reward,2,1250000,0.576,0.715,0.042,0.94
+QMIX,demonstration replay,environment reward,2,1300000,0.598,0.731,0.026,0.938
+QMIX,demonstration replay,environment reward,2,1350000,0.614,0.734,0.046,0.94
+QMIX,demonstration replay,environment reward,2,1400000,0.62,0.741,0.036,0.94
+QMIX,demonstration replay,environment reward,2,1450000,0.628,0.752,0.04,0.936
+QMIX,demonstration replay,environment reward,2,1500000,0.634,0.757,0.042,0.934
+QMIX,demonstration replay,environment reward,2,1550000,0.614,0.743,0.03,0.924
+QMIX,demonstration replay,environment reward,2,1600000,0.66,0.766,0.038,0.932
+QMIX,demonstration replay,environment reward,2,1650000,0.656,0.766,0.036,0.956
+QMIX,demonstration replay,environment reward,2,1700000,0.672,0.766,0.048,0.932
+QMIX,demonstration replay,environment reward,2,1750000,0.624,0.729,0.04,0.912
+QMIX,demonstration replay,environment reward,2,1800000,0.66,0.758,0.04,0.882
+QMIX,demonstration replay,environment reward,2,1850000,0.66,0.769,0.042,0.95
+QMIX,demonstration replay,environment reward,2,1900000,0.624,0.739,0.026,0.938
+QMIX,demonstration replay,environment reward,2,1950000,0.632,0.741,0.046,0.916
+QMIX,demonstration replay,environment reward,2,2000000,0.624,0.722,0.032,0.952
 QMIX,imitation only,environment reward,0,50000,0.13,0.366,0.308,0.252
 QMIX,imitation only,environment reward,0,100000,0.172,0.358,0.418,0.614
 QMIX,imitation only,environment reward,0,150000,0.218,0.385,0.386,0.95
@@ -3679,6 +5479,46 @@ QMIX,imitation only,environment reward,1,1850000,0.232,0.456,0.368,1.0
 QMIX,imitation only,environment reward,1,1900000,0.216,0.445,0.374,1.0
 QMIX,imitation only,environment reward,1,1950000,0.234,0.455,0.384,1.0
 QMIX,imitation only,environment reward,1,2000000,0.226,0.442,0.384,1.0
+QMIX,imitation only,environment reward,2,50000,0.16,0.404,0.334,0.31
+QMIX,imitation only,environment reward,2,100000,0.178,0.412,0.362,0.758
+QMIX,imitation only,environment reward,2,150000,0.202,0.418,0.338,0.966
+QMIX,imitation only,environment reward,2,200000,0.178,0.399,0.344,0.964
+QMIX,imitation only,environment reward,2,250000,0.19,0.415,0.348,0.988
+QMIX,imitation only,environment reward,2,300000,0.196,0.413,0.348,0.996
+QMIX,imitation only,environment reward,2,350000,0.2,0.422,0.342,0.994
+QMIX,imitation only,environment reward,2,400000,0.214,0.433,0.352,1.0
+QMIX,imitation only,environment reward,2,450000,0.212,0.444,0.334,1.0
+QMIX,imitation only,environment reward,2,500000,0.224,0.457,0.35,1.0
+QMIX,imitation only,environment reward,2,550000,0.222,0.457,0.364,1.0
+QMIX,imitation only,environment reward,2,600000,0.222,0.447,0.356,1.0
+QMIX,imitation only,environment reward,2,650000,0.212,0.435,0.352,1.0
+QMIX,imitation only,environment reward,2,700000,0.224,0.459,0.332,1.0
+QMIX,imitation only,environment reward,2,750000,0.256,0.468,0.354,1.0
+QMIX,imitation only,environment reward,2,800000,0.22,0.447,0.342,1.0
+QMIX,imitation only,environment reward,2,850000,0.23,0.452,0.334,1.0
+QMIX,imitation only,environment reward,2,900000,0.198,0.431,0.356,1.0
+QMIX,imitation only,environment reward,2,950000,0.22,0.45,0.362,1.0
+QMIX,imitation only,environment reward,2,1000000,0.204,0.435,0.376,1.0
+QMIX,imitation only,environment reward,2,1050000,0.22,0.437,0.374,1.0
+QMIX,imitation only,environment reward,2,1100000,0.21,0.436,0.354,1.0
+QMIX,imitation only,environment reward,2,1150000,0.206,0.432,0.346,1.0
+QMIX,imitation only,environment reward,2,1200000,0.24,0.464,0.332,1.0
+QMIX,imitation only,environment reward,2,1250000,0.206,0.446,0.33,1.0
+QMIX,imitation only,environment reward,2,1300000,0.216,0.438,0.338,1.0
+QMIX,imitation only,environment reward,2,1350000,0.232,0.458,0.342,1.0
+QMIX,imitation only,environment reward,2,1400000,0.226,0.448,0.356,1.0
+QMIX,imitation only,environment reward,2,1450000,0.218,0.445,0.37,1.0
+QMIX,imitation only,environment reward,2,1500000,0.214,0.45,0.356,1.0
+QMIX,imitation only,environment reward,2,1550000,0.232,0.453,0.346,1.0
+QMIX,imitation only,environment reward,2,1600000,0.226,0.461,0.348,1.0
+QMIX,imitation only,environment reward,2,1650000,0.228,0.452,0.374,1.0
+QMIX,imitation only,environment reward,2,1700000,0.252,0.465,0.352,1.0
+QMIX,imitation only,environment reward,2,1750000,0.23,0.443,0.364,1.0
+QMIX,imitation only,environment reward,2,1800000,0.24,0.455,0.35,1.0
+QMIX,imitation only,environment reward,2,1850000,0.26,0.477,0.35,1.0
+QMIX,imitation only,environment reward,2,1900000,0.23,0.444,0.366,1.0
+QMIX,imitation only,environment reward,2,1950000,0.236,0.454,0.354,1.0
+QMIX,imitation only,environment reward,2,2000000,0.232,0.446,0.346,1.0
 QMIX,jump-start,environment reward,0,50000,0.0,0.229,0.0,0.0
 QMIX,jump-start,environment reward,0,100000,0.0,0.202,0.0,0.0
 QMIX,jump-start,environment reward,0,150000,0.0,0.089,0.0,0.0
@@ -3759,6 +5599,46 @@ QMIX,jump-start,environment reward,1,1850000,0.586,0.719,0.046,0.796
 QMIX,jump-start,environment reward,1,1900000,0.67,0.772,0.016,0.828
 QMIX,jump-start,environment reward,1,1950000,0.588,0.717,0.044,0.816
 QMIX,jump-start,environment reward,1,2000000,0.586,0.714,0.034,0.812
+QMIX,jump-start,environment reward,2,50000,0.0,0.157,0.0,0.0
+QMIX,jump-start,environment reward,2,100000,0.0,0.277,0.0,0.0
+QMIX,jump-start,environment reward,2,150000,0.0,0.279,0.0,0.0
+QMIX,jump-start,environment reward,2,200000,0.0,0.299,0.0,0.0
+QMIX,jump-start,environment reward,2,250000,0.0,0.346,0.0,0.0
+QMIX,jump-start,environment reward,2,300000,0.0,0.377,0.0,0.002
+QMIX,jump-start,environment reward,2,350000,0.014,0.386,0.002,0.018
+QMIX,jump-start,environment reward,2,400000,0.016,0.402,0.012,0.054
+QMIX,jump-start,environment reward,2,450000,0.084,0.43,0.012,0.092
+QMIX,jump-start,environment reward,2,500000,0.124,0.475,0.028,0.152
+QMIX,jump-start,environment reward,2,550000,0.2,0.482,0.014,0.266
+QMIX,jump-start,environment reward,2,600000,0.254,0.476,0.008,0.4
+QMIX,jump-start,environment reward,2,650000,0.398,0.611,0.036,0.526
+QMIX,jump-start,environment reward,2,700000,0.466,0.633,0.028,0.622
+QMIX,jump-start,environment reward,2,750000,0.506,0.662,0.036,0.694
+QMIX,jump-start,environment reward,2,800000,0.486,0.629,0.044,0.642
+QMIX,jump-start,environment reward,2,850000,0.548,0.694,0.026,0.758
+QMIX,jump-start,environment reward,2,900000,0.56,0.701,0.03,0.786
+QMIX,jump-start,environment reward,2,950000,0.56,0.706,0.03,0.78
+QMIX,jump-start,environment reward,2,1000000,0.442,0.636,0.026,0.65
+QMIX,jump-start,environment reward,2,1050000,0.5,0.675,0.052,0.722
+QMIX,jump-start,environment reward,2,1100000,0.526,0.685,0.05,0.766
+QMIX,jump-start,environment reward,2,1150000,0.548,0.709,0.032,0.752
+QMIX,jump-start,environment reward,2,1200000,0.582,0.728,0.028,0.804
+QMIX,jump-start,environment reward,2,1250000,0.57,0.715,0.034,0.792
+QMIX,jump-start,environment reward,2,1300000,0.564,0.719,0.04,0.786
+QMIX,jump-start,environment reward,2,1350000,0.576,0.727,0.024,0.79
+QMIX,jump-start,environment reward,2,1400000,0.582,0.745,0.026,0.794
+QMIX,jump-start,environment reward,2,1450000,0.588,0.732,0.022,0.822
+QMIX,jump-start,environment reward,2,1500000,0.48,0.667,0.054,0.702
+QMIX,jump-start,environment reward,2,1550000,0.554,0.708,0.02,0.792
+QMIX,jump-start,environment reward,2,1600000,0.582,0.731,0.036,0.81
+QMIX,jump-start,environment reward,2,1650000,0.498,0.665,0.026,0.756
+QMIX,jump-start,environment reward,2,1700000,0.592,0.734,0.018,0.798
+QMIX,jump-start,environment reward,2,1750000,0.608,0.751,0.02,0.84
+QMIX,jump-start,environment reward,2,1800000,0.584,0.721,0.03,0.846
+QMIX,jump-start,environment reward,2,1850000,0.536,0.702,0.054,0.76
+QMIX,jump-start,environment reward,2,1900000,0.542,0.705,0.042,0.786
+QMIX,jump-start,environment reward,2,1950000,0.596,0.73,0.024,0.834
+QMIX,jump-start,environment reward,2,2000000,0.588,0.739,0.032,0.802
 QMIX,plain,environment reward,0,50000,0.0,0.338,0.02,0.004
 QMIX,plain,environment reward,0,100000,0.0,0.367,0.01,0.0
 QMIX,plain,environment reward,0,150000,0.002,0.395,0.008,0.0
@@ -3839,6 +5719,46 @@ QMIX,plain,environment reward,1,1850000,0.33,0.589,0.014,0.538
 QMIX,plain,environment reward,1,1900000,0.354,0.565,0.02,0.556
 QMIX,plain,environment reward,1,1950000,0.36,0.592,0.022,0.568
 QMIX,plain,environment reward,1,2000000,0.394,0.613,0.038,0.632
+QMIX,plain,environment reward,2,50000,0.0,0.284,0.006,0.0
+QMIX,plain,environment reward,2,100000,0.0,0.317,0.002,0.0
+QMIX,plain,environment reward,2,150000,0.0,0.4,0.006,0.0
+QMIX,plain,environment reward,2,200000,0.0,0.305,0.002,0.0
+QMIX,plain,environment reward,2,250000,0.0,0.268,0.0,0.0
+QMIX,plain,environment reward,2,300000,0.0,0.354,0.0,0.0
+QMIX,plain,environment reward,2,350000,0.0,0.39,0.0,0.0
+QMIX,plain,environment reward,2,400000,0.0,0.359,0.0,0.0
+QMIX,plain,environment reward,2,450000,0.0,0.394,0.004,0.006
+QMIX,plain,environment reward,2,500000,0.004,0.447,0.012,0.03
+QMIX,plain,environment reward,2,550000,0.012,0.424,0.01,0.032
+QMIX,plain,environment reward,2,600000,0.018,0.433,0.008,0.034
+QMIX,plain,environment reward,2,650000,0.008,0.439,0.002,0.048
+QMIX,plain,environment reward,2,700000,0.016,0.443,0.012,0.052
+QMIX,plain,environment reward,2,750000,0.024,0.447,0.002,0.062
+QMIX,plain,environment reward,2,800000,0.024,0.456,0.006,0.076
+QMIX,plain,environment reward,2,850000,0.024,0.463,0.004,0.084
+QMIX,plain,environment reward,2,900000,0.056,0.454,0.012,0.114
+QMIX,plain,environment reward,2,950000,0.048,0.469,0.01,0.132
+QMIX,plain,environment reward,2,1000000,0.076,0.464,0.002,0.16
+QMIX,plain,environment reward,2,1050000,0.074,0.491,0.012,0.172
+QMIX,plain,environment reward,2,1100000,0.118,0.481,0.002,0.214
+QMIX,plain,environment reward,2,1150000,0.13,0.486,0.01,0.222
+QMIX,plain,environment reward,2,1200000,0.156,0.5,0.008,0.248
+QMIX,plain,environment reward,2,1250000,0.16,0.501,0.01,0.272
+QMIX,plain,environment reward,2,1300000,0.174,0.515,0.008,0.308
+QMIX,plain,environment reward,2,1350000,0.178,0.508,0.008,0.33
+QMIX,plain,environment reward,2,1400000,0.21,0.513,0.012,0.358
+QMIX,plain,environment reward,2,1450000,0.196,0.51,0.02,0.378
+QMIX,plain,environment reward,2,1500000,0.246,0.517,0.01,0.38
+QMIX,plain,environment reward,2,1550000,0.242,0.538,0.008,0.404
+QMIX,plain,environment reward,2,1600000,0.306,0.565,0.012,0.442
+QMIX,plain,environment reward,2,1650000,0.282,0.563,0.028,0.46
+QMIX,plain,environment reward,2,1700000,0.314,0.579,0.014,0.486
+QMIX,plain,environment reward,2,1750000,0.366,0.613,0.02,0.552
+QMIX,plain,environment reward,2,1800000,0.34,0.592,0.024,0.58
+QMIX,plain,environment reward,2,1850000,0.392,0.625,0.03,0.636
+QMIX,plain,environment reward,2,1900000,0.394,0.592,0.03,0.662
+QMIX,plain,environment reward,2,1950000,0.464,0.654,0.03,0.702
+QMIX,plain,environment reward,2,2000000,0.484,0.667,0.044,0.766
 QMIX,plain,joint exit only,0,50000,0.0,0.036,0.074,0.0
 QMIX,plain,joint exit only,0,100000,0.0,0.005,0.008,0.0
 QMIX,plain,joint exit only,0,150000,0.0,0.081,0.136,0.0
@@ -3919,6 +5839,46 @@ QMIX,plain,joint exit only,1,1850000,0.006,0.116,0.072,0.026
 QMIX,plain,joint exit only,1,1900000,0.0,0.084,0.116,0.002
 QMIX,plain,joint exit only,1,1950000,0.008,0.136,0.05,0.02
 QMIX,plain,joint exit only,1,2000000,0.012,0.149,0.062,0.024
+QMIX,plain,joint exit only,2,50000,0.002,0.131,0.352,0.0
+QMIX,plain,joint exit only,2,100000,0.0,0.132,0.274,0.0
+QMIX,plain,joint exit only,2,150000,0.0,0.115,0.112,0.0
+QMIX,plain,joint exit only,2,200000,0.0,0.146,0.114,0.0
+QMIX,plain,joint exit only,2,250000,0.0,0.092,0.006,0.0
+QMIX,plain,joint exit only,2,300000,0.0,0.167,0.02,0.002
+QMIX,plain,joint exit only,2,350000,0.0,0.097,0.01,0.0
+QMIX,plain,joint exit only,2,400000,0.0,0.101,0.02,0.0
+QMIX,plain,joint exit only,2,450000,0.0,0.086,0.012,0.004
+QMIX,plain,joint exit only,2,500000,0.002,0.07,0.004,0.006
+QMIX,plain,joint exit only,2,550000,0.004,0.145,0.174,0.0
+QMIX,plain,joint exit only,2,600000,0.0,0.088,0.002,0.0
+QMIX,plain,joint exit only,2,650000,0.008,0.138,0.084,0.006
+QMIX,plain,joint exit only,2,700000,0.004,0.137,0.02,0.014
+QMIX,plain,joint exit only,2,750000,0.006,0.186,0.068,0.02
+QMIX,plain,joint exit only,2,800000,0.004,0.141,0.076,0.03
+QMIX,plain,joint exit only,2,850000,0.002,0.11,0.034,0.008
+QMIX,plain,joint exit only,2,900000,0.02,0.205,0.076,0.054
+QMIX,plain,joint exit only,2,950000,0.05,0.31,0.084,0.076
+QMIX,plain,joint exit only,2,1000000,0.034,0.258,0.106,0.084
+QMIX,plain,joint exit only,2,1050000,0.048,0.266,0.104,0.098
+QMIX,plain,joint exit only,2,1100000,0.042,0.217,0.05,0.11
+QMIX,plain,joint exit only,2,1150000,0.07,0.247,0.102,0.158
+QMIX,plain,joint exit only,2,1200000,0.074,0.255,0.104,0.19
+QMIX,plain,joint exit only,2,1250000,0.094,0.286,0.156,0.202
+QMIX,plain,joint exit only,2,1300000,0.1,0.271,0.098,0.224
+QMIX,plain,joint exit only,2,1350000,0.114,0.272,0.204,0.226
+QMIX,plain,joint exit only,2,1400000,0.104,0.283,0.154,0.232
+QMIX,plain,joint exit only,2,1450000,0.118,0.289,0.23,0.272
+QMIX,plain,joint exit only,2,1500000,0.118,0.298,0.164,0.246
+QMIX,plain,joint exit only,2,1550000,0.166,0.312,0.154,0.334
+QMIX,plain,joint exit only,2,1600000,0.186,0.333,0.124,0.352
+QMIX,plain,joint exit only,2,1650000,0.174,0.33,0.086,0.364
+QMIX,plain,joint exit only,2,1700000,0.202,0.358,0.112,0.396
+QMIX,plain,joint exit only,2,1750000,0.216,0.367,0.106,0.44
+QMIX,plain,joint exit only,2,1800000,0.22,0.368,0.142,0.456
+QMIX,plain,joint exit only,2,1850000,0.232,0.385,0.14,0.474
+QMIX,plain,joint exit only,2,1900000,0.256,0.399,0.1,0.504
+QMIX,plain,joint exit only,2,1950000,0.258,0.404,0.102,0.556
+QMIX,plain,joint exit only,2,2000000,0.294,0.441,0.084,0.584
 QMIX,"plain, dead-end termination",environment reward,0,50000,0.0,0.0,0.012,0.0
 QMIX,"plain, dead-end termination",environment reward,0,100000,0.0,0.004,0.002,0.0
 QMIX,"plain, dead-end termination",environment reward,0,150000,0.0,0.043,0.006,0.0
@@ -3999,6 +5959,46 @@ QMIX,"plain, dead-end termination",environment reward,1,1850000,0.554,0.66,0.038
 QMIX,"plain, dead-end termination",environment reward,1,1900000,0.608,0.718,0.026,0.89
 QMIX,"plain, dead-end termination",environment reward,1,1950000,0.56,0.66,0.042,0.854
 QMIX,"plain, dead-end termination",environment reward,1,2000000,0.578,0.687,0.04,0.856
+QMIX,"plain, dead-end termination",environment reward,2,50000,0.0,0.0,0.028,0.0
+QMIX,"plain, dead-end termination",environment reward,2,100000,0.0,0.05,0.004,0.0
+QMIX,"plain, dead-end termination",environment reward,2,150000,0.0,0.009,0.0,0.0
+QMIX,"plain, dead-end termination",environment reward,2,200000,0.0,0.0,0.0,0.0
+QMIX,"plain, dead-end termination",environment reward,2,250000,0.0,0.003,0.002,0.0
+QMIX,"plain, dead-end termination",environment reward,2,300000,0.0,0.011,0.0,0.0
+QMIX,"plain, dead-end termination",environment reward,2,350000,0.0,0.007,0.0,0.0
+QMIX,"plain, dead-end termination",environment reward,2,400000,0.002,0.033,0.002,0.004
+QMIX,"plain, dead-end termination",environment reward,2,450000,0.002,0.021,0.004,0.006
+QMIX,"plain, dead-end termination",environment reward,2,500000,0.028,0.156,0.032,0.05
+QMIX,"plain, dead-end termination",environment reward,2,550000,0.05,0.171,0.018,0.094
+QMIX,"plain, dead-end termination",environment reward,2,600000,0.066,0.225,0.026,0.132
+QMIX,"plain, dead-end termination",environment reward,2,650000,0.152,0.296,0.042,0.268
+QMIX,"plain, dead-end termination",environment reward,2,700000,0.198,0.347,0.028,0.34
+QMIX,"plain, dead-end termination",environment reward,2,750000,0.276,0.423,0.008,0.518
+QMIX,"plain, dead-end termination",environment reward,2,800000,0.358,0.51,0.02,0.568
+QMIX,"plain, dead-end termination",environment reward,2,850000,0.434,0.556,0.03,0.678
+QMIX,"plain, dead-end termination",environment reward,2,900000,0.43,0.567,0.046,0.712
+QMIX,"plain, dead-end termination",environment reward,2,950000,0.488,0.621,0.044,0.788
+QMIX,"plain, dead-end termination",environment reward,2,1000000,0.502,0.64,0.056,0.816
+QMIX,"plain, dead-end termination",environment reward,2,1050000,0.534,0.64,0.048,0.836
+QMIX,"plain, dead-end termination",environment reward,2,1100000,0.498,0.634,0.048,0.798
+QMIX,"plain, dead-end termination",environment reward,2,1150000,0.558,0.68,0.074,0.842
+QMIX,"plain, dead-end termination",environment reward,2,1200000,0.604,0.714,0.072,0.866
+QMIX,"plain, dead-end termination",environment reward,2,1250000,0.562,0.7,0.08,0.886
+QMIX,"plain, dead-end termination",environment reward,2,1300000,0.648,0.744,0.038,0.874
+QMIX,"plain, dead-end termination",environment reward,2,1350000,0.58,0.7,0.048,0.876
+QMIX,"plain, dead-end termination",environment reward,2,1400000,0.57,0.679,0.05,0.85
+QMIX,"plain, dead-end termination",environment reward,2,1450000,0.572,0.686,0.032,0.854
+QMIX,"plain, dead-end termination",environment reward,2,1500000,0.554,0.674,0.046,0.866
+QMIX,"plain, dead-end termination",environment reward,2,1550000,0.598,0.711,0.038,0.886
+QMIX,"plain, dead-end termination",environment reward,2,1600000,0.58,0.693,0.052,0.878
+QMIX,"plain, dead-end termination",environment reward,2,1650000,0.508,0.647,0.066,0.822
+QMIX,"plain, dead-end termination",environment reward,2,1700000,0.586,0.69,0.056,0.864
+QMIX,"plain, dead-end termination",environment reward,2,1750000,0.56,0.691,0.072,0.806
+QMIX,"plain, dead-end termination",environment reward,2,1800000,0.59,0.705,0.05,0.882
+QMIX,"plain, dead-end termination",environment reward,2,1850000,0.642,0.737,0.032,0.904
+QMIX,"plain, dead-end termination",environment reward,2,1900000,0.612,0.716,0.036,0.908
+QMIX,"plain, dead-end termination",environment reward,2,1950000,0.598,0.701,0.024,0.906
+QMIX,"plain, dead-end termination",environment reward,2,2000000,0.552,0.654,0.058,0.792
 QMIX,reverse curriculum,environment reward,0,50000,0.002,0.301,0.012,0.002
 QMIX,reverse curriculum,environment reward,0,100000,0.0,0.332,0.002,0.0
 QMIX,reverse curriculum,environment reward,0,150000,0.0,0.297,0.0,0.0
@@ -4079,6 +6079,46 @@ QMIX,reverse curriculum,environment reward,1,1850000,0.682,0.782,0.014,0.9
 QMIX,reverse curriculum,environment reward,1,1900000,0.568,0.695,0.038,0.764
 QMIX,reverse curriculum,environment reward,1,1950000,0.614,0.734,0.03,0.888
 QMIX,reverse curriculum,environment reward,1,2000000,0.602,0.726,0.03,0.816
+QMIX,reverse curriculum,environment reward,2,50000,0.006,0.24,0.018,0.0
+QMIX,reverse curriculum,environment reward,2,100000,0.004,0.374,0.014,0.0
+QMIX,reverse curriculum,environment reward,2,150000,0.002,0.299,0.0,0.0
+QMIX,reverse curriculum,environment reward,2,200000,0.0,0.29,0.0,0.0
+QMIX,reverse curriculum,environment reward,2,250000,0.0,0.379,0.0,0.0
+QMIX,reverse curriculum,environment reward,2,300000,0.0,0.319,0.0,0.002
+QMIX,reverse curriculum,environment reward,2,350000,0.004,0.368,0.0,0.006
+QMIX,reverse curriculum,environment reward,2,400000,0.026,0.392,0.012,0.04
+QMIX,reverse curriculum,environment reward,2,450000,0.088,0.38,0.006,0.096
+QMIX,reverse curriculum,environment reward,2,500000,0.116,0.463,0.01,0.164
+QMIX,reverse curriculum,environment reward,2,550000,0.274,0.495,0.024,0.284
+QMIX,reverse curriculum,environment reward,2,600000,0.336,0.554,0.006,0.398
+QMIX,reverse curriculum,environment reward,2,650000,0.444,0.62,0.01,0.498
+QMIX,reverse curriculum,environment reward,2,700000,0.48,0.639,0.02,0.6
+QMIX,reverse curriculum,environment reward,2,750000,0.486,0.663,0.012,0.618
+QMIX,reverse curriculum,environment reward,2,800000,0.542,0.688,0.022,0.72
+QMIX,reverse curriculum,environment reward,2,850000,0.55,0.702,0.008,0.742
+QMIX,reverse curriculum,environment reward,2,900000,0.548,0.697,0.018,0.766
+QMIX,reverse curriculum,environment reward,2,950000,0.624,0.738,0.024,0.864
+QMIX,reverse curriculum,environment reward,2,1000000,0.626,0.733,0.016,0.884
+QMIX,reverse curriculum,environment reward,2,1050000,0.634,0.756,0.012,0.892
+QMIX,reverse curriculum,environment reward,2,1100000,0.62,0.738,0.032,0.916
+QMIX,reverse curriculum,environment reward,2,1150000,0.64,0.75,0.028,0.918
+QMIX,reverse curriculum,environment reward,2,1200000,0.686,0.786,0.014,0.912
+QMIX,reverse curriculum,environment reward,2,1250000,0.662,0.761,0.016,0.932
+QMIX,reverse curriculum,environment reward,2,1300000,0.68,0.79,0.016,0.908
+QMIX,reverse curriculum,environment reward,2,1350000,0.686,0.784,0.018,0.9
+QMIX,reverse curriculum,environment reward,2,1400000,0.678,0.776,0.02,0.894
+QMIX,reverse curriculum,environment reward,2,1450000,0.65,0.759,0.034,0.842
+QMIX,reverse curriculum,environment reward,2,1500000,0.682,0.784,0.014,0.924
+QMIX,reverse curriculum,environment reward,2,1550000,0.702,0.791,0.032,0.908
+QMIX,reverse curriculum,environment reward,2,1600000,0.67,0.765,0.016,0.92
+QMIX,reverse curriculum,environment reward,2,1650000,0.634,0.725,0.022,0.892
+QMIX,reverse curriculum,environment reward,2,1700000,0.606,0.723,0.032,0.826
+QMIX,reverse curriculum,environment reward,2,1750000,0.686,0.786,0.014,0.926
+QMIX,reverse curriculum,environment reward,2,1800000,0.68,0.792,0.022,0.898
+QMIX,reverse curriculum,environment reward,2,1850000,0.648,0.756,0.012,0.914
+QMIX,reverse curriculum,environment reward,2,1900000,0.658,0.75,0.032,0.912
+QMIX,reverse curriculum,environment reward,2,1950000,0.672,0.763,0.034,0.914
+QMIX,reverse curriculum,environment reward,2,2000000,0.638,0.738,0.022,0.928
 QMIX,step penalty,environment reward,0,50000,0.0,0.302,0.01,0.0
 QMIX,step penalty,environment reward,0,100000,0.0,0.326,0.018,0.0
 QMIX,step penalty,environment reward,0,150000,0.0,0.403,0.006,0.002
@@ -4159,6 +6199,46 @@ QMIX,step penalty,environment reward,1,1850000,0.582,0.719,0.034,0.802
 QMIX,step penalty,environment reward,1,1900000,0.558,0.708,0.032,0.82
 QMIX,step penalty,environment reward,1,1950000,0.59,0.707,0.032,0.838
 QMIX,step penalty,environment reward,1,2000000,0.564,0.695,0.034,0.83
+QMIX,step penalty,environment reward,2,50000,0.0,0.31,0.002,0.0
+QMIX,step penalty,environment reward,2,100000,0.0,0.403,0.0,0.0
+QMIX,step penalty,environment reward,2,150000,0.0,0.337,0.002,0.0
+QMIX,step penalty,environment reward,2,200000,0.0,0.277,0.0,0.0
+QMIX,step penalty,environment reward,2,250000,0.0,0.321,0.0,0.002
+QMIX,step penalty,environment reward,2,300000,0.0,0.384,0.0,0.002
+QMIX,step penalty,environment reward,2,350000,0.002,0.356,0.004,0.01
+QMIX,step penalty,environment reward,2,400000,0.01,0.402,0.01,0.016
+QMIX,step penalty,environment reward,2,450000,0.01,0.369,0.008,0.026
+QMIX,step penalty,environment reward,2,500000,0.018,0.409,0.002,0.058
+QMIX,step penalty,environment reward,2,550000,0.018,0.445,0.004,0.088
+QMIX,step penalty,environment reward,2,600000,0.046,0.424,0.006,0.096
+QMIX,step penalty,environment reward,2,650000,0.052,0.425,0.014,0.132
+QMIX,step penalty,environment reward,2,700000,0.046,0.443,0.008,0.13
+QMIX,step penalty,environment reward,2,750000,0.058,0.426,0.012,0.164
+QMIX,step penalty,environment reward,2,800000,0.074,0.449,0.012,0.186
+QMIX,step penalty,environment reward,2,850000,0.088,0.459,0.016,0.23
+QMIX,step penalty,environment reward,2,900000,0.094,0.442,0.008,0.258
+QMIX,step penalty,environment reward,2,950000,0.158,0.488,0.012,0.288
+QMIX,step penalty,environment reward,2,1000000,0.202,0.512,0.012,0.362
+QMIX,step penalty,environment reward,2,1050000,0.2,0.485,0.016,0.408
+QMIX,step penalty,environment reward,2,1100000,0.254,0.527,0.01,0.472
+QMIX,step penalty,environment reward,2,1150000,0.264,0.518,0.01,0.486
+QMIX,step penalty,environment reward,2,1200000,0.296,0.545,0.038,0.518
+QMIX,step penalty,environment reward,2,1250000,0.32,0.578,0.02,0.526
+QMIX,step penalty,environment reward,2,1300000,0.35,0.591,0.024,0.58
+QMIX,step penalty,environment reward,2,1350000,0.432,0.622,0.018,0.642
+QMIX,step penalty,environment reward,2,1400000,0.438,0.618,0.034,0.696
+QMIX,step penalty,environment reward,2,1450000,0.462,0.631,0.05,0.76
+QMIX,step penalty,environment reward,2,1500000,0.512,0.678,0.036,0.798
+QMIX,step penalty,environment reward,2,1550000,0.472,0.64,0.028,0.746
+QMIX,step penalty,environment reward,2,1600000,0.48,0.672,0.01,0.824
+QMIX,step penalty,environment reward,2,1650000,0.504,0.658,0.032,0.788
+QMIX,step penalty,environment reward,2,1700000,0.498,0.672,0.028,0.826
+QMIX,step penalty,environment reward,2,1750000,0.532,0.678,0.048,0.804
+QMIX,step penalty,environment reward,2,1800000,0.574,0.706,0.03,0.828
+QMIX,step penalty,environment reward,2,1850000,0.552,0.689,0.038,0.81
+QMIX,step penalty,environment reward,2,1900000,0.576,0.704,0.042,0.842
+QMIX,step penalty,environment reward,2,1950000,0.57,0.699,0.032,0.84
+QMIX,step penalty,environment reward,2,2000000,0.58,0.716,0.048,0.864
 QMIX,step penalty,joint exit only,0,50000,0.004,0.114,0.414,0.0
 QMIX,step penalty,joint exit only,0,100000,0.004,0.111,0.794,0.0
 QMIX,step penalty,joint exit only,0,150000,0.004,0.107,0.928,0.002
@@ -4239,3 +6319,43 @@ QMIX,step penalty,joint exit only,1,1850000,0.592,0.702,0.106,0.91
 QMIX,step penalty,joint exit only,1,1900000,0.596,0.687,0.106,0.92
 QMIX,step penalty,joint exit only,1,1950000,0.51,0.627,0.12,0.86
 QMIX,step penalty,joint exit only,1,2000000,0.596,0.693,0.112,0.918
+QMIX,step penalty,joint exit only,2,50000,0.0,0.081,0.434,0.0
+QMIX,step penalty,joint exit only,2,100000,0.004,0.077,0.78,0.002
+QMIX,step penalty,joint exit only,2,150000,0.0,0.085,0.932,0.002
+QMIX,step penalty,joint exit only,2,200000,0.002,0.111,0.892,0.006
+QMIX,step penalty,joint exit only,2,250000,0.01,0.14,0.598,0.016
+QMIX,step penalty,joint exit only,2,300000,0.02,0.169,0.552,0.018
+QMIX,step penalty,joint exit only,2,350000,0.02,0.182,0.484,0.052
+QMIX,step penalty,joint exit only,2,400000,0.0,0.046,0.212,0.0
+QMIX,step penalty,joint exit only,2,450000,0.0,0.035,0.182,0.0
+QMIX,step penalty,joint exit only,2,500000,0.0,0.042,0.222,0.0
+QMIX,step penalty,joint exit only,2,550000,0.0,0.1,0.184,0.0
+QMIX,step penalty,joint exit only,2,600000,0.0,0.11,0.332,0.0
+QMIX,step penalty,joint exit only,2,650000,0.006,0.126,0.504,0.002
+QMIX,step penalty,joint exit only,2,700000,0.0,0.086,0.388,0.0
+QMIX,step penalty,joint exit only,2,750000,0.002,0.051,0.732,0.0
+QMIX,step penalty,joint exit only,2,800000,0.004,0.069,0.952,0.006
+QMIX,step penalty,joint exit only,2,850000,0.006,0.086,0.878,0.022
+QMIX,step penalty,joint exit only,2,900000,0.018,0.131,0.796,0.07
+QMIX,step penalty,joint exit only,2,950000,0.06,0.191,0.75,0.148
+QMIX,step penalty,joint exit only,2,1000000,0.068,0.217,0.648,0.206
+QMIX,step penalty,joint exit only,2,1050000,0.096,0.243,0.496,0.274
+QMIX,step penalty,joint exit only,2,1100000,0.132,0.284,0.402,0.364
+QMIX,step penalty,joint exit only,2,1150000,0.174,0.331,0.296,0.494
+QMIX,step penalty,joint exit only,2,1200000,0.202,0.358,0.29,0.538
+QMIX,step penalty,joint exit only,2,1250000,0.256,0.432,0.238,0.614
+QMIX,step penalty,joint exit only,2,1300000,0.31,0.471,0.206,0.654
+QMIX,step penalty,joint exit only,2,1350000,0.31,0.474,0.158,0.7
+QMIX,step penalty,joint exit only,2,1400000,0.382,0.51,0.19,0.742
+QMIX,step penalty,joint exit only,2,1450000,0.414,0.552,0.178,0.816
+QMIX,step penalty,joint exit only,2,1500000,0.404,0.546,0.2,0.838
+QMIX,step penalty,joint exit only,2,1550000,0.462,0.592,0.172,0.858
+QMIX,step penalty,joint exit only,2,1600000,0.44,0.574,0.15,0.834
+QMIX,step penalty,joint exit only,2,1650000,0.496,0.618,0.106,0.832
+QMIX,step penalty,joint exit only,2,1700000,0.482,0.602,0.122,0.864
+QMIX,step penalty,joint exit only,2,1750000,0.552,0.67,0.132,0.886
+QMIX,step penalty,joint exit only,2,1800000,0.48,0.582,0.088,0.874
+QMIX,step penalty,joint exit only,2,1850000,0.57,0.669,0.106,0.916
+QMIX,step penalty,joint exit only,2,1900000,0.586,0.698,0.084,0.902
+QMIX,step penalty,joint exit only,2,1950000,0.55,0.647,0.112,0.898
+QMIX,step penalty,joint exit only,2,2000000,0.522,0.632,0.096,0.886
