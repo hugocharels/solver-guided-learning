@@ -2,14 +2,15 @@
 
 [Home](../../README.md)
 
-What is done, running and planned, for the experiments that are in the article or will be. Updated 19 December 2026: change a row when its state changes.
+What is done, running and planned, for the experiments that are in the article or will be. Updated 22 December 2026: change a row when its state changes.
 
 | Experiment | For | State | Runs | Result | Tables |
 | --- | --- | --- | --- | --- | --- |
 | [Dead-end termination study](dead-end-study.md) | the design: termination is a baseline | done | 600 of 600 (10 seeds) | tested: 13 of 30 better, none worse | [`results/dead-end-study/`](../../results/dead-end-study) |
 | [Tuning](../setup/tuning.md) | the setup: learner settings | done | 130 (20 settings x 5 learners on one seed, the three best on two more; one IPPO run cut) | a choice of settings, not a result | [`results/tuning/`](../../results/tuning) |
 | [Short-run settings check](../setup/tuning.md#short-runs-keep-the-hand-set-settings) | the setup: settings of the short runs | done | 240 (VDN, 10 layouts, 3 seeds, hand-set and tuned) | an indication: the short runs keep the hand-set settings | [`results/short-run-settings/`](../../results/short-run-settings) |
-| [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | running since 18 December, on the workstation | 265 of 530 (seeds 0 to 4 finished, seed 5 running on 21 December) | five seeds: an indication, not tested | [`results/rq1/`](../../results/rq1) |
+| [Tuning of the short runs](../setup/tuning.md#tuning-of-the-short-runs-planned) | the setup: settings of the short runs | planned, after RQ1 | 0 of at most 1,400 | | |
+| [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | running since 18 December, on the workstation | 371 of 530 (seeds 0 to 6 finished, seed 7 running on 22 December) | seven seeds: an indication, not tested | [`results/rq1/`](../../results/rq1) |
 | [RQ2: short runs on one layout](rq2-short-runs.md) | [RQ2](../questions/rq2-where.md) | paused | 9,972 of 16,000 (13 of 20 seeds, not all complete) | none reported: tested when the 20 seeds are in | [`results/rq2-short-runs/`](../../results/rq2-short-runs) |
 | RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | planned, needs RQ1 | none: it reads the runs of RQ1 | | per-layout table coded, analysis by properties not |
 | RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | planned, needs RQ1 | the count needs no run; the pilot about 60 | | not coded |

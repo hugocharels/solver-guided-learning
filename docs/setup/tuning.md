@@ -16,7 +16,7 @@ A random search per learner, on the task of [RQ1](../experiments/rq1-generalizat
 - the three best of each learner are run on seeds 101 and 102;
 - the setting with the best mean over the three seeds is kept.
 
-The score is joint success on the validation layouts, mean of the last five evaluations (the exit rate for IPPO, whose plain learner never reaches 0.01). 130 runs in all, finished; one run of IPPO on seed 100 (setting 10) was cut and is missing.
+The score is joint success on the validation layouts, mean of the last five evaluations. 130 runs in all, finished; one run of IPPO on seed 100 (setting 10) was cut and is missing.
 
 ## Settings kept
 
@@ -30,7 +30,7 @@ All three: discount 0.99, random actions falling to their floor over the first q
 
 The scores of every setting are in [`results/tuning/ranking.csv`](../../results/tuning/ranking.csv), written from the runs' evaluations by [`results/tuning/rank.py`](../../results/tuning/rank.py).
 
-IPPO and MAPPO were tuned too, and their plain learner learns almost nothing with any of the 20 settings (best mean of three seeds: 0.01 exit rate for IPPO, 0.09 joint success for MAPPO). They are left out of [RQ1](../experiments/rq1-generalization.md) for now.
+IPPO and MAPPO were tuned too, and their plain learner learns almost nothing with any of the 20 settings (best mean of three seeds: 0.01 joint success for IPPO, 0.09 for MAPPO). They are left out of [RQ1](../experiments/rq1-generalization.md) for now.
 
 ## Short runs keep the hand-set settings
 
@@ -44,6 +44,17 @@ The check behind this choice, an indication and not a test: VDN on 10 validation
 | Demonstration replay, joint exit only | 0.75 | 0.14 |
 | Plain | 0.18 | 0.00 |
 | Plain, joint exit only | 0.16 | 0.01 |
+
+## Tuning of the short runs (planned)
+
+Decided on 22 December 2026, not run: the short runs get a search of their own.
+
+- Plain learner, environment reward, 50,000 steps, on validation layouts 0 to 9, one layout per run.
+- 20 settings per learner on one seed (400): setting 0 is the hand-set one, the 19 others are drawn at random. Then the three best and setting 0 on seeds 401 and 402. At most 1,400 runs.
+- Score: the share of the run during which the layout is solved, mean of the ten layouts.
+- Rule, fixed before the runs: a learner keeps the hand-set setting unless another beats it by at least 0.1 on the mean of the three seeds.
+
+The batch is `tuneshort` in `cluster/rounds.py` of the earlier repository, whose workstation makes the runs; it is not in `sgl/experiments.py` yet.
 
 ## Code
 

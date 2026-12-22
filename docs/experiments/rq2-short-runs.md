@@ -17,7 +17,7 @@ Each method trained on one layout in a short run, to see how fast that layout is
 
 ## State
 
-About 10,000 runs are finished; the 20 seeds are not.
+About 10,000 runs are finished; the 20 seeds are not. Paused until [the short runs are tuned](../setup/tuning.md#tuning-of-the-short-runs-planned): the runs of a learner are kept if it keeps the hand-set setting, except those of $T^*$ shaping and the crossings potential, which were made with discount 0.99 and are to be made again with discount 1.
 
 ## Results
 

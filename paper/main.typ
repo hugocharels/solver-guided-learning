@@ -16,7 +16,7 @@
 #block(inset: (x: 0.9cm))[
   #set text(size: 9.2pt)
   #set par(leading: 0.55em)
-  *Abstract.* In some multi-agent tasks an agent cannot reach its goal unless a teammate first helps it, and the teammate gains nothing by helping. Learners rarely find this cooperation by themselves: a successful episode is rare, and the reward of the environment can pay an agent that leaves its teammate behind. For the layouts of the Laser Learning Environment that are certified to require cooperation, a solver knows how to solve each layout. We study how to use what this solver computes, in training only. We define twelve interventions in four groups, on the reward, on the state in which an episode starts, on the moment it ends and on the data, two of which use no solver and serve as controls, and we add each of them to five learners. We ask which interventions improve generalization to layouts never seen in training, on which layouts each one helps, whether they can be put together, and whether they still help on larger layouts; each question is asked on the reward of the environment and on a reward paid at joint exit only. #later[Results: to write when the runs of this design are made. Tested so far: ending an episode when joint success has become impossible is better than the plain learner in 13 of 30 pairs of layout and learner, and worse in none.]
+  *Abstract.* In some multi-agent tasks an agent cannot reach its goal unless a teammate first helps it, and the teammate gains nothing by helping. Learners rarely find this cooperation by themselves: a successful episode is rare, and the reward of the environment can pay an agent that leaves its teammate behind. For the layouts of the Laser Learning Environment that are certified to require cooperation, a solver knows how to solve each layout. We study how to use what this solver computes, in training only. We define twelve interventions in four groups, on the reward, on the state in which an episode starts, on the moment it ends and on the data, two of which use no solver and serve as controls, and we add them to deep multi-agent learners, up to five. We ask which interventions improve generalization to layouts never seen in training, on which layouts each one helps, whether they can be put together, and whether they still help on larger layouts; each question is asked on the reward of the environment and on a reward paid at joint exit only. #later[Results: to write when the runs of this design are made. Tested so far: ending an episode when joint success has become impossible is better than the plain learner in 13 of 30 pairs of layout and learner, and worse in none.]
 
   *Keywords:* multi-agent reinforcement learning, required cooperation, reward shaping, curriculum learning, learning from demonstrations, generalization, Laser Learning Environment
 ]
@@ -24,16 +24,17 @@
 #block(width: 100%, stroke: 0.5pt + rgb("#888"), inset: 9pt, radius: 2pt)[
   #set text(size: 8.8pt)
   #set par(leading: 0.5em)
-  *State of this draft, 14 December 2026.* @sec-setup describes the study as it is to be run, and most of it is not run yet. Grey italic text marks a choice that is still open. A figure with a red caption is an example drawn with invented values (@app-examples). _Tested_ means compared with the plain learner by the statistical test of @sec-setup-stats, which says whether a difference could come from the seeds alone.
+  *State of this draft, 22 December 2026.* @sec-setup describes the study as it is to be run, and part of it is not run yet. Grey italic text marks a choice that is still open. A figure with a red caption is an example drawn with invented values (@app-examples). _Tested_ means compared with the plain learner by the statistical test of @sec-setup-stats, which says whether a difference could come from the seeds alone.
   #table(
     columns: (auto, 1fr, auto),
     align: left,
     inset: (x: 5pt, y: 3pt),
     table.header([Part], [State], [Where]),
-    [Settings of the learners], [not run], [@sec-setup-tuning],
+    [Settings of the learners], [run: 130 runs, settings chosen for DQN, VDN and QMIX], [@sec-setup-tuning],
+    [Settings of the short runs of RQ2], [written, not run], [@sec-setup-tuning],
     [Dead-end termination], [run and tested: 600 runs, 10 seeds, settings set by hand], [@sec-results-deadend],
     [Strength of each intervention], [not run in this design], [@sec-setup-conditions],
-    [RQ1, generalization], [running: 5 seeds of 10, DQN, VDN and QMIX, not tested], [@sec-results-rq1],
+    [RQ1, generalization], [running: 7 seeds of 10, DQN, VDN and QMIX, not tested], [@sec-results-rq1],
     [RQ2, properties of the layouts of RQ1], [not run], [@sec-setup-rq2],
     [RQ2, eight hand-written layouts], [run, not tested: 12 seeds of 20, settings set by hand], [@sec-results-rq2],
     [RQ2, 60 generated layouts], [not run], [@sec-setup-rq2],
@@ -42,9 +43,9 @@
     [Level 6], [run, not tested: 5 seeds, three learners, settings of earlier work], [@sec-results-level6],
     bottomrule,
   )
-  *Still open.* The rule that chooses a strength (@sec-setup-conditions). The ranges of the tuning (@sec-setup-tuning). The size of RQ4 (@sec-setup-rq4).
+  *Still open.* The rule that chooses a strength (@sec-setup-conditions). The size of RQ4 (@sec-setup-rq4).
 
-  *Size of the runs.* The tuning is 130 runs of 2,000,000 steps, RQ1 is 870, the pilot of RQ3 is 60, and RQ4 repeats RQ1. The short runs of RQ2 are 28,000 runs of 50,000 steps. From the earlier rounds on four GPUs, about two weeks for RQ1 and nine days for the short runs of RQ2: an estimate (@sec-setup-order).
+  *Size of the runs.* The tuning is 130 runs of 2,000,000 steps, RQ1 is 530, the pilot of RQ3 is 36, and RQ4 repeats RQ1. The short runs of RQ2 are 28,000 runs of 50,000 steps. On four GPUs a seed of RQ1 (53 runs) takes 13 to 15 hours; the short runs of RQ2 would take about nine days, an estimate (@sec-setup-order).
 ]
 
 = Introduction <sec-intro>
@@ -128,7 +129,7 @@ The task is cooperative: the agents share one reward, and each agent chooses its
 - *VDN* learns one value per agent and sums them into a team value, trained on the team reward @sunehag_value_2018.
 - *QMIX* mixes the agents' values with a monotonic function conditioned on the state @rashid_qmix_2018 @rashid_monotonic_2020.
 - *IPPO* is independent PPO: one actor and one critic per agent, each on the agent's own observation @dewitt_independent_2020.
-- *MAPPO* on the $5 times 5$ layouts is PPO with one actor and one critic per agent, whose values are summed into a team value by a VDN mixer and trained on the team reward, as in the certification article @molinghen_certifying_2026. It is not the variant whose critic sees the global state @yu_surprising_2022; that variant is the one used in the case study of level 6 (@sec-setup-level6).
+- *MAPPO* on the $5 times 5$ layouts is PPO with one actor and one critic per agent, whose values are summed into a team value by a VDN mixer and trained on the team reward, as in the certification article @molinghen_certifying_2026. It is not the variant whose critic sees the global state @yu_surprising_2022.
 
 These learners have been benchmarked together on other cooperative tasks @papoudakis_benchmarking_2021.
 
@@ -580,7 +581,11 @@ The other experiments have their own layouts: six hand-written layouts for dead-
 
 The five learners are those of @sec-background: DQN, VDN, QMIX, IPPO and MAPPO. Each agent receives the "perspective" observation of LLE.
 
-The settings of each learner are chosen once, on the plain learner on the environment reward, before any intervention is run, and every learner gets the same budget. First, 20 settings drawn from the same ranges are each tried in one run of the RQ1 design and scored by joint success on the validation layouts. One run says little about a setting: three seeds of the plain VDN of the first runs give 0.21, 0.15 and 0.07. So the three best settings are run on two more seeds, and the setting with the best mean over its three seeds is kept: 26 runs a learner, 130 in all. If the plain version of a learner reaches no joint success in any trial, its settings are ranked by the share of the agents that exit, and the learner is reported as one whose plain version does not learn in this budget. The setting kept is used in every run of that learner on the $5 times 5$ layouts, on both rewards. In the short runs on one layout (@sec-setup-rq2) the schedules are scaled to the length of the run: the fall of the random actions and of the entropy coefficient takes the same share of the run, and nothing else changes. No setting of a learner depends on the method added to it, so every method is compared on the same learner; an intervention might do better with settings of its own, which this design does not look for. #later[The ranges, and the layouts of the tuning runs (a pool of their own, so that no pool of RQ1 is seen before): to set.]
+The settings of each learner are chosen once, on the plain learner on the environment reward, before any intervention is run, and every learner gets the same budget. First, 20 settings drawn from the same ranges are each tried in one run of the RQ1 design and scored by joint success on the validation layouts. One run says little about a setting: three seeds of the plain VDN of the first runs give 0.21, 0.15 and 0.07. So the three best settings are run on two more seeds, and the setting with the best mean over its three seeds is kept: 26 runs a learner, 130 in all. On IPPO and MAPPO the best setting gives the plain learner 0.01 and 0.09 (mean of the three seeds). These two learners are reported as learners whose plain version does not learn in this budget, and RQ1 is run on DQN, VDN and QMIX. The settings kept give the plain learner 0.52 on DQN, 0.44 on VDN and 0.25 on QMIX, the mean of the three seeds. The setting kept is used in every run of that learner in RQ1, on both rewards (@tab-settings-tuned).
+
+The short runs on one layout (@sec-setup-rq2) have settings of their own, because settings chosen on 2,000,000 steps can learn too slowly for a run of 50,000: on ten validation layouts and three seeds, the plain VDN solves its layout during 0.00 of the run with the setting kept above and during 0.18 with settings set by hand. They are chosen in the same way, on short runs of the plain learner on the environment reward: 20 settings of each learner, one of them the hand-set one, each on ten validation layouts with one seed; then the three best and the hand-set one on two more seeds. The score is the share of the run during which the layout is solved, and the rule is fixed before the runs: a learner keeps the hand-set setting unless another one is above it by at least 0.1 on the mean of the three seeds. #later[Not run yet.]
+
+No setting of a learner depends on the method added to it, so every method is compared on the same learner; an intervention might do better with settings of its own, which this design does not look for. #later[The tuning runs trained on the first pool of 500 training layouts, which is also the pool of seed 0 of RQ1, and one run of IPPO of the 130 was cut before its end.]
 
 == Methods <sec-setup-methods>
 
@@ -640,9 +645,9 @@ Two things are measured: the steps a plain episode plays after it has entered a 
 
 == RQ1: design <sec-setup-rq1>
 
-RQ1 asks which interventions improve generalization after a fixed number of training steps, and on which reward. Every run trains on the 500 layouts of its seed for 2,000,000 environment steps and is evaluated on the 500 test layouts. There are 10 seeds.
+RQ1 asks which interventions improve generalization after a fixed number of training steps, and on which reward. Every run trains on the 500 layouts of its seed for 2,000,000 environment steps and is evaluated on the 500 test layouts. There are 10 seeds. The learners are DQN, VDN and QMIX: with the budget of the tuning, the plain IPPO and MAPPO learn almost nothing (@sec-setup-tuning).
 
-On each learner the methods are: the plain learner on both rewards; the plain learner with dead-end termination; the five reward interventions, each on both rewards; jump-start and the reverse curriculum; demonstration replay or the imitation loss, by the learner; and imitation only. DQfD is added on VDN and QMIX. That is 17 methods on each learner and 87 runs a seed. No intervention has dead-end termination.
+On each learner the methods are: the plain learner on both rewards; the plain learner with dead-end termination; the five reward interventions, each on both rewards; jump-start and the reverse curriculum; demonstration replay; and imitation only. That is 17 methods on each learner. DQfD is added on VDN and QMIX, which makes 53 runs a seed. The imitation loss, which is for IPPO and MAPPO, is not run here. No intervention has dead-end termination.
 
 Each run is measured on fit, on generalization and on learning speed (@sec-setup-metrics). At the end of a run, the result of the greedy policy is also kept layout by layout, on its 500 training layouts, on the 500 validation layouts and on the 500 test layouts: RQ2 and RQ3 use it.
 
@@ -731,7 +736,7 @@ Every 1,000 steps training is paused and the learner is evaluated on the layout 
 
 == RQ3: design <sec-setup-rq3>
 
-RQ3 asks whether interventions put together do better than the best one alone. Before any run, the runs of RQ1 give a first indication. For each learner we count the validation layouts that at least one single intervention solves, and compare this count with the layouts that the best single intervention solves. The difference says how much the interventions complement one another. It is not a limit: a combination can solve a layout that no single intervention solves, and the count joins networks trained apart, while one network has to learn all its layouts. The count decides nothing. A pilot does: three combinations and the method that gives one intervention per layout, on the five learners with three seeds, 60 runs of the RQ1 design. A way of putting interventions together gets the ten seeds only if, in the pilot, its generalization on the validation layouts is above that of the best single intervention on the same seeds.
+RQ3 asks whether interventions put together do better than the best one alone. Before any run, the runs of RQ1 give a first indication. For each learner we count the validation layouts that at least one single intervention solves, and compare this count with the layouts that the best single intervention solves. The difference says how much the interventions complement one another. It is not a limit: a combination can solve a layout that no single intervention solves, and the count joins networks trained apart, while one network has to learn all its layouts. The count decides nothing. A pilot does: three combinations and the method that gives one intervention per layout, on the three learners of RQ1 with three seeds, 36 runs of the RQ1 design. A way of putting interventions together gets the ten seeds only if, in the pilot, its generalization on the validation layouts is above that of the best single intervention on the same seeds.
 
 *On the same layout.* Any set of interventions can be combined (@sec-interventions): interventions of different groups, and reward terms with one another, such as #Ts shaping with the crossings potential, each term scaled to the same total along the solver's shortest solution. #later[The three combinations of the pilot: to choose from the results of RQ1 on the validation layouts.]
 
@@ -754,13 +759,13 @@ Next to these pools we train on one layout taken from earlier work: level 6 of t
 
 *The solver on level 6.* The solver of the $5 times 5$ layouts lists the states that can be reached from the start, by playing every joint action (@sec-background). On level 6 that search is too long. Instead, #Ts is computed once for every placement of the four agents on the free cells, about $3.6 times 10^8$ states, one byte each, backwards from the states where all agents are on an exit: a state is one step further than its nearest successor, and the minimum over joint moves is taken one agent at a time. The rule of LLE that an agent cannot move into a cell another agent stands on is checked separately on the states where two agents are side by side. During training #Ts is read from this array. On every reachable state of the eight layouts of RQ2 and of 40 generated layouts it gives the same #Ts as the exhaustive solver, dead ends and deaths included. It differs in three ways. Joint success is searched within the time limit of the level, so a dead end is a state with no solution that short. The solver's action is the first joint move, in a fixed order, that brings joint success one step closer. The crossings left are counted on the solution these actions give, not as the fewest over all shortest solutions. #later[Time to build the array and its check on level 6: to report with the results.]
 
-*Runs.* The methods of RQ1 on the five learners, on both rewards as in RQ1: 87 runs a seed. As in RQ1, no intervention has dead-end termination. The learners do not use the settings of RQ1 here: they use those of an earlier experiment on level 6 #missing[the thesis of Y. Molinghen, section 3.4], where no learner gets the four agents out: runs of 1,000,000 steps, networks of three convolutions followed by two layers of 256 and 128 shared by the agents, a discount of 0.95 and random actions falling over the first 200,000 steps for DQN, VDN and QMIX, and for IPPO and MAPPO the values that work selected on level 6, with a centralised critic on the state for MAPPO. Two things differ from that experiment: the gems are removed, and the observation is the perspective observation of the rest of this study. The strengths of the interventions are those of RQ1, with one change. The two potentials have discount 1 as everywhere in this study (@sec-reward); the choice comes from this layout, where with the learner's discount ($gamma = 0.95$, $T$ near 20) a step that changes nothing was paid as much as a step of progress adds, and doing nothing for a whole episode paid more than the solution (@tab-level6-problems). The step penalty is scaled to the layout: with the strength of RQ1 an episode in which nothing is done would cost 7.0 here (six crossings left during 78 steps), seven times a death, and the learner would do best to die at once; its strength is set so that such an episode costs what it does on a $5 times 5$ layout, 0.375. #later[Number of seeds: to set.]
+*Runs.* Nine methods on DQN, VDN and QMIX with five seeds, 27 runs a seed: the plain learner, the five reward interventions, jump-start and the reverse curriculum on the environment reward, and #Ts shaping on joint exit only too. As in RQ1, no intervention has dead-end termination. The learners do not use the settings of RQ1 here: they use those of an earlier experiment on level 6 #missing[the thesis of Y. Molinghen, section 3.4], where no learner gets the four agents out: runs of 1,000,000 steps, networks of three convolutions followed by two layers of 256 and 128 shared by the agents, a discount of 0.95 and random actions falling over the first 200,000 steps. Two things differ from that experiment: the gems are removed, and the observation is the perspective observation of the rest of this study. The strengths of the interventions are those of RQ1, with one change. The two potentials have discount 1 as everywhere in this study (@sec-reward); the choice comes from this layout, where with the learner's discount ($gamma = 0.95$, $T$ near 20) a step that changes nothing was paid as much as a step of progress adds, and doing nothing for a whole episode paid more than the solution (@tab-level6-problems). The step penalty is scaled to the layout: with the strength of RQ1 an episode in which nothing is done would cost 7.0 here (six crossings left during 78 steps), seven times a death, and the learner would do best to die at once; its strength is set so that such an episode costs what it does on a $5 times 5$ layout, 0.375.
 
 *What did not carry over from the $5 times 5$ layouts.* The design above is not the one we started from. We first ran level 6 as we run a $5 times 5$ layout, and four things failed (@tab-level6-problems). We report them because each is a way in which a design fixed on small layouts breaks on a larger one.
 
 #figure(
   table(
-    columns: (auto, 1.2fr, 1fr),
+    columns: (0.8fr, 1.2fr, 1fr),
     align: (left, left, left),
     table.header([What was kept from $5 times 5$], [What happened on level 6], [What we changed]),
     [The solver called for each new state],
@@ -782,7 +787,7 @@ Next to these pools we train on one layout taken from earlier work: level 6 of t
   caption: [What failed when level 6 was run with the design of the $5 times 5$ layouts, and what was changed. The second row is an indication from one unfinished seed.],
 ) <tab-level6-problems>
 
-#later[IPPO and MAPPO, with the settings selected for them on this level, did not get an agent out in training in the seed that was started; they are not in the results yet.]
+#later[IPPO and MAPPO, with the settings that the earlier experiment selected for them on this level, almost never got an agent out in training in the one seed that was started; they are not in the case study.]
 
 *Measure.* Level 6 is a case study: its results are described and not tested, since its settings come from other work and two of its reward terms were changed after the first seed. Every 10,000 steps the greedy policy plays the layout once, from the true start state, with the environment reward and no solver. There is one layout and the policy is deterministic, so this evaluation is passed or not. #later[The score of a run and the test against the plain learner: to set. The share of the training episodes that end in joint success is logged too and changes more smoothly than the single test.]
 
@@ -803,7 +808,7 @@ A comparison of method A with method B uses a permutation test on the difference
 + the IQM of A is at least 0.03 above that of B.
 The first condition says the difference is unlikely to come from the seeds; the second that it is large enough to matter. We also report the probability that a run of A beats a run of B, with a bootstrap interval. Otherwise the result is "not separated", which does not mean "equal". A test is made only when all seeds of both methods are finished; until then it counts in its family as not passed, so that reading the figures seed by seed does not make any test easier. Choices of test, seed count and reporting follow #cite(<colas_how_2018>, form: "prose"), #cite(<colas_hitchhikers_2019>, form: "prose"), #cite(<patterson_empirical_2024>, form: "prose") and #cite(<gorsane_towards_2022>, form: "prose"); results over few seeds vary a lot @henderson_deep_2018, and comparisons are reported with intervals @jordan_evaluating_2020.
 
-In RQ1 two methods of the same learner and seed train on the same 500 layouts. The difference between two methods is therefore taken run by run, for each learner and each seed, and the test permutes the sign of these differences. The learners are taken together: a method that runs on the five learners has 50 differences, demonstration replay 30, the imitation loss and DQfD 20. A test on each learner would make 77 tests and could not pass: with the 10 differences of one learner the smallest $p$-value is $2 \/ 2^(10) approx 0.002$, and the correction over 77 tests asks for less than $0.05 \/ 77 approx 0.00065$. For each learner alone we report the mean difference with its 95% bootstrap interval, as a number and not as a test. RQ4 is tested the same way.
+In RQ1 two methods of the same learner and seed train on the same 500 layouts. The difference between two methods is therefore taken run by run, for each learner and each seed, and the test permutes the sign of these differences. The learners are taken together: a method that runs on the three learners has 30 differences, and DQfD 20. Since the runs are paired, the second condition is read on the mean of these differences: it must be at least 0.03. A test on each learner would make 47 tests and could not pass: with the 10 differences of one learner the smallest $p$-value is $2 \/ 2^(10) approx 0.002$, and the correction over 47 tests asks for less than $0.05 \/ 47 approx 0.0011$ for the smallest of them. For each learner alone we report the mean difference with its 95% bootstrap interval, as a number and not as a test. RQ4 is tested the same way.
 
 The baseline of a comparison is the plain learner on the same reward as the method: the plain learner on joint exit only for an intervention on joint exit only.
 
@@ -817,8 +822,8 @@ The baseline of a comparison is the plain learner on the same reward as the meth
     [30],
 
     [RQ1],
-    [Each method other than plain against the plain learner on its reward (imitation only, which uses no reward, against the plain learner on the environment reward), the learners together, paired by learner and seed; on generalization. The methods: the plain learner with termination, the five reward interventions on each reward, jump-start, the reverse curriculum, demonstration replay, the imitation loss, imitation only and DQfD.],
-    [17],
+    [Each method other than plain against the plain learner on its reward (imitation only, which uses no reward, against the plain learner on the environment reward), the learners together, paired by learner and seed; on generalization. The methods: the plain learner with termination, the five reward interventions on each reward, jump-start, the reverse curriculum, demonstration replay, imitation only and DQfD.],
+    [16],
 
     [The two rewards],
     [The plain learner and each of the five reward interventions on joint exit only against the same on the environment reward, the learners together, paired by learner and seed; on generalization.],
@@ -833,7 +838,7 @@ The baseline of a comparison is the plain learner on the same reward as the meth
     [Each way of putting interventions together that passes the pilot against the best single intervention, the learners together.],
     [#later[to set]],
 
-    [RQ4], [As RQ1, on the larger layouts.], [17],
+    [RQ4], [As RQ1, on the larger layouts.], [16],
     bottomrule,
   ),
   caption: [The comparisons that are decided by the rule. Each family is corrected for multiple tests on its own.],
@@ -847,11 +852,11 @@ On the hand-written layouts of RQ2 the same rule decides whether a method does b
 
 The runs are made in rounds: one round is one seed of one experiment, so that every figure can be drawn after the first seed and completed seed by seed. In order: the settings of the learners; the dead-end termination experiment; the strength of each intervention; RQ1; RQ2, from the runs of RQ1 and from its short runs; RQ3, first as a count from the runs of RQ1 and a pilot; and the larger layouts of RQ4. Every choice between these steps is made on the validation layouts; the test layouts are used once, for the numbers reported.
 
-*Compute.* The runs are made on a shared workstation with eight GPUs, of which we use at most five. A run is one process, and seven to nine runs share a GPU. The settings of the learners take 130 runs of 2,000,000 steps, RQ1 870, the pilot of RQ3 60, and RQ4 repeats RQ1; the short runs of RQ2 are 28,000 runs of 50,000 steps. In the earlier rounds on four GPUs, 60 runs of 2,000,000 steps took about 22 hours and 600 runs of 50,000 steps about four and a half hours. At that pace RQ1 takes about two weeks and the short runs of RQ2 about nine days. #later[The GPUs, and the time measured on the runs of this design: to add.]
+*Compute.* The runs are made on a shared workstation with eight GPUs, of which we use at most five. A run is one process, and five to nine runs share a GPU. The settings of the learners take 130 runs of 2,000,000 steps, RQ1 530, the pilot of RQ3 36, and RQ4 repeats RQ1; the settings of the short runs take at most 1,400 runs of 50,000 steps, and the short runs of RQ2 are 28,000. On four GPUs, with 20 runs at a time, a seed of RQ1 (53 runs) takes 13 to 15 hours, so the ten seeds take about six days. In the earlier rounds 600 runs of 50,000 steps took about four and a half hours on four GPUs; at that pace the short runs of RQ2 take about nine days. #later[The model of the GPUs: to add.]
 
 = Results <sec-results>
 
-Apart from the runs of RQ1, every run below uses settings set by hand (@app-settings) and is to be run again. The properties part of RQ2, RQ3 and the larger layouts of RQ4 have no result yet; the figures planned for them are drawn with invented values in @app-examples.
+The runs of RQ1 use the settings chosen in @sec-setup-tuning. The dead-end termination experiment and the short runs of RQ2 use settings set by hand, and level 6 those of an earlier experiment (@app-settings). The short runs of a learner are run again if its settings change (@sec-setup-tuning), and those of #Ts shaping and the crossings potential in any case, since they were made with the learner's discount and not with discount 1 (@sec-reward). The properties part of RQ2, RQ3 and the larger layouts of RQ4 have no result yet; the figures planned for them are drawn with invented values in @app-examples.
 
 == Dead-end termination <sec-results-deadend>
 
@@ -869,21 +874,21 @@ Over the 30 pairs of layout and learner and the ten seeds, the layout is solved 
 
 == RQ1 <sec-results-rq1>
 
-Five seeds of ten are finished on DQN, VDN and QMIX, with the settings chosen for each learner and on the validation layouts: 265 runs (@fig-rq1-final, @fig-rq1-curves, @fig-rq1-fit). On the environment reward the plain learner ends at 0.55, 0.50 and 0.31 on the validation layouts. The reverse curriculum, jump-start, #Ts shaping, the crossings potential, the cooperation bonus and the step penalty are above it on the three learners; PBRS on DQN (0.49) and the plain learner with dead-end termination on VDN (0.41) are below it. The highest means over the three learners are the crossings potential on joint exit only (0.66) and the reverse curriculum (0.64), then the crossings potential on the environment reward (0.61) and jump-start (0.59). Most methods solve about 0.9 of their training layouts and 0.5 to 0.7 of the validation layouts; imitation only solves all its training layouts and 0.21 of the validation layouts. The interventions on the data fail in some runs: demonstration replay ends at 0.10 or below in five of its fifteen runs (VDN in four seeds, QMIX in one; in four of them near 0 on its own training layouts too), and DQfD on VDN in one seed of five, while replay on DQN is at 0.59 to 0.63 in the five seeds. The plain learner on joint exit only learns little (at most 0.04 in eight of its fifteen runs, 0.10 to 0.32 in the others). #later[Five seeds of ten, so indications only: no test, and nothing on the test layouts. Missing: seeds 5 to 9; IPPO and MAPPO, whose plain learner learns almost nothing with any setting tried. Why demonstration replay and DQfD fail in some runs: a check outside the study, on seeds 0 and 1, finds that replay on QMIX learns once the gradient norm is clipped at 10 (0.64 and 0.63) and that replay on VDN learns with the settings of DQN (0.59 and 0.58) and not with clipping, and it learns with VDN's settings and DQN's learning rate alone (0.60 and 0.47) but not with DQN's batch size, target rate or memory alone; why VDN's learning rate (7.04e-5) is the cause is not known. The two rewards against each other are planned as @fig-example-rq1-rewards.]
+Seven seeds of ten are finished on DQN, VDN and QMIX, with the settings chosen for each learner and on the validation layouts: 371 runs (@fig-rq1-final, @fig-rq1-curves, @fig-rq1-fit). On the environment reward the plain learner ends at 0.56, 0.45 and 0.34 on the validation layouts. The reverse curriculum, jump-start, #Ts shaping, the crossings potential, the cooperation bonus and the step penalty are above it on the three learners, by less than 0.02 on DQN for #Ts shaping, the cooperation bonus and the step penalty; PBRS on DQN (0.49) and the plain learner with dead-end termination on VDN (0.43) are below it. The highest means over the three learners are the crossings potential on joint exit only (0.66) and the reverse curriculum (0.64), then the crossings potential on the environment reward (0.60), the step penalty on joint exit only (0.59), the cooperation bonus (0.58) and jump-start (0.57). In each of the 21 pairs of learner and seed, the reverse curriculum is above the plain learner on the environment reward, and the crossings potential, the step penalty and #Ts shaping on joint exit only are above the plain learner on joint exit only, which is itself low (0.12). Jump-start and the crossings potential on the environment reward are above it in 20 of 21. Most methods solve about 0.9 of their training layouts and 0.5 to 0.7 of the validation layouts; imitation only solves all its training layouts and 0.21 of the validation layouts. The interventions on the data fail in some runs: demonstration replay ends at 0.11 or below in seven of its 21 runs (VDN in five seeds, QMIX in two; in four of them at 0.00 on its own training layouts too), and DQfD on VDN at 0.00 in two seeds of seven, while replay on DQN is at 0.59 to 0.64 in the seven seeds. The plain learner on joint exit only learns little (at most 0.04 in twelve of its 21 runs, 0.10 to 0.42 in the others). #later[Seven seeds of ten, so indications only: no test, and nothing on the test layouts. Another check outside the study, one seed, gives each learner a second setting, the best of the tuning that was not kept: #Ts shaping, the crossings potential, jump-start, the reverse curriculum and demonstration replay are all above the plain learner on the three learners, replay on VDN included (0.60 against 0.53). Missing: seeds 7 to 9; IPPO and MAPPO, whose plain learner learns almost nothing with any setting tried. Why demonstration replay and DQfD fail in some runs: a check outside the study, on seeds 0 and 1, finds that replay on QMIX learns once the gradient norm is clipped at 10 (0.64 and 0.63) and that replay on VDN learns with the settings of DQN (0.59 and 0.58) and not with clipping, and it learns with VDN's settings and DQN's learning rate alone (0.60 and 0.47) but not with DQN's batch size, target rate or memory alone; why VDN's learning rate (7.04e-5) is the cause is not known. The two rewards against each other are planned as @fig-example-rq1-rewards.]
 
 #figure(
   image("/results/rq1/final.png", width: 100%),
-  caption: [RQ1, mean of five seeds. Joint success at the end of training (mean of the last five evaluations) for each method and learner: on the 500 validation layouts (bars; dots are the seeds) and on the 500 layouts the run trains on (black marks). The dotted line is the plain learner on the environment reward.],
+  caption: [RQ1, mean of seven seeds. Joint success at the end of training (mean of the last five evaluations) for each method and learner: on the 500 validation layouts (bars; dots are the seeds) and on the 500 layouts the run trains on (black marks). The dotted line is the plain learner on the environment reward.],
 ) <fig-rq1-final>
 
 #figure(
   image("/results/rq1/curves.png", width: 100%),
-  caption: [RQ1, mean of five seeds. Joint success on the validation layouts against training steps, for each learner (rows) and group of interventions (columns); the band goes from the lowest seed to the highest. The grey line is the plain learner on the reward of the panel.],
+  caption: [RQ1, mean of seven seeds. Joint success on the validation layouts against training steps, for each learner (rows) and group of interventions (columns); the band goes from the lowest seed to the highest. The grey line is the plain learner on the reward of the panel.],
 ) <fig-rq1-curves>
 
 #figure(
   image("/results/rq1/fit-vs-generalization.png", width: 100%),
-  caption: [RQ1, mean of five seeds. Fit against generalization at the end of training, one mark per method and one panel per learner; squares are on joint exit only. Under the grey line a method solves more of its training layouts than of the validation layouts.],
+  caption: [RQ1, mean of seven seeds. Fit against generalization at the end of training, one mark per method and one panel per learner; squares are on joint exit only. Under the grey line a method solves more of its training layouts than of the validation layouts.],
 ) <fig-rq1-fit>
 
 
@@ -954,11 +959,11 @@ The runs of the four questions are still to make, so this section says what the 
 
 *What the runs on one layout suggest.* These runs have settings set by hand and no test (@sec-results-rq2), so what follows is a reading to check. The interventions that give the learner the way to the solution, through the solver's plan or through #Ts, are far above the plain learner on both rewards: demonstrations, jump-start, #Ts shaping and the reverse curriculum. The four terms that only pay or charge around the crossing are close to the plain learner on the environment reward, and above it on joint exit only. The plain learner itself solves more layouts on joint exit only. One reading fits the three: the environment reward pays an agent that exits alone, and a term that pays the crossing helps once that pay is gone.
 
-*One layout is not generalization.* A learner that solves the layout it trains on may have learned one plan by heart; demonstrations at 0.99 on a single layout say little about a layout never seen. Which of these interventions still helps on unseen layouts is the question of RQ1, of which five seeds are run so far (@sec-results-rq1).
+*One layout is not generalization.* A learner that solves the layout it trains on may have learned one plan by heart; demonstrations at 0.99 on a single layout say little about a layout never seen. Which of these interventions still helps on unseen layouts is the question of RQ1, of which seven seeds of ten are run so far (@sec-results-rq1).
 
 *A larger layout.* On level 6 the plain learner never passes an evaluation, and the two terms computed from the solver, #Ts shaping and the crossings potential, end by solving the level on the three learners (@sec-results-level6). The cooperation bonus and the step penalty never do, and jump-start and the reverse curriculum depend on the learner. Level 6 is one layout, with settings from other work and five seeds: a case study. It gave the study one rule, the discount of the two potentials (@sec-reward).
 
-*What the design can say.* The settings of a learner are chosen on its plain version. An intervention that beats the plain learner therefore beats a tuned baseline, which makes "it helps" a careful claim; "it hurts" and the order between two interventions are weaker claims, since an intervention might do better with settings of its own. The tests take the learners together, so a tested claim is about the five learners as a group, and what holds for one learner is reported as a number with its interval. Every run has the same number of steps, so the claims are about that number of steps (@sec-limitations).
+*What the design can say.* The settings of a learner are chosen on its plain version. An intervention that beats the plain learner therefore beats a tuned baseline, which makes "it helps" a careful claim; "it hurts" and the order between two interventions are weaker claims, since an intervention might do better with settings of its own. The tests take the learners together, so a tested claim is about the learners of that test as a group (DQN, VDN and QMIX in RQ1), and what holds for one learner is reported as a number with its interval. Every run has the same number of steps, so the claims are about that number of steps (@sec-limitations).
 
 #later[To write with the results: the answer to each of the four questions.]
 
@@ -993,7 +998,24 @@ One result is tested so far: dead-end termination helps where dead ends are met 
 
 = Settings of the runs shown <app-settings>
 
-The results of @sec-results were obtained with the settings below. They were set by hand, and will be replaced by the settings chosen as in @sec-setup-tuning. The tables are read from the configuration files of the runs.
+The results of @sec-results were obtained with the settings below. Those of RQ1 were chosen by the search of @sec-setup-tuning (@tab-settings-tuned); the other settings of these three learners are those of @tab-settings-short-value. Those of the short runs of RQ2 and of the dead-end termination experiment were set by hand, and those of level 6 come from an earlier experiment (@sec-setup-level6). Apart from @tab-settings-tuned, the tables are read from the configuration files of the runs.
+
+#figure(
+  table(
+    columns: 5,
+    align: (left, left, right, right, right),
+    table.header([Setting], [Range of the search], [DQN], [VDN], [QMIX]),
+    [Learning rate], [$10^(-5)$ to $10^(-3)$], [$1.93 times 10^(-4)$], [$7.04 times 10^(-5)$], [$1.7 times 10^(-4)$],
+    [Target update rate], [$10^(-3)$ to $10^(-1)$], [0.0488], [0.0323], [0.0344],
+    [Batch size], [32, 64, 128], [64], [128], [32],
+    [Replay memory], [50,000, 200,000], [200,000], [50,000], [50,000],
+    [Fall of the random actions, share of the run], [0.025, 0.075, 0.25], [0.25], [0.25], [0.25],
+    [Discount], [0.95, 0.99], [0.99], [0.99], [0.99],
+    [Size of the mixer], [32, 64, 128], [none], [none], [128],
+    bottomrule,
+  ),
+  caption: [RQ1: the settings searched, their ranges and the values kept for each learner. A range between two numbers is drawn log-uniformly; the other settings are drawn from the values listed.],
+) <tab-settings-tuned>
 
 #let settings = json("/figures/settings.json")
 #let settings-table(key, caption) = figure(
