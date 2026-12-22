@@ -50,7 +50,8 @@ The check behind this choice, an indication and not a test: VDN on 10 validation
 Decided on 22 December 2026, not run: the short runs get a search of their own.
 
 - Plain learner, environment reward, 50,000 steps, on validation layouts 0 to 9, one layout per run.
-- 20 settings per learner on one seed (400): setting 0 is the hand-set one, the 19 others are drawn at random. Then the three best and setting 0 on seeds 401 and 402. At most 1,400 runs.
+- DQN, VDN and QMIX, the learners of the short runs since 23 December 2026.
+- 20 settings per learner on one seed (400): setting 0 is the hand-set one, the 19 others are drawn at random. Then the three best and setting 0 on seeds 401 and 402. At most 840 runs.
 - Score: the share of the run during which the layout is solved, mean of the ten layouts.
 - Rule, fixed before the runs: a learner keeps the hand-set setting unless another beats it by at least 0.1 on the mean of the three seeds.
 

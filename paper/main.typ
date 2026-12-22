@@ -16,7 +16,7 @@
 #block(inset: (x: 0.9cm))[
   #set text(size: 9.2pt)
   #set par(leading: 0.55em)
-  *Abstract.* In some multi-agent tasks an agent cannot reach its goal unless a teammate first helps it, and the teammate gains nothing by helping. Learners rarely find this cooperation by themselves: a successful episode is rare, and the reward of the environment can pay an agent that leaves its teammate behind. For the layouts of the Laser Learning Environment that are certified to require cooperation, a solver knows how to solve each layout. We study how to use what this solver computes, in training only. We define twelve interventions in four groups, on the reward, on the state in which an episode starts, on the moment it ends and on the data, two of which use no solver and serve as controls, and we add them to deep multi-agent learners, up to five. We ask which interventions improve generalization to layouts never seen in training, on which layouts each one helps, whether they can be put together, and whether they still help on larger layouts; each question is asked on the reward of the environment and on a reward paid at joint exit only. #later[Results: to write when the runs of this design are made. Tested so far: ending an episode when joint success has become impossible is better than the plain learner in 13 of 30 pairs of layout and learner, and worse in none.]
+  *Abstract.* In some multi-agent tasks an agent cannot reach its goal unless a teammate first helps it, and the teammate gains nothing by helping. Learners rarely find this cooperation by themselves: a successful episode is rare, and the reward of the environment can pay an agent that leaves its teammate behind. For the layouts of the Laser Learning Environment that are certified to require cooperation, a solver knows how to solve each layout. We study how to use what this solver computes, in training only. We define twelve interventions in four groups, on the reward, on the state in which an episode starts, on the moment it ends and on the data, two of which use no solver and serve as controls, and we add them to deep multi-agent learners, up to five. We ask which interventions improve generalization to layouts never seen in training, on which layouts each one helps, whether they can be put together, and whether they still help on larger layouts; the first two questions are asked on the reward of the environment and on a reward paid at joint exit only. #later[Results: to write when the runs of this design are made. Tested so far: ending an episode when joint success has become impossible is better than the plain learner in 13 of 30 pairs of layout and learner, and worse in none.]
 
   *Keywords:* multi-agent reinforcement learning, required cooperation, reward shaping, curriculum learning, learning from demonstrations, generalization, Laser Learning Environment
 ]
@@ -24,7 +24,7 @@
 #block(width: 100%, stroke: 0.5pt + rgb("#888"), inset: 9pt, radius: 2pt)[
   #set text(size: 8.8pt)
   #set par(leading: 0.5em)
-  *State of this draft, 22 December 2026.* @sec-setup describes the study as it is to be run, and part of it is not run yet. Grey italic text marks a choice that is still open. A figure with a red caption is an example drawn with invented values (@app-examples). _Tested_ means compared with the plain learner by the statistical test of @sec-setup-stats, which says whether a difference could come from the seeds alone.
+  *State of this draft, 23 December 2026.* @sec-setup describes the study as it is to be run, and part of it is not run yet. Grey italic text marks a choice that is still open. A figure with a red caption is an example drawn with invented values (@app-examples). _Tested_ means compared with the plain learner by the statistical test of @sec-setup-stats, which says whether a difference could come from the seeds alone.
   #table(
     columns: (auto, 1fr, auto),
     align: left,
@@ -33,19 +33,18 @@
     [Settings of the learners], [run: 130 runs, settings chosen for DQN, VDN and QMIX], [@sec-setup-tuning],
     [Settings of the short runs of RQ2], [written, not run], [@sec-setup-tuning],
     [Dead-end termination], [run and tested: 600 runs, 10 seeds, settings set by hand], [@sec-results-deadend],
-    [Strength of each intervention], [not run in this design], [@sec-setup-conditions],
     [RQ1, generalization], [running: 7 seeds of 10, DQN, VDN and QMIX, not tested], [@sec-results-rq1],
     [RQ2, properties of the layouts of RQ1], [not run], [@sec-setup-rq2],
-    [RQ2, eight hand-written layouts], [run, not tested: 12 seeds of 20, settings set by hand], [@sec-results-rq2],
+    [RQ2, eight hand-written layouts], [run, not tested: 12 seeds, settings set by hand; part of it to run again], [@sec-results-rq2],
     [RQ2, 60 generated layouts], [not run], [@sec-setup-rq2],
     [RQ3, combinations of interventions], [not run], [@sec-setup-rq3],
     [RQ4, $7 times 7$ layouts with three agents], [not run], [@sec-setup-rq4],
     [Level 6], [run, not tested: 5 seeds, three learners, settings of earlier work], [@sec-results-level6],
     bottomrule,
   )
-  *Still open.* The rule that chooses a strength (@sec-setup-conditions). The size of RQ4 (@sec-setup-rq4).
+  *Still open.* The time limit and the learner settings of RQ4 (@sec-setup-rq4).
 
-  *Size of the runs.* The tuning is 130 runs of 2,000,000 steps, RQ1 is 530, the pilot of RQ3 is 27, and RQ4 repeats RQ1. The short runs of RQ2 are 28,000 runs of 50,000 steps. On four GPUs a seed of RQ1 (53 runs) takes 13 to 15 hours; the short runs of RQ2 would take about nine days, an estimate (@sec-setup-order).
+  *Size of the runs.* The tuning is 130 runs of 2,000,000 steps, RQ1 is 530, the pilot of RQ3 is 27, and RQ4 is 75 on larger layouts. The short runs of RQ2 are 12,000 runs of 50,000 steps. On four GPUs a seed of RQ1 (53 runs) takes 13 to 15 hours; the short runs of RQ2 would take about four days, an estimate (@sec-setup-order).
 ]
 
 = Introduction <sec-intro>
@@ -67,7 +66,7 @@ We call _intervention_ any change to training that uses the layout and the solve
 
 The paper asks four questions. _Fit_ is joint success on the training layouts; _generalization_ is joint success on layouts never seen in training.
 
-One choice runs through all of them: the reward under an intervention. The environment reward of LLE pays each agent's exit, which also pays an agent that leaves its teammate behind. Each reward intervention is therefore run twice, on top of the environment reward and on a reward paid at joint exit only, and every question is answered for both.
+One choice runs through them: the reward under an intervention. The environment reward of LLE pays each agent's exit, which also pays an agent that leaves its teammate behind. Each reward intervention is therefore run twice, on top of the environment reward and on a reward paid at joint exit only, and the first two questions are answered for both.
 
 #rq[RQ1][Which interventions improve generalization after a fixed number of training steps, and on which reward?] Learners train on a pool of generated layouts and are evaluated on layouts they never saw. For each learner we report its generalization, its fit and how fast it learns, with each intervention alone and without any.
 
@@ -75,7 +74,7 @@ One choice runs through all of them: the reward under an intervention. The envir
 
 #rq[RQ3][Can interventions be put together to do better than the best one alone?] We combine interventions of different groups, and reward terms, such as #Ts shaping with the crossings potential, on every training layout. We compare fit and generalization with the best single intervention.
 
-#rq[RQ4][Do the interventions still help to learn a larger layout, with more agents and more lasers?] The first questions are asked on $5 times 5$ layouts with two agents. We repeat the design of RQ1 on generated $7 times 7$ layouts with three agents and two lasers. As a case study we also train on level 6 of the LLE article @molinghen_laser_2024, a $13 times 12$ layout with four agents and three lasers.
+#rq[RQ4][Do the interventions still help to learn a larger layout, with more agents and more lasers?] The first questions are asked on $5 times 5$ layouts with two agents. We train the plain learner and the four interventions that do best in RQ1 on generated $7 times 7$ layouts with three agents and two lasers. As a case study we also train on level 6 of the LLE article @molinghen_laser_2024, a $13 times 12$ layout with four agents and three lasers.
 
 == Contributions
 
@@ -213,7 +212,7 @@ A generated layout is not given one of these eight types: it is described by pro
 
 An intervention changes training and nothing else. It uses only the training layout and what the solver computed for it. Two reward terms use nothing from the solver, the cooperation bonus and PBRS: they are the controls of the group, what a reward for crossing gives without a solver. Evaluation is the same for every method: greedy policy, environment reward, true start state, the time limit of the layout and no solver (@sec-setup).
 
-The interventions fall in four groups, by the part of training they change (@tab-interventions): the reward, the state in which an episode starts, the moment it ends, and the data the learner trains on. #later[Number of interventions: to set at the end.] Most interventions have one number that sets how strong they are, for example how much a reward term pays. We call it the _strength_ of the intervention; the values, and the way they are chosen, are in @sec-setup.
+The interventions fall in four groups, by the part of training they change (@tab-interventions): the reward, the state in which an episode starts, the moment it ends, and the data the learner trains on. #later[Number of interventions: to set at the end.] Most interventions have one number that sets how strong they are, for example how much a reward term pays. We call it the _strength_ of the intervention; the values are in @sec-setup.
 
 #figure(
   table(
@@ -563,9 +562,9 @@ This section gives the layouts, the learners, the methods, the design of each qu
 
 The layouts of RQ1 come from the generator of the certification article @molinghen_certifying_2026: $5 times 5$ grids with two agents and one laser, each certified to require cooperation. A run trains on 500 of them and is tested on 500 others.
 
-- *The 500 test layouts* are the same for every run. They are used for nothing else: no setting of a learner and no strength of an intervention is chosen on them.
+- *The 500 test layouts* are the same for every run. They are used for nothing else: no setting of a learner is chosen on them.
 - *The training layouts* change with the seed. 5,000 generated layouts, none of which is a test layout, are cut in ten pools of 500, one per seed. The pool of a seed is the same for every learner and every method, so two methods of the same seed train on the same layouts.
-- *500 validation layouts*, different from all of these, are the layouts on which the choices are made: the settings of the learners, and every choice that RQ2 and RQ3 draw from the runs of RQ1. The strengths of the interventions are chosen in short runs on single layouts (@sec-setup-conditions).
+- *500 validation layouts*, different from all of these, are the layouts on which the choices are made: the settings of the learners, and every choice that RQ2 and RQ3 draw from the runs of RQ1.
 
 *What a seed changes*: the 500 training layouts, the starting weights of the networks, the random exploration, and the order in which the layouts are drawn in training.
 
@@ -579,7 +578,7 @@ The five learners are those of @sec-background: DQN, VDN, QMIX, IPPO and MAPPO. 
 
 The settings of each learner are chosen once, on the plain learner on the environment reward, before any intervention is run, and every learner gets the same budget. First, 20 settings drawn from the same ranges are each tried in one run of the RQ1 design and scored by joint success on the validation layouts. One run says little about a setting: three seeds of the plain VDN of the first runs give 0.21, 0.15 and 0.07. So the three best settings are run on two more seeds, and the setting with the best mean over its three seeds is kept: 26 runs a learner, 130 in all. On IPPO and MAPPO the best setting gives the plain learner 0.01 and 0.09 (mean of the three seeds). These two learners are reported as learners whose plain version does not learn in this budget, and RQ1 is run on DQN, VDN and QMIX. The settings kept give the plain learner 0.52 on DQN, 0.44 on VDN and 0.25 on QMIX, the mean of the three seeds. The setting kept is used in every run of that learner in RQ1, on both rewards (@tab-settings-tuned).
 
-The short runs on one layout (@sec-setup-rq2) have settings of their own, because settings chosen on 2,000,000 steps can learn too slowly for a run of 50,000: on ten validation layouts and three seeds, the plain VDN solves its layout during 0.00 of the run with the setting kept above and during 0.18 with settings set by hand. They are chosen in the same way, on short runs of the plain learner on the environment reward: 20 settings of each learner, one of them the hand-set one, each on ten validation layouts with one seed; then the three best and the hand-set one on two more seeds. The score is the share of the run during which the layout is solved, and the rule is fixed before the runs: a learner keeps the hand-set setting unless another one is above it by at least 0.1 on the mean of the three seeds. #later[Not run yet.]
+The short runs on one layout (@sec-setup-rq2) have settings of their own, because settings chosen on 2,000,000 steps can learn too slowly for a run of 50,000: on ten validation layouts and three seeds, the plain VDN solves its layout during 0.00 of the run with the setting kept above and during 0.18 with settings set by hand. They are chosen in the same way for DQN, VDN and QMIX, on short runs of the plain learner on the environment reward: 20 settings of each learner, one of them the hand-set one, each on ten validation layouts with one seed; then the three best and the hand-set one on two more seeds. The score is the share of the run during which the layout is solved, and the rule is fixed before the runs: a learner keeps the hand-set setting unless another one is above it by at least 0.1 on the mean of the three seeds. #later[Not run yet.]
 
 No setting of a learner depends on the method added to it, so every method is compared on the same learner; an intervention might do better with settings of its own, which this design does not look for. #later[The tuning runs trained on the first pool of 500 training layouts, which is also the pool of seed 0 of RQ1, and one run of IPPO of the 130 was cut before its end.]
 
@@ -593,33 +592,29 @@ A method is what is added to a learner in a run.
 
 *Dead-end termination* is added to the plain learner only: "plain, dead-end termination" is a second baseline, and no other intervention has it. So each intervention is compared with the plain learner as it is, and termination is measured on its own. It also has an experiment of its own (@sec-setup-deadend).
 
-*The two rewards: the environment reward and joint exit only.* In every question each of the five reward interventions is run on both rewards (@sec-reward), and so is the plain learner, so that an intervention is always compared with the plain learner on its own reward. On joint exit only, the team is paid $+1$ on the step of joint success and nothing else; the term of the intervention is added to this. On the environment reward, the term is added to the reward of LLE, which pays each exit and the joint exit (@sec-background). The strengths are the same on both rewards. The start-state interventions and the interventions on the data do not change the reward; they are run on the environment reward, and in the short runs of RQ2 on joint exit only too. Imitation only uses no reward.
+*The two rewards: the environment reward and joint exit only.* In RQ1 and RQ2 each of the five reward interventions is run on both rewards (@sec-reward), and so is the plain learner, so that an intervention is compared with the plain learner on its own reward. On joint exit only, the team is paid $+1$ on the step of joint success and nothing else; the term of the intervention is added to this. On the environment reward, the term is added to the reward of LLE, which pays each exit and the joint exit (@sec-background). The strengths are the same on both rewards. The start-state interventions and the interventions on the data do not change the reward; they are run on the environment reward, and in the short runs of RQ2 on joint exit only too. Imitation only uses no reward.
 
-*Strengths.* The values are the same on every learner and on both rewards (@tab-params). Each is chosen among three values (@sec-setup-conditions); PBRS keeps the value of the LLE library. DQfD has no strength but three settings: the solver's transitions are a quarter of every batch; its margin loss has margin 0.8 and weight 1; and its pre-training lasts a quarter of the updates of the run, at most 100,000.
+*Strengths.* The values are the same on every learner and on both rewards (@tab-params). They are set by hand and no other value is tried (@sec-limitations); PBRS keeps the value of the LLE library. DQfD has no strength but three settings: the solver's transitions are a quarter of every batch; its margin loss has margin 0.8 and weight 1; and its pre-training lasts a quarter of the updates of the run, at most 100,000.
 
 #figure(
   table(
-    columns: 4,
-    align: (left, left, left, left),
-    table.header([Intervention], [Strength], [Hand value], [Values checked]),
-    [#Ts shaping], [$c$, what a step closer pays], [0.2], [0.1, 0.2, 0.5],
-    [Crossings potential], [$c$, what the crossing pays], [0.5], [0.25, 0.5, 1],
-    [Cooperation bonus], [$b$, the bonus], [0.5], [0.25, 0.5, 1],
-    [Step penalty], [$p$, the cost of a step], [0.015], [0.005, 0.015, 0.05],
-    [PBRS], [$c$, what entering a beam pays], [1], [not checked],
-    [Reverse curriculum], [$L$, as a share of the run], [0.5], [0.25, 0.5, 0.75],
-    [Demonstration replay], [$k$, environment steps per demonstration transition], [4], [2, 4, 8],
-    [Imitation loss], [weight of the loss], [1], [0.3, 1, 3],
+    columns: 3,
+    align: (left, left, left),
+    table.header([Intervention], [Strength], [Value]),
+    [#Ts shaping], [$c$, what a step closer pays], [0.2],
+    [Crossings potential], [$c$, what the crossing pays], [0.5],
+    [Cooperation bonus], [$b$, the bonus], [0.5],
+    [Step penalty], [$p$, the cost of a step], [0.015],
+    [PBRS], [$c$, what entering a beam pays], [1],
+    [Reverse curriculum], [$L$, as a share of the run], [0.5],
+    [Demonstration replay], [$k$, environment steps per demonstration transition], [4],
+    [Imitation loss], [weight of the loss], [1],
     bottomrule,
   ),
-  caption: [The strength of each intervention: the hand value, and the three values among which it is chosen (@sec-setup-conditions). Jump-start, dead-end termination, DQfD and imitation only have no strength. On level 6 the strength of the step penalty is changed (@sec-setup-level6).],
+  caption: [The strength of each intervention, set by hand. Jump-start, dead-end termination, DQfD and imitation only have no strength. On level 6 the strength of the step penalty is changed (@sec-setup-level6).],
 ) <tab-params>
 
 *Other methods from the literature* (exploration without a solver, online imitation) are not run in this study; the comparison with them is left to later work (@sec-limitations).
-
-== The strength of each intervention <sec-setup-conditions>
-
-The strength of an intervention is chosen like the settings of a learner: before the questions, and not on the test layouts. Each intervention that has a strength is run at three values, the hand value, one lower and one higher (@tab-params), on both rewards, in short runs on single layouts. These layouts and seeds are not those of RQ2, so that the runs that choose a strength are not the runs that test it. #later[The rule that chooses a value, and the number of layouts: to set.]
 
 == Dead-end termination: design <sec-setup-deadend>
 
@@ -716,7 +711,7 @@ The generated layouts differ a lot from one another (@fig-layout-properties): th
 
 The same results say whether the best intervention depends on the layout. For each learner, the intervention that the properties predict to be the best for a layout is compared with the best single intervention, given to every layout. The choice is made on some seeds and some validation layouts and scored on the others, so that chance does not favour it. This is described, not tested. #later[A first look at seven seeds showed no gain from choosing by layout; to redo with the ten seeds.]
 
-*Learning one layout.* How fast a layout is learned cannot be read from the runs of RQ1, which train on 500 layouts at once. So short runs train on one layout only, for 50,000 environment steps. They use 60 generated layouts, chosen among the training layouts so that they span the properties of @tab-properties and so that, among the 60, the properties vary as independently of one another as possible, and the eight hand-written layouts of @fig-kinds-layouts. The hand-written layouts are cases that the generator does not produce: a helper that starts in its beam, a helped agent that walks several steps inside the beam, two lasers. On the four properties of @fig-layout-properties they lie inside the ranges of the generated layouts (@tab-hand-written). Ten methods are run on each layout and each learner, each on both rewards: the plain learner, the plain learner with dead-end termination, the five reward interventions, jump-start, the reverse curriculum, and demonstration replay or the imitation loss, by the learner. DQfD and imitation only are not run here: on a single layout, imitation only amounts to learning the solver's plan by heart. A generated layout has two seeds, since the layouts are the repetitions; a hand-written layout has 20. #later[The procedure that chooses the 60 layouts, and the correlation between properties that it reaches: to set.]
+*Learning one layout.* How fast a layout is learned cannot be read from the runs of RQ1, which train on 500 layouts at once. So short runs train on one layout only, for 50,000 environment steps. They use 60 generated layouts, chosen among the training layouts so that they span the properties of @tab-properties and so that, among the 60, the properties vary as independently of one another as possible, and the eight hand-written layouts of @fig-kinds-layouts. The hand-written layouts are cases that the generator does not produce: a helper that starts in its beam, a helped agent that walks several steps inside the beam, two lasers. On the four properties of @fig-layout-properties they lie inside the ranges of the generated layouts (@tab-hand-written). Ten methods are run on each layout and each learner, each on both rewards: the plain learner, the plain learner with dead-end termination, the five reward interventions, jump-start, the reverse curriculum, and demonstration replay. The learners are DQN, VDN and QMIX, as in RQ1. DQfD and imitation only are not run here: on a single layout, imitation only amounts to learning the solver's plan by heart. A generated layout has two seeds, since the layouts are the repetitions; a hand-written layout has 10. That is 7,200 runs on the generated layouts and 4,800 on the hand-written ones. #later[The procedure that chooses the 60 layouts, and the correlation between properties that it reaches: to set.]
 
 #let hand-written = csv("/figures/layout-properties.csv").filter(r => r.at(0) == "hand-written")
 #figure(
@@ -748,7 +743,7 @@ Fit and generalization are measured as in RQ1 and compared with the best single 
 
 == RQ4: design <sec-setup-rq4>
 
-RQ4 asks whether the interventions still help on larger layouts, with more agents and more lasers. It repeats the design of RQ1 on layouts made by the same generator at a larger size: $7 times 7$ grids with three agents and two lasers, certified to require cooperation. A run trains on 500 of them and is evaluated on 500 others, with the training layouts of its seed, as in RQ1. The methods and the two rewards are those of RQ1. With three agents the solver computes #Ts for every placement of the agents on the free cells, before training. #later[The time limit, the number of seeds, and whether the settings of the learners are chosen again at this size: to set.]
+RQ4 asks whether the interventions still help on larger layouts, with more agents and more lasers. It takes the design of RQ1, with fewer methods and fewer seeds, to layouts made by the same generator at a larger size: $7 times 7$ grids with three agents and two lasers, certified to require cooperation. A run trains on 500 of them and is evaluated on 500 others, with the training layouts of its seed, as in RQ1. The methods are the plain learner on the environment reward and the four interventions with the best generalization in RQ1, each on the reward where it does best, chosen on the validation layouts. On DQN, VDN and QMIX with five seeds, that is 75 runs. With so few seeds the results are described and not tested. With three agents the solver computes #Ts for every placement of the agents on the free cells, before training. #later[The time limit, and whether the settings of the learners are chosen again at this size: to set. The time a run takes at this size is not measured.]
 
 === A case study: level 6 of LLE <sec-setup-level6>
 
@@ -810,7 +805,7 @@ A comparison of method A with method B uses a permutation test on the difference
 + the IQM of A is at least 0.03 above that of B.
 The first condition says the difference is unlikely to come from the seeds; the second that it is large enough to matter. We also report the probability that a run of A beats a run of B, with a bootstrap interval. Otherwise the result is "not separated", which does not mean "equal". A test is made only when all seeds of both methods are finished; until then it counts in its family as not passed, so that reading the figures seed by seed does not make any test easier. Choices of test, seed count and reporting follow #cite(<colas_how_2018>, form: "prose"), #cite(<colas_hitchhikers_2019>, form: "prose"), #cite(<patterson_empirical_2024>, form: "prose") and #cite(<gorsane_towards_2022>, form: "prose"); results over few seeds vary a lot @henderson_deep_2018, and comparisons are reported with intervals @jordan_evaluating_2020.
 
-In RQ1 two methods of the same learner and seed train on the same 500 layouts. The difference between two methods is therefore taken run by run, for each learner and each seed, and the test permutes the sign of these differences. The learners are taken together: a method that runs on the three learners has 30 differences, and DQfD 20. Since the runs are paired, the second condition is read on the mean of these differences: it must be at least 0.03. A test on each learner would make 47 tests and could not pass: with the 10 differences of one learner the smallest $p$-value is $2 \/ 2^(10) approx 0.002$, and the correction over 47 tests asks for less than $0.05 \/ 47 approx 0.0011$ for the smallest of them. For each learner alone we report the mean difference with its 95% bootstrap interval, as a number and not as a test. RQ4 is tested the same way.
+In RQ1 two methods of the same learner and seed train on the same 500 layouts. The difference between two methods is therefore taken run by run, for each learner and each seed, and the test permutes the sign of these differences. The learners are taken together: a method that runs on the three learners has 30 differences, and DQfD 20. Since the runs are paired, the second condition is read on the mean of these differences: it must be at least 0.03. A test on each learner would make 47 tests and could not pass: with the 10 differences of one learner the smallest $p$-value is $2 \/ 2^(10) approx 0.002$, and the correction over 47 tests asks for less than $0.05 \/ 47 approx 0.0011$ for the smallest of them. For each learner alone we report the mean difference with its 95% bootstrap interval, as a number and not as a test. RQ4 has five seeds and is described the same way, without a test.
 
 The baseline of a comparison is the plain learner on the same reward as the method: the plain learner on joint exit only for an intervention on joint exit only.
 
@@ -832,15 +827,15 @@ The baseline of a comparison is the plain learner on the same reward as the meth
     [6],
 
     [RQ2, hand-written layouts],
-    [Each of the methods other than plain against the plain learner on its reward, on each of the eight layouts, for the value-based learners together and for the policy-gradient learners together, on the share of the run with the layout solved.],
-    [288],
+    [Each of the methods other than plain against the plain learner on its reward, on each of the eight layouts, the learners together, on the share of the run with the layout solved.],
+    [144],
 
     [RQ2, properties], [The terms of the model of each intervention.], [intervals, no test],
     [RQ3],
     [Each combination that passes the pilot against the best single intervention, the learners together.],
     [#later[to set]],
 
-    [RQ4], [As RQ1, on the larger layouts.], [16],
+    [RQ4], [The four interventions against the plain learner, on the larger layouts.], [intervals, no test],
     bottomrule,
   ),
   caption: [The comparisons that are decided by the rule. Each family is corrected for multiple tests on its own.],
@@ -848,13 +843,13 @@ The baseline of a comparison is the plain learner on the same reward as the meth
 
 An intervention "improves generalization" only if its test against plain passes, the learners taken together; for one learner we say what the interval of its difference shows. An intervention "does better on joint exit only" only if its test in the family of the two rewards passes. "Putting interventions together helps" only if the best way of doing it is better than the best single intervention; an intervention "hurts" only if plain is better than it. Fit, the gap and learning speed are reported as numbers with intervals.
 
-On the hand-written layouts of RQ2 the same rule decides whether a method does better than the plain learner on a layout. The score of a run is the share of the run during which its layout is solved. The learners are taken together in two groups, the value-based learners (DQN, VDN, QMIX) and the policy-gradient learners (IPPO, MAPPO), since the two groups did not react alike in the first runs. The runs of a method and of the plain learner are pooled over the learners of a group and the seeds, and the labels are permuted within each learner only, so that a learner that learns more in general does not count as an effect. Demonstration replay is a method of the first group and the imitation loss of the second. The test uses 100,000 random permutations, and the margin of the second condition is 0.1, a tenth of a run. On each layout, each reward and each group there are nine methods other than plain; with eight layouts, two rewards and two groups the family is 288 tests. The dead-end termination experiment uses the same score and the same margin, on each learner.
+On the hand-written layouts of RQ2 the same rule decides whether a method does better than the plain learner on a layout. The score of a run is the share of the run during which its layout is solved. The learners, DQN, VDN and QMIX, are taken together. The runs of a method and of the plain learner are pooled over the learners and the seeds, 30 runs a side, and the labels are permuted within each learner only, so that a learner that learns more in general does not count as an effect. The test uses 100,000 random permutations, and the margin of the second condition is 0.1, a tenth of a run. On each layout and each reward there are nine methods other than plain; with eight layouts and two rewards the family is 144 tests. The dead-end termination experiment uses the same score and the same margin, on each learner.
 
 == Order of the study <sec-setup-order>
 
-The runs are made in rounds: one round is one seed of one experiment, so that every figure can be drawn after the first seed and completed seed by seed. In order: the settings of the learners; the dead-end termination experiment; the strength of each intervention; RQ1; RQ2, from the runs of RQ1 and from its short runs; RQ3, first as a count from the runs of RQ1 and a pilot; and the larger layouts of RQ4. Every choice between these steps is made on the validation layouts; the test layouts are used once, for the numbers reported.
+The runs are made in rounds: one round is one seed of one experiment, so that every figure can be drawn after the first seed and completed seed by seed. In order: the settings of the learners; the dead-end termination experiment; RQ1; RQ2, from the runs of RQ1 and from its short runs; RQ3, first as a count from the runs of RQ1 and a pilot; and the larger layouts of RQ4. Every choice between these steps is made on the validation layouts; the test layouts are used once, for the numbers reported.
 
-*Compute.* The runs are made on a shared workstation with eight GPUs, of which we use at most five. A run is one process, and five to nine runs share a GPU. The settings of the learners take 130 runs of 2,000,000 steps, RQ1 530, the pilot of RQ3 27, and RQ4 repeats RQ1; the settings of the short runs take at most 1,400 runs of 50,000 steps, and the short runs of RQ2 are 28,000. On four GPUs, with 20 runs at a time, a seed of RQ1 (53 runs) takes 13 to 15 hours, so the ten seeds take about six days. In the earlier rounds 600 runs of 50,000 steps took about four and a half hours on four GPUs; at that pace the short runs of RQ2 take about nine days. #later[The model of the GPUs: to add.]
+*Compute.* The runs are made on a shared workstation with eight GPUs, of which we use at most five. A run is one process, and five to nine runs share a GPU. The settings of the learners take 130 runs of 2,000,000 steps, RQ1 530, the pilot of RQ3 27 and RQ4 75; the settings of the short runs take at most 840 runs of 50,000 steps, and the short runs of RQ2 are 12,000. On four GPUs, with 20 runs at a time, a seed of RQ1 (53 runs) takes 13 to 15 hours, so the ten seeds take about six days. In the earlier rounds 600 runs of 50,000 steps took about four and a half hours on four GPUs; at that pace the short runs of RQ2 take about four days. #later[The model of the GPUs: to add.]
 
 = Results <sec-results>
 
@@ -896,7 +891,7 @@ Seven seeds of ten are finished on DQN, VDN and QMIX, with the settings chosen f
 
 == RQ2 <sec-results-rq2>
 
-Only the short runs on the eight hand-written layouts exist (@fig-rq2-solved, @fig-rq2-curves; each learner alone in @app-results). At the end of the run, over the eight layouts and the five learners, the layout is solved in 0.19 of the runs of the plain learner on the environment reward and in 0.30 on joint exit only. Four methods are far above it on both rewards: demonstrations (0.99 and 0.99), jump-start (0.70 and 0.84), #Ts shaping (0.65 and 0.80) and the reverse curriculum (0.52 and 0.70). The four other reward terms are between 0.22 and 0.33 on the environment reward, PBRS the highest, and between 0.44 and 0.53 on joint exit only. #later[12 seeds of 20, 11 for most methods on IPPO and MAPPO; settings set by hand; no test yet. The row "demonstrations" of the figures is demonstration replay on DQN, VDN and QMIX and the imitation loss on IPPO and MAPPO: to split. The 60 generated layouts and the relation with the properties: not run.]
+Only the short runs on the eight hand-written layouts exist (@fig-rq2-solved, @fig-rq2-curves; each learner alone in @app-results). At the end of the run, over the eight layouts and the five learners, the layout is solved in 0.19 of the runs of the plain learner on the environment reward and in 0.30 on joint exit only. Four methods are far above it on both rewards: demonstrations (0.99 and 0.99), jump-start (0.70 and 0.84), #Ts shaping (0.65 and 0.80) and the reverse curriculum (0.52 and 0.70). The four other reward terms are between 0.22 and 0.33 on the environment reward, PBRS the highest, and between 0.44 and 0.53 on joint exit only. #later[12 seeds, 11 for most methods on IPPO and MAPPO; settings set by hand; no test yet. The design now has DQN, VDN and QMIX only, with 10 seeds: these figures are to draw again without IPPO and MAPPO. The row "demonstrations" of the figures is demonstration replay on DQN, VDN and QMIX and the imitation loss on IPPO and MAPPO: to split. The 60 generated layouts and the relation with the properties: not run.]
 
 For the parts that are not run, three figures are planned (@app-examples): the gain of an intervention on a layout against a property of the layout (@fig-example-rq2), the relation of every intervention with every property (@fig-example-rq2-relation), and how fast the generated layouts are learned one at a time (@fig-example-rq2-speed).
 
@@ -982,6 +977,8 @@ The runs of the four questions are still to make, so this section says what the 
 *A fixed number of steps.* Every method gets the same number of environment steps. A method that is ahead at that number may only be faster; the gap and generalization at equal fit say part of it (@sec-setup-metrics), and longer runs would say the rest.
 
 *Settings chosen on the plain learner.* The settings of a learner are chosen on its plain version, on the environment reward. An intervention is compared on these settings and not on the best settings for it.
+
+*Strengths set by hand.* The strength of each intervention is one value set by hand, the same for every learner, and no other value is tried. An intervention might do better, or worse, with another strength.
 
 *No method without a solver.* Exploration methods that use no solver, and imitation with an expert queried during training, are not run. The two reward terms that use no solver are the only controls of this kind.
 
