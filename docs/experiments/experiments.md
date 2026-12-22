@@ -13,7 +13,7 @@ What is done, running and planned, for the experiments that are in the article o
 | [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | running since 18 December, on the workstation | 371 of 530 (seeds 0 to 6 finished, seed 7 running on 22 December) | seven seeds: an indication, not tested | [`results/rq1/`](../../results/rq1) |
 | [RQ2: short runs on one layout](rq2-short-runs.md) | [RQ2](../questions/rq2-where.md) | paused | 9,972 of 16,000 (13 of 20 seeds, not all complete) | none reported: tested when the 20 seeds are in | [`results/rq2-short-runs/`](../../results/rq2-short-runs) |
 | RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | planned, needs RQ1 | none: it reads the runs of RQ1 | | per-layout table coded, analysis by properties not |
-| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | planned, needs RQ1 | the count needs no run; the pilot about 60 | | not coded |
+| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | planned, needs RQ1 | the count needs no run; the pilot 27 | | pilot coded (batch `rq3pilot`), not run |
 | RQ4: generated 7x7 layouts | [RQ4](../questions/rq4-scope.md) | planned | | | not coded: the layouts, and the solver for three agents |
 | [Level 6](level-6.md) | [RQ4](../questions/rq4-scope.md), a case study | done | 135 (9 methods x 3 learners x 5 seeds) | an indication, not tested | [`results/level-6/`](../../results/level-6) |
 
