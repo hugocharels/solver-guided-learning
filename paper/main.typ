@@ -568,7 +568,7 @@ The layouts of RQ1 come from the generator of the certification article @molingh
 
 *What a seed changes*: the 500 training layouts, the starting weights of the networks, the random exploration, and the order in which the layouts are drawn in training.
 
-No test layout may equal a training or validation layout up to a rotation, a mirror or the exchange of the two agents: #todo
+No two layouts of different sets are the same up to a rotation, a mirror or the exchange of the two agents. This was checked on the 6,000 layouts, each under its 16 forms. The only repeated layouts are five pairs inside the 5,000 training layouts.
 
 The other experiments have their own layouts: six hand-written layouts for dead-end termination (@fig-deadend-layouts), generated layouts and the eight hand-written layouts of @fig-kinds-layouts for the short runs of RQ2, and larger generated layouts for RQ4.
 
