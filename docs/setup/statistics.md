@@ -32,7 +32,7 @@ Only when all seeds of both methods are finished, so that reading figures seed b
 
 ## What is tested so far
 
-Only [the dead-end termination study](../experiments/dead-end-study.md): 10 seeds, 30 tests. Everything else is an indication.
+[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests) and [RQ1](../experiments/rq1-generalization.md) on the validation layouts (10 seeds, 16 and 6 tests), to be made again on the test layouts. Everything else is an indication.
 
 ## The test of the experiments on one layout
 

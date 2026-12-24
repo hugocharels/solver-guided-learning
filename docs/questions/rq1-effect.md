@@ -14,7 +14,12 @@ Every method is trained on a pool of 500 generated layouts for a fixed number of
 
 ## Answer
 
-No result yet: the runs started on 18 December 2026.
+On the validation layouts, with ten seeds and DQN, VDN and QMIX together (the test layouts are not opened yet):
+
+- **Better than plain on the same reward:** the five reward terms on both rewards, jump-start and the reverse curriculum. The highest means are the crossings potential on joint exit only (0.66) and the reverse curriculum (0.64), against 0.44 for plain.
+- **Not separated from plain:** demonstration replay, DQfD, dead-end termination. **Worse:** imitation only.
+- **Which reward:** the crossings potential and the step penalty do better on joint exit only; plain, T* shaping, the cooperation bonus and PBRS do better on the environment reward.
+- The gains are mostly on VDN and QMIX, and small on DQN.
 
 ## See also
 

@@ -16,7 +16,7 @@ The three combinations of the pilot, chosen on 22 December 2026 from seven seeds
 - reverse curriculum + demonstration replay, on the environment reward;
 - crossings potential on joint exit only + demonstration replay.
 
-Demonstration replay alone ends at 0.11 or below in 7 of its 24 runs (VDN 5, QMIX 2), so the last two may fail there too.
+Demonstration replay alone ends at 0.11 or below in 8 of its 30 runs (VDN 6, QMIX 2), so the last two may fail there too.
 
 ## Removed: one intervention per layout
 
@@ -24,7 +24,7 @@ Until 22 December 2026 RQ3 also asked whether giving each training layout its ow
 
 ## Answer
 
-Nothing run yet.
+No result yet: the pilot is running since 24 December 2026.
 
 ## See also
 

@@ -2,7 +2,7 @@
 
 [Home](../../README.md)
 
-What is done, running and planned, for the experiments that are in the article or will be. Updated 23 December 2026: change a row when its state changes.
+What is done, running and planned, for the experiments that are in the article or will be. Updated 24 December 2026: change a row when its state changes.
 
 | Experiment | For | State | Runs | Result | Tables |
 | --- | --- | --- | --- | --- | --- |
@@ -10,10 +10,10 @@ What is done, running and planned, for the experiments that are in the article o
 | [Tuning](../setup/tuning.md) | the setup: learner settings | done | 130 (20 settings x 5 learners on one seed, the three best on two more; one IPPO run cut) | a choice of settings, not a result | [`results/tuning/`](../../results/tuning) |
 | [Short-run settings check](../setup/tuning.md#short-runs-keep-the-hand-set-settings) | the setup: settings of the short runs | done | 240 (VDN, 10 layouts, 3 seeds, hand-set and tuned) | an indication: the short runs keep the hand-set settings | [`results/short-run-settings/`](../../results/short-run-settings) |
 | [Tuning of the short runs](../setup/tuning.md#tuning-of-the-short-runs-planned) | the setup: settings of the short runs | planned, after RQ1 | 0 of at most 840 (DQN, VDN, QMIX) | | |
-| [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | running since 18 December, on the workstation | 424 of 530 (seeds 0 to 7 finished, seed 8 running on 23 December) | eight seeds: an indication, not tested | [`results/rq1/`](../../results/rq1) |
+| [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | done, except the evaluation on the test layouts | 530 (ten seeds) | tested on the validation layouts: 12 of 16 methods better than plain, 1 worse | [`results/rq1/`](../../results/rq1) |
 | [RQ2: short runs on one layout](rq2-short-runs.md) | [RQ2](../questions/rq2-where.md) | paused | 9,972 made with five learners; the design now has 4,800 (DQN, VDN, QMIX, 10 seeds) and 7,200 on 60 generated layouts | none reported: tested when the 10 seeds are in | [`results/rq2-short-runs/`](../../results/rq2-short-runs) |
-| RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | planned, needs RQ1 | none: it reads the runs of RQ1 | | per-layout table coded, analysis by properties not |
-| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | planned, needs RQ1 | the count needs no run; the pilot 27 | | pilot coded (batch `rq3pilot`), queued: it starts when RQ1 ends |
+| RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | planned | none: it reads the runs of RQ1 | | per-layout table and analysis by properties coded in the PhD repository; seeds 7 to 9 not replayed layout by layout yet |
+| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | pilot running since 24 December | the count needs no run; the pilot 27 | | batch `rq3pilot` |
 | RQ4: generated 7x7 layouts | [RQ4](../questions/rq4-scope.md) | planned, needs RQ1 | 75 (plain and the four best interventions x 3 learners x 5 seeds) | described, not tested | not coded: the layouts, and the solver for three agents |
 | [Level 6](level-6.md) | [RQ4](../questions/rq4-scope.md), a case study | done | 135 (9 methods x 3 learners x 5 seeds) | an indication, not tested | [`results/level-6/`](../../results/level-6) |
 
