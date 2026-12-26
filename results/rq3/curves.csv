@@ -1,0 +1,1921 @@
+learner,method,reward,seed,step,joint,exit_rate,death,fit_joint
+DQN,crossings potential + demonstration replay,joint exit only,0,50000,0.0,0.0,0.058,0.0
+DQN,crossings potential + demonstration replay,joint exit only,0,100000,0.0,0.011,0.066,0.0
+DQN,crossings potential + demonstration replay,joint exit only,0,150000,0.0,0.08,0.126,0.0
+DQN,crossings potential + demonstration replay,joint exit only,0,200000,0.006,0.173,0.292,0.008
+DQN,crossings potential + demonstration replay,joint exit only,0,250000,0.048,0.195,0.52,0.048
+DQN,crossings potential + demonstration replay,joint exit only,0,300000,0.172,0.331,0.452,0.214
+DQN,crossings potential + demonstration replay,joint exit only,0,350000,0.212,0.382,0.39,0.35
+DQN,crossings potential + demonstration replay,joint exit only,0,400000,0.3,0.436,0.304,0.514
+DQN,crossings potential + demonstration replay,joint exit only,0,450000,0.336,0.449,0.29,0.62
+DQN,crossings potential + demonstration replay,joint exit only,0,500000,0.394,0.501,0.202,0.726
+DQN,crossings potential + demonstration replay,joint exit only,0,550000,0.472,0.579,0.228,0.776
+DQN,crossings potential + demonstration replay,joint exit only,0,600000,0.498,0.604,0.228,0.848
+DQN,crossings potential + demonstration replay,joint exit only,0,650000,0.502,0.597,0.234,0.868
+DQN,crossings potential + demonstration replay,joint exit only,0,700000,0.564,0.663,0.18,0.916
+DQN,crossings potential + demonstration replay,joint exit only,0,750000,0.472,0.582,0.206,0.888
+DQN,crossings potential + demonstration replay,joint exit only,0,800000,0.542,0.639,0.138,0.892
+DQN,crossings potential + demonstration replay,joint exit only,0,850000,0.518,0.617,0.15,0.92
+DQN,crossings potential + demonstration replay,joint exit only,0,900000,0.526,0.634,0.11,0.918
+DQN,crossings potential + demonstration replay,joint exit only,0,950000,0.544,0.63,0.178,0.894
+DQN,crossings potential + demonstration replay,joint exit only,0,1000000,0.516,0.612,0.138,0.898
+DQN,crossings potential + demonstration replay,joint exit only,0,1050000,0.542,0.625,0.162,0.9
+DQN,crossings potential + demonstration replay,joint exit only,0,1100000,0.544,0.641,0.16,0.92
+DQN,crossings potential + demonstration replay,joint exit only,0,1150000,0.552,0.652,0.11,0.854
+DQN,crossings potential + demonstration replay,joint exit only,0,1200000,0.534,0.614,0.118,0.888
+DQN,crossings potential + demonstration replay,joint exit only,0,1250000,0.534,0.625,0.16,0.892
+DQN,crossings potential + demonstration replay,joint exit only,0,1300000,0.54,0.626,0.15,0.884
+DQN,crossings potential + demonstration replay,joint exit only,0,1350000,0.6,0.672,0.13,0.89
+DQN,crossings potential + demonstration replay,joint exit only,0,1400000,0.6,0.664,0.114,0.91
+DQN,crossings potential + demonstration replay,joint exit only,0,1450000,0.614,0.715,0.1,0.912
+DQN,crossings potential + demonstration replay,joint exit only,0,1500000,0.634,0.707,0.1,0.89
+DQN,crossings potential + demonstration replay,joint exit only,0,1550000,0.588,0.68,0.158,0.92
+DQN,crossings potential + demonstration replay,joint exit only,0,1600000,0.57,0.651,0.124,0.93
+DQN,crossings potential + demonstration replay,joint exit only,0,1650000,0.574,0.66,0.128,0.892
+DQN,crossings potential + demonstration replay,joint exit only,0,1700000,0.634,0.711,0.112,0.914
+DQN,crossings potential + demonstration replay,joint exit only,0,1750000,0.618,0.682,0.12,0.896
+DQN,crossings potential + demonstration replay,joint exit only,0,1800000,0.59,0.679,0.118,0.886
+DQN,crossings potential + demonstration replay,joint exit only,0,1850000,0.614,0.686,0.086,0.914
+DQN,crossings potential + demonstration replay,joint exit only,0,1900000,0.638,0.706,0.084,0.906
+DQN,crossings potential + demonstration replay,joint exit only,0,1950000,0.6,0.68,0.102,0.912
+DQN,crossings potential + demonstration replay,joint exit only,0,2000000,0.586,0.669,0.136,0.932
+DQN,crossings potential + demonstration replay,joint exit only,1,50000,0.0,0.001,0.086,0.0
+DQN,crossings potential + demonstration replay,joint exit only,1,100000,0.0,0.011,0.288,0.0
+DQN,crossings potential + demonstration replay,joint exit only,1,150000,0.014,0.121,0.498,0.016
+DQN,crossings potential + demonstration replay,joint exit only,1,200000,0.056,0.236,0.358,0.164
+DQN,crossings potential + demonstration replay,joint exit only,1,250000,0.16,0.348,0.224,0.292
+DQN,crossings potential + demonstration replay,joint exit only,1,300000,0.212,0.368,0.162,0.4
+DQN,crossings potential + demonstration replay,joint exit only,1,350000,0.272,0.427,0.148,0.558
+DQN,crossings potential + demonstration replay,joint exit only,1,400000,0.286,0.447,0.116,0.556
+DQN,crossings potential + demonstration replay,joint exit only,1,450000,0.428,0.558,0.098,0.668
+DQN,crossings potential + demonstration replay,joint exit only,1,500000,0.492,0.6,0.09,0.78
+DQN,crossings potential + demonstration replay,joint exit only,1,550000,0.484,0.588,0.104,0.85
+DQN,crossings potential + demonstration replay,joint exit only,1,600000,0.544,0.651,0.078,0.876
+DQN,crossings potential + demonstration replay,joint exit only,1,650000,0.548,0.652,0.132,0.904
+DQN,crossings potential + demonstration replay,joint exit only,1,700000,0.586,0.694,0.11,0.906
+DQN,crossings potential + demonstration replay,joint exit only,1,750000,0.572,0.679,0.14,0.898
+DQN,crossings potential + demonstration replay,joint exit only,1,800000,0.596,0.689,0.11,0.91
+DQN,crossings potential + demonstration replay,joint exit only,1,850000,0.602,0.687,0.098,0.878
+DQN,crossings potential + demonstration replay,joint exit only,1,900000,0.57,0.667,0.086,0.898
+DQN,crossings potential + demonstration replay,joint exit only,1,950000,0.6,0.686,0.09,0.912
+DQN,crossings potential + demonstration replay,joint exit only,1,1000000,0.544,0.641,0.138,0.876
+DQN,crossings potential + demonstration replay,joint exit only,1,1050000,0.582,0.679,0.098,0.854
+DQN,crossings potential + demonstration replay,joint exit only,1,1100000,0.588,0.682,0.098,0.902
+DQN,crossings potential + demonstration replay,joint exit only,1,1150000,0.644,0.719,0.11,0.908
+DQN,crossings potential + demonstration replay,joint exit only,1,1200000,0.596,0.693,0.102,0.89
+DQN,crossings potential + demonstration replay,joint exit only,1,1250000,0.658,0.739,0.088,0.932
+DQN,crossings potential + demonstration replay,joint exit only,1,1300000,0.632,0.711,0.112,0.934
+DQN,crossings potential + demonstration replay,joint exit only,1,1350000,0.588,0.677,0.08,0.882
+DQN,crossings potential + demonstration replay,joint exit only,1,1400000,0.614,0.699,0.09,0.908
+DQN,crossings potential + demonstration replay,joint exit only,1,1450000,0.612,0.693,0.09,0.884
+DQN,crossings potential + demonstration replay,joint exit only,1,1500000,0.646,0.716,0.076,0.916
+DQN,crossings potential + demonstration replay,joint exit only,1,1550000,0.634,0.72,0.074,0.928
+DQN,crossings potential + demonstration replay,joint exit only,1,1600000,0.634,0.712,0.096,0.94
+DQN,crossings potential + demonstration replay,joint exit only,1,1650000,0.662,0.72,0.074,0.934
+DQN,crossings potential + demonstration replay,joint exit only,1,1700000,0.656,0.73,0.082,0.942
+DQN,crossings potential + demonstration replay,joint exit only,1,1750000,0.682,0.748,0.078,0.954
+DQN,crossings potential + demonstration replay,joint exit only,1,1800000,0.63,0.707,0.072,0.91
+DQN,crossings potential + demonstration replay,joint exit only,1,1850000,0.64,0.714,0.094,0.936
+DQN,crossings potential + demonstration replay,joint exit only,1,1900000,0.674,0.743,0.094,0.936
+DQN,crossings potential + demonstration replay,joint exit only,1,1950000,0.672,0.746,0.058,0.956
+DQN,crossings potential + demonstration replay,joint exit only,1,2000000,0.642,0.712,0.072,0.926
+DQN,crossings potential + demonstration replay,joint exit only,2,50000,0.0,0.0,0.034,0.0
+DQN,crossings potential + demonstration replay,joint exit only,2,100000,0.0,0.021,0.234,0.0
+DQN,crossings potential + demonstration replay,joint exit only,2,150000,0.02,0.149,0.566,0.05
+DQN,crossings potential + demonstration replay,joint exit only,2,200000,0.126,0.294,0.386,0.198
+DQN,crossings potential + demonstration replay,joint exit only,2,250000,0.238,0.391,0.314,0.328
+DQN,crossings potential + demonstration replay,joint exit only,2,300000,0.24,0.43,0.21,0.41
+DQN,crossings potential + demonstration replay,joint exit only,2,350000,0.342,0.488,0.124,0.534
+DQN,crossings potential + demonstration replay,joint exit only,2,400000,0.442,0.578,0.14,0.678
+DQN,crossings potential + demonstration replay,joint exit only,2,450000,0.496,0.61,0.128,0.76
+DQN,crossings potential + demonstration replay,joint exit only,2,500000,0.554,0.666,0.132,0.846
+DQN,crossings potential + demonstration replay,joint exit only,2,550000,0.574,0.674,0.142,0.878
+DQN,crossings potential + demonstration replay,joint exit only,2,600000,0.572,0.682,0.164,0.868
+DQN,crossings potential + demonstration replay,joint exit only,2,650000,0.538,0.638,0.184,0.892
+DQN,crossings potential + demonstration replay,joint exit only,2,700000,0.584,0.683,0.122,0.858
+DQN,crossings potential + demonstration replay,joint exit only,2,750000,0.592,0.684,0.132,0.888
+DQN,crossings potential + demonstration replay,joint exit only,2,800000,0.636,0.72,0.13,0.922
+DQN,crossings potential + demonstration replay,joint exit only,2,850000,0.64,0.71,0.122,0.922
+DQN,crossings potential + demonstration replay,joint exit only,2,900000,0.604,0.698,0.138,0.896
+DQN,crossings potential + demonstration replay,joint exit only,2,950000,0.622,0.708,0.126,0.922
+DQN,crossings potential + demonstration replay,joint exit only,2,1000000,0.628,0.708,0.112,0.918
+DQN,crossings potential + demonstration replay,joint exit only,2,1050000,0.588,0.676,0.124,0.906
+DQN,crossings potential + demonstration replay,joint exit only,2,1100000,0.616,0.701,0.116,0.92
+DQN,crossings potential + demonstration replay,joint exit only,2,1150000,0.588,0.664,0.146,0.918
+DQN,crossings potential + demonstration replay,joint exit only,2,1200000,0.628,0.705,0.102,0.92
+DQN,crossings potential + demonstration replay,joint exit only,2,1250000,0.606,0.691,0.078,0.876
+DQN,crossings potential + demonstration replay,joint exit only,2,1300000,0.628,0.703,0.096,0.914
+DQN,crossings potential + demonstration replay,joint exit only,2,1350000,0.634,0.706,0.116,0.89
+DQN,crossings potential + demonstration replay,joint exit only,2,1400000,0.662,0.739,0.104,0.92
+DQN,crossings potential + demonstration replay,joint exit only,2,1450000,0.698,0.757,0.102,0.948
+DQN,crossings potential + demonstration replay,joint exit only,2,1500000,0.632,0.713,0.088,0.906
+DQN,crossings potential + demonstration replay,joint exit only,2,1550000,0.65,0.718,0.1,0.932
+DQN,crossings potential + demonstration replay,joint exit only,2,1600000,0.674,0.729,0.116,0.96
+DQN,crossings potential + demonstration replay,joint exit only,2,1650000,0.668,0.736,0.116,0.968
+DQN,crossings potential + demonstration replay,joint exit only,2,1700000,0.628,0.696,0.096,0.904
+DQN,crossings potential + demonstration replay,joint exit only,2,1750000,0.632,0.713,0.102,0.928
+DQN,crossings potential + demonstration replay,joint exit only,2,1800000,0.636,0.699,0.102,0.908
+DQN,crossings potential + demonstration replay,joint exit only,2,1850000,0.662,0.73,0.098,0.932
+DQN,crossings potential + demonstration replay,joint exit only,2,1900000,0.68,0.741,0.1,0.948
+DQN,crossings potential + demonstration replay,joint exit only,2,1950000,0.642,0.709,0.11,0.926
+DQN,crossings potential + demonstration replay,joint exit only,2,2000000,0.694,0.757,0.086,0.974
+DQN,reverse curriculum + crossings potential,joint exit only,0,50000,0.0,0.136,0.036,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,0,100000,0.004,0.218,0.012,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,0,150000,0.0,0.1,0.036,0.01
+DQN,reverse curriculum + crossings potential,joint exit only,0,200000,0.008,0.073,0.054,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,0,250000,0.014,0.082,0.066,0.03
+DQN,reverse curriculum + crossings potential,joint exit only,0,300000,0.054,0.128,0.118,0.09
+DQN,reverse curriculum + crossings potential,joint exit only,0,350000,0.218,0.359,0.142,0.218
+DQN,reverse curriculum + crossings potential,joint exit only,0,400000,0.316,0.437,0.146,0.348
+DQN,reverse curriculum + crossings potential,joint exit only,0,450000,0.364,0.461,0.144,0.45
+DQN,reverse curriculum + crossings potential,joint exit only,0,500000,0.396,0.512,0.126,0.472
+DQN,reverse curriculum + crossings potential,joint exit only,0,550000,0.398,0.52,0.114,0.484
+DQN,reverse curriculum + crossings potential,joint exit only,0,600000,0.432,0.545,0.116,0.54
+DQN,reverse curriculum + crossings potential,joint exit only,0,650000,0.432,0.538,0.152,0.564
+DQN,reverse curriculum + crossings potential,joint exit only,0,700000,0.43,0.546,0.17,0.57
+DQN,reverse curriculum + crossings potential,joint exit only,0,750000,0.52,0.607,0.142,0.654
+DQN,reverse curriculum + crossings potential,joint exit only,0,800000,0.464,0.579,0.14,0.636
+DQN,reverse curriculum + crossings potential,joint exit only,0,850000,0.52,0.609,0.094,0.752
+DQN,reverse curriculum + crossings potential,joint exit only,0,900000,0.538,0.613,0.134,0.78
+DQN,reverse curriculum + crossings potential,joint exit only,0,950000,0.554,0.651,0.112,0.8
+DQN,reverse curriculum + crossings potential,joint exit only,0,1000000,0.564,0.651,0.094,0.838
+DQN,reverse curriculum + crossings potential,joint exit only,0,1050000,0.526,0.621,0.104,0.862
+DQN,reverse curriculum + crossings potential,joint exit only,0,1100000,0.52,0.612,0.134,0.842
+DQN,reverse curriculum + crossings potential,joint exit only,0,1150000,0.56,0.646,0.076,0.864
+DQN,reverse curriculum + crossings potential,joint exit only,0,1200000,0.562,0.673,0.086,0.86
+DQN,reverse curriculum + crossings potential,joint exit only,0,1250000,0.572,0.655,0.096,0.852
+DQN,reverse curriculum + crossings potential,joint exit only,0,1300000,0.596,0.676,0.096,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,0,1350000,0.512,0.632,0.086,0.798
+DQN,reverse curriculum + crossings potential,joint exit only,0,1400000,0.53,0.634,0.066,0.82
+DQN,reverse curriculum + crossings potential,joint exit only,0,1450000,0.59,0.687,0.12,0.904
+DQN,reverse curriculum + crossings potential,joint exit only,0,1500000,0.628,0.707,0.098,0.926
+DQN,reverse curriculum + crossings potential,joint exit only,0,1550000,0.606,0.695,0.078,0.878
+DQN,reverse curriculum + crossings potential,joint exit only,0,1600000,0.652,0.732,0.082,0.928
+DQN,reverse curriculum + crossings potential,joint exit only,0,1650000,0.606,0.708,0.072,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,0,1700000,0.636,0.731,0.096,0.882
+DQN,reverse curriculum + crossings potential,joint exit only,0,1750000,0.59,0.681,0.102,0.914
+DQN,reverse curriculum + crossings potential,joint exit only,0,1800000,0.61,0.705,0.056,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,0,1850000,0.624,0.718,0.086,0.912
+DQN,reverse curriculum + crossings potential,joint exit only,0,1900000,0.618,0.711,0.068,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,0,1950000,0.62,0.712,0.078,0.918
+DQN,reverse curriculum + crossings potential,joint exit only,0,2000000,0.612,0.709,0.092,0.896
+DQN,reverse curriculum + crossings potential,joint exit only,1,50000,0.0,0.116,0.012,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,1,100000,0.002,0.189,0.062,0.004
+DQN,reverse curriculum + crossings potential,joint exit only,1,150000,0.006,0.144,0.06,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,1,200000,0.002,0.123,0.134,0.014
+DQN,reverse curriculum + crossings potential,joint exit only,1,250000,0.038,0.191,0.116,0.026
+DQN,reverse curriculum + crossings potential,joint exit only,1,300000,0.092,0.215,0.076,0.086
+DQN,reverse curriculum + crossings potential,joint exit only,1,350000,0.186,0.269,0.084,0.216
+DQN,reverse curriculum + crossings potential,joint exit only,1,400000,0.322,0.423,0.112,0.31
+DQN,reverse curriculum + crossings potential,joint exit only,1,450000,0.38,0.474,0.11,0.396
+DQN,reverse curriculum + crossings potential,joint exit only,1,500000,0.43,0.521,0.152,0.478
+DQN,reverse curriculum + crossings potential,joint exit only,1,550000,0.442,0.539,0.202,0.52
+DQN,reverse curriculum + crossings potential,joint exit only,1,600000,0.442,0.546,0.14,0.534
+DQN,reverse curriculum + crossings potential,joint exit only,1,650000,0.472,0.581,0.126,0.538
+DQN,reverse curriculum + crossings potential,joint exit only,1,700000,0.47,0.577,0.132,0.56
+DQN,reverse curriculum + crossings potential,joint exit only,1,750000,0.524,0.611,0.136,0.646
+DQN,reverse curriculum + crossings potential,joint exit only,1,800000,0.556,0.642,0.086,0.68
+DQN,reverse curriculum + crossings potential,joint exit only,1,850000,0.552,0.624,0.12,0.728
+DQN,reverse curriculum + crossings potential,joint exit only,1,900000,0.574,0.659,0.088,0.756
+DQN,reverse curriculum + crossings potential,joint exit only,1,950000,0.608,0.68,0.082,0.856
+DQN,reverse curriculum + crossings potential,joint exit only,1,1000000,0.584,0.659,0.11,0.848
+DQN,reverse curriculum + crossings potential,joint exit only,1,1050000,0.592,0.664,0.086,0.882
+DQN,reverse curriculum + crossings potential,joint exit only,1,1100000,0.546,0.64,0.098,0.854
+DQN,reverse curriculum + crossings potential,joint exit only,1,1150000,0.644,0.719,0.07,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,1,1200000,0.592,0.679,0.1,0.898
+DQN,reverse curriculum + crossings potential,joint exit only,1,1250000,0.598,0.681,0.082,0.886
+DQN,reverse curriculum + crossings potential,joint exit only,1,1300000,0.528,0.621,0.12,0.786
+DQN,reverse curriculum + crossings potential,joint exit only,1,1350000,0.614,0.681,0.124,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,1,1400000,0.598,0.672,0.104,0.892
+DQN,reverse curriculum + crossings potential,joint exit only,1,1450000,0.616,0.691,0.1,0.892
+DQN,reverse curriculum + crossings potential,joint exit only,1,1500000,0.65,0.716,0.088,0.896
+DQN,reverse curriculum + crossings potential,joint exit only,1,1550000,0.602,0.669,0.112,0.866
+DQN,reverse curriculum + crossings potential,joint exit only,1,1600000,0.662,0.722,0.072,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,1,1650000,0.624,0.701,0.086,0.906
+DQN,reverse curriculum + crossings potential,joint exit only,1,1700000,0.674,0.744,0.074,0.894
+DQN,reverse curriculum + crossings potential,joint exit only,1,1750000,0.68,0.752,0.092,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,1,1800000,0.67,0.741,0.046,0.928
+DQN,reverse curriculum + crossings potential,joint exit only,1,1850000,0.638,0.715,0.068,0.922
+DQN,reverse curriculum + crossings potential,joint exit only,1,1900000,0.67,0.736,0.078,0.904
+DQN,reverse curriculum + crossings potential,joint exit only,1,1950000,0.63,0.712,0.088,0.914
+DQN,reverse curriculum + crossings potential,joint exit only,1,2000000,0.64,0.727,0.07,0.886
+DQN,reverse curriculum + crossings potential,joint exit only,2,50000,0.0,0.15,0.062,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,2,100000,0.002,0.331,0.024,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,2,150000,0.004,0.269,0.06,0.006
+DQN,reverse curriculum + crossings potential,joint exit only,2,200000,0.004,0.149,0.068,0.018
+DQN,reverse curriculum + crossings potential,joint exit only,2,250000,0.006,0.087,0.092,0.01
+DQN,reverse curriculum + crossings potential,joint exit only,2,300000,0.042,0.11,0.16,0.066
+DQN,reverse curriculum + crossings potential,joint exit only,2,350000,0.15,0.219,0.164,0.17
+DQN,reverse curriculum + crossings potential,joint exit only,2,400000,0.288,0.385,0.178,0.314
+DQN,reverse curriculum + crossings potential,joint exit only,2,450000,0.354,0.443,0.132,0.412
+DQN,reverse curriculum + crossings potential,joint exit only,2,500000,0.404,0.498,0.178,0.48
+DQN,reverse curriculum + crossings potential,joint exit only,2,550000,0.416,0.517,0.176,0.53
+DQN,reverse curriculum + crossings potential,joint exit only,2,600000,0.474,0.565,0.176,0.588
+DQN,reverse curriculum + crossings potential,joint exit only,2,650000,0.492,0.589,0.176,0.614
+DQN,reverse curriculum + crossings potential,joint exit only,2,700000,0.444,0.541,0.11,0.608
+DQN,reverse curriculum + crossings potential,joint exit only,2,750000,0.518,0.608,0.108,0.682
+DQN,reverse curriculum + crossings potential,joint exit only,2,800000,0.536,0.613,0.09,0.738
+DQN,reverse curriculum + crossings potential,joint exit only,2,850000,0.568,0.653,0.068,0.778
+DQN,reverse curriculum + crossings potential,joint exit only,2,900000,0.54,0.606,0.07,0.786
+DQN,reverse curriculum + crossings potential,joint exit only,2,950000,0.588,0.665,0.102,0.876
+DQN,reverse curriculum + crossings potential,joint exit only,2,1000000,0.626,0.69,0.102,0.882
+DQN,reverse curriculum + crossings potential,joint exit only,2,1050000,0.614,0.684,0.1,0.82
+DQN,reverse curriculum + crossings potential,joint exit only,2,1100000,0.564,0.64,0.108,0.892
+DQN,reverse curriculum + crossings potential,joint exit only,2,1150000,0.582,0.66,0.074,0.85
+DQN,reverse curriculum + crossings potential,joint exit only,2,1200000,0.644,0.706,0.096,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,2,1250000,0.64,0.71,0.064,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,2,1300000,0.628,0.697,0.082,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,2,1350000,0.616,0.686,0.084,0.922
+DQN,reverse curriculum + crossings potential,joint exit only,2,1400000,0.634,0.696,0.082,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,2,1450000,0.642,0.695,0.13,0.922
+DQN,reverse curriculum + crossings potential,joint exit only,2,1500000,0.614,0.681,0.088,0.896
+DQN,reverse curriculum + crossings potential,joint exit only,2,1550000,0.644,0.7,0.09,0.938
+DQN,reverse curriculum + crossings potential,joint exit only,2,1600000,0.594,0.681,0.094,0.804
+DQN,reverse curriculum + crossings potential,joint exit only,2,1650000,0.616,0.697,0.136,0.922
+DQN,reverse curriculum + crossings potential,joint exit only,2,1700000,0.602,0.689,0.09,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,2,1750000,0.66,0.726,0.098,0.94
+DQN,reverse curriculum + crossings potential,joint exit only,2,1800000,0.596,0.694,0.072,0.862
+DQN,reverse curriculum + crossings potential,joint exit only,2,1850000,0.698,0.767,0.084,0.958
+DQN,reverse curriculum + crossings potential,joint exit only,2,1900000,0.602,0.666,0.112,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,2,1950000,0.634,0.714,0.076,0.948
+DQN,reverse curriculum + crossings potential,joint exit only,2,2000000,0.614,0.685,0.084,0.946
+DQN,reverse curriculum + crossings potential,joint exit only,3,50000,0.0,0.17,0.106,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,3,100000,0.002,0.315,0.018,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,3,150000,0.004,0.218,0.046,0.008
+DQN,reverse curriculum + crossings potential,joint exit only,3,200000,0.004,0.161,0.06,0.004
+DQN,reverse curriculum + crossings potential,joint exit only,3,250000,0.022,0.125,0.054,0.02
+DQN,reverse curriculum + crossings potential,joint exit only,3,300000,0.092,0.209,0.064,0.098
+DQN,reverse curriculum + crossings potential,joint exit only,3,350000,0.286,0.391,0.128,0.284
+DQN,reverse curriculum + crossings potential,joint exit only,3,400000,0.342,0.424,0.136,0.352
+DQN,reverse curriculum + crossings potential,joint exit only,3,450000,0.376,0.45,0.178,0.418
+DQN,reverse curriculum + crossings potential,joint exit only,3,500000,0.402,0.52,0.132,0.432
+DQN,reverse curriculum + crossings potential,joint exit only,3,550000,0.452,0.562,0.128,0.55
+DQN,reverse curriculum + crossings potential,joint exit only,3,600000,0.48,0.57,0.146,0.566
+DQN,reverse curriculum + crossings potential,joint exit only,3,650000,0.478,0.583,0.126,0.564
+DQN,reverse curriculum + crossings potential,joint exit only,3,700000,0.516,0.616,0.172,0.658
+DQN,reverse curriculum + crossings potential,joint exit only,3,750000,0.514,0.618,0.1,0.67
+DQN,reverse curriculum + crossings potential,joint exit only,3,800000,0.59,0.657,0.112,0.73
+DQN,reverse curriculum + crossings potential,joint exit only,3,850000,0.484,0.581,0.1,0.686
+DQN,reverse curriculum + crossings potential,joint exit only,3,900000,0.592,0.679,0.062,0.814
+DQN,reverse curriculum + crossings potential,joint exit only,3,950000,0.582,0.651,0.112,0.83
+DQN,reverse curriculum + crossings potential,joint exit only,3,1000000,0.612,0.682,0.062,0.894
+DQN,reverse curriculum + crossings potential,joint exit only,3,1050000,0.612,0.679,0.078,0.914
+DQN,reverse curriculum + crossings potential,joint exit only,3,1100000,0.614,0.684,0.08,0.902
+DQN,reverse curriculum + crossings potential,joint exit only,3,1150000,0.578,0.665,0.06,0.898
+DQN,reverse curriculum + crossings potential,joint exit only,3,1200000,0.582,0.668,0.084,0.892
+DQN,reverse curriculum + crossings potential,joint exit only,3,1250000,0.626,0.713,0.062,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,3,1300000,0.62,0.7,0.066,0.892
+DQN,reverse curriculum + crossings potential,joint exit only,3,1350000,0.636,0.698,0.082,0.928
+DQN,reverse curriculum + crossings potential,joint exit only,3,1400000,0.552,0.641,0.098,0.776
+DQN,reverse curriculum + crossings potential,joint exit only,3,1450000,0.634,0.703,0.104,0.874
+DQN,reverse curriculum + crossings potential,joint exit only,3,1500000,0.62,0.693,0.092,0.87
+DQN,reverse curriculum + crossings potential,joint exit only,3,1550000,0.622,0.698,0.082,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,3,1600000,0.622,0.703,0.078,0.896
+DQN,reverse curriculum + crossings potential,joint exit only,3,1650000,0.668,0.73,0.078,0.922
+DQN,reverse curriculum + crossings potential,joint exit only,3,1700000,0.632,0.696,0.126,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,3,1750000,0.698,0.751,0.074,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,3,1800000,0.59,0.66,0.092,0.882
+DQN,reverse curriculum + crossings potential,joint exit only,3,1850000,0.662,0.732,0.058,0.956
+DQN,reverse curriculum + crossings potential,joint exit only,3,1900000,0.662,0.731,0.076,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,3,1950000,0.676,0.746,0.076,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,3,2000000,0.646,0.721,0.088,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,4,50000,0.0,0.217,0.006,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,4,100000,0.0,0.217,0.006,0.004
+DQN,reverse curriculum + crossings potential,joint exit only,4,150000,0.0,0.11,0.02,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,4,200000,0.002,0.06,0.028,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,4,250000,0.02,0.071,0.028,0.01
+DQN,reverse curriculum + crossings potential,joint exit only,4,300000,0.092,0.162,0.064,0.088
+DQN,reverse curriculum + crossings potential,joint exit only,4,350000,0.25,0.351,0.076,0.272
+DQN,reverse curriculum + crossings potential,joint exit only,4,400000,0.308,0.373,0.074,0.364
+DQN,reverse curriculum + crossings potential,joint exit only,4,450000,0.356,0.434,0.104,0.418
+DQN,reverse curriculum + crossings potential,joint exit only,4,500000,0.36,0.464,0.084,0.438
+DQN,reverse curriculum + crossings potential,joint exit only,4,550000,0.398,0.493,0.066,0.502
+DQN,reverse curriculum + crossings potential,joint exit only,4,600000,0.41,0.484,0.136,0.538
+DQN,reverse curriculum + crossings potential,joint exit only,4,650000,0.45,0.528,0.134,0.616
+DQN,reverse curriculum + crossings potential,joint exit only,4,700000,0.484,0.558,0.13,0.608
+DQN,reverse curriculum + crossings potential,joint exit only,4,750000,0.524,0.583,0.12,0.696
+DQN,reverse curriculum + crossings potential,joint exit only,4,800000,0.51,0.583,0.134,0.722
+DQN,reverse curriculum + crossings potential,joint exit only,4,850000,0.564,0.634,0.09,0.804
+DQN,reverse curriculum + crossings potential,joint exit only,4,900000,0.522,0.598,0.07,0.79
+DQN,reverse curriculum + crossings potential,joint exit only,4,950000,0.508,0.595,0.102,0.79
+DQN,reverse curriculum + crossings potential,joint exit only,4,1000000,0.534,0.605,0.07,0.83
+DQN,reverse curriculum + crossings potential,joint exit only,4,1050000,0.59,0.648,0.06,0.89
+DQN,reverse curriculum + crossings potential,joint exit only,4,1100000,0.644,0.695,0.068,0.942
+DQN,reverse curriculum + crossings potential,joint exit only,4,1150000,0.626,0.694,0.046,0.896
+DQN,reverse curriculum + crossings potential,joint exit only,4,1200000,0.59,0.664,0.094,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,4,1250000,0.59,0.657,0.102,0.89
+DQN,reverse curriculum + crossings potential,joint exit only,4,1300000,0.642,0.697,0.06,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,4,1350000,0.62,0.684,0.05,0.906
+DQN,reverse curriculum + crossings potential,joint exit only,4,1400000,0.622,0.682,0.076,0.946
+DQN,reverse curriculum + crossings potential,joint exit only,4,1450000,0.64,0.707,0.072,0.93
+DQN,reverse curriculum + crossings potential,joint exit only,4,1500000,0.638,0.694,0.056,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,4,1550000,0.582,0.657,0.08,0.842
+DQN,reverse curriculum + crossings potential,joint exit only,4,1600000,0.63,0.695,0.058,0.89
+DQN,reverse curriculum + crossings potential,joint exit only,4,1650000,0.632,0.689,0.07,0.944
+DQN,reverse curriculum + crossings potential,joint exit only,4,1700000,0.604,0.66,0.06,0.912
+DQN,reverse curriculum + crossings potential,joint exit only,4,1750000,0.64,0.709,0.05,0.914
+DQN,reverse curriculum + crossings potential,joint exit only,4,1800000,0.654,0.721,0.084,0.93
+DQN,reverse curriculum + crossings potential,joint exit only,4,1850000,0.654,0.712,0.066,0.934
+DQN,reverse curriculum + crossings potential,joint exit only,4,1900000,0.628,0.694,0.056,0.938
+DQN,reverse curriculum + crossings potential,joint exit only,4,1950000,0.656,0.717,0.046,0.96
+DQN,reverse curriculum + crossings potential,joint exit only,4,2000000,0.598,0.676,0.066,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,5,50000,0.0,0.278,0.01,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,5,100000,0.002,0.301,0.016,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,5,150000,0.002,0.182,0.018,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,5,200000,0.0,0.121,0.028,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,5,250000,0.018,0.109,0.036,0.026
+DQN,reverse curriculum + crossings potential,joint exit only,5,300000,0.116,0.205,0.114,0.128
+DQN,reverse curriculum + crossings potential,joint exit only,5,350000,0.216,0.283,0.126,0.286
+DQN,reverse curriculum + crossings potential,joint exit only,5,400000,0.326,0.4,0.114,0.36
+DQN,reverse curriculum + crossings potential,joint exit only,5,450000,0.398,0.528,0.102,0.446
+DQN,reverse curriculum + crossings potential,joint exit only,5,500000,0.39,0.503,0.126,0.524
+DQN,reverse curriculum + crossings potential,joint exit only,5,550000,0.45,0.549,0.102,0.534
+DQN,reverse curriculum + crossings potential,joint exit only,5,600000,0.468,0.564,0.116,0.532
+DQN,reverse curriculum + crossings potential,joint exit only,5,650000,0.508,0.608,0.114,0.596
+DQN,reverse curriculum + crossings potential,joint exit only,5,700000,0.548,0.658,0.114,0.686
+DQN,reverse curriculum + crossings potential,joint exit only,5,750000,0.562,0.669,0.088,0.702
+DQN,reverse curriculum + crossings potential,joint exit only,5,800000,0.59,0.685,0.09,0.75
+DQN,reverse curriculum + crossings potential,joint exit only,5,850000,0.598,0.708,0.084,0.78
+DQN,reverse curriculum + crossings potential,joint exit only,5,900000,0.612,0.7,0.072,0.84
+DQN,reverse curriculum + crossings potential,joint exit only,5,950000,0.62,0.709,0.082,0.84
+DQN,reverse curriculum + crossings potential,joint exit only,5,1000000,0.612,0.697,0.078,0.87
+DQN,reverse curriculum + crossings potential,joint exit only,5,1050000,0.628,0.702,0.098,0.886
+DQN,reverse curriculum + crossings potential,joint exit only,5,1100000,0.63,0.709,0.084,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,5,1150000,0.668,0.747,0.09,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,5,1200000,0.66,0.718,0.084,0.918
+DQN,reverse curriculum + crossings potential,joint exit only,5,1250000,0.63,0.704,0.092,0.868
+DQN,reverse curriculum + crossings potential,joint exit only,5,1300000,0.676,0.735,0.07,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,5,1350000,0.64,0.707,0.074,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,5,1400000,0.618,0.7,0.086,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,5,1450000,0.676,0.727,0.104,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,5,1500000,0.636,0.706,0.08,0.912
+DQN,reverse curriculum + crossings potential,joint exit only,5,1550000,0.656,0.725,0.05,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,5,1600000,0.67,0.731,0.046,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,5,1650000,0.658,0.725,0.062,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,5,1700000,0.662,0.714,0.086,0.93
+DQN,reverse curriculum + crossings potential,joint exit only,5,1750000,0.656,0.729,0.112,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,5,1800000,0.662,0.721,0.072,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,5,1850000,0.682,0.748,0.036,0.918
+DQN,reverse curriculum + crossings potential,joint exit only,5,1900000,0.676,0.722,0.078,0.968
+DQN,reverse curriculum + crossings potential,joint exit only,5,1950000,0.686,0.757,0.05,0.942
+DQN,reverse curriculum + crossings potential,joint exit only,5,2000000,0.684,0.746,0.05,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,6,50000,0.0,0.293,0.05,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,6,100000,0.0,0.278,0.004,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,6,150000,0.0,0.131,0.012,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,6,200000,0.0,0.052,0.016,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,6,250000,0.008,0.055,0.03,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,6,300000,0.044,0.128,0.066,0.042
+DQN,reverse curriculum + crossings potential,joint exit only,6,350000,0.142,0.198,0.08,0.14
+DQN,reverse curriculum + crossings potential,joint exit only,6,400000,0.238,0.325,0.122,0.264
+DQN,reverse curriculum + crossings potential,joint exit only,6,450000,0.334,0.417,0.164,0.376
+DQN,reverse curriculum + crossings potential,joint exit only,6,500000,0.436,0.55,0.086,0.486
+DQN,reverse curriculum + crossings potential,joint exit only,6,550000,0.422,0.52,0.124,0.47
+DQN,reverse curriculum + crossings potential,joint exit only,6,600000,0.442,0.541,0.152,0.53
+DQN,reverse curriculum + crossings potential,joint exit only,6,650000,0.43,0.553,0.148,0.55
+DQN,reverse curriculum + crossings potential,joint exit only,6,700000,0.462,0.565,0.1,0.636
+DQN,reverse curriculum + crossings potential,joint exit only,6,750000,0.49,0.592,0.146,0.618
+DQN,reverse curriculum + crossings potential,joint exit only,6,800000,0.526,0.602,0.1,0.738
+DQN,reverse curriculum + crossings potential,joint exit only,6,850000,0.496,0.616,0.092,0.714
+DQN,reverse curriculum + crossings potential,joint exit only,6,900000,0.564,0.656,0.078,0.796
+DQN,reverse curriculum + crossings potential,joint exit only,6,950000,0.57,0.648,0.07,0.812
+DQN,reverse curriculum + crossings potential,joint exit only,6,1000000,0.566,0.651,0.098,0.832
+DQN,reverse curriculum + crossings potential,joint exit only,6,1050000,0.582,0.685,0.07,0.862
+DQN,reverse curriculum + crossings potential,joint exit only,6,1100000,0.62,0.693,0.088,0.826
+DQN,reverse curriculum + crossings potential,joint exit only,6,1150000,0.636,0.699,0.086,0.884
+DQN,reverse curriculum + crossings potential,joint exit only,6,1200000,0.616,0.686,0.082,0.91
+DQN,reverse curriculum + crossings potential,joint exit only,6,1250000,0.672,0.736,0.082,0.926
+DQN,reverse curriculum + crossings potential,joint exit only,6,1300000,0.63,0.702,0.086,0.934
+DQN,reverse curriculum + crossings potential,joint exit only,6,1350000,0.622,0.686,0.068,0.886
+DQN,reverse curriculum + crossings potential,joint exit only,6,1400000,0.624,0.696,0.094,0.918
+DQN,reverse curriculum + crossings potential,joint exit only,6,1450000,0.656,0.724,0.084,0.914
+DQN,reverse curriculum + crossings potential,joint exit only,6,1500000,0.676,0.743,0.064,0.938
+DQN,reverse curriculum + crossings potential,joint exit only,6,1550000,0.662,0.739,0.096,0.934
+DQN,reverse curriculum + crossings potential,joint exit only,6,1600000,0.616,0.701,0.092,0.91
+DQN,reverse curriculum + crossings potential,joint exit only,6,1650000,0.628,0.698,0.076,0.95
+DQN,reverse curriculum + crossings potential,joint exit only,6,1700000,0.612,0.677,0.084,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,6,1750000,0.674,0.74,0.058,0.944
+DQN,reverse curriculum + crossings potential,joint exit only,6,1800000,0.638,0.719,0.092,0.904
+DQN,reverse curriculum + crossings potential,joint exit only,6,1850000,0.684,0.756,0.088,0.96
+DQN,reverse curriculum + crossings potential,joint exit only,6,1900000,0.702,0.763,0.072,0.938
+DQN,reverse curriculum + crossings potential,joint exit only,6,1950000,0.666,0.74,0.078,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,6,2000000,0.686,0.767,0.072,0.948
+DQN,reverse curriculum + crossings potential,joint exit only,7,50000,0.002,0.209,0.018,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,7,100000,0.006,0.257,0.028,0.004
+DQN,reverse curriculum + crossings potential,joint exit only,7,150000,0.002,0.082,0.016,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,7,200000,0.002,0.051,0.016,0.004
+DQN,reverse curriculum + crossings potential,joint exit only,7,250000,0.042,0.108,0.04,0.05
+DQN,reverse curriculum + crossings potential,joint exit only,7,300000,0.084,0.142,0.072,0.11
+DQN,reverse curriculum + crossings potential,joint exit only,7,350000,0.22,0.297,0.066,0.248
+DQN,reverse curriculum + crossings potential,joint exit only,7,400000,0.248,0.332,0.084,0.304
+DQN,reverse curriculum + crossings potential,joint exit only,7,450000,0.372,0.453,0.1,0.444
+DQN,reverse curriculum + crossings potential,joint exit only,7,500000,0.434,0.535,0.116,0.49
+DQN,reverse curriculum + crossings potential,joint exit only,7,550000,0.456,0.554,0.176,0.56
+DQN,reverse curriculum + crossings potential,joint exit only,7,600000,0.488,0.567,0.126,0.586
+DQN,reverse curriculum + crossings potential,joint exit only,7,650000,0.48,0.587,0.108,0.602
+DQN,reverse curriculum + crossings potential,joint exit only,7,700000,0.552,0.637,0.134,0.67
+DQN,reverse curriculum + crossings potential,joint exit only,7,750000,0.524,0.636,0.11,0.684
+DQN,reverse curriculum + crossings potential,joint exit only,7,800000,0.566,0.652,0.106,0.766
+DQN,reverse curriculum + crossings potential,joint exit only,7,850000,0.59,0.675,0.096,0.772
+DQN,reverse curriculum + crossings potential,joint exit only,7,900000,0.556,0.641,0.09,0.728
+DQN,reverse curriculum + crossings potential,joint exit only,7,950000,0.602,0.677,0.08,0.874
+DQN,reverse curriculum + crossings potential,joint exit only,7,1000000,0.584,0.666,0.076,0.902
+DQN,reverse curriculum + crossings potential,joint exit only,7,1050000,0.584,0.659,0.068,0.874
+DQN,reverse curriculum + crossings potential,joint exit only,7,1100000,0.602,0.684,0.058,0.902
+DQN,reverse curriculum + crossings potential,joint exit only,7,1150000,0.588,0.649,0.132,0.874
+DQN,reverse curriculum + crossings potential,joint exit only,7,1200000,0.642,0.705,0.078,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,7,1250000,0.61,0.677,0.104,0.906
+DQN,reverse curriculum + crossings potential,joint exit only,7,1300000,0.618,0.703,0.05,0.918
+DQN,reverse curriculum + crossings potential,joint exit only,7,1350000,0.596,0.666,0.056,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,7,1400000,0.64,0.699,0.072,0.93
+DQN,reverse curriculum + crossings potential,joint exit only,7,1450000,0.64,0.702,0.068,0.91
+DQN,reverse curriculum + crossings potential,joint exit only,7,1500000,0.61,0.684,0.078,0.934
+DQN,reverse curriculum + crossings potential,joint exit only,7,1550000,0.634,0.702,0.086,0.938
+DQN,reverse curriculum + crossings potential,joint exit only,7,1600000,0.668,0.732,0.088,0.95
+DQN,reverse curriculum + crossings potential,joint exit only,7,1650000,0.602,0.686,0.072,0.894
+DQN,reverse curriculum + crossings potential,joint exit only,7,1700000,0.642,0.716,0.05,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,7,1750000,0.646,0.704,0.074,0.946
+DQN,reverse curriculum + crossings potential,joint exit only,7,1800000,0.692,0.747,0.062,0.942
+DQN,reverse curriculum + crossings potential,joint exit only,7,1850000,0.644,0.716,0.07,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,7,1900000,0.682,0.748,0.08,0.954
+DQN,reverse curriculum + crossings potential,joint exit only,7,1950000,0.678,0.732,0.066,0.948
+DQN,reverse curriculum + crossings potential,joint exit only,7,2000000,0.674,0.737,0.062,0.958
+DQN,reverse curriculum + crossings potential,joint exit only,8,50000,0.0,0.272,0.012,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,8,100000,0.0,0.236,0.01,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,8,150000,0.0,0.117,0.024,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,8,200000,0.0,0.08,0.02,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,8,250000,0.02,0.094,0.042,0.01
+DQN,reverse curriculum + crossings potential,joint exit only,8,300000,0.064,0.132,0.032,0.064
+DQN,reverse curriculum + crossings potential,joint exit only,8,350000,0.174,0.255,0.076,0.202
+DQN,reverse curriculum + crossings potential,joint exit only,8,400000,0.252,0.334,0.104,0.312
+DQN,reverse curriculum + crossings potential,joint exit only,8,450000,0.31,0.394,0.06,0.364
+DQN,reverse curriculum + crossings potential,joint exit only,8,500000,0.404,0.51,0.122,0.458
+DQN,reverse curriculum + crossings potential,joint exit only,8,550000,0.428,0.521,0.144,0.466
+DQN,reverse curriculum + crossings potential,joint exit only,8,600000,0.412,0.509,0.138,0.524
+DQN,reverse curriculum + crossings potential,joint exit only,8,650000,0.46,0.546,0.192,0.582
+DQN,reverse curriculum + crossings potential,joint exit only,8,700000,0.474,0.581,0.166,0.638
+DQN,reverse curriculum + crossings potential,joint exit only,8,750000,0.522,0.612,0.136,0.68
+DQN,reverse curriculum + crossings potential,joint exit only,8,800000,0.5,0.598,0.114,0.708
+DQN,reverse curriculum + crossings potential,joint exit only,8,850000,0.478,0.571,0.102,0.726
+DQN,reverse curriculum + crossings potential,joint exit only,8,900000,0.458,0.572,0.118,0.67
+DQN,reverse curriculum + crossings potential,joint exit only,8,950000,0.522,0.62,0.116,0.82
+DQN,reverse curriculum + crossings potential,joint exit only,8,1000000,0.542,0.643,0.068,0.808
+DQN,reverse curriculum + crossings potential,joint exit only,8,1050000,0.572,0.662,0.068,0.86
+DQN,reverse curriculum + crossings potential,joint exit only,8,1100000,0.568,0.646,0.062,0.792
+DQN,reverse curriculum + crossings potential,joint exit only,8,1150000,0.64,0.704,0.084,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,8,1200000,0.592,0.671,0.102,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,8,1250000,0.58,0.663,0.096,0.884
+DQN,reverse curriculum + crossings potential,joint exit only,8,1300000,0.6,0.677,0.098,0.894
+DQN,reverse curriculum + crossings potential,joint exit only,8,1350000,0.652,0.725,0.086,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,8,1400000,0.612,0.692,0.08,0.888
+DQN,reverse curriculum + crossings potential,joint exit only,8,1450000,0.618,0.701,0.066,0.924
+DQN,reverse curriculum + crossings potential,joint exit only,8,1500000,0.63,0.705,0.106,0.91
+DQN,reverse curriculum + crossings potential,joint exit only,8,1550000,0.608,0.69,0.072,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,8,1600000,0.64,0.696,0.084,0.906
+DQN,reverse curriculum + crossings potential,joint exit only,8,1650000,0.606,0.69,0.096,0.892
+DQN,reverse curriculum + crossings potential,joint exit only,8,1700000,0.652,0.727,0.084,0.948
+DQN,reverse curriculum + crossings potential,joint exit only,8,1750000,0.62,0.687,0.058,0.902
+DQN,reverse curriculum + crossings potential,joint exit only,8,1800000,0.59,0.669,0.086,0.9
+DQN,reverse curriculum + crossings potential,joint exit only,8,1850000,0.642,0.697,0.084,0.898
+DQN,reverse curriculum + crossings potential,joint exit only,8,1900000,0.6,0.679,0.072,0.906
+DQN,reverse curriculum + crossings potential,joint exit only,8,1950000,0.612,0.684,0.076,0.932
+DQN,reverse curriculum + crossings potential,joint exit only,8,2000000,0.638,0.708,0.078,0.92
+DQN,reverse curriculum + crossings potential,joint exit only,9,50000,0.0,0.225,0.012,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,9,100000,0.0,0.23,0.036,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,9,150000,0.002,0.065,0.046,0.0
+DQN,reverse curriculum + crossings potential,joint exit only,9,200000,0.006,0.03,0.022,0.002
+DQN,reverse curriculum + crossings potential,joint exit only,9,250000,0.026,0.067,0.082,0.018
+DQN,reverse curriculum + crossings potential,joint exit only,9,300000,0.114,0.189,0.13,0.122
+DQN,reverse curriculum + crossings potential,joint exit only,9,350000,0.26,0.328,0.182,0.268
+DQN,reverse curriculum + crossings potential,joint exit only,9,400000,0.328,0.399,0.18,0.344
+DQN,reverse curriculum + crossings potential,joint exit only,9,450000,0.398,0.473,0.176,0.43
+DQN,reverse curriculum + crossings potential,joint exit only,9,500000,0.426,0.503,0.156,0.478
+DQN,reverse curriculum + crossings potential,joint exit only,9,550000,0.452,0.541,0.17,0.524
+DQN,reverse curriculum + crossings potential,joint exit only,9,600000,0.522,0.605,0.134,0.584
+DQN,reverse curriculum + crossings potential,joint exit only,9,650000,0.522,0.594,0.144,0.632
+DQN,reverse curriculum + crossings potential,joint exit only,9,700000,0.52,0.602,0.138,0.642
+DQN,reverse curriculum + crossings potential,joint exit only,9,750000,0.556,0.637,0.096,0.686
+DQN,reverse curriculum + crossings potential,joint exit only,9,800000,0.574,0.65,0.102,0.708
+DQN,reverse curriculum + crossings potential,joint exit only,9,850000,0.564,0.639,0.086,0.73
+DQN,reverse curriculum + crossings potential,joint exit only,9,900000,0.584,0.662,0.072,0.794
+DQN,reverse curriculum + crossings potential,joint exit only,9,950000,0.622,0.694,0.074,0.866
+DQN,reverse curriculum + crossings potential,joint exit only,9,1000000,0.596,0.656,0.082,0.904
+DQN,reverse curriculum + crossings potential,joint exit only,9,1050000,0.608,0.671,0.096,0.866
+DQN,reverse curriculum + crossings potential,joint exit only,9,1100000,0.622,0.677,0.076,0.91
+DQN,reverse curriculum + crossings potential,joint exit only,9,1150000,0.604,0.676,0.078,0.872
+DQN,reverse curriculum + crossings potential,joint exit only,9,1200000,0.664,0.715,0.082,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,9,1250000,0.652,0.721,0.06,0.926
+DQN,reverse curriculum + crossings potential,joint exit only,9,1300000,0.662,0.717,0.068,0.942
+DQN,reverse curriculum + crossings potential,joint exit only,9,1350000,0.596,0.66,0.098,0.86
+DQN,reverse curriculum + crossings potential,joint exit only,9,1400000,0.682,0.728,0.094,0.908
+DQN,reverse curriculum + crossings potential,joint exit only,9,1450000,0.674,0.724,0.056,0.918
+DQN,reverse curriculum + crossings potential,joint exit only,9,1500000,0.674,0.732,0.056,0.898
+DQN,reverse curriculum + crossings potential,joint exit only,9,1550000,0.686,0.736,0.062,0.936
+DQN,reverse curriculum + crossings potential,joint exit only,9,1600000,0.628,0.69,0.074,0.94
+DQN,reverse curriculum + crossings potential,joint exit only,9,1650000,0.686,0.733,0.088,0.94
+DQN,reverse curriculum + crossings potential,joint exit only,9,1700000,0.648,0.703,0.064,0.89
+DQN,reverse curriculum + crossings potential,joint exit only,9,1750000,0.642,0.698,0.084,0.898
+DQN,reverse curriculum + crossings potential,joint exit only,9,1800000,0.654,0.713,0.086,0.916
+DQN,reverse curriculum + crossings potential,joint exit only,9,1850000,0.696,0.752,0.054,0.958
+DQN,reverse curriculum + crossings potential,joint exit only,9,1900000,0.646,0.709,0.07,0.93
+DQN,reverse curriculum + crossings potential,joint exit only,9,1950000,0.672,0.722,0.092,0.94
+DQN,reverse curriculum + crossings potential,joint exit only,9,2000000,0.722,0.76,0.05,0.942
+DQN,reverse curriculum + demonstration replay,environment reward,0,50000,0.01,0.22,0.154,0.002
+DQN,reverse curriculum + demonstration replay,environment reward,0,100000,0.002,0.295,0.1,0.006
+DQN,reverse curriculum + demonstration replay,environment reward,0,150000,0.014,0.365,0.076,0.008
+DQN,reverse curriculum + demonstration replay,environment reward,0,200000,0.006,0.252,0.032,0.004
+DQN,reverse curriculum + demonstration replay,environment reward,0,250000,0.002,0.069,0.014,0.0
+DQN,reverse curriculum + demonstration replay,environment reward,0,300000,0.012,0.08,0.026,0.012
+DQN,reverse curriculum + demonstration replay,environment reward,0,350000,0.08,0.206,0.078,0.094
+DQN,reverse curriculum + demonstration replay,environment reward,0,400000,0.23,0.428,0.106,0.276
+DQN,reverse curriculum + demonstration replay,environment reward,0,450000,0.278,0.449,0.108,0.302
+DQN,reverse curriculum + demonstration replay,environment reward,0,500000,0.368,0.532,0.114,0.404
+DQN,reverse curriculum + demonstration replay,environment reward,0,550000,0.364,0.52,0.118,0.46
+DQN,reverse curriculum + demonstration replay,environment reward,0,600000,0.384,0.55,0.138,0.5
+DQN,reverse curriculum + demonstration replay,environment reward,0,650000,0.464,0.612,0.112,0.558
+DQN,reverse curriculum + demonstration replay,environment reward,0,700000,0.504,0.652,0.112,0.656
+DQN,reverse curriculum + demonstration replay,environment reward,0,750000,0.498,0.636,0.096,0.644
+DQN,reverse curriculum + demonstration replay,environment reward,0,800000,0.538,0.681,0.08,0.706
+DQN,reverse curriculum + demonstration replay,environment reward,0,850000,0.512,0.653,0.072,0.732
+DQN,reverse curriculum + demonstration replay,environment reward,0,900000,0.558,0.682,0.06,0.834
+DQN,reverse curriculum + demonstration replay,environment reward,0,950000,0.52,0.649,0.098,0.784
+DQN,reverse curriculum + demonstration replay,environment reward,0,1000000,0.628,0.738,0.058,0.87
+DQN,reverse curriculum + demonstration replay,environment reward,0,1050000,0.606,0.734,0.058,0.872
+DQN,reverse curriculum + demonstration replay,environment reward,0,1100000,0.582,0.722,0.054,0.836
+DQN,reverse curriculum + demonstration replay,environment reward,0,1150000,0.552,0.69,0.052,0.884
+DQN,reverse curriculum + demonstration replay,environment reward,0,1200000,0.652,0.75,0.042,0.916
+DQN,reverse curriculum + demonstration replay,environment reward,0,1250000,0.562,0.692,0.056,0.828
+DQN,reverse curriculum + demonstration replay,environment reward,0,1300000,0.572,0.693,0.076,0.904
+DQN,reverse curriculum + demonstration replay,environment reward,0,1350000,0.58,0.698,0.068,0.908
+DQN,reverse curriculum + demonstration replay,environment reward,0,1400000,0.63,0.726,0.048,0.924
+DQN,reverse curriculum + demonstration replay,environment reward,0,1450000,0.546,0.681,0.04,0.864
+DQN,reverse curriculum + demonstration replay,environment reward,0,1500000,0.65,0.753,0.042,0.936
+DQN,reverse curriculum + demonstration replay,environment reward,0,1550000,0.626,0.741,0.044,0.934
+DQN,reverse curriculum + demonstration replay,environment reward,0,1600000,0.66,0.762,0.046,0.922
+DQN,reverse curriculum + demonstration replay,environment reward,0,1650000,0.64,0.746,0.042,0.934
+DQN,reverse curriculum + demonstration replay,environment reward,0,1700000,0.63,0.744,0.064,0.938
+DQN,reverse curriculum + demonstration replay,environment reward,0,1750000,0.65,0.761,0.048,0.918
+DQN,reverse curriculum + demonstration replay,environment reward,0,1800000,0.642,0.747,0.03,0.916
+DQN,reverse curriculum + demonstration replay,environment reward,0,1850000,0.618,0.738,0.044,0.898
+DQN,reverse curriculum + demonstration replay,environment reward,0,1900000,0.624,0.715,0.05,0.932
+DQN,reverse curriculum + demonstration replay,environment reward,0,1950000,0.654,0.753,0.054,0.954
+DQN,reverse curriculum + demonstration replay,environment reward,0,2000000,0.628,0.732,0.072,0.94
+DQN,reverse curriculum + demonstration replay,environment reward,1,50000,0.002,0.146,0.08,0.006
+DQN,reverse curriculum + demonstration replay,environment reward,1,100000,0.002,0.359,0.08,0.01
+DQN,reverse curriculum + demonstration replay,environment reward,1,150000,0.004,0.407,0.028,0.008
+DQN,reverse curriculum + demonstration replay,environment reward,1,200000,0.01,0.254,0.038,0.006
+DQN,reverse curriculum + demonstration replay,environment reward,1,250000,0.018,0.207,0.044,0.016
+DQN,reverse curriculum + demonstration replay,environment reward,1,300000,0.044,0.22,0.036,0.05
+DQN,reverse curriculum + demonstration replay,environment reward,1,350000,0.1,0.321,0.082,0.134
+DQN,reverse curriculum + demonstration replay,environment reward,1,400000,0.17,0.384,0.138,0.204
+DQN,reverse curriculum + demonstration replay,environment reward,1,450000,0.25,0.452,0.15,0.322
+DQN,reverse curriculum + demonstration replay,environment reward,1,500000,0.296,0.525,0.088,0.346
+DQN,reverse curriculum + demonstration replay,environment reward,1,550000,0.338,0.547,0.118,0.398
+DQN,reverse curriculum + demonstration replay,environment reward,1,600000,0.398,0.563,0.12,0.512
+DQN,reverse curriculum + demonstration replay,environment reward,1,650000,0.428,0.593,0.154,0.516
+DQN,reverse curriculum + demonstration replay,environment reward,1,700000,0.46,0.607,0.132,0.624
+DQN,reverse curriculum + demonstration replay,environment reward,1,750000,0.508,0.651,0.102,0.628
+DQN,reverse curriculum + demonstration replay,environment reward,1,800000,0.498,0.645,0.088,0.672
+DQN,reverse curriculum + demonstration replay,environment reward,1,850000,0.514,0.652,0.084,0.722
+DQN,reverse curriculum + demonstration replay,environment reward,1,900000,0.49,0.648,0.078,0.758
+DQN,reverse curriculum + demonstration replay,environment reward,1,950000,0.5,0.644,0.084,0.792
+DQN,reverse curriculum + demonstration replay,environment reward,1,1000000,0.534,0.66,0.078,0.816
+DQN,reverse curriculum + demonstration replay,environment reward,1,1050000,0.522,0.641,0.06,0.844
+DQN,reverse curriculum + demonstration replay,environment reward,1,1100000,0.59,0.716,0.064,0.86
+DQN,reverse curriculum + demonstration replay,environment reward,1,1150000,0.604,0.718,0.068,0.908
+DQN,reverse curriculum + demonstration replay,environment reward,1,1200000,0.558,0.685,0.086,0.858
+DQN,reverse curriculum + demonstration replay,environment reward,1,1250000,0.564,0.683,0.074,0.89
+DQN,reverse curriculum + demonstration replay,environment reward,1,1300000,0.534,0.665,0.068,0.874
+DQN,reverse curriculum + demonstration replay,environment reward,1,1350000,0.594,0.707,0.056,0.894
+DQN,reverse curriculum + demonstration replay,environment reward,1,1400000,0.564,0.678,0.068,0.892
+DQN,reverse curriculum + demonstration replay,environment reward,1,1450000,0.59,0.706,0.064,0.904
+DQN,reverse curriculum + demonstration replay,environment reward,1,1500000,0.572,0.696,0.052,0.886
+DQN,reverse curriculum + demonstration replay,environment reward,1,1550000,0.572,0.694,0.082,0.882
+DQN,reverse curriculum + demonstration replay,environment reward,1,1600000,0.568,0.682,0.056,0.878
+DQN,reverse curriculum + demonstration replay,environment reward,1,1650000,0.588,0.703,0.066,0.89
+DQN,reverse curriculum + demonstration replay,environment reward,1,1700000,0.54,0.667,0.092,0.882
+DQN,reverse curriculum + demonstration replay,environment reward,1,1750000,0.58,0.698,0.082,0.906
+DQN,reverse curriculum + demonstration replay,environment reward,1,1800000,0.58,0.687,0.066,0.9
+DQN,reverse curriculum + demonstration replay,environment reward,1,1850000,0.604,0.714,0.07,0.906
+DQN,reverse curriculum + demonstration replay,environment reward,1,1900000,0.584,0.704,0.058,0.91
+DQN,reverse curriculum + demonstration replay,environment reward,1,1950000,0.576,0.684,0.06,0.93
+DQN,reverse curriculum + demonstration replay,environment reward,1,2000000,0.642,0.742,0.052,0.904
+DQN,reverse curriculum + demonstration replay,environment reward,2,50000,0.002,0.164,0.174,0.004
+DQN,reverse curriculum + demonstration replay,environment reward,2,100000,0.008,0.299,0.1,0.004
+DQN,reverse curriculum + demonstration replay,environment reward,2,150000,0.0,0.34,0.058,0.012
+DQN,reverse curriculum + demonstration replay,environment reward,2,200000,0.012,0.399,0.066,0.018
+DQN,reverse curriculum + demonstration replay,environment reward,2,250000,0.014,0.361,0.024,0.022
+DQN,reverse curriculum + demonstration replay,environment reward,2,300000,0.04,0.335,0.066,0.044
+DQN,reverse curriculum + demonstration replay,environment reward,2,350000,0.076,0.317,0.09,0.078
+DQN,reverse curriculum + demonstration replay,environment reward,2,400000,0.152,0.448,0.052,0.16
+DQN,reverse curriculum + demonstration replay,environment reward,2,450000,0.202,0.494,0.062,0.206
+DQN,reverse curriculum + demonstration replay,environment reward,2,500000,0.234,0.513,0.098,0.296
+DQN,reverse curriculum + demonstration replay,environment reward,2,550000,0.318,0.546,0.102,0.396
+DQN,reverse curriculum + demonstration replay,environment reward,2,600000,0.356,0.572,0.122,0.474
+DQN,reverse curriculum + demonstration replay,environment reward,2,650000,0.37,0.568,0.098,0.502
+DQN,reverse curriculum + demonstration replay,environment reward,2,700000,0.388,0.584,0.128,0.524
+DQN,reverse curriculum + demonstration replay,environment reward,2,750000,0.406,0.599,0.064,0.59
+DQN,reverse curriculum + demonstration replay,environment reward,2,800000,0.444,0.61,0.094,0.644
+DQN,reverse curriculum + demonstration replay,environment reward,2,850000,0.506,0.654,0.068,0.702
+DQN,reverse curriculum + demonstration replay,environment reward,2,900000,0.52,0.664,0.098,0.76
+DQN,reverse curriculum + demonstration replay,environment reward,2,950000,0.474,0.639,0.07,0.792
+DQN,reverse curriculum + demonstration replay,environment reward,2,1000000,0.518,0.665,0.06,0.862
+DQN,reverse curriculum + demonstration replay,environment reward,2,1050000,0.502,0.65,0.066,0.83
+DQN,reverse curriculum + demonstration replay,environment reward,2,1100000,0.552,0.683,0.068,0.83
+DQN,reverse curriculum + demonstration replay,environment reward,2,1150000,0.536,0.681,0.048,0.844
+DQN,reverse curriculum + demonstration replay,environment reward,2,1200000,0.572,0.702,0.07,0.892
+DQN,reverse curriculum + demonstration replay,environment reward,2,1250000,0.508,0.667,0.056,0.874
+DQN,reverse curriculum + demonstration replay,environment reward,2,1300000,0.586,0.712,0.062,0.892
+DQN,reverse curriculum + demonstration replay,environment reward,2,1350000,0.55,0.673,0.06,0.894
+DQN,reverse curriculum + demonstration replay,environment reward,2,1400000,0.558,0.696,0.05,0.902
+DQN,reverse curriculum + demonstration replay,environment reward,2,1450000,0.568,0.693,0.076,0.898
+DQN,reverse curriculum + demonstration replay,environment reward,2,1500000,0.558,0.692,0.042,0.864
+DQN,reverse curriculum + demonstration replay,environment reward,2,1550000,0.584,0.71,0.03,0.902
+DQN,reverse curriculum + demonstration replay,environment reward,2,1600000,0.59,0.709,0.044,0.928
+DQN,reverse curriculum + demonstration replay,environment reward,2,1650000,0.562,0.694,0.07,0.91
+DQN,reverse curriculum + demonstration replay,environment reward,2,1700000,0.598,0.713,0.04,0.912
+DQN,reverse curriculum + demonstration replay,environment reward,2,1750000,0.56,0.683,0.066,0.874
+DQN,reverse curriculum + demonstration replay,environment reward,2,1800000,0.608,0.726,0.044,0.91
+DQN,reverse curriculum + demonstration replay,environment reward,2,1850000,0.574,0.706,0.06,0.91
+DQN,reverse curriculum + demonstration replay,environment reward,2,1900000,0.552,0.689,0.042,0.886
+DQN,reverse curriculum + demonstration replay,environment reward,2,1950000,0.64,0.76,0.038,0.934
+DQN,reverse curriculum + demonstration replay,environment reward,2,2000000,0.61,0.732,0.05,0.934
+QMIX,crossings potential + demonstration replay,joint exit only,0,50000,0.0,0.043,0.03,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,0,100000,0.0,0.0,0.09,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,0,150000,0.0,0.006,0.15,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,0,200000,0.014,0.089,0.184,0.02
+QMIX,crossings potential + demonstration replay,joint exit only,0,250000,0.034,0.153,0.034,0.054
+QMIX,crossings potential + demonstration replay,joint exit only,0,300000,0.132,0.317,0.07,0.218
+QMIX,crossings potential + demonstration replay,joint exit only,0,350000,0.13,0.286,0.036,0.268
+QMIX,crossings potential + demonstration replay,joint exit only,0,400000,0.274,0.413,0.05,0.432
+QMIX,crossings potential + demonstration replay,joint exit only,0,450000,0.394,0.518,0.038,0.624
+QMIX,crossings potential + demonstration replay,joint exit only,0,500000,0.528,0.642,0.036,0.846
+QMIX,crossings potential + demonstration replay,joint exit only,0,550000,0.562,0.658,0.046,0.89
+QMIX,crossings potential + demonstration replay,joint exit only,0,600000,0.604,0.709,0.054,0.932
+QMIX,crossings potential + demonstration replay,joint exit only,0,650000,0.604,0.707,0.042,0.91
+QMIX,crossings potential + demonstration replay,joint exit only,0,700000,0.642,0.737,0.042,0.946
+QMIX,crossings potential + demonstration replay,joint exit only,0,750000,0.604,0.705,0.034,0.918
+QMIX,crossings potential + demonstration replay,joint exit only,0,800000,0.644,0.725,0.066,0.936
+QMIX,crossings potential + demonstration replay,joint exit only,0,850000,0.642,0.729,0.054,0.948
+QMIX,crossings potential + demonstration replay,joint exit only,0,900000,0.662,0.745,0.078,0.932
+QMIX,crossings potential + demonstration replay,joint exit only,0,950000,0.666,0.742,0.058,0.954
+QMIX,crossings potential + demonstration replay,joint exit only,0,1000000,0.652,0.74,0.052,0.964
+QMIX,crossings potential + demonstration replay,joint exit only,0,1050000,0.678,0.762,0.056,0.946
+QMIX,crossings potential + demonstration replay,joint exit only,0,1100000,0.652,0.747,0.076,0.95
+QMIX,crossings potential + demonstration replay,joint exit only,0,1150000,0.662,0.747,0.054,0.958
+QMIX,crossings potential + demonstration replay,joint exit only,0,1200000,0.684,0.767,0.058,0.962
+QMIX,crossings potential + demonstration replay,joint exit only,0,1250000,0.684,0.766,0.034,0.952
+QMIX,crossings potential + demonstration replay,joint exit only,0,1300000,0.694,0.766,0.054,0.954
+QMIX,crossings potential + demonstration replay,joint exit only,0,1350000,0.672,0.751,0.058,0.956
+QMIX,crossings potential + demonstration replay,joint exit only,0,1400000,0.712,0.781,0.042,0.95
+QMIX,crossings potential + demonstration replay,joint exit only,0,1450000,0.672,0.748,0.064,0.934
+QMIX,crossings potential + demonstration replay,joint exit only,0,1500000,0.716,0.785,0.036,0.938
+QMIX,crossings potential + demonstration replay,joint exit only,0,1550000,0.7,0.772,0.042,0.952
+QMIX,crossings potential + demonstration replay,joint exit only,0,1600000,0.648,0.73,0.042,0.928
+QMIX,crossings potential + demonstration replay,joint exit only,0,1650000,0.69,0.759,0.052,0.946
+QMIX,crossings potential + demonstration replay,joint exit only,0,1700000,0.692,0.761,0.052,0.962
+QMIX,crossings potential + demonstration replay,joint exit only,0,1750000,0.67,0.748,0.078,0.942
+QMIX,crossings potential + demonstration replay,joint exit only,0,1800000,0.722,0.79,0.048,0.96
+QMIX,crossings potential + demonstration replay,joint exit only,0,1850000,0.724,0.779,0.042,0.952
+QMIX,crossings potential + demonstration replay,joint exit only,0,1900000,0.7,0.767,0.052,0.936
+QMIX,crossings potential + demonstration replay,joint exit only,0,1950000,0.706,0.79,0.07,0.936
+QMIX,crossings potential + demonstration replay,joint exit only,0,2000000,0.704,0.768,0.048,0.962
+QMIX,crossings potential + demonstration replay,joint exit only,1,50000,0.0,0.0,0.12,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,1,100000,0.0,0.0,0.084,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,1,150000,0.0,0.005,0.258,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,1,200000,0.004,0.051,0.194,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,1,250000,0.034,0.162,0.11,0.018
+QMIX,crossings potential + demonstration replay,joint exit only,1,300000,0.098,0.324,0.054,0.16
+QMIX,crossings potential + demonstration replay,joint exit only,1,350000,0.156,0.354,0.07,0.27
+QMIX,crossings potential + demonstration replay,joint exit only,1,400000,0.28,0.444,0.036,0.472
+QMIX,crossings potential + demonstration replay,joint exit only,1,450000,0.452,0.602,0.076,0.672
+QMIX,crossings potential + demonstration replay,joint exit only,1,500000,0.454,0.597,0.088,0.748
+QMIX,crossings potential + demonstration replay,joint exit only,1,550000,0.54,0.677,0.072,0.856
+QMIX,crossings potential + demonstration replay,joint exit only,1,600000,0.604,0.715,0.09,0.884
+QMIX,crossings potential + demonstration replay,joint exit only,1,650000,0.662,0.758,0.068,0.938
+QMIX,crossings potential + demonstration replay,joint exit only,1,700000,0.644,0.753,0.07,0.942
+QMIX,crossings potential + demonstration replay,joint exit only,1,750000,0.606,0.713,0.076,0.892
+QMIX,crossings potential + demonstration replay,joint exit only,1,800000,0.582,0.7,0.042,0.898
+QMIX,crossings potential + demonstration replay,joint exit only,1,850000,0.604,0.712,0.06,0.92
+QMIX,crossings potential + demonstration replay,joint exit only,1,900000,0.628,0.714,0.08,0.91
+QMIX,crossings potential + demonstration replay,joint exit only,1,950000,0.61,0.724,0.074,0.922
+QMIX,crossings potential + demonstration replay,joint exit only,1,1000000,0.668,0.745,0.07,0.924
+QMIX,crossings potential + demonstration replay,joint exit only,1,1050000,0.638,0.739,0.062,0.926
+QMIX,crossings potential + demonstration replay,joint exit only,1,1100000,0.656,0.734,0.08,0.954
+QMIX,crossings potential + demonstration replay,joint exit only,1,1150000,0.644,0.736,0.052,0.912
+QMIX,crossings potential + demonstration replay,joint exit only,1,1200000,0.624,0.724,0.074,0.916
+QMIX,crossings potential + demonstration replay,joint exit only,1,1250000,0.628,0.726,0.078,0.902
+QMIX,crossings potential + demonstration replay,joint exit only,1,1300000,0.642,0.737,0.094,0.924
+QMIX,crossings potential + demonstration replay,joint exit only,1,1350000,0.586,0.687,0.062,0.88
+QMIX,crossings potential + demonstration replay,joint exit only,1,1400000,0.654,0.733,0.052,0.942
+QMIX,crossings potential + demonstration replay,joint exit only,1,1450000,0.626,0.701,0.048,0.908
+QMIX,crossings potential + demonstration replay,joint exit only,1,1500000,0.696,0.777,0.05,0.922
+QMIX,crossings potential + demonstration replay,joint exit only,1,1550000,0.674,0.759,0.052,0.942
+QMIX,crossings potential + demonstration replay,joint exit only,1,1600000,0.67,0.736,0.056,0.932
+QMIX,crossings potential + demonstration replay,joint exit only,1,1650000,0.686,0.767,0.058,0.92
+QMIX,crossings potential + demonstration replay,joint exit only,1,1700000,0.7,0.78,0.054,0.952
+QMIX,crossings potential + demonstration replay,joint exit only,1,1750000,0.674,0.749,0.046,0.894
+QMIX,crossings potential + demonstration replay,joint exit only,1,1800000,0.652,0.736,0.05,0.93
+QMIX,crossings potential + demonstration replay,joint exit only,1,1850000,0.67,0.75,0.044,0.91
+QMIX,crossings potential + demonstration replay,joint exit only,1,1900000,0.724,0.779,0.022,0.918
+QMIX,crossings potential + demonstration replay,joint exit only,1,1950000,0.704,0.769,0.048,0.934
+QMIX,crossings potential + demonstration replay,joint exit only,1,2000000,0.706,0.773,0.038,0.936
+QMIX,crossings potential + demonstration replay,joint exit only,2,50000,0.0,0.0,0.044,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,100000,0.0,0.0,0.022,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,150000,0.0,0.0,0.022,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,200000,0.0,0.058,0.238,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,250000,0.0,0.06,0.25,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,300000,0.004,0.082,0.18,0.002
+QMIX,crossings potential + demonstration replay,joint exit only,2,350000,0.0,0.087,0.238,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,400000,0.0,0.051,0.214,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,450000,0.0,0.037,0.176,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,500000,0.0,0.031,0.174,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,550000,0.0,0.03,0.208,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,600000,0.0,0.068,0.246,0.002
+QMIX,crossings potential + demonstration replay,joint exit only,2,650000,0.002,0.067,0.25,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,700000,0.004,0.069,0.278,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,750000,0.0,0.089,0.23,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,800000,0.004,0.074,0.288,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,850000,0.002,0.07,0.266,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,900000,0.002,0.052,0.238,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,950000,0.0,0.055,0.186,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1000000,0.0,0.049,0.086,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1050000,0.0,0.05,0.14,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1100000,0.0,0.048,0.11,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1150000,0.0,0.047,0.124,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1200000,0.0,0.05,0.17,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1250000,0.0,0.088,0.29,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1300000,0.0,0.06,0.206,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1350000,0.0,0.039,0.162,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1400000,0.0,0.047,0.256,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1450000,0.0,0.064,0.222,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1500000,0.0,0.044,0.19,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1550000,0.0,0.026,0.1,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1600000,0.0,0.022,0.11,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1650000,0.0,0.029,0.096,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1700000,0.0,0.048,0.172,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1750000,0.002,0.045,0.154,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1800000,0.0,0.02,0.186,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1850000,0.0,0.015,0.064,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1900000,0.0,0.024,0.1,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,1950000,0.0,0.03,0.276,0.0
+QMIX,crossings potential + demonstration replay,joint exit only,2,2000000,0.0,0.013,0.172,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,0,50000,0.0,0.244,0.008,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,0,100000,0.002,0.364,0.016,0.004
+QMIX,reverse curriculum + crossings potential,joint exit only,0,150000,0.004,0.34,0.01,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,0,200000,0.016,0.246,0.002,0.018
+QMIX,reverse curriculum + crossings potential,joint exit only,0,250000,0.054,0.239,0.006,0.066
+QMIX,reverse curriculum + crossings potential,joint exit only,0,300000,0.106,0.241,0.002,0.142
+QMIX,reverse curriculum + crossings potential,joint exit only,0,350000,0.172,0.323,0.006,0.228
+QMIX,reverse curriculum + crossings potential,joint exit only,0,400000,0.228,0.371,0.018,0.25
+QMIX,reverse curriculum + crossings potential,joint exit only,0,450000,0.372,0.511,0.04,0.394
+QMIX,reverse curriculum + crossings potential,joint exit only,0,500000,0.4,0.519,0.054,0.49
+QMIX,reverse curriculum + crossings potential,joint exit only,0,550000,0.476,0.615,0.052,0.556
+QMIX,reverse curriculum + crossings potential,joint exit only,0,600000,0.556,0.672,0.074,0.586
+QMIX,reverse curriculum + crossings potential,joint exit only,0,650000,0.566,0.684,0.076,0.632
+QMIX,reverse curriculum + crossings potential,joint exit only,0,700000,0.596,0.692,0.04,0.68
+QMIX,reverse curriculum + crossings potential,joint exit only,0,750000,0.592,0.682,0.052,0.694
+QMIX,reverse curriculum + crossings potential,joint exit only,0,800000,0.574,0.67,0.034,0.69
+QMIX,reverse curriculum + crossings potential,joint exit only,0,850000,0.66,0.737,0.026,0.816
+QMIX,reverse curriculum + crossings potential,joint exit only,0,900000,0.674,0.736,0.018,0.838
+QMIX,reverse curriculum + crossings potential,joint exit only,0,950000,0.674,0.736,0.028,0.91
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1000000,0.704,0.761,0.018,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1050000,0.71,0.78,0.02,0.964
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1100000,0.694,0.764,0.026,0.932
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1150000,0.724,0.785,0.016,0.97
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1200000,0.638,0.708,0.044,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1250000,0.696,0.754,0.038,0.962
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1300000,0.742,0.793,0.018,0.952
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1350000,0.686,0.74,0.03,0.932
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1400000,0.674,0.746,0.022,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1450000,0.698,0.757,0.02,0.96
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1500000,0.726,0.779,0.014,0.956
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1550000,0.734,0.793,0.026,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1600000,0.684,0.758,0.022,0.894
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1650000,0.608,0.676,0.034,0.868
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1700000,0.668,0.724,0.022,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1750000,0.71,0.762,0.028,0.916
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1800000,0.722,0.769,0.05,0.95
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1850000,0.718,0.779,0.028,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1900000,0.72,0.764,0.03,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,0,1950000,0.722,0.785,0.018,0.96
+QMIX,reverse curriculum + crossings potential,joint exit only,0,2000000,0.692,0.755,0.058,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,1,50000,0.006,0.359,0.026,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,1,100000,0.002,0.413,0.044,0.008
+QMIX,reverse curriculum + crossings potential,joint exit only,1,150000,0.002,0.325,0.014,0.004
+QMIX,reverse curriculum + crossings potential,joint exit only,1,200000,0.036,0.245,0.004,0.032
+QMIX,reverse curriculum + crossings potential,joint exit only,1,250000,0.056,0.223,0.006,0.044
+QMIX,reverse curriculum + crossings potential,joint exit only,1,300000,0.052,0.173,0.016,0.036
+QMIX,reverse curriculum + crossings potential,joint exit only,1,350000,0.0,0.043,0.208,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,1,400000,0.0,0.104,0.036,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,1,450000,0.0,0.144,0.02,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,1,500000,0.0,0.175,0.004,0.004
+QMIX,reverse curriculum + crossings potential,joint exit only,1,550000,0.0,0.204,0.018,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,1,600000,0.0,0.147,0.1,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,1,650000,0.002,0.134,0.132,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,1,700000,0.002,0.134,0.112,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,1,750000,0.068,0.259,0.126,0.062
+QMIX,reverse curriculum + crossings potential,joint exit only,1,800000,0.176,0.393,0.076,0.254
+QMIX,reverse curriculum + crossings potential,joint exit only,1,850000,0.406,0.559,0.068,0.526
+QMIX,reverse curriculum + crossings potential,joint exit only,1,900000,0.468,0.57,0.034,0.686
+QMIX,reverse curriculum + crossings potential,joint exit only,1,950000,0.576,0.696,0.02,0.846
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1000000,0.578,0.685,0.014,0.872
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1050000,0.606,0.697,0.04,0.888
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1100000,0.648,0.728,0.058,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1150000,0.626,0.707,0.05,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1200000,0.652,0.729,0.026,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1250000,0.632,0.695,0.052,0.91
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1300000,0.672,0.744,0.028,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1350000,0.66,0.735,0.034,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1400000,0.672,0.749,0.024,0.936
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1450000,0.698,0.756,0.028,0.912
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1500000,0.71,0.767,0.032,0.95
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1550000,0.702,0.773,0.042,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1600000,0.67,0.74,0.02,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1650000,0.738,0.782,0.03,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1700000,0.71,0.779,0.038,0.954
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1750000,0.652,0.721,0.026,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1800000,0.694,0.767,0.022,0.936
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1850000,0.702,0.752,0.038,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1900000,0.706,0.766,0.024,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,1,1950000,0.716,0.781,0.044,0.928
+QMIX,reverse curriculum + crossings potential,joint exit only,1,2000000,0.722,0.781,0.026,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,2,50000,0.002,0.259,0.01,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,2,100000,0.004,0.363,0.034,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,2,150000,0.008,0.383,0.006,0.01
+QMIX,reverse curriculum + crossings potential,joint exit only,2,200000,0.012,0.384,0.008,0.022
+QMIX,reverse curriculum + crossings potential,joint exit only,2,250000,0.046,0.274,0.002,0.058
+QMIX,reverse curriculum + crossings potential,joint exit only,2,300000,0.096,0.268,0.012,0.112
+QMIX,reverse curriculum + crossings potential,joint exit only,2,350000,0.18,0.309,0.002,0.198
+QMIX,reverse curriculum + crossings potential,joint exit only,2,400000,0.322,0.421,0.012,0.316
+QMIX,reverse curriculum + crossings potential,joint exit only,2,450000,0.414,0.567,0.03,0.422
+QMIX,reverse curriculum + crossings potential,joint exit only,2,500000,0.472,0.569,0.032,0.496
+QMIX,reverse curriculum + crossings potential,joint exit only,2,550000,0.534,0.644,0.054,0.574
+QMIX,reverse curriculum + crossings potential,joint exit only,2,600000,0.542,0.647,0.064,0.614
+QMIX,reverse curriculum + crossings potential,joint exit only,2,650000,0.594,0.696,0.036,0.656
+QMIX,reverse curriculum + crossings potential,joint exit only,2,700000,0.608,0.698,0.03,0.744
+QMIX,reverse curriculum + crossings potential,joint exit only,2,750000,0.582,0.671,0.048,0.682
+QMIX,reverse curriculum + crossings potential,joint exit only,2,800000,0.564,0.634,0.044,0.774
+QMIX,reverse curriculum + crossings potential,joint exit only,2,850000,0.672,0.717,0.034,0.818
+QMIX,reverse curriculum + crossings potential,joint exit only,2,900000,0.698,0.745,0.046,0.864
+QMIX,reverse curriculum + crossings potential,joint exit only,2,950000,0.72,0.768,0.034,0.916
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1000000,0.68,0.732,0.028,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1050000,0.696,0.747,0.042,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1100000,0.664,0.733,0.016,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1150000,0.674,0.731,0.028,0.912
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1200000,0.714,0.764,0.04,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1250000,0.642,0.698,0.024,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1300000,0.692,0.748,0.018,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1350000,0.63,0.694,0.022,0.842
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1400000,0.742,0.787,0.032,0.968
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1450000,0.68,0.737,0.024,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1500000,0.714,0.766,0.032,0.958
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1550000,0.67,0.712,0.052,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1600000,0.716,0.77,0.034,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1650000,0.672,0.735,0.032,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1700000,0.692,0.758,0.034,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1750000,0.678,0.749,0.018,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1800000,0.736,0.791,0.032,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1850000,0.712,0.775,0.036,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1900000,0.698,0.758,0.042,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,2,1950000,0.702,0.769,0.04,0.95
+QMIX,reverse curriculum + crossings potential,joint exit only,2,2000000,0.694,0.757,0.03,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,3,50000,0.002,0.226,0.014,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,3,100000,0.002,0.402,0.018,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,3,150000,0.0,0.346,0.0,0.006
+QMIX,reverse curriculum + crossings potential,joint exit only,3,200000,0.008,0.212,0.002,0.012
+QMIX,reverse curriculum + crossings potential,joint exit only,3,250000,0.028,0.12,0.0,0.018
+QMIX,reverse curriculum + crossings potential,joint exit only,3,300000,0.072,0.22,0.01,0.092
+QMIX,reverse curriculum + crossings potential,joint exit only,3,350000,0.138,0.302,0.02,0.148
+QMIX,reverse curriculum + crossings potential,joint exit only,3,400000,0.236,0.366,0.02,0.27
+QMIX,reverse curriculum + crossings potential,joint exit only,3,450000,0.342,0.461,0.02,0.374
+QMIX,reverse curriculum + crossings potential,joint exit only,3,500000,0.444,0.587,0.042,0.52
+QMIX,reverse curriculum + crossings potential,joint exit only,3,550000,0.516,0.648,0.066,0.574
+QMIX,reverse curriculum + crossings potential,joint exit only,3,600000,0.502,0.609,0.064,0.618
+QMIX,reverse curriculum + crossings potential,joint exit only,3,650000,0.564,0.652,0.078,0.678
+QMIX,reverse curriculum + crossings potential,joint exit only,3,700000,0.588,0.66,0.07,0.71
+QMIX,reverse curriculum + crossings potential,joint exit only,3,750000,0.548,0.647,0.056,0.718
+QMIX,reverse curriculum + crossings potential,joint exit only,3,800000,0.632,0.709,0.044,0.794
+QMIX,reverse curriculum + crossings potential,joint exit only,3,850000,0.652,0.708,0.03,0.81
+QMIX,reverse curriculum + crossings potential,joint exit only,3,900000,0.616,0.676,0.028,0.852
+QMIX,reverse curriculum + crossings potential,joint exit only,3,950000,0.64,0.699,0.044,0.858
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1000000,0.68,0.726,0.032,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1050000,0.696,0.748,0.034,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1100000,0.702,0.759,0.032,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1150000,0.716,0.767,0.028,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1200000,0.67,0.72,0.038,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1250000,0.684,0.733,0.028,0.912
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1300000,0.696,0.745,0.038,0.912
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1350000,0.688,0.734,0.016,0.932
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1400000,0.642,0.702,0.034,0.902
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1450000,0.68,0.724,0.026,0.926
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1500000,0.69,0.747,0.016,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1550000,0.682,0.737,0.048,0.926
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1600000,0.66,0.715,0.06,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1650000,0.652,0.725,0.036,0.91
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1700000,0.702,0.757,0.04,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1750000,0.692,0.747,0.06,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1800000,0.726,0.778,0.036,0.95
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1850000,0.71,0.762,0.028,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1900000,0.636,0.689,0.074,0.878
+QMIX,reverse curriculum + crossings potential,joint exit only,3,1950000,0.648,0.707,0.036,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,3,2000000,0.7,0.754,0.056,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,4,50000,0.0,0.281,0.026,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,4,100000,0.002,0.378,0.02,0.004
+QMIX,reverse curriculum + crossings potential,joint exit only,4,150000,0.0,0.427,0.018,0.004
+QMIX,reverse curriculum + crossings potential,joint exit only,4,200000,0.014,0.337,0.006,0.016
+QMIX,reverse curriculum + crossings potential,joint exit only,4,250000,0.042,0.26,0.0,0.072
+QMIX,reverse curriculum + crossings potential,joint exit only,4,300000,0.102,0.244,0.006,0.094
+QMIX,reverse curriculum + crossings potential,joint exit only,4,350000,0.088,0.197,0.002,0.13
+QMIX,reverse curriculum + crossings potential,joint exit only,4,400000,0.258,0.4,0.004,0.284
+QMIX,reverse curriculum + crossings potential,joint exit only,4,450000,0.282,0.411,0.016,0.382
+QMIX,reverse curriculum + crossings potential,joint exit only,4,500000,0.464,0.61,0.032,0.456
+QMIX,reverse curriculum + crossings potential,joint exit only,4,550000,0.498,0.63,0.034,0.586
+QMIX,reverse curriculum + crossings potential,joint exit only,4,600000,0.556,0.675,0.044,0.616
+QMIX,reverse curriculum + crossings potential,joint exit only,4,650000,0.57,0.686,0.034,0.662
+QMIX,reverse curriculum + crossings potential,joint exit only,4,700000,0.614,0.714,0.03,0.704
+QMIX,reverse curriculum + crossings potential,joint exit only,4,750000,0.618,0.704,0.026,0.714
+QMIX,reverse curriculum + crossings potential,joint exit only,4,800000,0.622,0.7,0.03,0.756
+QMIX,reverse curriculum + crossings potential,joint exit only,4,850000,0.664,0.725,0.02,0.838
+QMIX,reverse curriculum + crossings potential,joint exit only,4,900000,0.694,0.751,0.038,0.848
+QMIX,reverse curriculum + crossings potential,joint exit only,4,950000,0.678,0.748,0.032,0.912
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1000000,0.692,0.765,0.024,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1050000,0.698,0.755,0.032,0.9
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1100000,0.734,0.784,0.014,0.958
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1150000,0.688,0.747,0.034,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1200000,0.728,0.785,0.018,0.95
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1250000,0.714,0.777,0.032,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1300000,0.704,0.761,0.028,0.944
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1350000,0.668,0.733,0.028,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1400000,0.68,0.732,0.03,0.916
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1450000,0.67,0.733,0.02,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1500000,0.706,0.764,0.026,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1550000,0.72,0.769,0.022,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1600000,0.742,0.804,0.018,0.964
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1650000,0.712,0.763,0.02,0.944
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1700000,0.63,0.696,0.032,0.856
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1750000,0.754,0.795,0.022,0.958
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1800000,0.76,0.814,0.012,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1850000,0.714,0.773,0.022,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1900000,0.696,0.758,0.032,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,4,1950000,0.726,0.786,0.026,0.944
+QMIX,reverse curriculum + crossings potential,joint exit only,4,2000000,0.712,0.781,0.026,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,5,50000,0.002,0.331,0.02,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,5,100000,0.0,0.359,0.008,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,5,150000,0.006,0.402,0.006,0.006
+QMIX,reverse curriculum + crossings potential,joint exit only,5,200000,0.008,0.356,0.004,0.01
+QMIX,reverse curriculum + crossings potential,joint exit only,5,250000,0.04,0.255,0.0,0.046
+QMIX,reverse curriculum + crossings potential,joint exit only,5,300000,0.098,0.284,0.004,0.088
+QMIX,reverse curriculum + crossings potential,joint exit only,5,350000,0.0,0.102,0.084,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,5,400000,0.0,0.044,0.024,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,5,450000,0.0,0.114,0.038,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,5,500000,0.0,0.145,0.052,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,5,550000,0.222,0.421,0.044,0.248
+QMIX,reverse curriculum + crossings potential,joint exit only,5,600000,0.436,0.601,0.034,0.536
+QMIX,reverse curriculum + crossings potential,joint exit only,5,650000,0.522,0.662,0.06,0.68
+QMIX,reverse curriculum + crossings potential,joint exit only,5,700000,0.556,0.686,0.028,0.718
+QMIX,reverse curriculum + crossings potential,joint exit only,5,750000,0.612,0.703,0.046,0.734
+QMIX,reverse curriculum + crossings potential,joint exit only,5,800000,0.638,0.749,0.018,0.826
+QMIX,reverse curriculum + crossings potential,joint exit only,5,850000,0.658,0.747,0.048,0.842
+QMIX,reverse curriculum + crossings potential,joint exit only,5,900000,0.636,0.719,0.038,0.872
+QMIX,reverse curriculum + crossings potential,joint exit only,5,950000,0.666,0.745,0.022,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1000000,0.696,0.768,0.03,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1050000,0.68,0.745,0.03,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1100000,0.726,0.79,0.028,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1150000,0.676,0.756,0.018,0.888
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1200000,0.694,0.767,0.042,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1250000,0.666,0.734,0.054,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1300000,0.642,0.707,0.048,0.896
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1350000,0.694,0.762,0.03,0.908
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1400000,0.702,0.767,0.022,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1450000,0.668,0.733,0.03,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1500000,0.692,0.755,0.044,0.944
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1550000,0.716,0.791,0.04,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1600000,0.684,0.765,0.032,0.9
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1650000,0.716,0.784,0.024,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1700000,0.698,0.77,0.028,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1750000,0.702,0.777,0.014,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1800000,0.666,0.75,0.024,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1850000,0.708,0.771,0.04,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1900000,0.648,0.722,0.02,0.906
+QMIX,reverse curriculum + crossings potential,joint exit only,5,1950000,0.712,0.782,0.04,0.926
+QMIX,reverse curriculum + crossings potential,joint exit only,5,2000000,0.7,0.769,0.04,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,6,50000,0.0,0.301,0.002,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,6,100000,0.002,0.432,0.02,0.008
+QMIX,reverse curriculum + crossings potential,joint exit only,6,150000,0.012,0.33,0.0,0.006
+QMIX,reverse curriculum + crossings potential,joint exit only,6,200000,0.024,0.117,0.002,0.032
+QMIX,reverse curriculum + crossings potential,joint exit only,6,250000,0.052,0.156,0.004,0.058
+QMIX,reverse curriculum + crossings potential,joint exit only,6,300000,0.108,0.209,0.008,0.112
+QMIX,reverse curriculum + crossings potential,joint exit only,6,350000,0.204,0.316,0.006,0.238
+QMIX,reverse curriculum + crossings potential,joint exit only,6,400000,0.354,0.499,0.044,0.336
+QMIX,reverse curriculum + crossings potential,joint exit only,6,450000,0.37,0.535,0.036,0.404
+QMIX,reverse curriculum + crossings potential,joint exit only,6,500000,0.428,0.575,0.07,0.458
+QMIX,reverse curriculum + crossings potential,joint exit only,6,550000,0.52,0.666,0.038,0.574
+QMIX,reverse curriculum + crossings potential,joint exit only,6,600000,0.544,0.664,0.056,0.586
+QMIX,reverse curriculum + crossings potential,joint exit only,6,650000,0.546,0.68,0.062,0.664
+QMIX,reverse curriculum + crossings potential,joint exit only,6,700000,0.554,0.662,0.102,0.684
+QMIX,reverse curriculum + crossings potential,joint exit only,6,750000,0.558,0.662,0.054,0.68
+QMIX,reverse curriculum + crossings potential,joint exit only,6,800000,0.656,0.739,0.044,0.798
+QMIX,reverse curriculum + crossings potential,joint exit only,6,850000,0.692,0.751,0.068,0.842
+QMIX,reverse curriculum + crossings potential,joint exit only,6,900000,0.716,0.781,0.044,0.892
+QMIX,reverse curriculum + crossings potential,joint exit only,6,950000,0.686,0.754,0.046,0.88
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1000000,0.702,0.765,0.056,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1050000,0.69,0.744,0.054,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1100000,0.724,0.783,0.042,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1150000,0.68,0.744,0.044,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1200000,0.71,0.763,0.058,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1250000,0.702,0.768,0.032,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1300000,0.732,0.778,0.036,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1350000,0.652,0.73,0.038,0.858
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1400000,0.696,0.769,0.048,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1450000,0.674,0.734,0.042,0.894
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1500000,0.718,0.766,0.042,0.964
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1550000,0.7,0.761,0.036,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1600000,0.684,0.758,0.056,0.88
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1650000,0.72,0.788,0.018,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1700000,0.686,0.754,0.036,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1750000,0.686,0.75,0.05,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1800000,0.68,0.741,0.052,0.906
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1850000,0.744,0.798,0.032,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1900000,0.73,0.787,0.026,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,6,1950000,0.742,0.795,0.03,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,6,2000000,0.726,0.785,0.046,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,7,50000,0.0,0.301,0.044,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,7,100000,0.0,0.321,0.012,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,7,150000,0.002,0.411,0.002,0.006
+QMIX,reverse curriculum + crossings potential,joint exit only,7,200000,0.012,0.314,0.008,0.01
+QMIX,reverse curriculum + crossings potential,joint exit only,7,250000,0.064,0.288,0.0,0.052
+QMIX,reverse curriculum + crossings potential,joint exit only,7,300000,0.08,0.246,0.0,0.122
+QMIX,reverse curriculum + crossings potential,joint exit only,7,350000,0.15,0.331,0.004,0.234
+QMIX,reverse curriculum + crossings potential,joint exit only,7,400000,0.26,0.399,0.024,0.326
+QMIX,reverse curriculum + crossings potential,joint exit only,7,450000,0.356,0.491,0.058,0.418
+QMIX,reverse curriculum + crossings potential,joint exit only,7,500000,0.444,0.589,0.064,0.484
+QMIX,reverse curriculum + crossings potential,joint exit only,7,550000,0.524,0.637,0.064,0.606
+QMIX,reverse curriculum + crossings potential,joint exit only,7,600000,0.508,0.636,0.068,0.552
+QMIX,reverse curriculum + crossings potential,joint exit only,7,650000,0.568,0.684,0.06,0.65
+QMIX,reverse curriculum + crossings potential,joint exit only,7,700000,0.582,0.659,0.074,0.676
+QMIX,reverse curriculum + crossings potential,joint exit only,7,750000,0.586,0.676,0.048,0.716
+QMIX,reverse curriculum + crossings potential,joint exit only,7,800000,0.642,0.715,0.042,0.814
+QMIX,reverse curriculum + crossings potential,joint exit only,7,850000,0.618,0.699,0.03,0.804
+QMIX,reverse curriculum + crossings potential,joint exit only,7,900000,0.642,0.712,0.026,0.828
+QMIX,reverse curriculum + crossings potential,joint exit only,7,950000,0.644,0.72,0.034,0.88
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1000000,0.7,0.768,0.046,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1050000,0.704,0.762,0.028,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1100000,0.676,0.736,0.042,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1150000,0.656,0.728,0.026,0.898
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1200000,0.676,0.743,0.026,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1250000,0.688,0.745,0.036,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1300000,0.722,0.778,0.044,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1350000,0.714,0.784,0.026,0.948
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1400000,0.666,0.737,0.03,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1450000,0.7,0.749,0.022,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1500000,0.682,0.745,0.03,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1550000,0.678,0.75,0.038,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1600000,0.742,0.795,0.036,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1650000,0.732,0.787,0.026,0.936
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1700000,0.682,0.755,0.042,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1750000,0.68,0.748,0.048,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1800000,0.654,0.726,0.028,0.876
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1850000,0.728,0.785,0.042,0.926
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1900000,0.734,0.788,0.04,0.96
+QMIX,reverse curriculum + crossings potential,joint exit only,7,1950000,0.664,0.727,0.036,0.906
+QMIX,reverse curriculum + crossings potential,joint exit only,7,2000000,0.744,0.807,0.018,0.952
+QMIX,reverse curriculum + crossings potential,joint exit only,8,50000,0.0,0.296,0.006,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,8,100000,0.002,0.403,0.046,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,8,150000,0.012,0.392,0.008,0.01
+QMIX,reverse curriculum + crossings potential,joint exit only,8,200000,0.008,0.248,0.0,0.016
+QMIX,reverse curriculum + crossings potential,joint exit only,8,250000,0.078,0.236,0.0,0.092
+QMIX,reverse curriculum + crossings potential,joint exit only,8,300000,0.096,0.219,0.006,0.146
+QMIX,reverse curriculum + crossings potential,joint exit only,8,350000,0.244,0.328,0.028,0.252
+QMIX,reverse curriculum + crossings potential,joint exit only,8,400000,0.228,0.331,0.01,0.236
+QMIX,reverse curriculum + crossings potential,joint exit only,8,450000,0.352,0.474,0.02,0.374
+QMIX,reverse curriculum + crossings potential,joint exit only,8,500000,0.496,0.6,0.05,0.556
+QMIX,reverse curriculum + crossings potential,joint exit only,8,550000,0.568,0.664,0.024,0.59
+QMIX,reverse curriculum + crossings potential,joint exit only,8,600000,0.454,0.574,0.042,0.53
+QMIX,reverse curriculum + crossings potential,joint exit only,8,650000,0.52,0.618,0.044,0.57
+QMIX,reverse curriculum + crossings potential,joint exit only,8,700000,0.576,0.674,0.036,0.65
+QMIX,reverse curriculum + crossings potential,joint exit only,8,750000,0.594,0.681,0.038,0.756
+QMIX,reverse curriculum + crossings potential,joint exit only,8,800000,0.658,0.746,0.054,0.772
+QMIX,reverse curriculum + crossings potential,joint exit only,8,850000,0.676,0.747,0.036,0.828
+QMIX,reverse curriculum + crossings potential,joint exit only,8,900000,0.688,0.748,0.03,0.85
+QMIX,reverse curriculum + crossings potential,joint exit only,8,950000,0.692,0.754,0.04,0.888
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1000000,0.708,0.773,0.044,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1050000,0.744,0.806,0.018,0.904
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1100000,0.678,0.732,0.02,0.898
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1150000,0.714,0.766,0.034,0.928
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1200000,0.702,0.769,0.018,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1250000,0.684,0.744,0.028,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1300000,0.634,0.7,0.02,0.836
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1350000,0.702,0.77,0.018,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1400000,0.706,0.754,0.042,0.904
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1450000,0.67,0.742,0.028,0.866
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1500000,0.738,0.786,0.03,0.934
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1550000,0.706,0.774,0.016,0.932
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1600000,0.746,0.799,0.03,0.944
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1650000,0.728,0.784,0.02,0.952
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1700000,0.714,0.766,0.024,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1750000,0.716,0.771,0.022,0.926
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1800000,0.714,0.761,0.034,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1850000,0.762,0.813,0.038,0.962
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1900000,0.714,0.766,0.038,0.95
+QMIX,reverse curriculum + crossings potential,joint exit only,8,1950000,0.754,0.807,0.028,0.944
+QMIX,reverse curriculum + crossings potential,joint exit only,8,2000000,0.756,0.799,0.028,0.966
+QMIX,reverse curriculum + crossings potential,joint exit only,9,50000,0.0,0.148,0.012,0.0
+QMIX,reverse curriculum + crossings potential,joint exit only,9,100000,0.0,0.383,0.028,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,9,150000,0.002,0.337,0.004,0.004
+QMIX,reverse curriculum + crossings potential,joint exit only,9,200000,0.008,0.209,0.002,0.002
+QMIX,reverse curriculum + crossings potential,joint exit only,9,250000,0.068,0.292,0.008,0.058
+QMIX,reverse curriculum + crossings potential,joint exit only,9,300000,0.108,0.22,0.01,0.082
+QMIX,reverse curriculum + crossings potential,joint exit only,9,350000,0.216,0.351,0.028,0.258
+QMIX,reverse curriculum + crossings potential,joint exit only,9,400000,0.33,0.457,0.008,0.306
+QMIX,reverse curriculum + crossings potential,joint exit only,9,450000,0.362,0.522,0.05,0.384
+QMIX,reverse curriculum + crossings potential,joint exit only,9,500000,0.47,0.595,0.046,0.458
+QMIX,reverse curriculum + crossings potential,joint exit only,9,550000,0.576,0.678,0.06,0.58
+QMIX,reverse curriculum + crossings potential,joint exit only,9,600000,0.55,0.652,0.066,0.604
+QMIX,reverse curriculum + crossings potential,joint exit only,9,650000,0.634,0.73,0.048,0.718
+QMIX,reverse curriculum + crossings potential,joint exit only,9,700000,0.636,0.714,0.062,0.696
+QMIX,reverse curriculum + crossings potential,joint exit only,9,750000,0.596,0.686,0.054,0.754
+QMIX,reverse curriculum + crossings potential,joint exit only,9,800000,0.58,0.658,0.068,0.782
+QMIX,reverse curriculum + crossings potential,joint exit only,9,850000,0.648,0.719,0.042,0.818
+QMIX,reverse curriculum + crossings potential,joint exit only,9,900000,0.694,0.747,0.05,0.878
+QMIX,reverse curriculum + crossings potential,joint exit only,9,950000,0.68,0.732,0.058,0.92
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1000000,0.67,0.721,0.044,0.942
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1050000,0.714,0.763,0.068,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1100000,0.728,0.781,0.05,0.966
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1150000,0.726,0.766,0.044,0.948
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1200000,0.714,0.774,0.048,0.912
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1250000,0.632,0.706,0.036,0.914
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1300000,0.716,0.768,0.048,0.936
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1350000,0.698,0.766,0.046,0.922
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1400000,0.724,0.784,0.06,0.954
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1450000,0.73,0.782,0.066,0.932
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1500000,0.698,0.765,0.042,0.938
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1550000,0.626,0.704,0.06,0.838
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1600000,0.726,0.785,0.032,0.924
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1650000,0.654,0.717,0.04,0.852
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1700000,0.704,0.768,0.036,0.926
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1750000,0.73,0.777,0.046,0.94
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1800000,0.716,0.761,0.018,0.918
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1850000,0.714,0.758,0.058,0.954
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1900000,0.704,0.755,0.046,0.93
+QMIX,reverse curriculum + crossings potential,joint exit only,9,1950000,0.72,0.769,0.032,0.946
+QMIX,reverse curriculum + crossings potential,joint exit only,9,2000000,0.714,0.771,0.036,0.93
+QMIX,reverse curriculum + demonstration replay,environment reward,0,50000,0.004,0.283,0.07,0.002
+QMIX,reverse curriculum + demonstration replay,environment reward,0,100000,0.002,0.356,0.042,0.0
+QMIX,reverse curriculum + demonstration replay,environment reward,0,150000,0.004,0.341,0.028,0.01
+QMIX,reverse curriculum + demonstration replay,environment reward,0,200000,0.006,0.322,0.008,0.006
+QMIX,reverse curriculum + demonstration replay,environment reward,0,250000,0.006,0.275,0.008,0.008
+QMIX,reverse curriculum + demonstration replay,environment reward,0,300000,0.02,0.317,0.004,0.018
+QMIX,reverse curriculum + demonstration replay,environment reward,0,350000,0.058,0.316,0.034,0.088
+QMIX,reverse curriculum + demonstration replay,environment reward,0,400000,0.116,0.326,0.03,0.136
+QMIX,reverse curriculum + demonstration replay,environment reward,0,450000,0.174,0.393,0.06,0.238
+QMIX,reverse curriculum + demonstration replay,environment reward,0,500000,0.292,0.475,0.062,0.358
+QMIX,reverse curriculum + demonstration replay,environment reward,0,550000,0.342,0.532,0.052,0.462
+QMIX,reverse curriculum + demonstration replay,environment reward,0,600000,0.366,0.563,0.044,0.486
+QMIX,reverse curriculum + demonstration replay,environment reward,0,650000,0.434,0.604,0.07,0.532
+QMIX,reverse curriculum + demonstration replay,environment reward,0,700000,0.48,0.619,0.024,0.63
+QMIX,reverse curriculum + demonstration replay,environment reward,0,750000,0.496,0.629,0.034,0.65
+QMIX,reverse curriculum + demonstration replay,environment reward,0,800000,0.552,0.684,0.044,0.744
+QMIX,reverse curriculum + demonstration replay,environment reward,0,850000,0.406,0.58,0.074,0.552
+QMIX,reverse curriculum + demonstration replay,environment reward,0,900000,0.516,0.651,0.084,0.736
+QMIX,reverse curriculum + demonstration replay,environment reward,0,950000,0.568,0.677,0.048,0.882
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1000000,0.666,0.757,0.042,0.918
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1050000,0.622,0.717,0.052,0.912
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1100000,0.61,0.721,0.06,0.896
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1150000,0.612,0.718,0.046,0.888
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1200000,0.66,0.76,0.024,0.928
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1250000,0.652,0.748,0.028,0.874
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1300000,0.63,0.715,0.046,0.908
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1350000,0.614,0.736,0.042,0.92
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1400000,0.65,0.743,0.044,0.926
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1450000,0.64,0.728,0.076,0.87
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1500000,0.654,0.746,0.056,0.928
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1550000,0.628,0.741,0.034,0.922
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1600000,0.644,0.744,0.05,0.914
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1650000,0.662,0.748,0.028,0.928
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1700000,0.626,0.734,0.028,0.902
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1750000,0.632,0.74,0.038,0.926
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1800000,0.662,0.768,0.03,0.924
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1850000,0.612,0.706,0.042,0.904
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1900000,0.634,0.738,0.04,0.956
+QMIX,reverse curriculum + demonstration replay,environment reward,0,1950000,0.63,0.739,0.014,0.912
+QMIX,reverse curriculum + demonstration replay,environment reward,0,2000000,0.622,0.717,0.048,0.906
+QMIX,reverse curriculum + demonstration replay,environment reward,1,50000,0.01,0.296,0.052,0.006
+QMIX,reverse curriculum + demonstration replay,environment reward,1,100000,0.01,0.348,0.038,0.004
+QMIX,reverse curriculum + demonstration replay,environment reward,1,150000,0.01,0.381,0.034,0.004
+QMIX,reverse curriculum + demonstration replay,environment reward,1,200000,0.0,0.167,0.0,0.0
+QMIX,reverse curriculum + demonstration replay,environment reward,1,250000,0.012,0.318,0.012,0.01
+QMIX,reverse curriculum + demonstration replay,environment reward,1,300000,0.022,0.224,0.016,0.016
+QMIX,reverse curriculum + demonstration replay,environment reward,1,350000,0.074,0.327,0.006,0.072
+QMIX,reverse curriculum + demonstration replay,environment reward,1,400000,0.122,0.371,0.038,0.188
+QMIX,reverse curriculum + demonstration replay,environment reward,1,450000,0.244,0.473,0.042,0.3
+QMIX,reverse curriculum + demonstration replay,environment reward,1,500000,0.278,0.481,0.088,0.302
+QMIX,reverse curriculum + demonstration replay,environment reward,1,550000,0.39,0.581,0.072,0.428
+QMIX,reverse curriculum + demonstration replay,environment reward,1,600000,0.426,0.593,0.132,0.51
+QMIX,reverse curriculum + demonstration replay,environment reward,1,650000,0.402,0.6,0.088,0.502
+QMIX,reverse curriculum + demonstration replay,environment reward,1,700000,0.52,0.668,0.064,0.576
+QMIX,reverse curriculum + demonstration replay,environment reward,1,750000,0.574,0.705,0.062,0.654
+QMIX,reverse curriculum + demonstration replay,environment reward,1,800000,0.612,0.739,0.026,0.734
+QMIX,reverse curriculum + demonstration replay,environment reward,1,850000,0.55,0.687,0.038,0.764
+QMIX,reverse curriculum + demonstration replay,environment reward,1,900000,0.576,0.707,0.042,0.758
+QMIX,reverse curriculum + demonstration replay,environment reward,1,950000,0.564,0.702,0.04,0.784
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1000000,0.626,0.736,0.028,0.894
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1050000,0.658,0.758,0.03,0.92
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1100000,0.608,0.739,0.042,0.832
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1150000,0.624,0.737,0.034,0.916
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1200000,0.582,0.713,0.044,0.832
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1250000,0.626,0.727,0.026,0.894
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1300000,0.596,0.711,0.034,0.902
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1350000,0.646,0.743,0.03,0.896
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1400000,0.608,0.723,0.028,0.91
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1450000,0.638,0.754,0.034,0.87
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1500000,0.606,0.72,0.034,0.914
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1550000,0.616,0.731,0.026,0.882
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1600000,0.656,0.747,0.024,0.926
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1650000,0.66,0.752,0.026,0.896
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1700000,0.604,0.722,0.022,0.868
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1750000,0.662,0.744,0.022,0.924
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1800000,0.64,0.738,0.032,0.884
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1850000,0.628,0.727,0.032,0.924
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1900000,0.668,0.759,0.034,0.924
+QMIX,reverse curriculum + demonstration replay,environment reward,1,1950000,0.654,0.745,0.028,0.898
+QMIX,reverse curriculum + demonstration replay,environment reward,1,2000000,0.662,0.753,0.036,0.904
+QMIX,reverse curriculum + demonstration replay,environment reward,2,50000,0.006,0.308,0.072,0.004
+QMIX,reverse curriculum + demonstration replay,environment reward,2,100000,0.006,0.328,0.05,0.004
+QMIX,reverse curriculum + demonstration replay,environment reward,2,150000,0.01,0.354,0.054,0.006
+QMIX,reverse curriculum + demonstration replay,environment reward,2,200000,0.002,0.345,0.02,0.006
+QMIX,reverse curriculum + demonstration replay,environment reward,2,250000,0.014,0.322,0.02,0.012
+QMIX,reverse curriculum + demonstration replay,environment reward,2,300000,0.008,0.304,0.02,0.016
+QMIX,reverse curriculum + demonstration replay,environment reward,2,350000,0.028,0.386,0.03,0.03
+QMIX,reverse curriculum + demonstration replay,environment reward,2,400000,0.05,0.355,0.018,0.054
+QMIX,reverse curriculum + demonstration replay,environment reward,2,450000,0.1,0.385,0.06,0.142
+QMIX,reverse curriculum + demonstration replay,environment reward,2,500000,0.194,0.447,0.044,0.262
+QMIX,reverse curriculum + demonstration replay,environment reward,2,550000,0.272,0.48,0.09,0.354
+QMIX,reverse curriculum + demonstration replay,environment reward,2,600000,0.332,0.501,0.064,0.414
+QMIX,reverse curriculum + demonstration replay,environment reward,2,650000,0.408,0.569,0.032,0.496
+QMIX,reverse curriculum + demonstration replay,environment reward,2,700000,0.438,0.595,0.046,0.606
+QMIX,reverse curriculum + demonstration replay,environment reward,2,750000,0.47,0.627,0.036,0.656
+QMIX,reverse curriculum + demonstration replay,environment reward,2,800000,0.44,0.62,0.034,0.594
+QMIX,reverse curriculum + demonstration replay,environment reward,2,850000,0.548,0.674,0.036,0.768
+QMIX,reverse curriculum + demonstration replay,environment reward,2,900000,0.534,0.686,0.028,0.792
+QMIX,reverse curriculum + demonstration replay,environment reward,2,950000,0.584,0.697,0.032,0.878
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1000000,0.556,0.676,0.03,0.894
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1050000,0.59,0.706,0.022,0.898
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1100000,0.594,0.712,0.018,0.92
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1150000,0.61,0.725,0.038,0.96
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1200000,0.572,0.705,0.034,0.936
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1250000,0.554,0.679,0.014,0.898
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1300000,0.616,0.731,0.024,0.956
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1350000,0.646,0.742,0.034,0.94
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1400000,0.652,0.736,0.024,0.93
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1450000,0.61,0.724,0.034,0.94
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1500000,0.592,0.701,0.044,0.92
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1550000,0.598,0.706,0.022,0.942
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1600000,0.65,0.749,0.026,0.978
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1650000,0.654,0.757,0.032,0.93
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1700000,0.65,0.755,0.03,0.948
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1750000,0.682,0.774,0.026,0.946
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1800000,0.63,0.734,0.022,0.934
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1850000,0.648,0.74,0.03,0.94
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1900000,0.668,0.76,0.024,0.952
+QMIX,reverse curriculum + demonstration replay,environment reward,2,1950000,0.656,0.737,0.024,0.948
+QMIX,reverse curriculum + demonstration replay,environment reward,2,2000000,0.61,0.703,0.034,0.904
+VDN,crossings potential + demonstration replay,joint exit only,0,50000,0.0,0.001,0.064,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,100000,0.0,0.003,0.05,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,150000,0.0,0.003,0.076,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,200000,0.0,0.002,0.078,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,250000,0.0,0.002,0.038,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,300000,0.0,0.0,0.034,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,350000,0.0,0.001,0.022,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,400000,0.0,0.005,0.024,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,450000,0.0,0.005,0.048,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,500000,0.0,0.005,0.026,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,550000,0.0,0.005,0.074,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,600000,0.0,0.004,0.094,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,650000,0.0,0.065,0.228,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,700000,0.004,0.085,0.224,0.002
+VDN,crossings potential + demonstration replay,joint exit only,0,750000,0.0,0.053,0.222,0.0
+VDN,crossings potential + demonstration replay,joint exit only,0,800000,0.002,0.106,0.316,0.002
+VDN,crossings potential + demonstration replay,joint exit only,0,850000,0.012,0.151,0.346,0.008
+VDN,crossings potential + demonstration replay,joint exit only,0,900000,0.036,0.232,0.358,0.056
+VDN,crossings potential + demonstration replay,joint exit only,0,950000,0.046,0.25,0.406,0.08
+VDN,crossings potential + demonstration replay,joint exit only,0,1000000,0.092,0.313,0.39,0.15
+VDN,crossings potential + demonstration replay,joint exit only,0,1050000,0.078,0.314,0.338,0.148
+VDN,crossings potential + demonstration replay,joint exit only,0,1100000,0.11,0.356,0.312,0.264
+VDN,crossings potential + demonstration replay,joint exit only,0,1150000,0.138,0.366,0.31,0.248
+VDN,crossings potential + demonstration replay,joint exit only,0,1200000,0.164,0.383,0.314,0.27
+VDN,crossings potential + demonstration replay,joint exit only,0,1250000,0.178,0.399,0.33,0.356
+VDN,crossings potential + demonstration replay,joint exit only,0,1300000,0.218,0.432,0.332,0.412
+VDN,crossings potential + demonstration replay,joint exit only,0,1350000,0.204,0.425,0.254,0.478
+VDN,crossings potential + demonstration replay,joint exit only,0,1400000,0.272,0.484,0.242,0.534
+VDN,crossings potential + demonstration replay,joint exit only,0,1450000,0.238,0.452,0.288,0.576
+VDN,crossings potential + demonstration replay,joint exit only,0,1500000,0.278,0.492,0.238,0.626
+VDN,crossings potential + demonstration replay,joint exit only,0,1550000,0.32,0.528,0.224,0.644
+VDN,crossings potential + demonstration replay,joint exit only,0,1600000,0.31,0.513,0.268,0.68
+VDN,crossings potential + demonstration replay,joint exit only,0,1650000,0.344,0.539,0.206,0.762
+VDN,crossings potential + demonstration replay,joint exit only,0,1700000,0.332,0.529,0.23,0.786
+VDN,crossings potential + demonstration replay,joint exit only,0,1750000,0.346,0.545,0.19,0.798
+VDN,crossings potential + demonstration replay,joint exit only,0,1800000,0.386,0.558,0.194,0.82
+VDN,crossings potential + demonstration replay,joint exit only,0,1850000,0.432,0.593,0.182,0.88
+VDN,crossings potential + demonstration replay,joint exit only,0,1900000,0.402,0.577,0.194,0.89
+VDN,crossings potential + demonstration replay,joint exit only,0,1950000,0.418,0.596,0.164,0.882
+VDN,crossings potential + demonstration replay,joint exit only,0,2000000,0.414,0.585,0.178,0.89
+VDN,crossings potential + demonstration replay,joint exit only,1,50000,0.0,0.0,0.062,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,100000,0.0,0.0,0.04,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,150000,0.0,0.0,0.044,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,200000,0.0,0.0,0.028,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,250000,0.0,0.0,0.034,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,300000,0.0,0.0,0.022,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,350000,0.0,0.004,0.024,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,400000,0.0,0.006,0.024,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,450000,0.0,0.003,0.018,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,500000,0.0,0.005,0.032,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,550000,0.0,0.005,0.092,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,600000,0.0,0.006,0.136,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,650000,0.0,0.002,0.122,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,700000,0.0,0.003,0.096,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,750000,0.0,0.015,0.19,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,800000,0.0,0.019,0.176,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,850000,0.0,0.048,0.208,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,900000,0.0,0.077,0.312,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,950000,0.0,0.079,0.34,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1000000,0.002,0.109,0.402,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1050000,0.004,0.085,0.314,0.004
+VDN,crossings potential + demonstration replay,joint exit only,1,1100000,0.0,0.079,0.274,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1150000,0.002,0.126,0.43,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1200000,0.0,0.094,0.27,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1250000,0.0,0.117,0.336,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1300000,0.0,0.139,0.34,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1350000,0.0,0.154,0.418,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1400000,0.0,0.116,0.228,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1450000,0.002,0.091,0.334,0.002
+VDN,crossings potential + demonstration replay,joint exit only,1,1500000,0.0,0.146,0.408,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1550000,0.002,0.128,0.374,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1600000,0.006,0.11,0.344,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1650000,0.002,0.098,0.31,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1700000,0.002,0.12,0.352,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1750000,0.0,0.116,0.26,0.002
+VDN,crossings potential + demonstration replay,joint exit only,1,1800000,0.0,0.096,0.282,0.002
+VDN,crossings potential + demonstration replay,joint exit only,1,1850000,0.004,0.115,0.402,0.004
+VDN,crossings potential + demonstration replay,joint exit only,1,1900000,0.0,0.022,0.198,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,1950000,0.0,0.088,0.178,0.0
+VDN,crossings potential + demonstration replay,joint exit only,1,2000000,0.0,0.106,0.22,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,50000,0.0,0.001,0.068,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,100000,0.0,0.0,0.026,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,150000,0.0,0.0,0.028,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,200000,0.0,0.0,0.062,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,250000,0.0,0.0,0.036,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,300000,0.0,0.0,0.032,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,350000,0.0,0.0,0.034,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,400000,0.0,0.0,0.054,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,450000,0.0,0.0,0.026,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,500000,0.0,0.004,0.018,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,550000,0.0,0.03,0.078,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,600000,0.0,0.011,0.158,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,650000,0.0,0.028,0.178,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,700000,0.0,0.031,0.116,0.002
+VDN,crossings potential + demonstration replay,joint exit only,2,750000,0.0,0.018,0.244,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,800000,0.0,0.086,0.23,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,850000,0.0,0.075,0.262,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,900000,0.0,0.088,0.282,0.004
+VDN,crossings potential + demonstration replay,joint exit only,2,950000,0.0,0.08,0.292,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,1000000,0.002,0.042,0.108,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,1050000,0.002,0.084,0.214,0.0
+VDN,crossings potential + demonstration replay,joint exit only,2,1100000,0.004,0.144,0.31,0.016
+VDN,crossings potential + demonstration replay,joint exit only,2,1150000,0.01,0.144,0.308,0.008
+VDN,crossings potential + demonstration replay,joint exit only,2,1200000,0.03,0.228,0.316,0.026
+VDN,crossings potential + demonstration replay,joint exit only,2,1250000,0.034,0.259,0.344,0.06
+VDN,crossings potential + demonstration replay,joint exit only,2,1300000,0.116,0.354,0.346,0.198
+VDN,crossings potential + demonstration replay,joint exit only,2,1350000,0.136,0.383,0.3,0.224
+VDN,crossings potential + demonstration replay,joint exit only,2,1400000,0.194,0.426,0.292,0.35
+VDN,crossings potential + demonstration replay,joint exit only,2,1450000,0.216,0.451,0.262,0.414
+VDN,crossings potential + demonstration replay,joint exit only,2,1500000,0.216,0.45,0.264,0.45
+VDN,crossings potential + demonstration replay,joint exit only,2,1550000,0.254,0.472,0.29,0.552
+VDN,crossings potential + demonstration replay,joint exit only,2,1600000,0.284,0.501,0.256,0.548
+VDN,crossings potential + demonstration replay,joint exit only,2,1650000,0.31,0.511,0.272,0.702
+VDN,crossings potential + demonstration replay,joint exit only,2,1700000,0.316,0.527,0.206,0.716
+VDN,crossings potential + demonstration replay,joint exit only,2,1750000,0.354,0.548,0.22,0.764
+VDN,crossings potential + demonstration replay,joint exit only,2,1800000,0.344,0.542,0.226,0.824
+VDN,crossings potential + demonstration replay,joint exit only,2,1850000,0.376,0.554,0.24,0.808
+VDN,crossings potential + demonstration replay,joint exit only,2,1900000,0.38,0.562,0.18,0.828
+VDN,crossings potential + demonstration replay,joint exit only,2,1950000,0.41,0.582,0.156,0.836
+VDN,crossings potential + demonstration replay,joint exit only,2,2000000,0.4,0.569,0.202,0.85
+VDN,reverse curriculum + crossings potential,joint exit only,0,50000,0.0,0.199,0.002,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,0,100000,0.0,0.39,0.002,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,0,150000,0.0,0.435,0.0,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,0,200000,0.0,0.458,0.0,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,0,250000,0.01,0.458,0.002,0.006
+VDN,reverse curriculum + crossings potential,joint exit only,0,300000,0.072,0.477,0.014,0.082
+VDN,reverse curriculum + crossings potential,joint exit only,0,350000,0.15,0.473,0.016,0.174
+VDN,reverse curriculum + crossings potential,joint exit only,0,400000,0.186,0.488,0.014,0.252
+VDN,reverse curriculum + crossings potential,joint exit only,0,450000,0.338,0.56,0.046,0.35
+VDN,reverse curriculum + crossings potential,joint exit only,0,500000,0.35,0.583,0.042,0.414
+VDN,reverse curriculum + crossings potential,joint exit only,0,550000,0.414,0.612,0.062,0.444
+VDN,reverse curriculum + crossings potential,joint exit only,0,600000,0.464,0.639,0.066,0.524
+VDN,reverse curriculum + crossings potential,joint exit only,0,650000,0.458,0.634,0.054,0.57
+VDN,reverse curriculum + crossings potential,joint exit only,0,700000,0.502,0.652,0.052,0.62
+VDN,reverse curriculum + crossings potential,joint exit only,0,750000,0.552,0.692,0.036,0.664
+VDN,reverse curriculum + crossings potential,joint exit only,0,800000,0.556,0.673,0.044,0.698
+VDN,reverse curriculum + crossings potential,joint exit only,0,850000,0.59,0.686,0.028,0.744
+VDN,reverse curriculum + crossings potential,joint exit only,0,900000,0.564,0.683,0.028,0.8
+VDN,reverse curriculum + crossings potential,joint exit only,0,950000,0.61,0.701,0.022,0.828
+VDN,reverse curriculum + crossings potential,joint exit only,0,1000000,0.628,0.716,0.056,0.898
+VDN,reverse curriculum + crossings potential,joint exit only,0,1050000,0.61,0.697,0.044,0.91
+VDN,reverse curriculum + crossings potential,joint exit only,0,1100000,0.63,0.717,0.046,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,0,1150000,0.646,0.719,0.044,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,0,1200000,0.594,0.673,0.03,0.89
+VDN,reverse curriculum + crossings potential,joint exit only,0,1250000,0.602,0.685,0.04,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,0,1300000,0.598,0.671,0.048,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,0,1350000,0.536,0.623,0.03,0.914
+VDN,reverse curriculum + crossings potential,joint exit only,0,1400000,0.576,0.642,0.06,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,0,1450000,0.574,0.647,0.066,0.898
+VDN,reverse curriculum + crossings potential,joint exit only,0,1500000,0.61,0.684,0.04,0.916
+VDN,reverse curriculum + crossings potential,joint exit only,0,1550000,0.638,0.705,0.05,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,0,1600000,0.626,0.677,0.058,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,0,1650000,0.632,0.711,0.064,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,0,1700000,0.658,0.733,0.03,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,0,1750000,0.654,0.732,0.032,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,0,1800000,0.646,0.725,0.048,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,0,1850000,0.626,0.709,0.054,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,0,1900000,0.668,0.728,0.072,0.96
+VDN,reverse curriculum + crossings potential,joint exit only,0,1950000,0.678,0.75,0.048,0.956
+VDN,reverse curriculum + crossings potential,joint exit only,0,2000000,0.64,0.71,0.068,0.958
+VDN,reverse curriculum + crossings potential,joint exit only,1,50000,0.0,0.294,0.012,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,1,100000,0.0,0.428,0.002,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,1,150000,0.002,0.432,0.0,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,1,200000,0.01,0.437,0.004,0.012
+VDN,reverse curriculum + crossings potential,joint exit only,1,250000,0.042,0.413,0.024,0.042
+VDN,reverse curriculum + crossings potential,joint exit only,1,300000,0.118,0.438,0.036,0.126
+VDN,reverse curriculum + crossings potential,joint exit only,1,350000,0.184,0.446,0.038,0.212
+VDN,reverse curriculum + crossings potential,joint exit only,1,400000,0.29,0.487,0.058,0.306
+VDN,reverse curriculum + crossings potential,joint exit only,1,450000,0.398,0.568,0.04,0.422
+VDN,reverse curriculum + crossings potential,joint exit only,1,500000,0.398,0.561,0.038,0.46
+VDN,reverse curriculum + crossings potential,joint exit only,1,550000,0.428,0.6,0.046,0.496
+VDN,reverse curriculum + crossings potential,joint exit only,1,600000,0.474,0.624,0.048,0.508
+VDN,reverse curriculum + crossings potential,joint exit only,1,650000,0.54,0.664,0.028,0.594
+VDN,reverse curriculum + crossings potential,joint exit only,1,700000,0.554,0.682,0.028,0.62
+VDN,reverse curriculum + crossings potential,joint exit only,1,750000,0.556,0.675,0.016,0.666
+VDN,reverse curriculum + crossings potential,joint exit only,1,800000,0.572,0.678,0.036,0.73
+VDN,reverse curriculum + crossings potential,joint exit only,1,850000,0.544,0.658,0.032,0.726
+VDN,reverse curriculum + crossings potential,joint exit only,1,900000,0.574,0.663,0.03,0.752
+VDN,reverse curriculum + crossings potential,joint exit only,1,950000,0.596,0.7,0.04,0.806
+VDN,reverse curriculum + crossings potential,joint exit only,1,1000000,0.556,0.662,0.026,0.876
+VDN,reverse curriculum + crossings potential,joint exit only,1,1050000,0.58,0.678,0.026,0.9
+VDN,reverse curriculum + crossings potential,joint exit only,1,1100000,0.564,0.674,0.03,0.912
+VDN,reverse curriculum + crossings potential,joint exit only,1,1150000,0.588,0.678,0.03,0.902
+VDN,reverse curriculum + crossings potential,joint exit only,1,1200000,0.626,0.715,0.018,0.89
+VDN,reverse curriculum + crossings potential,joint exit only,1,1250000,0.684,0.756,0.042,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,1,1300000,0.638,0.714,0.042,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,1,1350000,0.648,0.727,0.038,0.906
+VDN,reverse curriculum + crossings potential,joint exit only,1,1400000,0.618,0.691,0.032,0.954
+VDN,reverse curriculum + crossings potential,joint exit only,1,1450000,0.618,0.69,0.05,0.912
+VDN,reverse curriculum + crossings potential,joint exit only,1,1500000,0.646,0.719,0.034,0.938
+VDN,reverse curriculum + crossings potential,joint exit only,1,1550000,0.672,0.75,0.034,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,1,1600000,0.636,0.713,0.024,0.9
+VDN,reverse curriculum + crossings potential,joint exit only,1,1650000,0.664,0.733,0.042,0.938
+VDN,reverse curriculum + crossings potential,joint exit only,1,1700000,0.698,0.768,0.026,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,1,1750000,0.646,0.717,0.03,0.918
+VDN,reverse curriculum + crossings potential,joint exit only,1,1800000,0.672,0.729,0.038,0.944
+VDN,reverse curriculum + crossings potential,joint exit only,1,1850000,0.686,0.741,0.046,0.906
+VDN,reverse curriculum + crossings potential,joint exit only,1,1900000,0.664,0.732,0.046,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,1,1950000,0.686,0.763,0.04,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,1,2000000,0.71,0.784,0.03,0.946
+VDN,reverse curriculum + crossings potential,joint exit only,2,50000,0.0,0.191,0.006,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,2,100000,0.0,0.35,0.0,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,2,150000,0.0,0.411,0.004,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,2,200000,0.0,0.376,0.004,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,2,250000,0.008,0.399,0.018,0.018
+VDN,reverse curriculum + crossings potential,joint exit only,2,300000,0.056,0.443,0.036,0.058
+VDN,reverse curriculum + crossings potential,joint exit only,2,350000,0.108,0.467,0.044,0.114
+VDN,reverse curriculum + crossings potential,joint exit only,2,400000,0.158,0.486,0.06,0.202
+VDN,reverse curriculum + crossings potential,joint exit only,2,450000,0.216,0.518,0.074,0.264
+VDN,reverse curriculum + crossings potential,joint exit only,2,500000,0.296,0.557,0.124,0.346
+VDN,reverse curriculum + crossings potential,joint exit only,2,550000,0.372,0.587,0.048,0.446
+VDN,reverse curriculum + crossings potential,joint exit only,2,600000,0.448,0.641,0.034,0.51
+VDN,reverse curriculum + crossings potential,joint exit only,2,650000,0.502,0.65,0.042,0.584
+VDN,reverse curriculum + crossings potential,joint exit only,2,700000,0.516,0.652,0.04,0.636
+VDN,reverse curriculum + crossings potential,joint exit only,2,750000,0.54,0.667,0.038,0.712
+VDN,reverse curriculum + crossings potential,joint exit only,2,800000,0.54,0.676,0.038,0.736
+VDN,reverse curriculum + crossings potential,joint exit only,2,850000,0.582,0.697,0.058,0.772
+VDN,reverse curriculum + crossings potential,joint exit only,2,900000,0.594,0.703,0.034,0.82
+VDN,reverse curriculum + crossings potential,joint exit only,2,950000,0.602,0.724,0.02,0.872
+VDN,reverse curriculum + crossings potential,joint exit only,2,1000000,0.588,0.688,0.04,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,2,1050000,0.608,0.714,0.05,0.894
+VDN,reverse curriculum + crossings potential,joint exit only,2,1100000,0.658,0.735,0.044,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,2,1150000,0.656,0.748,0.036,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,2,1200000,0.574,0.663,0.05,0.91
+VDN,reverse curriculum + crossings potential,joint exit only,2,1250000,0.648,0.732,0.044,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,2,1300000,0.664,0.749,0.032,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,2,1350000,0.626,0.726,0.042,0.944
+VDN,reverse curriculum + crossings potential,joint exit only,2,1400000,0.64,0.72,0.048,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,2,1450000,0.628,0.707,0.046,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,2,1500000,0.64,0.728,0.042,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,2,1550000,0.608,0.698,0.052,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,2,1600000,0.64,0.726,0.052,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,2,1650000,0.654,0.735,0.046,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,2,1700000,0.65,0.726,0.072,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,2,1750000,0.632,0.706,0.092,0.956
+VDN,reverse curriculum + crossings potential,joint exit only,2,1800000,0.602,0.689,0.074,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,2,1850000,0.664,0.734,0.082,0.96
+VDN,reverse curriculum + crossings potential,joint exit only,2,1900000,0.654,0.723,0.056,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,2,1950000,0.646,0.726,0.044,0.956
+VDN,reverse curriculum + crossings potential,joint exit only,2,2000000,0.634,0.715,0.06,0.964
+VDN,reverse curriculum + crossings potential,joint exit only,3,50000,0.0,0.238,0.064,0.004
+VDN,reverse curriculum + crossings potential,joint exit only,3,100000,0.002,0.386,0.02,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,3,150000,0.0,0.406,0.01,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,3,200000,0.004,0.429,0.016,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,3,250000,0.008,0.418,0.018,0.006
+VDN,reverse curriculum + crossings potential,joint exit only,3,300000,0.012,0.349,0.034,0.03
+VDN,reverse curriculum + crossings potential,joint exit only,3,350000,0.05,0.346,0.082,0.092
+VDN,reverse curriculum + crossings potential,joint exit only,3,400000,0.126,0.367,0.078,0.162
+VDN,reverse curriculum + crossings potential,joint exit only,3,450000,0.2,0.459,0.074,0.27
+VDN,reverse curriculum + crossings potential,joint exit only,3,500000,0.252,0.489,0.126,0.336
+VDN,reverse curriculum + crossings potential,joint exit only,3,550000,0.346,0.57,0.14,0.422
+VDN,reverse curriculum + crossings potential,joint exit only,3,600000,0.392,0.58,0.136,0.514
+VDN,reverse curriculum + crossings potential,joint exit only,3,650000,0.386,0.574,0.126,0.566
+VDN,reverse curriculum + crossings potential,joint exit only,3,700000,0.418,0.577,0.098,0.6
+VDN,reverse curriculum + crossings potential,joint exit only,3,750000,0.452,0.604,0.064,0.62
+VDN,reverse curriculum + crossings potential,joint exit only,3,800000,0.504,0.644,0.064,0.726
+VDN,reverse curriculum + crossings potential,joint exit only,3,850000,0.534,0.662,0.052,0.784
+VDN,reverse curriculum + crossings potential,joint exit only,3,900000,0.548,0.672,0.044,0.814
+VDN,reverse curriculum + crossings potential,joint exit only,3,950000,0.56,0.668,0.056,0.872
+VDN,reverse curriculum + crossings potential,joint exit only,3,1000000,0.54,0.647,0.05,0.914
+VDN,reverse curriculum + crossings potential,joint exit only,3,1050000,0.576,0.68,0.048,0.888
+VDN,reverse curriculum + crossings potential,joint exit only,3,1100000,0.594,0.69,0.05,0.912
+VDN,reverse curriculum + crossings potential,joint exit only,3,1150000,0.546,0.665,0.054,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,3,1200000,0.578,0.675,0.054,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,3,1250000,0.614,0.702,0.05,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,3,1300000,0.6,0.684,0.052,0.962
+VDN,reverse curriculum + crossings potential,joint exit only,3,1350000,0.56,0.667,0.058,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,3,1400000,0.56,0.662,0.042,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,3,1450000,0.604,0.686,0.048,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,3,1500000,0.626,0.71,0.052,0.926
+VDN,reverse curriculum + crossings potential,joint exit only,3,1550000,0.604,0.704,0.036,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,3,1600000,0.612,0.687,0.052,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,3,1650000,0.602,0.69,0.042,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,3,1700000,0.616,0.699,0.044,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,3,1750000,0.614,0.702,0.052,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,3,1800000,0.596,0.677,0.044,0.912
+VDN,reverse curriculum + crossings potential,joint exit only,3,1850000,0.618,0.705,0.052,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,3,1900000,0.622,0.698,0.044,0.964
+VDN,reverse curriculum + crossings potential,joint exit only,3,1950000,0.606,0.694,0.044,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,3,2000000,0.6,0.693,0.044,0.946
+VDN,reverse curriculum + crossings potential,joint exit only,4,50000,0.0,0.268,0.006,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,4,100000,0.0,0.414,0.006,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,4,150000,0.004,0.45,0.004,0.006
+VDN,reverse curriculum + crossings potential,joint exit only,4,200000,0.002,0.366,0.004,0.006
+VDN,reverse curriculum + crossings potential,joint exit only,4,250000,0.036,0.277,0.0,0.042
+VDN,reverse curriculum + crossings potential,joint exit only,4,300000,0.048,0.201,0.004,0.054
+VDN,reverse curriculum + crossings potential,joint exit only,4,350000,0.18,0.289,0.008,0.204
+VDN,reverse curriculum + crossings potential,joint exit only,4,400000,0.294,0.386,0.022,0.31
+VDN,reverse curriculum + crossings potential,joint exit only,4,450000,0.33,0.451,0.058,0.424
+VDN,reverse curriculum + crossings potential,joint exit only,4,500000,0.4,0.53,0.04,0.466
+VDN,reverse curriculum + crossings potential,joint exit only,4,550000,0.432,0.557,0.056,0.498
+VDN,reverse curriculum + crossings potential,joint exit only,4,600000,0.468,0.582,0.06,0.568
+VDN,reverse curriculum + crossings potential,joint exit only,4,650000,0.496,0.613,0.042,0.61
+VDN,reverse curriculum + crossings potential,joint exit only,4,700000,0.57,0.657,0.044,0.648
+VDN,reverse curriculum + crossings potential,joint exit only,4,750000,0.578,0.66,0.054,0.72
+VDN,reverse curriculum + crossings potential,joint exit only,4,800000,0.55,0.625,0.032,0.75
+VDN,reverse curriculum + crossings potential,joint exit only,4,850000,0.588,0.657,0.07,0.818
+VDN,reverse curriculum + crossings potential,joint exit only,4,900000,0.56,0.639,0.048,0.82
+VDN,reverse curriculum + crossings potential,joint exit only,4,950000,0.61,0.683,0.052,0.842
+VDN,reverse curriculum + crossings potential,joint exit only,4,1000000,0.578,0.649,0.032,0.872
+VDN,reverse curriculum + crossings potential,joint exit only,4,1050000,0.626,0.693,0.036,0.898
+VDN,reverse curriculum + crossings potential,joint exit only,4,1100000,0.63,0.681,0.028,0.912
+VDN,reverse curriculum + crossings potential,joint exit only,4,1150000,0.654,0.719,0.024,0.888
+VDN,reverse curriculum + crossings potential,joint exit only,4,1200000,0.618,0.677,0.024,0.916
+VDN,reverse curriculum + crossings potential,joint exit only,4,1250000,0.614,0.674,0.028,0.914
+VDN,reverse curriculum + crossings potential,joint exit only,4,1300000,0.626,0.698,0.038,0.926
+VDN,reverse curriculum + crossings potential,joint exit only,4,1350000,0.636,0.698,0.022,0.926
+VDN,reverse curriculum + crossings potential,joint exit only,4,1400000,0.718,0.762,0.018,0.96
+VDN,reverse curriculum + crossings potential,joint exit only,4,1450000,0.678,0.727,0.032,0.92
+VDN,reverse curriculum + crossings potential,joint exit only,4,1500000,0.646,0.713,0.024,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,4,1550000,0.644,0.714,0.02,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,4,1600000,0.668,0.718,0.032,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,4,1650000,0.694,0.756,0.014,0.972
+VDN,reverse curriculum + crossings potential,joint exit only,4,1700000,0.68,0.75,0.022,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,4,1750000,0.644,0.698,0.018,0.898
+VDN,reverse curriculum + crossings potential,joint exit only,4,1800000,0.698,0.753,0.02,0.958
+VDN,reverse curriculum + crossings potential,joint exit only,4,1850000,0.664,0.721,0.028,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,4,1900000,0.682,0.74,0.036,0.97
+VDN,reverse curriculum + crossings potential,joint exit only,4,1950000,0.648,0.702,0.044,0.926
+VDN,reverse curriculum + crossings potential,joint exit only,4,2000000,0.71,0.766,0.026,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,5,50000,0.0,0.19,0.0,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,5,100000,0.0,0.41,0.004,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,5,150000,0.0,0.453,0.002,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,5,200000,0.004,0.437,0.002,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,5,250000,0.016,0.405,0.002,0.012
+VDN,reverse curriculum + crossings potential,joint exit only,5,300000,0.078,0.427,0.016,0.062
+VDN,reverse curriculum + crossings potential,joint exit only,5,350000,0.2,0.475,0.06,0.198
+VDN,reverse curriculum + crossings potential,joint exit only,5,400000,0.242,0.464,0.064,0.266
+VDN,reverse curriculum + crossings potential,joint exit only,5,450000,0.314,0.503,0.042,0.376
+VDN,reverse curriculum + crossings potential,joint exit only,5,500000,0.372,0.549,0.108,0.466
+VDN,reverse curriculum + crossings potential,joint exit only,5,550000,0.432,0.59,0.116,0.516
+VDN,reverse curriculum + crossings potential,joint exit only,5,600000,0.45,0.62,0.084,0.604
+VDN,reverse curriculum + crossings potential,joint exit only,5,650000,0.5,0.659,0.058,0.654
+VDN,reverse curriculum + crossings potential,joint exit only,5,700000,0.532,0.671,0.052,0.65
+VDN,reverse curriculum + crossings potential,joint exit only,5,750000,0.574,0.702,0.052,0.67
+VDN,reverse curriculum + crossings potential,joint exit only,5,800000,0.532,0.658,0.042,0.766
+VDN,reverse curriculum + crossings potential,joint exit only,5,850000,0.61,0.693,0.022,0.798
+VDN,reverse curriculum + crossings potential,joint exit only,5,900000,0.562,0.663,0.034,0.814
+VDN,reverse curriculum + crossings potential,joint exit only,5,950000,0.544,0.637,0.036,0.854
+VDN,reverse curriculum + crossings potential,joint exit only,5,1000000,0.59,0.662,0.042,0.904
+VDN,reverse curriculum + crossings potential,joint exit only,5,1050000,0.622,0.695,0.038,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,5,1100000,0.594,0.661,0.042,0.89
+VDN,reverse curriculum + crossings potential,joint exit only,5,1150000,0.648,0.719,0.032,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,5,1200000,0.634,0.707,0.044,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,5,1250000,0.624,0.702,0.03,0.918
+VDN,reverse curriculum + crossings potential,joint exit only,5,1300000,0.616,0.68,0.034,0.92
+VDN,reverse curriculum + crossings potential,joint exit only,5,1350000,0.646,0.718,0.038,0.956
+VDN,reverse curriculum + crossings potential,joint exit only,5,1400000,0.636,0.708,0.05,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,5,1450000,0.634,0.704,0.046,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,5,1500000,0.614,0.701,0.032,0.918
+VDN,reverse curriculum + crossings potential,joint exit only,5,1550000,0.61,0.673,0.042,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,5,1600000,0.66,0.724,0.032,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,5,1650000,0.632,0.704,0.03,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,5,1700000,0.704,0.756,0.028,0.944
+VDN,reverse curriculum + crossings potential,joint exit only,5,1750000,0.654,0.718,0.05,0.938
+VDN,reverse curriculum + crossings potential,joint exit only,5,1800000,0.664,0.727,0.02,0.962
+VDN,reverse curriculum + crossings potential,joint exit only,5,1850000,0.644,0.711,0.05,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,5,1900000,0.668,0.74,0.028,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,5,1950000,0.69,0.757,0.038,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,5,2000000,0.658,0.739,0.028,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,6,50000,0.0,0.24,0.008,0.004
+VDN,reverse curriculum + crossings potential,joint exit only,6,100000,0.002,0.415,0.002,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,6,150000,0.0,0.419,0.0,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,6,200000,0.002,0.395,0.002,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,6,250000,0.028,0.317,0.004,0.028
+VDN,reverse curriculum + crossings potential,joint exit only,6,300000,0.06,0.242,0.01,0.06
+VDN,reverse curriculum + crossings potential,joint exit only,6,350000,0.166,0.326,0.018,0.178
+VDN,reverse curriculum + crossings potential,joint exit only,6,400000,0.32,0.494,0.066,0.386
+VDN,reverse curriculum + crossings potential,joint exit only,6,450000,0.374,0.514,0.072,0.446
+VDN,reverse curriculum + crossings potential,joint exit only,6,500000,0.378,0.556,0.092,0.46
+VDN,reverse curriculum + crossings potential,joint exit only,6,550000,0.44,0.592,0.084,0.538
+VDN,reverse curriculum + crossings potential,joint exit only,6,600000,0.454,0.596,0.062,0.584
+VDN,reverse curriculum + crossings potential,joint exit only,6,650000,0.476,0.624,0.078,0.636
+VDN,reverse curriculum + crossings potential,joint exit only,6,700000,0.534,0.666,0.05,0.672
+VDN,reverse curriculum + crossings potential,joint exit only,6,750000,0.542,0.661,0.06,0.716
+VDN,reverse curriculum + crossings potential,joint exit only,6,800000,0.576,0.682,0.056,0.738
+VDN,reverse curriculum + crossings potential,joint exit only,6,850000,0.588,0.674,0.052,0.784
+VDN,reverse curriculum + crossings potential,joint exit only,6,900000,0.6,0.691,0.05,0.83
+VDN,reverse curriculum + crossings potential,joint exit only,6,950000,0.596,0.678,0.05,0.876
+VDN,reverse curriculum + crossings potential,joint exit only,6,1000000,0.62,0.702,0.04,0.898
+VDN,reverse curriculum + crossings potential,joint exit only,6,1050000,0.616,0.693,0.042,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,6,1100000,0.632,0.71,0.04,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,6,1150000,0.632,0.705,0.058,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,6,1200000,0.628,0.7,0.064,0.918
+VDN,reverse curriculum + crossings potential,joint exit only,6,1250000,0.65,0.725,0.06,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,6,1300000,0.64,0.711,0.052,0.924
+VDN,reverse curriculum + crossings potential,joint exit only,6,1350000,0.646,0.711,0.042,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,6,1400000,0.654,0.723,0.022,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,6,1450000,0.64,0.718,0.038,0.946
+VDN,reverse curriculum + crossings potential,joint exit only,6,1500000,0.694,0.768,0.024,0.956
+VDN,reverse curriculum + crossings potential,joint exit only,6,1550000,0.634,0.708,0.034,0.938
+VDN,reverse curriculum + crossings potential,joint exit only,6,1600000,0.638,0.715,0.032,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,6,1650000,0.622,0.699,0.042,0.916
+VDN,reverse curriculum + crossings potential,joint exit only,6,1700000,0.668,0.736,0.036,0.964
+VDN,reverse curriculum + crossings potential,joint exit only,6,1750000,0.686,0.749,0.03,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,6,1800000,0.642,0.715,0.04,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,6,1850000,0.68,0.735,0.022,0.958
+VDN,reverse curriculum + crossings potential,joint exit only,6,1900000,0.69,0.758,0.038,0.982
+VDN,reverse curriculum + crossings potential,joint exit only,6,1950000,0.666,0.73,0.042,0.958
+VDN,reverse curriculum + crossings potential,joint exit only,6,2000000,0.68,0.751,0.036,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,7,50000,0.0,0.255,0.006,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,7,100000,0.0,0.341,0.008,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,7,150000,0.002,0.382,0.01,0.004
+VDN,reverse curriculum + crossings potential,joint exit only,7,200000,0.002,0.398,0.008,0.006
+VDN,reverse curriculum + crossings potential,joint exit only,7,250000,0.018,0.405,0.01,0.026
+VDN,reverse curriculum + crossings potential,joint exit only,7,300000,0.06,0.393,0.018,0.062
+VDN,reverse curriculum + crossings potential,joint exit only,7,350000,0.124,0.384,0.042,0.168
+VDN,reverse curriculum + crossings potential,joint exit only,7,400000,0.16,0.408,0.04,0.216
+VDN,reverse curriculum + crossings potential,joint exit only,7,450000,0.258,0.473,0.062,0.336
+VDN,reverse curriculum + crossings potential,joint exit only,7,500000,0.34,0.537,0.084,0.438
+VDN,reverse curriculum + crossings potential,joint exit only,7,550000,0.402,0.573,0.074,0.528
+VDN,reverse curriculum + crossings potential,joint exit only,7,600000,0.404,0.557,0.122,0.526
+VDN,reverse curriculum + crossings potential,joint exit only,7,650000,0.492,0.618,0.07,0.622
+VDN,reverse curriculum + crossings potential,joint exit only,7,700000,0.504,0.636,0.06,0.634
+VDN,reverse curriculum + crossings potential,joint exit only,7,750000,0.492,0.611,0.052,0.696
+VDN,reverse curriculum + crossings potential,joint exit only,7,800000,0.516,0.629,0.03,0.742
+VDN,reverse curriculum + crossings potential,joint exit only,7,850000,0.54,0.649,0.036,0.802
+VDN,reverse curriculum + crossings potential,joint exit only,7,900000,0.522,0.631,0.032,0.806
+VDN,reverse curriculum + crossings potential,joint exit only,7,950000,0.574,0.664,0.034,0.858
+VDN,reverse curriculum + crossings potential,joint exit only,7,1000000,0.544,0.643,0.042,0.88
+VDN,reverse curriculum + crossings potential,joint exit only,7,1050000,0.55,0.638,0.046,0.914
+VDN,reverse curriculum + crossings potential,joint exit only,7,1100000,0.576,0.674,0.034,0.946
+VDN,reverse curriculum + crossings potential,joint exit only,7,1150000,0.594,0.684,0.046,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,7,1200000,0.58,0.669,0.044,0.908
+VDN,reverse curriculum + crossings potential,joint exit only,7,1250000,0.584,0.68,0.056,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,7,1300000,0.584,0.671,0.044,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,7,1350000,0.588,0.683,0.05,0.942
+VDN,reverse curriculum + crossings potential,joint exit only,7,1400000,0.564,0.651,0.05,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,7,1450000,0.598,0.697,0.05,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,7,1500000,0.614,0.706,0.046,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,7,1550000,0.628,0.708,0.034,0.946
+VDN,reverse curriculum + crossings potential,joint exit only,7,1600000,0.58,0.678,0.044,0.938
+VDN,reverse curriculum + crossings potential,joint exit only,7,1650000,0.596,0.699,0.022,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,7,1700000,0.648,0.729,0.044,0.972
+VDN,reverse curriculum + crossings potential,joint exit only,7,1750000,0.644,0.722,0.02,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,7,1800000,0.626,0.715,0.028,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,7,1850000,0.65,0.735,0.04,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,7,1900000,0.628,0.716,0.05,0.958
+VDN,reverse curriculum + crossings potential,joint exit only,7,1950000,0.652,0.73,0.024,0.952
+VDN,reverse curriculum + crossings potential,joint exit only,7,2000000,0.636,0.727,0.03,0.946
+VDN,reverse curriculum + crossings potential,joint exit only,8,50000,0.0,0.313,0.01,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,8,100000,0.0,0.396,0.004,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,8,150000,0.004,0.46,0.004,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,8,200000,0.004,0.436,0.0,0.006
+VDN,reverse curriculum + crossings potential,joint exit only,8,250000,0.022,0.408,0.006,0.024
+VDN,reverse curriculum + crossings potential,joint exit only,8,300000,0.044,0.336,0.022,0.06
+VDN,reverse curriculum + crossings potential,joint exit only,8,350000,0.132,0.365,0.058,0.142
+VDN,reverse curriculum + crossings potential,joint exit only,8,400000,0.198,0.396,0.038,0.23
+VDN,reverse curriculum + crossings potential,joint exit only,8,450000,0.294,0.459,0.07,0.392
+VDN,reverse curriculum + crossings potential,joint exit only,8,500000,0.416,0.577,0.086,0.458
+VDN,reverse curriculum + crossings potential,joint exit only,8,550000,0.406,0.562,0.07,0.506
+VDN,reverse curriculum + crossings potential,joint exit only,8,600000,0.47,0.615,0.054,0.56
+VDN,reverse curriculum + crossings potential,joint exit only,8,650000,0.49,0.624,0.052,0.558
+VDN,reverse curriculum + crossings potential,joint exit only,8,700000,0.508,0.621,0.03,0.648
+VDN,reverse curriculum + crossings potential,joint exit only,8,750000,0.512,0.606,0.048,0.666
+VDN,reverse curriculum + crossings potential,joint exit only,8,800000,0.516,0.602,0.054,0.742
+VDN,reverse curriculum + crossings potential,joint exit only,8,850000,0.528,0.628,0.042,0.764
+VDN,reverse curriculum + crossings potential,joint exit only,8,900000,0.556,0.637,0.036,0.798
+VDN,reverse curriculum + crossings potential,joint exit only,8,950000,0.502,0.595,0.036,0.796
+VDN,reverse curriculum + crossings potential,joint exit only,8,1000000,0.576,0.65,0.046,0.896
+VDN,reverse curriculum + crossings potential,joint exit only,8,1050000,0.57,0.648,0.042,0.888
+VDN,reverse curriculum + crossings potential,joint exit only,8,1100000,0.564,0.641,0.046,0.902
+VDN,reverse curriculum + crossings potential,joint exit only,8,1150000,0.582,0.659,0.05,0.91
+VDN,reverse curriculum + crossings potential,joint exit only,8,1200000,0.578,0.65,0.042,0.928
+VDN,reverse curriculum + crossings potential,joint exit only,8,1250000,0.558,0.631,0.042,0.898
+VDN,reverse curriculum + crossings potential,joint exit only,8,1300000,0.63,0.711,0.056,0.918
+VDN,reverse curriculum + crossings potential,joint exit only,8,1350000,0.634,0.713,0.068,0.922
+VDN,reverse curriculum + crossings potential,joint exit only,8,1400000,0.642,0.697,0.044,0.912
+VDN,reverse curriculum + crossings potential,joint exit only,8,1450000,0.652,0.712,0.05,0.934
+VDN,reverse curriculum + crossings potential,joint exit only,8,1500000,0.606,0.673,0.05,0.926
+VDN,reverse curriculum + crossings potential,joint exit only,8,1550000,0.626,0.701,0.034,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,8,1600000,0.596,0.669,0.048,0.892
+VDN,reverse curriculum + crossings potential,joint exit only,8,1650000,0.656,0.72,0.02,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,8,1700000,0.63,0.697,0.04,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,8,1750000,0.648,0.724,0.048,0.94
+VDN,reverse curriculum + crossings potential,joint exit only,8,1800000,0.62,0.709,0.036,0.944
+VDN,reverse curriculum + crossings potential,joint exit only,8,1850000,0.666,0.729,0.048,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,8,1900000,0.666,0.735,0.04,0.954
+VDN,reverse curriculum + crossings potential,joint exit only,8,1950000,0.64,0.711,0.044,0.958
+VDN,reverse curriculum + crossings potential,joint exit only,8,2000000,0.664,0.731,0.048,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,9,50000,0.002,0.311,0.016,0.0
+VDN,reverse curriculum + crossings potential,joint exit only,9,100000,0.004,0.422,0.01,0.002
+VDN,reverse curriculum + crossings potential,joint exit only,9,150000,0.002,0.434,0.0,0.004
+VDN,reverse curriculum + crossings potential,joint exit only,9,200000,0.01,0.42,0.002,0.016
+VDN,reverse curriculum + crossings potential,joint exit only,9,250000,0.062,0.376,0.004,0.06
+VDN,reverse curriculum + crossings potential,joint exit only,9,300000,0.108,0.348,0.022,0.098
+VDN,reverse curriculum + crossings potential,joint exit only,9,350000,0.216,0.387,0.02,0.194
+VDN,reverse curriculum + crossings potential,joint exit only,9,400000,0.322,0.455,0.062,0.366
+VDN,reverse curriculum + crossings potential,joint exit only,9,450000,0.416,0.543,0.064,0.408
+VDN,reverse curriculum + crossings potential,joint exit only,9,500000,0.466,0.596,0.08,0.496
+VDN,reverse curriculum + crossings potential,joint exit only,9,550000,0.524,0.64,0.046,0.588
+VDN,reverse curriculum + crossings potential,joint exit only,9,600000,0.514,0.634,0.094,0.604
+VDN,reverse curriculum + crossings potential,joint exit only,9,650000,0.534,0.644,0.122,0.616
+VDN,reverse curriculum + crossings potential,joint exit only,9,700000,0.542,0.652,0.086,0.676
+VDN,reverse curriculum + crossings potential,joint exit only,9,750000,0.536,0.635,0.054,0.68
+VDN,reverse curriculum + crossings potential,joint exit only,9,800000,0.576,0.662,0.058,0.766
+VDN,reverse curriculum + crossings potential,joint exit only,9,850000,0.572,0.68,0.046,0.782
+VDN,reverse curriculum + crossings potential,joint exit only,9,900000,0.632,0.7,0.062,0.822
+VDN,reverse curriculum + crossings potential,joint exit only,9,950000,0.642,0.72,0.038,0.89
+VDN,reverse curriculum + crossings potential,joint exit only,9,1000000,0.648,0.724,0.024,0.908
+VDN,reverse curriculum + crossings potential,joint exit only,9,1050000,0.62,0.698,0.054,0.892
+VDN,reverse curriculum + crossings potential,joint exit only,9,1100000,0.63,0.705,0.052,0.92
+VDN,reverse curriculum + crossings potential,joint exit only,9,1150000,0.602,0.677,0.064,0.936
+VDN,reverse curriculum + crossings potential,joint exit only,9,1200000,0.634,0.704,0.044,0.938
+VDN,reverse curriculum + crossings potential,joint exit only,9,1250000,0.646,0.723,0.046,0.92
+VDN,reverse curriculum + crossings potential,joint exit only,9,1300000,0.664,0.731,0.06,0.932
+VDN,reverse curriculum + crossings potential,joint exit only,9,1350000,0.658,0.72,0.042,0.944
+VDN,reverse curriculum + crossings potential,joint exit only,9,1400000,0.642,0.705,0.072,0.926
+VDN,reverse curriculum + crossings potential,joint exit only,9,1450000,0.666,0.724,0.056,0.972
+VDN,reverse curriculum + crossings potential,joint exit only,9,1500000,0.676,0.737,0.056,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,9,1550000,0.654,0.73,0.056,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,9,1600000,0.664,0.725,0.034,0.948
+VDN,reverse curriculum + crossings potential,joint exit only,9,1650000,0.64,0.703,0.034,0.93
+VDN,reverse curriculum + crossings potential,joint exit only,9,1700000,0.676,0.72,0.056,0.944
+VDN,reverse curriculum + crossings potential,joint exit only,9,1750000,0.662,0.72,0.036,0.95
+VDN,reverse curriculum + crossings potential,joint exit only,9,1800000,0.686,0.744,0.044,0.964
+VDN,reverse curriculum + crossings potential,joint exit only,9,1850000,0.67,0.722,0.036,0.908
+VDN,reverse curriculum + crossings potential,joint exit only,9,1900000,0.714,0.759,0.04,0.956
+VDN,reverse curriculum + crossings potential,joint exit only,9,1950000,0.696,0.745,0.034,0.972
+VDN,reverse curriculum + crossings potential,joint exit only,9,2000000,0.694,0.747,0.05,0.962
+VDN,reverse curriculum + demonstration replay,environment reward,0,50000,0.0,0.013,0.06,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,100000,0.0,0.003,0.018,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,150000,0.0,0.002,0.04,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,200000,0.0,0.004,0.1,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,250000,0.0,0.0,0.08,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,300000,0.0,0.0,0.012,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,350000,0.0,0.003,0.062,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,400000,0.0,0.008,0.028,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,450000,0.0,0.09,0.26,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,500000,0.0,0.117,0.142,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,550000,0.008,0.194,0.286,0.002
+VDN,reverse curriculum + demonstration replay,environment reward,0,600000,0.002,0.257,0.164,0.006
+VDN,reverse curriculum + demonstration replay,environment reward,0,650000,0.008,0.208,0.144,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,700000,0.01,0.248,0.244,0.004
+VDN,reverse curriculum + demonstration replay,environment reward,0,750000,0.008,0.25,0.334,0.008
+VDN,reverse curriculum + demonstration replay,environment reward,0,800000,0.012,0.268,0.242,0.01
+VDN,reverse curriculum + demonstration replay,environment reward,0,850000,0.01,0.239,0.192,0.018
+VDN,reverse curriculum + demonstration replay,environment reward,0,900000,0.016,0.269,0.264,0.028
+VDN,reverse curriculum + demonstration replay,environment reward,0,950000,0.014,0.263,0.308,0.024
+VDN,reverse curriculum + demonstration replay,environment reward,0,1000000,0.01,0.248,0.182,0.016
+VDN,reverse curriculum + demonstration replay,environment reward,0,1050000,0.028,0.287,0.286,0.022
+VDN,reverse curriculum + demonstration replay,environment reward,0,1100000,0.012,0.247,0.212,0.024
+VDN,reverse curriculum + demonstration replay,environment reward,0,1150000,0.04,0.282,0.222,0.052
+VDN,reverse curriculum + demonstration replay,environment reward,0,1200000,0.042,0.299,0.268,0.054
+VDN,reverse curriculum + demonstration replay,environment reward,0,1250000,0.048,0.299,0.328,0.054
+VDN,reverse curriculum + demonstration replay,environment reward,0,1300000,0.022,0.294,0.276,0.064
+VDN,reverse curriculum + demonstration replay,environment reward,0,1350000,0.004,0.142,0.224,0.002
+VDN,reverse curriculum + demonstration replay,environment reward,0,1400000,0.002,0.166,0.128,0.004
+VDN,reverse curriculum + demonstration replay,environment reward,0,1450000,0.0,0.009,0.184,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,1500000,0.0,0.045,0.144,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,0,1550000,0.01,0.215,0.324,0.018
+VDN,reverse curriculum + demonstration replay,environment reward,0,1600000,0.02,0.267,0.27,0.04
+VDN,reverse curriculum + demonstration replay,environment reward,0,1650000,0.014,0.273,0.28,0.048
+VDN,reverse curriculum + demonstration replay,environment reward,0,1700000,0.054,0.313,0.218,0.068
+VDN,reverse curriculum + demonstration replay,environment reward,0,1750000,0.018,0.267,0.21,0.058
+VDN,reverse curriculum + demonstration replay,environment reward,0,1800000,0.038,0.28,0.26,0.07
+VDN,reverse curriculum + demonstration replay,environment reward,0,1850000,0.052,0.33,0.23,0.114
+VDN,reverse curriculum + demonstration replay,environment reward,0,1900000,0.044,0.345,0.22,0.088
+VDN,reverse curriculum + demonstration replay,environment reward,0,1950000,0.05,0.314,0.234,0.082
+VDN,reverse curriculum + demonstration replay,environment reward,0,2000000,0.036,0.312,0.25,0.086
+VDN,reverse curriculum + demonstration replay,environment reward,1,50000,0.0,0.05,0.078,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,1,100000,0.0,0.004,0.028,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,1,150000,0.0,0.003,0.088,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,1,200000,0.0,0.003,0.048,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,1,250000,0.0,0.002,0.046,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,1,300000,0.0,0.003,0.08,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,1,350000,0.0,0.285,0.052,0.002
+VDN,reverse curriculum + demonstration replay,environment reward,1,400000,0.002,0.412,0.048,0.006
+VDN,reverse curriculum + demonstration replay,environment reward,1,450000,0.024,0.374,0.134,0.042
+VDN,reverse curriculum + demonstration replay,environment reward,1,500000,0.124,0.457,0.15,0.112
+VDN,reverse curriculum + demonstration replay,environment reward,1,550000,0.172,0.469,0.164,0.186
+VDN,reverse curriculum + demonstration replay,environment reward,1,600000,0.206,0.463,0.182,0.228
+VDN,reverse curriculum + demonstration replay,environment reward,1,650000,0.278,0.492,0.218,0.326
+VDN,reverse curriculum + demonstration replay,environment reward,1,700000,0.332,0.541,0.164,0.332
+VDN,reverse curriculum + demonstration replay,environment reward,1,750000,0.34,0.542,0.196,0.428
+VDN,reverse curriculum + demonstration replay,environment reward,1,800000,0.368,0.55,0.206,0.486
+VDN,reverse curriculum + demonstration replay,environment reward,1,850000,0.384,0.557,0.194,0.504
+VDN,reverse curriculum + demonstration replay,environment reward,1,900000,0.412,0.58,0.178,0.578
+VDN,reverse curriculum + demonstration replay,environment reward,1,950000,0.458,0.611,0.146,0.642
+VDN,reverse curriculum + demonstration replay,environment reward,1,1000000,0.434,0.599,0.15,0.626
+VDN,reverse curriculum + demonstration replay,environment reward,1,1050000,0.516,0.643,0.122,0.7
+VDN,reverse curriculum + demonstration replay,environment reward,1,1100000,0.5,0.632,0.138,0.738
+VDN,reverse curriculum + demonstration replay,environment reward,1,1150000,0.544,0.659,0.122,0.764
+VDN,reverse curriculum + demonstration replay,environment reward,1,1200000,0.52,0.647,0.114,0.748
+VDN,reverse curriculum + demonstration replay,environment reward,1,1250000,0.574,0.681,0.094,0.812
+VDN,reverse curriculum + demonstration replay,environment reward,1,1300000,0.556,0.666,0.11,0.83
+VDN,reverse curriculum + demonstration replay,environment reward,1,1350000,0.58,0.683,0.098,0.868
+VDN,reverse curriculum + demonstration replay,environment reward,1,1400000,0.582,0.679,0.092,0.816
+VDN,reverse curriculum + demonstration replay,environment reward,1,1450000,0.588,0.698,0.102,0.858
+VDN,reverse curriculum + demonstration replay,environment reward,1,1500000,0.572,0.678,0.086,0.852
+VDN,reverse curriculum + demonstration replay,environment reward,1,1550000,0.58,0.672,0.104,0.818
+VDN,reverse curriculum + demonstration replay,environment reward,1,1600000,0.6,0.706,0.092,0.868
+VDN,reverse curriculum + demonstration replay,environment reward,1,1650000,0.558,0.68,0.124,0.822
+VDN,reverse curriculum + demonstration replay,environment reward,1,1700000,0.58,0.698,0.092,0.9
+VDN,reverse curriculum + demonstration replay,environment reward,1,1750000,0.592,0.7,0.078,0.872
+VDN,reverse curriculum + demonstration replay,environment reward,1,1800000,0.582,0.702,0.084,0.912
+VDN,reverse curriculum + demonstration replay,environment reward,1,1850000,0.604,0.713,0.072,0.884
+VDN,reverse curriculum + demonstration replay,environment reward,1,1900000,0.6,0.71,0.068,0.91
+VDN,reverse curriculum + demonstration replay,environment reward,1,1950000,0.634,0.738,0.074,0.898
+VDN,reverse curriculum + demonstration replay,environment reward,1,2000000,0.644,0.734,0.072,0.914
+VDN,reverse curriculum + demonstration replay,environment reward,2,50000,0.0,0.041,0.064,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,100000,0.0,0.002,0.042,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,150000,0.0,0.0,0.03,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,200000,0.0,0.0,0.032,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,250000,0.0,0.0,0.042,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,300000,0.0,0.001,0.034,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,350000,0.0,0.001,0.022,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,400000,0.0,0.0,0.022,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,450000,0.0,0.0,0.026,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,500000,0.0,0.001,0.002,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,550000,0.0,0.007,0.026,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,600000,0.0,0.101,0.234,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,650000,0.004,0.201,0.314,0.004
+VDN,reverse curriculum + demonstration replay,environment reward,2,700000,0.012,0.25,0.116,0.024
+VDN,reverse curriculum + demonstration replay,environment reward,2,750000,0.022,0.291,0.184,0.032
+VDN,reverse curriculum + demonstration replay,environment reward,2,800000,0.054,0.354,0.25,0.08
+VDN,reverse curriculum + demonstration replay,environment reward,2,850000,0.084,0.392,0.214,0.096
+VDN,reverse curriculum + demonstration replay,environment reward,2,900000,0.07,0.342,0.214,0.132
+VDN,reverse curriculum + demonstration replay,environment reward,2,950000,0.124,0.421,0.23,0.252
+VDN,reverse curriculum + demonstration replay,environment reward,2,1000000,0.142,0.414,0.22,0.292
+VDN,reverse curriculum + demonstration replay,environment reward,2,1050000,0.182,0.463,0.188,0.348
+VDN,reverse curriculum + demonstration replay,environment reward,2,1100000,0.182,0.462,0.196,0.452
+VDN,reverse curriculum + demonstration replay,environment reward,2,1150000,0.182,0.472,0.16,0.444
+VDN,reverse curriculum + demonstration replay,environment reward,2,1200000,0.24,0.504,0.132,0.524
+VDN,reverse curriculum + demonstration replay,environment reward,2,1250000,0.0,0.028,0.278,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1300000,0.0,0.026,0.286,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1350000,0.0,0.036,0.236,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1400000,0.0,0.014,0.196,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1450000,0.0,0.014,0.224,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1500000,0.0,0.048,0.27,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1550000,0.0,0.027,0.268,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1600000,0.0,0.063,0.29,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1650000,0.0,0.077,0.214,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1700000,0.0,0.071,0.364,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1750000,0.0,0.067,0.274,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1800000,0.0,0.063,0.224,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1850000,0.0,0.04,0.268,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1900000,0.0,0.042,0.208,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,1950000,0.0,0.08,0.242,0.0
+VDN,reverse curriculum + demonstration replay,environment reward,2,2000000,0.0,0.047,0.162,0.0

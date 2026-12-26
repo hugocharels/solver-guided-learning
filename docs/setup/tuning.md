@@ -32,11 +32,11 @@ The scores of every setting are in [`results/tuning/ranking.csv`](../../results/
 
 IPPO and MAPPO were tuned too, and their plain learner learns almost nothing with any of the 20 settings (best mean of three seeds: 0.01 joint success for IPPO, 0.09 for MAPPO). They are left out of [RQ1](../experiments/rq1-generalization.md) for now.
 
-## Short runs keep the hand-set settings
+## Why the short runs have their own settings
 
-The settings above were chosen on runs of 2,000,000 steps. In the check below, on VDN, they learn much less in 50,000 steps on one layout than the earlier hand-set settings, so for now the [short runs](../experiments/rq2-short-runs.md) keep the hand-set settings (for VDN: learning rate 5e-4, tau 0.01, batch 64, random actions at their floor after a tenth of the run).
+The settings above were chosen on runs of 2,000,000 steps. In the check below, on VDN, they learn much less in 50,000 steps on one layout than the earlier hand-set settings (for VDN: learning rate 5e-4, tau 0.01, batch 64, random actions at their floor after a tenth of the run).
 
-The check behind this choice, an indication and not a test: VDN on 10 validation layouts, 3 seeds, 50,000 steps, share of the run during which the layout is solved (30 runs a cell). Table and script: [`results/short-run-settings/`](../../results/short-run-settings).
+The check, an indication and not a test: VDN on 10 validation layouts, 3 seeds, 50,000 steps, share of the run during which the layout is solved (30 runs a cell). Table and script: [`results/short-run-settings/`](../../results/short-run-settings).
 
 | Method | Hand-set settings | Tuned settings |
 | --- | --- | --- |
@@ -45,17 +45,25 @@ The check behind this choice, an indication and not a test: VDN on 10 validation
 | Plain | 0.18 | 0.00 |
 | Plain, joint exit only | 0.16 | 0.01 |
 
-## Tuning of the short runs (planned)
+## Tuning of the short runs
 
-Decided on 22 December 2026, not run: the short runs get a search of their own.
+The [short runs](../experiments/rq2-short-runs.md) have a search of their own, finished on 24 December 2026: 840 runs.
 
 - Plain learner, environment reward, 50,000 steps, on validation layouts 0 to 9, one layout per run.
 - DQN, VDN and QMIX, the learners of the short runs since 23 December 2026.
-- 20 settings per learner on one seed (400): setting 0 is the hand-set one, the 19 others are drawn at random. Then the three best and setting 0 on seeds 401 and 402. At most 840 runs.
+- 20 settings per learner on one seed (400): setting 0 is the hand-set one, the 19 others are drawn at random. Then the three best and setting 0 on seeds 401 and 402.
 - Score: the share of the run during which the layout is solved, mean of the ten layouts.
 - Rule, fixed before the runs: a learner keeps the hand-set setting unless another beats it by at least 0.1 on the mean of the three seeds.
 
-The batch is `tuneshort` in `cluster/rounds.py` of the earlier repository, whose workstation makes the runs; it is not in `sgl/experiments.py` yet.
+All three learners change. Share of the run solved, mean of three seeds:
+
+| Learner | Setting | Learning rate | Target update (tau) | Batch | Memory | Random actions fall over | Discount | Mixer | Kept | Hand-set |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DQN | 10 | 1.81e-3 | 0.0174 | 64 | 10,000 | 0.5 | 0.95 | | 0.36 | 0.18 |
+| VDN | 19 | 1.93e-3 | 0.0121 | 128 | 50,000 | 0.25 | 0.99 | | 0.40 | 0.15 |
+| QMIX | 6 | 1.17e-3 | 0.0408 | 64 | 10,000 | 0.25 | 0.99 | 128 | 0.29 | 0.17 |
+
+Table and script: [`results/short-run-tuning/`](../../results/short-run-tuning). The batch is `tuneshort` in `cluster/rounds.py` of the earlier repository, whose workstation makes the runs; it is not in `sgl/experiments.py` yet.
 
 ## Code
 

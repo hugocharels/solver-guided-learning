@@ -26,13 +26,15 @@ Only if both hold:
 
 Otherwise the result is "not separated", which does not mean "equal".
 
+[RQ3](../questions/rq3-composition.md) uses the same test and the same rule, for one comparison: the combination that passed the pilot against the best single intervention.
+
 ## When a test is made
 
 Only when all seeds of both methods are finished, so that reading figures seed by seed does not make any test easier. Until then a comparison is "pending".
 
 ## What is tested so far
 
-[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests) and [RQ1](../experiments/rq1-generalization.md) on the validation layouts (10 seeds, 16 and 6 tests), to be made again on the test layouts. Everything else is an indication.
+[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests) and [RQ1](../experiments/rq1-generalization.md) on the validation layouts (10 seeds, 16 and 6 tests) and [RQ3](../questions/rq3-composition.md) (10 seeds, 1 test) on the same layouts, both to be made again on the test layouts. Everything else is an indication.
 
 ## The test of the experiments on one layout
 

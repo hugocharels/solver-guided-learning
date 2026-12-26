@@ -2,18 +2,18 @@
 
 [Home](../../README.md)
 
-What is done, running and planned, for the experiments that are in the article or will be. Updated 24 December 2026: change a row when its state changes.
+What is done, running and planned, for the experiments that are in the article or will be. Updated 26 December 2026: change a row when its state changes.
 
 | Experiment | For | State | Runs | Result | Tables |
 | --- | --- | --- | --- | --- | --- |
 | [Dead-end termination study](dead-end-study.md) | the design: termination is a baseline | done | 600 of 600 (10 seeds) | tested: 13 of 30 better, none worse | [`results/dead-end-study/`](../../results/dead-end-study) |
 | [Tuning](../setup/tuning.md) | the setup: learner settings | done | 130 (20 settings x 5 learners on one seed, the three best on two more; one IPPO run cut) | a choice of settings, not a result | [`results/tuning/`](../../results/tuning) |
-| [Short-run settings check](../setup/tuning.md#short-runs-keep-the-hand-set-settings) | the setup: settings of the short runs | done | 240 (VDN, 10 layouts, 3 seeds, hand-set and tuned) | an indication: the short runs keep the hand-set settings | [`results/short-run-settings/`](../../results/short-run-settings) |
-| [Tuning of the short runs](../setup/tuning.md#tuning-of-the-short-runs-planned) | the setup: settings of the short runs | planned, after RQ1 | 0 of at most 840 (DQN, VDN, QMIX) | | |
+| [Short-run settings check](../setup/tuning.md#why-the-short-runs-have-their-own-settings) | the setup: settings of the short runs | done | 240 (VDN, 10 layouts, 3 seeds, hand-set and tuned) | an indication: the settings of the long runs are too slow for the short ones | [`results/short-run-settings/`](../../results/short-run-settings) |
+| [Tuning of the short runs](../setup/tuning.md#tuning-of-the-short-runs) | the setup: settings of the short runs | done | 840 (20 settings x 3 learners on one seed, the three best and the hand-set one on two more; 10 layouts) | a choice of settings: all three learners change | [`results/short-run-tuning/`](../../results/short-run-tuning) |
 | [RQ1: generalization](rq1-generalization.md) | [RQ1](../questions/rq1-effect.md) | done, except the evaluation on the test layouts | 530 (ten seeds) | tested on the validation layouts: 12 of 16 methods better than plain, 1 worse | [`results/rq1/`](../../results/rq1) |
-| [RQ2: short runs on one layout](rq2-short-runs.md) | [RQ2](../questions/rq2-where.md) | paused | 9,972 made with five learners; the design now has 4,800 (DQN, VDN, QMIX, 10 seeds) and 7,200 on 60 generated layouts | none reported: tested when the 10 seeds are in | [`results/rq2-short-runs/`](../../results/rq2-short-runs) |
-| RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | planned | none: it reads the runs of RQ1 | | per-layout table and analysis by properties coded in the PhD repository; seeds 7 to 9 not replayed layout by layout yet |
-| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | pilot running since 24 December | the count needs no run; the pilot 27 | | batch `rq3pilot` |
+| [RQ2: short runs on one layout](rq2-short-runs.md) | [RQ2](../questions/rq2-where.md) | being run again since 26 December, with the new settings | 4,800 (DQN, VDN, QMIX, 10 seeds), then 7,200 on 60 generated layouts; 9,972 made before with the hand-set settings and five learners | none reported: tested when the 10 seeds are in | [`results/rq2-short-runs/`](../../results/rq2-short-runs) |
+| RQ2 on the layouts of RQ1 | [RQ2](../questions/rq2-where.md) | done on the validation layouts | none: it reads the runs of RQ1 | described, not tested: the gains depend little on the properties | [`results/rq2-properties/`](../../results/rq2-properties) |
+| RQ3: count, then a pilot | [RQ3](../questions/rq3-composition.md) | done, except the evaluation on the test layouts | 48 (a pilot of 27, then seven more seeds of the combination that passed) | tested on the validation layouts: not separated from the best single intervention | [`results/rq3/`](../../results/rq3) |
 | RQ4: generated 7x7 layouts | [RQ4](../questions/rq4-scope.md) | planned, needs RQ1 | 75 (plain and the four best interventions x 3 learners x 5 seeds) | described, not tested | not coded: the layouts, and the solver for three agents |
 | [Level 6](level-6.md) | [RQ4](../questions/rq4-scope.md), a case study | done | 135 (9 methods x 3 learners x 5 seeds) | an indication, not tested | [`results/level-6/`](../../results/level-6) |
 

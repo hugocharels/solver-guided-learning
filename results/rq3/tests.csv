@@ -1,0 +1,2 @@
+method,baseline,score,pairs,diff_mean,diff_low,diff_high,p,DQN_diff,DQN_low,DQN_high,QMIX_diff,QMIX_low,QMIX_high,VDN_diff,VDN_low,VDN_high,p_holm,verdict
+"reverse curriculum + crossings potential, joint exit only","crossings potential, joint exit only",validation,30,0.0154667,0.00409333,0.0262667,0.0138799,0.02628,0.011239,0.0398,0.019,0.00536,0.033,0.00112,-0.023681,0.02556,0.0138799,not separated

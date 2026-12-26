@@ -8,9 +8,12 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | --- | --- | --- | --- | --- |
 | [`dead-end-study/`](dead-end-study) | [Dead-end termination study](../docs/experiments/dead-end-study.md) | `curves.csv`; `tests.csv`; `training-steps.csv` and `first-version.csv` (training steps played after a dead end, and the first version in its one seed) | `plot.py`, `tests.py` | `learning.png`, `curves.png` |
 | [`tuning/`](tuning) | [Tuning](../docs/setup/tuning.md) | `curves.csv`, `ranking.csv` | `rank.py` | |
-| [`short-run-settings/`](short-run-settings) | [Short-run settings check](../docs/setup/tuning.md#short-runs-keep-the-hand-set-settings) | `curves.csv`, `summary.csv` | `summary.py` | |
+| [`short-run-settings/`](short-run-settings) | [Short-run settings check](../docs/setup/tuning.md#why-the-short-runs-have-their-own-settings) | `curves.csv`, `summary.csv` | `summary.py` | |
+| [`short-run-tuning/`](short-run-tuning) | [Tuning of the short runs](../docs/setup/tuning.md#tuning-of-the-short-runs) | `curves.csv.gz`, `ranking.csv` | `rank.py` | |
+| [`rq2-properties/`](rq2-properties) | [RQ2 on the layouts of RQ1](../docs/questions/rq2-where.md) | `per-layout.csv.gz` (each run of RQ1 on each validation layout, method names of the earlier repository), `models.csv` | `scripts/rq2_analysis.py` of the earlier repository | `effects.png` |
+| [`rq3/`](rq3) | [RQ3: composition](../docs/questions/rq3-composition.md) | `curves.csv`, `summary.csv`, `tests.csv` | `tests.py`, `plot.py` | `final.png` |
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
-| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv` (seeds 0 to 3 so far), `summary.csv`, `tests.csv` (pending until the ten seeds) | `plot.py`, `import_table.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
+| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv`, `summary.csv`, `tests.csv` | `plot.py`, `import_table.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz` | `plot.py` | `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
 
 ## Compute and draw again
@@ -25,6 +28,9 @@ uv run results/rq2-short-runs/plot.py
 uv run python results/dead-end-study/tests.py
 uv run python results/tuning/rank.py
 uv run python results/short-run-settings/summary.py
+uv run python results/short-run-tuning/rank.py
+uv run python results/rq3/tests.py
+uv run results/rq3/plot.py
 ```
 
 The top of each `plot.py` says what the columns of its table are and what each figure shows. `common.py` holds what the plot scripts share: the colour of each method and learner, and how steps are written.

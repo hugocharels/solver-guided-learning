@@ -8,12 +8,20 @@ On which layouts does each intervention help or hurt, and on which reward?
 
 In two ways.
 
-- **On the layouts of RQ1.** The final policy of every run of [RQ1](../experiments/rq1-generalization.md) is evaluated layout by layout (coded: `final` in [`sgl/results.py`](../../sgl/results.py) writes one row per run and layout), and the gain of an intervention on a layout is set against properties of that layout that the solver computes (the length of the solution, how often random play enters a dead end, ...). The analysis by properties is written in the earlier repository, not here yet. It also checks whether choosing the intervention from the properties of a layout beats the best single one.
+- **On the layouts of RQ1.** The final policy of every run of [RQ1](../experiments/rq1-generalization.md) is evaluated layout by layout (coded: `final` in [`sgl/results.py`](../../sgl/results.py) writes one row per run and layout), and the gain of an intervention on a layout is set against properties of that layout that the solver computes (the length of the solution, how often random play enters a dead end, ...). The analysis by properties is written in the earlier repository, not here (`scripts/rq2_analysis.py`). It also checks whether choosing the intervention from the properties of a layout beats the best single one.
 - **In short runs on one layout.** Each method is trained on a single layout, to see how fast that layout is learned ([the short runs](../experiments/rq2-short-runs.md)). The eight hand-written layouts each show one difficulty ([the layouts](../problem/layouts.md)).
 
 ## Answer
 
-No tested result yet.
+No tested result. On the layouts of RQ1 (ten seeds, validation layouts, described and not tested):
+
+- Where an intervention gains depends little on the properties: 43 of 376 products of a method and a property have an interval that leaves 0, about 19 would by chance.
+- Only two leave 0 on the three learners: PBRS on the environment reward gains more where the way to the beam is long and where the delay is long.
+- Choosing the intervention from the properties of the layout does no better than the best single one: -0.004 on DQN, +0.008 on VDN, -0.002 on QMIX.
+
+![Gain against each property](../../results/rq2-properties/effects.png)
+
+Tables: [`results/rq2-properties/`](../../results/rq2-properties). The short runs are being made with their new settings since 26 December 2026.
 
 ## See also
 
