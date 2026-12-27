@@ -23,7 +23,7 @@ The form is that of potential-based reward shaping ([Ng, Harada and Russell (199
 - A step away is charged $-c$.
 - A step into a dead end is charged $c(H - T)$, many times the pay of a good step: this is the helper that exits alone.
 
-The discount inside the term is 1, not the learner's, in [RQ1](../experiments/rq1-generalization.md) and on [level 6](../experiments/level-6.md). With the learner's discount a step that changes nothing is still paid a little, and on a long layout doing nothing for an episode paid more than the solution. The [short runs of RQ2](../experiments/rq2-short-runs.md) were made before this choice, with the learner's discount (0.99).
+The discount inside the term is 1, not the learner's, in [RQ1](../experiments/rq1-generalization.md), in the [short runs of RQ2](../experiments/rq2-short-runs.md) and on [level 6](../experiments/level-6.md). With the learner's discount a step that changes nothing is still paid a little, and on a long layout doing nothing for an episode paid more than the solution.
 
 **Strength used:** $c = 0.2$
 

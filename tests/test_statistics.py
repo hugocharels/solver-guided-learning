@@ -49,3 +49,15 @@ def test_the_verdict_follows_the_tested_difference():
     row = dict(p_holm=0.001, diff_iqm=0.2, diff_mean=-0.05)
     assert statistics.decide(row, margin=0.1) == "not separated"
     assert statistics.decide(dict(row, diff_mean=0.05), margin=0.1) == "better"
+
+
+def test_learners_together_permuted_within_each_learner():
+    """Three runs a side on two learners: 20 x 20 splits, two of them as far apart as the one given."""
+    a, b = {"x": [4, 5, 6], "y": [14, 15, 16]}, {"x": [1, 2, 3], "y": [11, 12, 13]}
+    assert abs(statistics.stratified_p(a, b) - 2 / 400) < 0.001
+    assert statistics.stratified_p(a, a) == 1.0
+    low = {l: [v + 0.01 * i for i in range(10)] for l, v in (("x", 0.2), ("y", 0.6))}
+    high = {l: [s + 0.3 for s in v] for l, v in low.items()}
+    late = high | {"y": high["y"][:9]}  # one seed is not finished
+    rows = statistics.pooled_family({"up": (high, low), "down": (low, high), "same": (low, low), "late": (late, low)}, 10, 0.1)
+    assert [r["verdict"] for r in rows.values()] == ["better", "worse", "not separated", "pending"]

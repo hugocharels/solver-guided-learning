@@ -13,7 +13,9 @@ In two ways.
 
 ## Answer
 
-No tested result. On the layouts of RQ1 (ten seeds, validation layouts, described and not tested):
+On the eight hand-written layouts, one trained on at a time (ten seeds, tested): demonstration replay, jump-start, $T^*$ shaping and the reverse curriculum are better than plain on 5 to 7 of the 8 layouts on each reward; the crossings potential, the step penalty and the cooperation bonus on 7, 4 and 3 layouts on joint exit only and on none on the environment reward; PBRS on none, and worse on hazard ([the short runs](../experiments/rq2-short-runs.md)).
+
+On the layouts of RQ1 (ten seeds, validation layouts, described and not tested):
 
 - Where an intervention gains depends little on the properties: 43 of 376 products of a method and a property have an interval that leaves 0, about 19 would by chance.
 - Only two leave 0 on the three learners: PBRS on the environment reward gains more where the way to the beam is long and where the delay is long.
@@ -21,7 +23,7 @@ No tested result. On the layouts of RQ1 (ten seeds, validation layouts, describe
 
 ![Gain against each property](../../results/rq2-properties/effects.png)
 
-Tables: [`results/rq2-properties/`](../../results/rq2-properties). The short runs are being made with their new settings since 26 December 2026.
+Tables: [`results/rq2-properties/`](../../results/rq2-properties). The short runs on 60 generated layouts are running since 27 December 2026.
 
 ## See also
 

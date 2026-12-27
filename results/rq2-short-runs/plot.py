@@ -8,15 +8,17 @@
 
 curves.csv.gz  one row per run and evaluation: layout, learner, method, reward, seed, step, joint (1 if the greedy
                policy solves the layout at that evaluation), exit_rate, death. Runs of 50,000 steps on one layout, an
-               evaluation every 1,000 steps. The seeds are not all finished: the titles say how many each learner has.
+               evaluation every 1,000 steps, DQN, VDN and QMIX, seeds 0 to 9.
+tests.csv      written by tests.py: each method against the plain learner on its reward, per layout.
 
+gain.png             the difference of tests.csv: the share of the run during which the layout is solved, method minus
+                     plain on the same reward, with the verdict of the test.
 solved-mean.png      the share of the seeds whose last evaluation is solved, mean of the learners.
 solved.png           the same for each learner.
 curves-mean.png      the share of the seeds that solve the layout at each evaluation, mean of the learners.
 curves-<learner>.png the same for each learner.
 
-In a mean of the learners each learner counts once. "demonstrations" is demonstration replay on DQN, VDN and QMIX and
-the imitation loss on IPPO and MAPPO: two different interventions, put in one row so that every learner has it.
+In a mean of the learners each learner counts once.
 """
 import sys
 from pathlib import Path
@@ -26,17 +28,17 @@ import pandas as pd
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent))
-from common import ENVIRONMENT, JOINT_ONLY, LEARNERS, colour, legend_below, save, steps_axis, trailing  # noqa: E402
+from common import ENVIRONMENT, JOINT_ONLY, colour, legend_below, save, steps_axis, trailing  # noqa: E402
 
+LEARNERS = ["DQN", "VDN", "QMIX"]
 LAYOUTS = ["reference", "temptation", "exposure", "detour", "hazard", "late help", "mutual dependence", "crossed exit"]
 BASELINES = ["plain", "plain, dead-end termination"]
 REWARD_TERMS = ["T* shaping", "crossings potential", "cooperation bonus", "step penalty", "PBRS"]
-OTHERS = ["jump-start", "reverse curriculum", "demonstrations"]
+OTHERS = ["jump-start", "reverse curriculum", "demonstration replay"]
 METHODS = [*BASELINES, *REWARD_TERMS, *OTHERS]
 REWARDS = [ENVIRONMENT, JOINT_ONLY]
 
 curves = pd.read_csv(HERE / "curves.csv.gz")
-curves["method"] = curves.method.replace({"demonstration replay": "demonstrations", "imitation loss": "demonstrations"})
 seeds = curves.groupby(["learner", "reward", "method"]).seed.nunique().groupby("learner").agg(["min", "max"])  # a learner's methods do not all have the same seeds
 SEEDS = "seeds: " + ", ".join(f"{l} {lo}" if lo == hi else f"{l} {lo} to {hi}" for l, (lo, hi) in seeds.loc[LEARNERS].iterrows())
 # the share of the seeds that solve the layout at each evaluation, per learner; then the mean of the learners
@@ -88,6 +90,24 @@ def curves_figure(solved: pd.Series, name: str, path: Path):
     fig.tight_layout(rect=(0, 0.08, 1, 1))
     save(fig, path)
 
+
+# gain.png
+tests = pd.read_csv(HERE / "tests.csv")
+fig, axes = plt.subplots(1, 2, figsize=(13, 4.6), sharey=True)
+for ax, reward in zip(axes, REWARDS):
+    of = tests[tests.reward == reward].set_index(["method", "layout"])
+    gain, verdict = (of[c].unstack().loc[METHODS[1:], LAYOUTS] for c in ("diff_mean", "verdict"))
+    image = ax.imshow(gain.values, cmap="RdBu", vmin=-0.8, vmax=0.8, aspect="auto")
+    for (i, j), v in pd.DataFrame(gain.values).stack().items():
+        separated = verdict.values[i, j] != "not separated"
+        ax.text(j, i, f"{v:+.2f}" + ("*" if separated else ""), ha="center", va="center", fontsize=8, fontweight="bold" if separated else "normal", color="white" if abs(v) > 0.5 else "black" if separated else "#777777")
+    plain = of.mean_b.groupby("layout").first()
+    ax.set_xticks(range(len(LAYOUTS)), [f"{l}\n(plain {plain[l]:.2f})" for l in LAYOUTS], rotation=40, ha="right", fontsize=8)
+    ax.set_yticks(range(len(METHODS) - 1), METHODS[1:], fontsize=9)
+    ax.set_title(reward, fontsize=10)
+fig.colorbar(image, ax=axes, fraction=0.025, pad=0.02)
+fig.suptitle("Share of the run during which the layout is solved: method minus plain on the same reward (* better or worse by the test)", fontsize=10)
+save(fig, HERE / "gain.png")
 
 # solved-mean.png
 fig, axes = plt.subplots(1, 3, figsize=(15, 5))

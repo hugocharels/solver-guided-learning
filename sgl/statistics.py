@@ -1,15 +1,17 @@
 """The statistical tests over seeds, and the rule for "better".
 
-Two tests, by how the runs of two methods relate:
+Three tests, by how the runs of two methods relate:
 
     family         the runs are not paired (experiments on one layout): an exact permutation test of the difference of
                    the means, over the seeds. A is better than B only if the Holm-adjusted p-value, within its family
                    of comparisons, is below 0.05 and the interquartile mean of A is above that of B by a margin.
+    pooled_family  the same with the learners together (the hand-written layouts of RQ2): the runs are pooled over the
+                   learners, and random permutations exchange labels within a learner only.
     paired_family  the runs are paired (RQ1: the two methods of a learner and a seed train on the same layouts): a
                    sign-flip test of the mean of the paired differences, the learners together. A is better than B only
                    if the Holm-adjusted p-value is below 0.05 and the mean difference is at least a margin.
 
-In both, "worse" is the same with the roles swapped, anything else is "not separated", and a comparison whose runs
+In all, "worse" is the same with the roles swapped, anything else is "not separated", and a comparison whose runs
 are not all finished is "pending": it counts in its family with p = 1, so that looking at results seed by seed never
 makes a test easier.
 """
@@ -74,13 +76,14 @@ def holm(pvalues: list[float]) -> list[float]:
     return adjusted
 
 
-def compare(a, b, seed: int = 0) -> dict:
-    """The numbers of one comparison of A with B (run scores, one per seed), before the correction of its family."""
+def compare(a, b, seed: int = 0, p: float | None = None) -> dict:
+    """The numbers of one comparison of A with B (run scores, one per seed), before the correction of its family.
+    `p`: the p-value when another test than `permutation_p` made it."""
     a, b = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
     prob, low, high = probability_of_improvement(a, b, seed)
     return dict(
         n_a=len(a), n_b=len(b), mean_a=float(a.mean()), mean_b=float(b.mean()), diff_mean=float(a.mean() - b.mean()),
-        diff_iqm=iqm(a) - iqm(b), prob=prob, prob_low=low, prob_high=high, p=permutation_p(a, b, seed),
+        diff_iqm=iqm(a) - iqm(b), prob=prob, prob_low=low, prob_high=high, p=permutation_p(a, b, seed) if p is None else p,
     )  # fmt: skip
 
 
@@ -103,6 +106,38 @@ def family(comparisons: dict, seeds: int, margin: float = MARGIN) -> dict:
             rows[name] = compare(a, b)
         else:
             rows[name] = dict(n_a=len(a), n_b=len(b), p=1.0)
+    for row, adjusted in zip(rows.values(), holm([r["p"] for r in rows.values()])):
+        row["p_holm"] = adjusted
+        row["verdict"] = decide(row, margin) if "prob" in row else "pending"
+    return rows
+
+
+def stratified_p(a: dict, b: dict, seed: int = 0, samples: int = 100_000) -> float:
+    """Two-sided p-value of the difference of the pooled means of A and B, each a dict learner -> run scores: the
+    labels are permuted within each learner only, so that a learner that scores more in general is no effect.
+    (1 + count) / (1 + samples), from random permutations."""
+    rng = np.random.default_rng(seed)
+    n_a, n_b = sum(map(len, a.values())), sum(map(len, b.values()))
+    difference, observed = np.zeros(samples), 0.0
+    for learner in a:
+        pooled, n = np.concatenate([a[learner], b[learner]]).astype(float), len(a[learner])
+        sums = pooled[np.argsort(rng.random((samples, len(pooled))), axis=1)[:, :n]].sum(1)
+        difference += sums / n_a - (pooled.sum() - sums) / n_b
+        observed += pooled[:n].sum() / n_a - pooled[n:].sum() / n_b
+    return (1 + int((np.abs(difference) >= abs(observed) - 1e-12).sum())) / (1 + samples)
+
+
+def pooled_family(comparisons: dict, seeds: int, margin: float = MARGIN) -> dict:
+    """`family` with the learners together (hand-written layouts of RQ2): name -> (A, B), each a dict learner -> run
+    scores. The scores are pooled over the learners, the test is `stratified_p`, the rule is the same. "pending" while
+    a learner has fewer than `seeds` runs on a side. The mean difference of each learner is reported, not tested."""
+    rows = {}
+    for name, (a, b) in comparisons.items():
+        if min(len(v) for side in (a, b) for v in side.values()) < seeds:
+            rows[name] = dict(p=1.0)
+            continue
+        rows[name] = compare(np.concatenate([a[l] for l in a]), np.concatenate([b[l] for l in a]), p=stratified_p(a, b))
+        rows[name] |= {f"{l}_diff": float(np.mean(a[l]) - np.mean(b[l])) for l in a}
     for row, adjusted in zip(rows.values(), holm([r["p"] for r in rows.values()])):
         row["p_holm"] = adjusted
         row["verdict"] = decide(row, margin) if "prob" in row else "pending"

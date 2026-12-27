@@ -18,7 +18,7 @@ The package `sgl` (`from sgl import solver, layouts`). It is added piece by piec
 | [`demonstrations.py`](demonstrations.py) | The solver's stream of episodes and the four data interventions: demonstration replay, the imitation loss, DQfD, imitation only. | [Demonstration replay](../docs/interventions/demonstration-replay.md) |
 | [`experiments.py`](experiments.py) | The experiments of the article: the runs each one is made of, the settings of the learners, and the command that runs them. | [Experiments](../docs/experiments/experiments.md), [tuning](../docs/setup/tuning.md) |
 | [`results.py`](results.py) | From the folders of the runs to the tables of `results/`: every evaluation of every run, the saved networks played on the validation or test layouts, and the tests of RQ1. | [Metrics](../docs/setup/metrics.md) |
-| [`statistics.py`](statistics.py) | The two statistical tests over seeds, the Holm correction, and the rule for "better". | [Statistics](../docs/setup/statistics.md) |
+| [`statistics.py`](statistics.py) | The three statistical tests over seeds, the Holm correction, and the rule for "better". | [Statistics](../docs/setup/statistics.md) |
 | [`properties.py`](properties.py) | Properties of a layout without training: from the solver (length of the solution, temptation, delay, ...) and from random play. | [The layouts](../docs/problem/layouts.md), [RQ2](../docs/questions/rq2-where.md) |
 | [`layouts.py`](layouts.py) | Reads the layout files, cuts the generated ones in training, validation and test, and can draw them again. | [The layouts](../docs/problem/layouts.md) |
 

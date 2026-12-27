@@ -34,15 +34,15 @@ Only when all seeds of both methods are finished, so that reading figures seed b
 
 ## What is tested so far
 
-[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests) and [RQ1](../experiments/rq1-generalization.md) on the validation layouts (10 seeds, 16 and 6 tests) and [RQ3](../questions/rq3-composition.md) (10 seeds, 1 test) on the same layouts, both to be made again on the test layouts. Everything else is an indication.
+[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests), the [short runs of RQ2](../experiments/rq2-short-runs.md) on the hand-written layouts (10 seeds, 144 tests), and [RQ1](../experiments/rq1-generalization.md) on the validation layouts (10 seeds, 16 and 6 tests) and [RQ3](../questions/rq3-composition.md) (10 seeds, 1 test) on the same layouts, both to be made again on the test layouts. Everything else is an indication.
 
 ## The test of the experiments on one layout
 
-The runs of two methods on one layout are not paired, so the dead-end study uses another test: an exact permutation test over the seeds on the share of the run during which the layout is solved, with Holm over the family. A method is "better" only if the corrected p-value is below 0.05 and its interquartile mean is higher by at least 0.1. The test of the [short runs of RQ2](../experiments/rq2-short-runs.md) is of this kind; its family is to be completed.
+The runs of two methods on one layout are not paired, so the dead-end study uses another test: an exact permutation test over the seeds on the share of the run during which the layout is solved, with Holm over the family. A method is "better" only if the corrected p-value is below 0.05 and its interquartile mean is higher by at least 0.1. The test of the [short runs of RQ2](../experiments/rq2-short-runs.md) is of this kind, with DQN, VDN and QMIX together: the 30 runs a side are pooled, 100,000 random permutations exchange labels within a learner only, and the family is 144 tests (nine methods, eight layouts, two rewards).
 
 ## Code
 
-[`sgl/statistics.py`](../../sgl/statistics.py). The tests of the dead-end study: [`results/dead-end-study/tests.py`](../../results/dead-end-study/tests.py). The tests of RQ1: `rq1_tests` in [`sgl/results.py`](../../sgl/results.py).
+[`sgl/statistics.py`](../../sgl/statistics.py). The tests of the dead-end study: [`results/dead-end-study/tests.py`](../../results/dead-end-study/tests.py); of the short runs: [`results/rq2-short-runs/tests.py`](../../results/rq2-short-runs/tests.py). The tests of RQ1: `rq1_tests` in [`sgl/results.py`](../../sgl/results.py).
 
 ## See also
 
