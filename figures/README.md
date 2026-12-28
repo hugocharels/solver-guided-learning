@@ -15,7 +15,7 @@ The pictures the article and the notes use that are not drawn from results. The 
 | `layout-example/` | The solver's solution of generated layout 151, step by step. | [`layout_properties.py`](layout_properties.py) |
 | `layout-properties.png`, `layout-properties.csv` | Properties of 600 generated layouts and of the hand-written ones (the random play there uses 300 episodes a layout). | [`layout_properties.py`](layout_properties.py), with [`sgl/properties.py`](../sgl/properties.py) |
 | `settings.json` | The learner settings of the runs shown in the article, for its appendix. | [`settings_table.py`](settings_table.py) |
-| `examples/` | Ten planned figures drawn from **invented values**, marked in red in the article. To be replaced by real figures. | `scripts/example_figures.py` of the earlier repository: not here |
+| `examples/` | Planned figures drawn from **invented values**, marked in red in the article. To be replaced by real figures. | `scripts/example_figures.py` of the earlier repository: not here |
 | `lle-annotated.png` | The elements of an LLE layout. | the documentation of LLE |
 | `lle-layout.png` | A layout of LLE, for the first page of the article. | the documentation of LLE |
 

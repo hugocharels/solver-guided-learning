@@ -17,7 +17,7 @@ Each method trained on one layout in a short run, to see how fast that layout is
 
 ## State
 
-The hand-written layouts are done: 4,800 runs, 10 seeds, 0 failed (27 December 2026). They replace the 9,972 runs made with the hand-set settings, which also had IPPO and MAPPO (in the git history). The 60 generated layouts are running.
+The hand-written layouts are done: 4,800 runs, 10 seeds, 0 failed (27 December 2026). They replace the 9,972 runs made with the hand-set settings, which also had IPPO and MAPPO (in the git history). The 60 generated layouts are done: 7,200 runs, two seeds, 0 failed (28 December 2026).
 
 ## Results
 
@@ -40,6 +40,30 @@ Each method against the plain learner on the same reward, on each layout, the th
 
 - The largest gains are on late help and crossed exit. On hazard only jump-start and the reverse curriculum are better, on the environment reward, and PBRS is worse on both rewards.
 - The crossings potential, the step penalty and the cooperation bonus are better than plain on joint exit only. Plain is weaker on that reward, but the three terms also solve more there in absolute value. The two rewards are not tested against each other.
+
+### The 60 generated layouts
+
+Described, not tested. Share of the run during which the layout is solved, on the environment reward, by length of the solver's shortest solution (mean of the layouts, of the three learners and of two seeds):
+
+| Method | 5 steps or fewer | 6 to 8 | 9 to 11 | 12 or more |
+| --- | --- | --- | --- | --- |
+| Plain | 0.48 | 0.21 | 0.09 | 0.03 |
+| Plain, dead-end termination | 0.51 | 0.39 | 0.14 | 0.03 |
+| $T^*$ shaping | 0.70 | 0.61 | 0.49 | 0.37 |
+| Crossings potential | 0.49 | 0.33 | 0.13 | 0.03 |
+| Cooperation bonus | 0.52 | 0.33 | 0.11 | 0.04 |
+| Step penalty | 0.49 | 0.30 | 0.11 | 0.03 |
+| PBRS | 0.49 | 0.35 | 0.18 | 0.03 |
+| Jump-start | 0.66 | 0.64 | 0.58 | 0.51 |
+| Reverse curriculum | 0.64 | 0.60 | 0.51 | 0.24 |
+| Demonstration replay | 0.74 | 0.67 | 0.62 | 0.54 |
+
+![Change of the gain with each property](../../results/rq2-generated-layouts/properties.png)
+
+- The length of the solution counts most. For $T^*$ shaping, jump-start, the reverse curriculum and demonstration replay, the gain over plain is larger where the solution is longer, on both rewards and on each of the three learners. The other methods fall with plain on long layouts.
+- The model is a linear one, the gain against the ranks of eight properties. 37 of 144 intervals leave 0, against 7 on average when the properties are dealt at random among the layouts (19 or more in 5% of the draws).
+- The effects of the other properties are smaller, and some come from plain: the gain is small where plain already solves the layout.
+- Choosing the method of a layout from its properties does no better than the best single method: 0.638 against 0.639 of the run solved.
 
 ## Code
 

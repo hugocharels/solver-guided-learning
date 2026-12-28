@@ -15,6 +15,7 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
 | [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv`, `summary.csv`, `tests.csv` | `plot.py`, `import_table.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz`, `tests.csv` | `tests.py`, `plot.py` | `gain.png`, `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
+| [`rq2-generated-layouts/`](rq2-generated-layouts) | [RQ2: the 60 generated layouts](../docs/experiments/rq2-short-runs.md#the-60-generated-layouts) | `speed.csv` (share of the run solved per learner, method, reward and layout, method names of the earlier repository), `layouts.csv` (the properties), `properties.csv` (the models), `length.csv` | `scripts/figures.py rq2gen` and `scripts/rq2_speed.py` of the earlier repository | `properties.png`, `speed.png` |
 
 ## Compute and draw again
 

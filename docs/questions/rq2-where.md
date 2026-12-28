@@ -23,7 +23,9 @@ On the layouts of RQ1 (ten seeds, validation layouts, described and not tested):
 
 ![Gain against each property](../../results/rq2-properties/effects.png)
 
-Tables: [`results/rq2-properties/`](../../results/rq2-properties). The short runs on 60 generated layouts are running since 27 December 2026.
+Tables: [`results/rq2-properties/`](../../results/rq2-properties).
+
+On 60 generated layouts, one trained on at a time (two seeds, described and not tested), the length of the solution counts most. $T^*$ shaping, jump-start, the reverse curriculum and demonstration replay still work on layouts with a long solution, and their gain over plain is larger there; the crossings potential, the cooperation bonus, the step penalty, PBRS and dead-end termination fall with plain. Choosing the method from the properties does no better than the best single one ([the short runs](../experiments/rq2-short-runs.md#the-60-generated-layouts)).
 
 ## See also
 
