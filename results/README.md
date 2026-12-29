@@ -10,10 +10,10 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | [`tuning/`](tuning) | [Tuning](../docs/setup/tuning.md) | `curves.csv`, `ranking.csv` | `rank.py` | |
 | [`short-run-settings/`](short-run-settings) | [Short-run settings check](../docs/setup/tuning.md#why-the-short-runs-have-their-own-settings) | `curves.csv`, `summary.csv` | `summary.py` | |
 | [`short-run-tuning/`](short-run-tuning) | [Tuning of the short runs](../docs/setup/tuning.md#tuning-of-the-short-runs) | `curves.csv.gz`, `ranking.csv` | `rank.py` | |
-| [`rq2-properties/`](rq2-properties) | [RQ2 on the layouts of RQ1](../docs/questions/rq2-where.md) | `per-layout.csv.gz` (each run of RQ1 on each validation layout, method names of the earlier repository), `models.csv` | `scripts/rq2_analysis.py` of the earlier repository | `effects.png` |
-| [`rq3/`](rq3) | [RQ3: composition](../docs/questions/rq3-composition.md) | `curves.csv`, `summary.csv`, `tests.csv` | `tests.py`, `plot.py` | `final.png` |
+| [`rq2-properties/`](rq2-properties) | [RQ2 on the layouts of RQ1](../docs/questions/rq2-where.md) | `per-layout.csv.gz` (each run of RQ1 on each validation layout, method names of the earlier repository), `per-layout-test.csv.gz` (RQ1 and RQ3, test layouts), `layout-properties-test.csv`, `models.csv`, `models-test.csv` | `scripts/rq2_analysis.py` of the earlier repository, `gain.py` | `effects.png` (test layouts), `gain.png` |
+| [`rq3/`](rq3) | [RQ3: composition](../docs/questions/rq3-composition.md) | `curves.csv`, `final-test.csv`, `summary.csv`, `tests.csv`, `start-values.csv` | `tests.py`, `plot.py`, `import_layout.py` | `final.png`, `per-layout.png` |
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
-| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv`, `summary.csv`, `tests.csv` | `plot.py`, `import_table.py` | `final.png`, `curves.png`, `fit-vs-generalization.png` |
+| [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv`, `final-test.csv`, `outcomes.csv`, `summary.csv`, `measures.csv`, `baseline.csv`, `tests.csv` | `plot.py`, `measures.py`, `baseline.py`, `import_table.py`, `import_test.py` | `final.png`, `curves.png`, `fit-vs-generalization.png`, `equal-fit.png`, `fit-path.png`, `outcomes.png` |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz`, `tests.csv` | `tests.py`, `plot.py` | `gain.png`, `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
 | [`rq2-generated-layouts/`](rq2-generated-layouts) | [RQ2: the 60 generated layouts](../docs/experiments/rq2-short-runs.md#the-60-generated-layouts) | `speed.csv` (share of the run solved per learner, method, reward and layout, method names of the earlier repository), `layouts.csv` (the properties), `properties.csv` (the models), `length.csv` | `scripts/figures.py rq2gen` and `scripts/rq2_speed.py` of the earlier repository | `properties.png`, `speed.png` |
 
@@ -25,6 +25,7 @@ From the root of the repository, with [uv](https://docs.astral.sh/uv/) (each scr
 uv run results/dead-end-study/plot.py
 uv run results/level-6/plot.py
 uv run results/rq1/plot.py
+uv run results/rq1/baseline.py
 uv run python results/rq2-short-runs/tests.py
 uv run results/rq2-short-runs/plot.py
 uv run python results/dead-end-study/tests.py

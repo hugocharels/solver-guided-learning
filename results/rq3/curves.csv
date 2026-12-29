@@ -1919,3 +1919,2403 @@ VDN,reverse curriculum + demonstration replay,environment reward,2,1850000,0.0,0
 VDN,reverse curriculum + demonstration replay,environment reward,2,1900000,0.0,0.042,0.208,0.0
 VDN,reverse curriculum + demonstration replay,environment reward,2,1950000,0.0,0.08,0.242,0.0
 VDN,reverse curriculum + demonstration replay,environment reward,2,2000000,0.0,0.047,0.162,0.0
+DQN,one intervention per layout,by layout,0,50000,0.0,0.014,0.034,0.0
+DQN,one intervention per layout,by layout,0,100000,0.0,0.279,0.01,0.0
+DQN,one intervention per layout,by layout,0,150000,0.0,0.249,0.012,0.002
+DQN,one intervention per layout,by layout,0,200000,0.004,0.196,0.072,0.008
+DQN,one intervention per layout,by layout,0,250000,0.0,0.073,0.104,0.0
+DQN,one intervention per layout,by layout,0,300000,0.014,0.154,0.034,0.03
+DQN,one intervention per layout,by layout,0,350000,0.024,0.139,0.058,0.036
+DQN,one intervention per layout,by layout,0,400000,0.066,0.197,0.094,0.088
+DQN,one intervention per layout,by layout,0,450000,0.152,0.315,0.094,0.172
+DQN,one intervention per layout,by layout,0,500000,0.274,0.404,0.106,0.384
+DQN,one intervention per layout,by layout,0,550000,0.308,0.435,0.138,0.442
+DQN,one intervention per layout,by layout,0,600000,0.318,0.446,0.154,0.496
+DQN,one intervention per layout,by layout,0,650000,0.352,0.488,0.182,0.558
+DQN,one intervention per layout,by layout,0,700000,0.362,0.498,0.19,0.596
+DQN,one intervention per layout,by layout,0,750000,0.364,0.518,0.16,0.638
+DQN,one intervention per layout,by layout,0,800000,0.412,0.55,0.168,0.692
+DQN,one intervention per layout,by layout,0,850000,0.412,0.538,0.164,0.694
+DQN,one intervention per layout,by layout,0,900000,0.372,0.511,0.194,0.744
+DQN,one intervention per layout,by layout,0,950000,0.4,0.542,0.144,0.758
+DQN,one intervention per layout,by layout,0,1000000,0.396,0.546,0.144,0.788
+DQN,one intervention per layout,by layout,0,1050000,0.374,0.525,0.146,0.794
+DQN,one intervention per layout,by layout,0,1100000,0.402,0.527,0.16,0.83
+DQN,one intervention per layout,by layout,0,1150000,0.384,0.511,0.134,0.806
+DQN,one intervention per layout,by layout,0,1200000,0.414,0.538,0.146,0.856
+DQN,one intervention per layout,by layout,0,1250000,0.392,0.512,0.15,0.844
+DQN,one intervention per layout,by layout,0,1300000,0.424,0.544,0.136,0.854
+DQN,one intervention per layout,by layout,0,1350000,0.42,0.546,0.138,0.844
+DQN,one intervention per layout,by layout,0,1400000,0.44,0.56,0.164,0.854
+DQN,one intervention per layout,by layout,0,1450000,0.428,0.537,0.146,0.874
+DQN,one intervention per layout,by layout,0,1500000,0.428,0.549,0.172,0.852
+DQN,one intervention per layout,by layout,0,1550000,0.4,0.525,0.132,0.848
+DQN,one intervention per layout,by layout,0,1600000,0.424,0.551,0.116,0.864
+DQN,one intervention per layout,by layout,0,1650000,0.42,0.542,0.128,0.866
+DQN,one intervention per layout,by layout,0,1700000,0.442,0.561,0.138,0.838
+DQN,one intervention per layout,by layout,0,1750000,0.428,0.556,0.144,0.848
+DQN,one intervention per layout,by layout,0,1800000,0.44,0.564,0.128,0.866
+DQN,one intervention per layout,by layout,0,1850000,0.41,0.536,0.146,0.858
+DQN,one intervention per layout,by layout,0,1900000,0.446,0.564,0.136,0.882
+DQN,one intervention per layout,by layout,0,1950000,0.482,0.598,0.152,0.88
+DQN,one intervention per layout,by layout,0,2000000,0.442,0.564,0.166,0.866
+DQN,one intervention per layout,by layout,1,50000,0.0,0.007,0.05,0.0
+DQN,one intervention per layout,by layout,1,100000,0.0,0.223,0.006,0.006
+DQN,one intervention per layout,by layout,1,150000,0.0,0.071,0.04,0.002
+DQN,one intervention per layout,by layout,1,200000,0.0,0.005,0.028,0.0
+DQN,one intervention per layout,by layout,1,250000,0.0,0.004,0.022,0.0
+DQN,one intervention per layout,by layout,1,300000,0.0,0.015,0.016,0.0
+DQN,one intervention per layout,by layout,1,350000,0.0,0.079,0.052,0.0
+DQN,one intervention per layout,by layout,1,400000,0.0,0.125,0.11,0.0
+DQN,one intervention per layout,by layout,1,450000,0.0,0.15,0.164,0.0
+DQN,one intervention per layout,by layout,1,500000,0.0,0.164,0.196,0.0
+DQN,one intervention per layout,by layout,1,550000,0.0,0.199,0.234,0.002
+DQN,one intervention per layout,by layout,1,600000,0.004,0.217,0.198,0.002
+DQN,one intervention per layout,by layout,1,650000,0.012,0.232,0.128,0.016
+DQN,one intervention per layout,by layout,1,700000,0.006,0.187,0.11,0.01
+DQN,one intervention per layout,by layout,1,750000,0.014,0.202,0.134,0.022
+DQN,one intervention per layout,by layout,1,800000,0.016,0.244,0.154,0.038
+DQN,one intervention per layout,by layout,1,850000,0.024,0.207,0.204,0.052
+DQN,one intervention per layout,by layout,1,900000,0.04,0.262,0.152,0.094
+DQN,one intervention per layout,by layout,1,950000,0.048,0.22,0.156,0.098
+DQN,one intervention per layout,by layout,1,1000000,0.032,0.175,0.144,0.1
+DQN,one intervention per layout,by layout,1,1050000,0.052,0.244,0.236,0.152
+DQN,one intervention per layout,by layout,1,1100000,0.058,0.245,0.18,0.196
+DQN,one intervention per layout,by layout,1,1150000,0.066,0.267,0.216,0.198
+DQN,one intervention per layout,by layout,1,1200000,0.08,0.273,0.288,0.206
+DQN,one intervention per layout,by layout,1,1250000,0.088,0.262,0.274,0.226
+DQN,one intervention per layout,by layout,1,1300000,0.096,0.283,0.268,0.232
+DQN,one intervention per layout,by layout,1,1350000,0.094,0.294,0.286,0.26
+DQN,one intervention per layout,by layout,1,1400000,0.096,0.292,0.226,0.256
+DQN,one intervention per layout,by layout,1,1450000,0.098,0.297,0.242,0.282
+DQN,one intervention per layout,by layout,1,1500000,0.128,0.34,0.214,0.29
+DQN,one intervention per layout,by layout,1,1550000,0.132,0.324,0.216,0.316
+DQN,one intervention per layout,by layout,1,1600000,0.096,0.307,0.236,0.334
+DQN,one intervention per layout,by layout,1,1650000,0.102,0.31,0.272,0.368
+DQN,one intervention per layout,by layout,1,1700000,0.112,0.319,0.236,0.344
+DQN,one intervention per layout,by layout,1,1750000,0.112,0.308,0.272,0.392
+DQN,one intervention per layout,by layout,1,1800000,0.126,0.325,0.252,0.426
+DQN,one intervention per layout,by layout,1,1850000,0.124,0.32,0.254,0.422
+DQN,one intervention per layout,by layout,1,1900000,0.158,0.336,0.268,0.454
+DQN,one intervention per layout,by layout,1,1950000,0.144,0.333,0.278,0.45
+DQN,one intervention per layout,by layout,1,2000000,0.132,0.332,0.26,0.458
+DQN,one intervention per layout,by layout,2,50000,0.0,0.086,0.01,0.0
+DQN,one intervention per layout,by layout,2,100000,0.0,0.245,0.006,0.002
+DQN,one intervention per layout,by layout,2,150000,0.004,0.224,0.01,0.002
+DQN,one intervention per layout,by layout,2,200000,0.0,0.187,0.036,0.004
+DQN,one intervention per layout,by layout,2,250000,0.0,0.151,0.042,0.004
+DQN,one intervention per layout,by layout,2,300000,0.024,0.233,0.148,0.044
+DQN,one intervention per layout,by layout,2,350000,0.052,0.207,0.136,0.072
+DQN,one intervention per layout,by layout,2,400000,0.148,0.29,0.174,0.254
+DQN,one intervention per layout,by layout,2,450000,0.198,0.312,0.178,0.296
+DQN,one intervention per layout,by layout,2,500000,0.252,0.405,0.176,0.424
+DQN,one intervention per layout,by layout,2,550000,0.268,0.398,0.156,0.45
+DQN,one intervention per layout,by layout,2,600000,0.306,0.452,0.202,0.52
+DQN,one intervention per layout,by layout,2,650000,0.298,0.471,0.206,0.616
+DQN,one intervention per layout,by layout,2,700000,0.308,0.49,0.24,0.638
+DQN,one intervention per layout,by layout,2,750000,0.334,0.493,0.214,0.678
+DQN,one intervention per layout,by layout,2,800000,0.384,0.542,0.182,0.718
+DQN,one intervention per layout,by layout,2,850000,0.328,0.5,0.174,0.7
+DQN,one intervention per layout,by layout,2,900000,0.396,0.542,0.17,0.76
+DQN,one intervention per layout,by layout,2,950000,0.338,0.508,0.146,0.764
+DQN,one intervention per layout,by layout,2,1000000,0.298,0.452,0.15,0.724
+DQN,one intervention per layout,by layout,2,1050000,0.398,0.542,0.2,0.814
+DQN,one intervention per layout,by layout,2,1100000,0.406,0.557,0.178,0.83
+DQN,one intervention per layout,by layout,2,1150000,0.402,0.563,0.196,0.83
+DQN,one intervention per layout,by layout,2,1200000,0.368,0.519,0.182,0.784
+DQN,one intervention per layout,by layout,2,1250000,0.41,0.552,0.2,0.848
+DQN,one intervention per layout,by layout,2,1300000,0.392,0.545,0.194,0.868
+DQN,one intervention per layout,by layout,2,1350000,0.412,0.548,0.164,0.86
+DQN,one intervention per layout,by layout,2,1400000,0.43,0.56,0.166,0.84
+DQN,one intervention per layout,by layout,2,1450000,0.422,0.561,0.18,0.854
+DQN,one intervention per layout,by layout,2,1500000,0.4,0.552,0.212,0.852
+DQN,one intervention per layout,by layout,2,1550000,0.46,0.589,0.134,0.858
+DQN,one intervention per layout,by layout,2,1600000,0.446,0.585,0.16,0.862
+DQN,one intervention per layout,by layout,2,1650000,0.42,0.559,0.16,0.858
+DQN,one intervention per layout,by layout,2,1700000,0.376,0.541,0.144,0.834
+DQN,one intervention per layout,by layout,2,1750000,0.402,0.558,0.172,0.874
+DQN,one intervention per layout,by layout,2,1800000,0.42,0.556,0.17,0.88
+DQN,one intervention per layout,by layout,2,1850000,0.396,0.53,0.142,0.81
+DQN,one intervention per layout,by layout,2,1900000,0.396,0.536,0.182,0.82
+DQN,one intervention per layout,by layout,2,1950000,0.454,0.593,0.162,0.904
+DQN,one intervention per layout,by layout,2,2000000,0.434,0.571,0.156,0.906
+DQN,one intervention per layout,by layout,3,50000,0.0,0.002,0.046,0.0
+DQN,one intervention per layout,by layout,3,100000,0.0,0.231,0.01,0.0
+DQN,one intervention per layout,by layout,3,150000,0.0,0.238,0.014,0.0
+DQN,one intervention per layout,by layout,3,200000,0.0,0.019,0.018,0.0
+DQN,one intervention per layout,by layout,3,250000,0.0,0.012,0.02,0.0
+DQN,one intervention per layout,by layout,3,300000,0.0,0.017,0.016,0.0
+DQN,one intervention per layout,by layout,3,350000,0.0,0.0,0.022,0.0
+DQN,one intervention per layout,by layout,3,400000,0.0,0.039,0.028,0.0
+DQN,one intervention per layout,by layout,3,450000,0.0,0.029,0.024,0.0
+DQN,one intervention per layout,by layout,3,500000,0.0,0.041,0.028,0.0
+DQN,one intervention per layout,by layout,3,550000,0.0,0.061,0.026,0.0
+DQN,one intervention per layout,by layout,3,600000,0.0,0.146,0.128,0.0
+DQN,one intervention per layout,by layout,3,650000,0.002,0.182,0.162,0.012
+DQN,one intervention per layout,by layout,3,700000,0.0,0.178,0.092,0.002
+DQN,one intervention per layout,by layout,3,750000,0.002,0.199,0.068,0.002
+DQN,one intervention per layout,by layout,3,800000,0.0,0.188,0.018,0.0
+DQN,one intervention per layout,by layout,3,850000,0.0,0.219,0.04,0.004
+DQN,one intervention per layout,by layout,3,900000,0.002,0.217,0.072,0.002
+DQN,one intervention per layout,by layout,3,950000,0.0,0.169,0.038,0.0
+DQN,one intervention per layout,by layout,3,1000000,0.0,0.286,0.116,0.01
+DQN,one intervention per layout,by layout,3,1050000,0.004,0.24,0.158,0.008
+DQN,one intervention per layout,by layout,3,1100000,0.002,0.208,0.08,0.016
+DQN,one intervention per layout,by layout,3,1150000,0.006,0.235,0.146,0.016
+DQN,one intervention per layout,by layout,3,1200000,0.006,0.232,0.148,0.02
+DQN,one intervention per layout,by layout,3,1250000,0.008,0.221,0.154,0.028
+DQN,one intervention per layout,by layout,3,1300000,0.002,0.207,0.166,0.016
+DQN,one intervention per layout,by layout,3,1350000,0.008,0.242,0.196,0.026
+DQN,one intervention per layout,by layout,3,1400000,0.016,0.202,0.224,0.02
+DQN,one intervention per layout,by layout,3,1450000,0.006,0.221,0.262,0.028
+DQN,one intervention per layout,by layout,3,1500000,0.004,0.235,0.244,0.024
+DQN,one intervention per layout,by layout,3,1550000,0.004,0.213,0.202,0.022
+DQN,one intervention per layout,by layout,3,1600000,0.006,0.233,0.272,0.04
+DQN,one intervention per layout,by layout,3,1650000,0.006,0.208,0.204,0.038
+DQN,one intervention per layout,by layout,3,1700000,0.002,0.237,0.28,0.038
+DQN,one intervention per layout,by layout,3,1750000,0.012,0.217,0.272,0.044
+DQN,one intervention per layout,by layout,3,1800000,0.006,0.227,0.29,0.056
+DQN,one intervention per layout,by layout,3,1850000,0.008,0.236,0.304,0.052
+DQN,one intervention per layout,by layout,3,1900000,0.012,0.238,0.286,0.044
+DQN,one intervention per layout,by layout,3,1950000,0.012,0.236,0.308,0.054
+DQN,one intervention per layout,by layout,3,2000000,0.006,0.235,0.294,0.064
+DQN,one intervention per layout,by layout,4,50000,0.0,0.012,0.042,0.0
+DQN,one intervention per layout,by layout,4,100000,0.0,0.127,0.016,0.002
+DQN,one intervention per layout,by layout,4,150000,0.012,0.12,0.066,0.0
+DQN,one intervention per layout,by layout,4,200000,0.016,0.115,0.08,0.022
+DQN,one intervention per layout,by layout,4,250000,0.022,0.096,0.114,0.024
+DQN,one intervention per layout,by layout,4,300000,0.08,0.179,0.164,0.104
+DQN,one intervention per layout,by layout,4,350000,0.158,0.275,0.13,0.19
+DQN,one intervention per layout,by layout,4,400000,0.208,0.353,0.136,0.286
+DQN,one intervention per layout,by layout,4,450000,0.338,0.478,0.116,0.388
+DQN,one intervention per layout,by layout,4,500000,0.318,0.466,0.12,0.494
+DQN,one intervention per layout,by layout,4,550000,0.328,0.472,0.174,0.542
+DQN,one intervention per layout,by layout,4,600000,0.38,0.51,0.202,0.602
+DQN,one intervention per layout,by layout,4,650000,0.35,0.487,0.224,0.636
+DQN,one intervention per layout,by layout,4,700000,0.41,0.533,0.172,0.724
+DQN,one intervention per layout,by layout,4,750000,0.39,0.514,0.18,0.688
+DQN,one intervention per layout,by layout,4,800000,0.38,0.491,0.172,0.768
+DQN,one intervention per layout,by layout,4,850000,0.388,0.519,0.162,0.784
+DQN,one intervention per layout,by layout,4,900000,0.448,0.567,0.146,0.824
+DQN,one intervention per layout,by layout,4,950000,0.406,0.56,0.17,0.798
+DQN,one intervention per layout,by layout,4,1000000,0.444,0.581,0.162,0.862
+DQN,one intervention per layout,by layout,4,1050000,0.428,0.551,0.146,0.828
+DQN,one intervention per layout,by layout,4,1100000,0.366,0.508,0.206,0.832
+DQN,one intervention per layout,by layout,4,1150000,0.426,0.568,0.138,0.872
+DQN,one intervention per layout,by layout,4,1200000,0.444,0.569,0.13,0.86
+DQN,one intervention per layout,by layout,4,1250000,0.398,0.538,0.166,0.862
+DQN,one intervention per layout,by layout,4,1300000,0.428,0.554,0.152,0.872
+DQN,one intervention per layout,by layout,4,1350000,0.412,0.555,0.144,0.882
+DQN,one intervention per layout,by layout,4,1400000,0.438,0.568,0.15,0.882
+DQN,one intervention per layout,by layout,4,1450000,0.456,0.588,0.13,0.896
+DQN,one intervention per layout,by layout,4,1500000,0.368,0.529,0.126,0.8
+DQN,one intervention per layout,by layout,4,1550000,0.454,0.572,0.196,0.888
+DQN,one intervention per layout,by layout,4,1600000,0.418,0.558,0.168,0.848
+DQN,one intervention per layout,by layout,4,1650000,0.44,0.571,0.17,0.874
+DQN,one intervention per layout,by layout,4,1700000,0.48,0.6,0.122,0.876
+DQN,one intervention per layout,by layout,4,1750000,0.44,0.578,0.138,0.886
+DQN,one intervention per layout,by layout,4,1800000,0.454,0.581,0.154,0.85
+DQN,one intervention per layout,by layout,4,1850000,0.414,0.55,0.128,0.826
+DQN,one intervention per layout,by layout,4,1900000,0.42,0.562,0.14,0.864
+DQN,one intervention per layout,by layout,4,1950000,0.456,0.59,0.13,0.892
+DQN,one intervention per layout,by layout,4,2000000,0.448,0.581,0.122,0.854
+DQN,one intervention per layout,by layout,5,50000,0.0,0.059,0.018,0.002
+DQN,one intervention per layout,by layout,5,100000,0.0,0.31,0.022,0.002
+DQN,one intervention per layout,by layout,5,150000,0.002,0.261,0.076,0.006
+DQN,one intervention per layout,by layout,5,200000,0.0,0.215,0.064,0.0
+DQN,one intervention per layout,by layout,5,250000,0.004,0.117,0.078,0.004
+DQN,one intervention per layout,by layout,5,300000,0.0,0.061,0.024,0.0
+DQN,one intervention per layout,by layout,5,350000,0.0,0.077,0.024,0.0
+DQN,one intervention per layout,by layout,5,400000,0.0,0.097,0.032,0.0
+DQN,one intervention per layout,by layout,5,450000,0.002,0.131,0.164,0.0
+DQN,one intervention per layout,by layout,5,500000,0.0,0.146,0.172,0.0
+DQN,one intervention per layout,by layout,5,550000,0.0,0.133,0.11,0.002
+DQN,one intervention per layout,by layout,5,600000,0.002,0.179,0.286,0.002
+DQN,one intervention per layout,by layout,5,650000,0.002,0.191,0.176,0.0
+DQN,one intervention per layout,by layout,5,700000,0.0,0.242,0.2,0.0
+DQN,one intervention per layout,by layout,5,750000,0.0,0.221,0.084,0.0
+DQN,one intervention per layout,by layout,5,800000,0.002,0.257,0.17,0.0
+DQN,one intervention per layout,by layout,5,850000,0.0,0.262,0.092,0.0
+DQN,one intervention per layout,by layout,5,900000,0.002,0.27,0.048,0.002
+DQN,one intervention per layout,by layout,5,950000,0.0,0.301,0.046,0.0
+DQN,one intervention per layout,by layout,5,1000000,0.0,0.235,0.102,0.0
+DQN,one intervention per layout,by layout,5,1050000,0.002,0.272,0.1,0.0
+DQN,one intervention per layout,by layout,5,1100000,0.002,0.27,0.086,0.0
+DQN,one intervention per layout,by layout,5,1150000,0.0,0.246,0.072,0.0
+DQN,one intervention per layout,by layout,5,1200000,0.002,0.249,0.118,0.004
+DQN,one intervention per layout,by layout,5,1250000,0.0,0.224,0.062,0.0
+DQN,one intervention per layout,by layout,5,1300000,0.0,0.231,0.074,0.004
+DQN,one intervention per layout,by layout,5,1350000,0.002,0.228,0.088,0.004
+DQN,one intervention per layout,by layout,5,1400000,0.0,0.268,0.136,0.006
+DQN,one intervention per layout,by layout,5,1450000,0.004,0.264,0.114,0.006
+DQN,one intervention per layout,by layout,5,1500000,0.0,0.264,0.164,0.008
+DQN,one intervention per layout,by layout,5,1550000,0.002,0.245,0.124,0.004
+DQN,one intervention per layout,by layout,5,1600000,0.0,0.215,0.118,0.002
+DQN,one intervention per layout,by layout,5,1650000,0.006,0.25,0.116,0.002
+DQN,one intervention per layout,by layout,5,1700000,0.01,0.258,0.138,0.01
+DQN,one intervention per layout,by layout,5,1750000,0.006,0.245,0.138,0.016
+DQN,one intervention per layout,by layout,5,1800000,0.002,0.252,0.148,0.012
+DQN,one intervention per layout,by layout,5,1850000,0.002,0.239,0.148,0.02
+DQN,one intervention per layout,by layout,5,1900000,0.0,0.246,0.166,0.024
+DQN,one intervention per layout,by layout,5,1950000,0.006,0.233,0.158,0.028
+DQN,one intervention per layout,by layout,5,2000000,0.006,0.24,0.194,0.028
+DQN,one intervention per layout,by layout,6,50000,0.0,0.055,0.034,0.0
+DQN,one intervention per layout,by layout,6,100000,0.0,0.143,0.034,0.004
+DQN,one intervention per layout,by layout,6,150000,0.0,0.136,0.048,0.002
+DQN,one intervention per layout,by layout,6,200000,0.004,0.1,0.042,0.004
+DQN,one intervention per layout,by layout,6,250000,0.012,0.079,0.052,0.008
+DQN,one intervention per layout,by layout,6,300000,0.042,0.161,0.122,0.07
+DQN,one intervention per layout,by layout,6,350000,0.042,0.148,0.07,0.094
+DQN,one intervention per layout,by layout,6,400000,0.166,0.298,0.124,0.202
+DQN,one intervention per layout,by layout,6,450000,0.222,0.343,0.13,0.32
+DQN,one intervention per layout,by layout,6,500000,0.268,0.413,0.12,0.438
+DQN,one intervention per layout,by layout,6,550000,0.308,0.453,0.172,0.468
+DQN,one intervention per layout,by layout,6,600000,0.266,0.411,0.186,0.478
+DQN,one intervention per layout,by layout,6,650000,0.338,0.497,0.2,0.612
+DQN,one intervention per layout,by layout,6,700000,0.368,0.51,0.21,0.644
+DQN,one intervention per layout,by layout,6,750000,0.342,0.5,0.116,0.67
+DQN,one intervention per layout,by layout,6,800000,0.366,0.509,0.172,0.7
+DQN,one intervention per layout,by layout,6,850000,0.36,0.498,0.142,0.726
+DQN,one intervention per layout,by layout,6,900000,0.412,0.551,0.168,0.816
+DQN,one intervention per layout,by layout,6,950000,0.438,0.569,0.144,0.824
+DQN,one intervention per layout,by layout,6,1000000,0.358,0.522,0.172,0.824
+DQN,one intervention per layout,by layout,6,1050000,0.38,0.535,0.176,0.814
+DQN,one intervention per layout,by layout,6,1100000,0.38,0.547,0.15,0.828
+DQN,one intervention per layout,by layout,6,1150000,0.372,0.533,0.196,0.854
+DQN,one intervention per layout,by layout,6,1200000,0.374,0.529,0.14,0.826
+DQN,one intervention per layout,by layout,6,1250000,0.38,0.532,0.168,0.866
+DQN,one intervention per layout,by layout,6,1300000,0.41,0.568,0.162,0.876
+DQN,one intervention per layout,by layout,6,1350000,0.422,0.556,0.152,0.88
+DQN,one intervention per layout,by layout,6,1400000,0.45,0.595,0.152,0.894
+DQN,one intervention per layout,by layout,6,1450000,0.388,0.528,0.154,0.856
+DQN,one intervention per layout,by layout,6,1500000,0.408,0.547,0.172,0.844
+DQN,one intervention per layout,by layout,6,1550000,0.394,0.533,0.162,0.842
+DQN,one intervention per layout,by layout,6,1600000,0.388,0.519,0.194,0.882
+DQN,one intervention per layout,by layout,6,1650000,0.42,0.549,0.186,0.878
+DQN,one intervention per layout,by layout,6,1700000,0.416,0.548,0.164,0.908
+DQN,one intervention per layout,by layout,6,1750000,0.404,0.547,0.182,0.844
+DQN,one intervention per layout,by layout,6,1800000,0.424,0.554,0.174,0.838
+DQN,one intervention per layout,by layout,6,1850000,0.436,0.572,0.14,0.9
+DQN,one intervention per layout,by layout,6,1900000,0.442,0.583,0.19,0.91
+DQN,one intervention per layout,by layout,6,1950000,0.426,0.566,0.132,0.848
+DQN,one intervention per layout,by layout,6,2000000,0.448,0.567,0.148,0.89
+DQN,one intervention per layout,by layout,7,50000,0.0,0.0,0.052,0.0
+DQN,one intervention per layout,by layout,7,100000,0.0,0.093,0.036,0.0
+DQN,one intervention per layout,by layout,7,150000,0.004,0.264,0.06,0.004
+DQN,one intervention per layout,by layout,7,200000,0.016,0.199,0.094,0.03
+DQN,one intervention per layout,by layout,7,250000,0.036,0.155,0.1,0.04
+DQN,one intervention per layout,by layout,7,300000,0.024,0.145,0.086,0.044
+DQN,one intervention per layout,by layout,7,350000,0.038,0.152,0.126,0.05
+DQN,one intervention per layout,by layout,7,400000,0.124,0.278,0.156,0.15
+DQN,one intervention per layout,by layout,7,450000,0.244,0.336,0.178,0.278
+DQN,one intervention per layout,by layout,7,500000,0.342,0.439,0.158,0.41
+DQN,one intervention per layout,by layout,7,550000,0.362,0.463,0.188,0.484
+DQN,one intervention per layout,by layout,7,600000,0.352,0.469,0.218,0.574
+DQN,one intervention per layout,by layout,7,650000,0.358,0.478,0.218,0.592
+DQN,one intervention per layout,by layout,7,700000,0.37,0.491,0.218,0.602
+DQN,one intervention per layout,by layout,7,750000,0.38,0.504,0.212,0.632
+DQN,one intervention per layout,by layout,7,800000,0.356,0.494,0.2,0.708
+DQN,one intervention per layout,by layout,7,850000,0.378,0.492,0.222,0.738
+DQN,one intervention per layout,by layout,7,900000,0.384,0.515,0.212,0.762
+DQN,one intervention per layout,by layout,7,950000,0.398,0.522,0.204,0.776
+DQN,one intervention per layout,by layout,7,1000000,0.416,0.537,0.142,0.788
+DQN,one intervention per layout,by layout,7,1050000,0.336,0.473,0.202,0.788
+DQN,one intervention per layout,by layout,7,1100000,0.41,0.543,0.152,0.802
+DQN,one intervention per layout,by layout,7,1150000,0.406,0.539,0.186,0.844
+DQN,one intervention per layout,by layout,7,1200000,0.398,0.515,0.198,0.86
+DQN,one intervention per layout,by layout,7,1250000,0.426,0.541,0.188,0.852
+DQN,one intervention per layout,by layout,7,1300000,0.42,0.539,0.156,0.86
+DQN,one intervention per layout,by layout,7,1350000,0.384,0.512,0.168,0.808
+DQN,one intervention per layout,by layout,7,1400000,0.44,0.552,0.136,0.852
+DQN,one intervention per layout,by layout,7,1450000,0.386,0.515,0.174,0.852
+DQN,one intervention per layout,by layout,7,1500000,0.42,0.527,0.162,0.84
+DQN,one intervention per layout,by layout,7,1550000,0.432,0.536,0.15,0.856
+DQN,one intervention per layout,by layout,7,1600000,0.404,0.52,0.15,0.858
+DQN,one intervention per layout,by layout,7,1650000,0.43,0.551,0.19,0.874
+DQN,one intervention per layout,by layout,7,1700000,0.454,0.575,0.134,0.858
+DQN,one intervention per layout,by layout,7,1750000,0.422,0.551,0.202,0.872
+DQN,one intervention per layout,by layout,7,1800000,0.416,0.56,0.146,0.86
+DQN,one intervention per layout,by layout,7,1850000,0.468,0.58,0.142,0.872
+DQN,one intervention per layout,by layout,7,1900000,0.448,0.561,0.142,0.876
+DQN,one intervention per layout,by layout,7,1950000,0.424,0.55,0.148,0.86
+DQN,one intervention per layout,by layout,7,2000000,0.454,0.569,0.172,0.898
+DQN,one intervention per layout,by layout,8,50000,0.0,0.003,0.034,0.0
+DQN,one intervention per layout,by layout,8,100000,0.0,0.167,0.06,0.002
+DQN,one intervention per layout,by layout,8,150000,0.006,0.314,0.072,0.002
+DQN,one intervention per layout,by layout,8,200000,0.004,0.266,0.034,0.006
+DQN,one intervention per layout,by layout,8,250000,0.012,0.175,0.04,0.008
+DQN,one intervention per layout,by layout,8,300000,0.022,0.177,0.072,0.024
+DQN,one intervention per layout,by layout,8,350000,0.036,0.185,0.096,0.05
+DQN,one intervention per layout,by layout,8,400000,0.188,0.335,0.068,0.23
+DQN,one intervention per layout,by layout,8,450000,0.292,0.437,0.082,0.374
+DQN,one intervention per layout,by layout,8,500000,0.398,0.529,0.082,0.478
+DQN,one intervention per layout,by layout,8,550000,0.348,0.462,0.106,0.546
+DQN,one intervention per layout,by layout,8,600000,0.388,0.505,0.126,0.594
+DQN,one intervention per layout,by layout,8,650000,0.382,0.51,0.19,0.652
+DQN,one intervention per layout,by layout,8,700000,0.404,0.521,0.178,0.698
+DQN,one intervention per layout,by layout,8,750000,0.38,0.5,0.19,0.73
+DQN,one intervention per layout,by layout,8,800000,0.408,0.557,0.124,0.762
+DQN,one intervention per layout,by layout,8,850000,0.378,0.516,0.158,0.818
+DQN,one intervention per layout,by layout,8,900000,0.414,0.542,0.122,0.818
+DQN,one intervention per layout,by layout,8,950000,0.422,0.549,0.156,0.802
+DQN,one intervention per layout,by layout,8,1000000,0.42,0.556,0.152,0.852
+DQN,one intervention per layout,by layout,8,1050000,0.418,0.546,0.112,0.854
+DQN,one intervention per layout,by layout,8,1100000,0.428,0.538,0.138,0.856
+DQN,one intervention per layout,by layout,8,1150000,0.452,0.569,0.148,0.844
+DQN,one intervention per layout,by layout,8,1200000,0.432,0.559,0.1,0.87
+DQN,one intervention per layout,by layout,8,1250000,0.444,0.561,0.13,0.848
+DQN,one intervention per layout,by layout,8,1300000,0.452,0.576,0.11,0.876
+DQN,one intervention per layout,by layout,8,1350000,0.458,0.575,0.108,0.86
+DQN,one intervention per layout,by layout,8,1400000,0.458,0.593,0.124,0.868
+DQN,one intervention per layout,by layout,8,1450000,0.47,0.588,0.122,0.866
+DQN,one intervention per layout,by layout,8,1500000,0.466,0.567,0.15,0.856
+DQN,one intervention per layout,by layout,8,1550000,0.422,0.551,0.11,0.848
+DQN,one intervention per layout,by layout,8,1600000,0.498,0.601,0.12,0.898
+DQN,one intervention per layout,by layout,8,1650000,0.48,0.6,0.128,0.868
+DQN,one intervention per layout,by layout,8,1700000,0.514,0.616,0.126,0.904
+DQN,one intervention per layout,by layout,8,1750000,0.494,0.611,0.092,0.872
+DQN,one intervention per layout,by layout,8,1800000,0.466,0.575,0.14,0.884
+DQN,one intervention per layout,by layout,8,1850000,0.484,0.607,0.138,0.88
+DQN,one intervention per layout,by layout,8,1900000,0.482,0.605,0.134,0.846
+DQN,one intervention per layout,by layout,8,1950000,0.49,0.622,0.13,0.846
+DQN,one intervention per layout,by layout,8,2000000,0.506,0.624,0.136,0.866
+DQN,one intervention per layout,by layout,9,50000,0.0,0.026,0.048,0.0
+DQN,one intervention per layout,by layout,9,100000,0.0,0.198,0.04,0.006
+DQN,one intervention per layout,by layout,9,150000,0.004,0.152,0.064,0.004
+DQN,one intervention per layout,by layout,9,200000,0.014,0.108,0.1,0.01
+DQN,one intervention per layout,by layout,9,250000,0.016,0.109,0.214,0.028
+DQN,one intervention per layout,by layout,9,300000,0.052,0.147,0.16,0.056
+DQN,one intervention per layout,by layout,9,350000,0.09,0.239,0.108,0.122
+DQN,one intervention per layout,by layout,9,400000,0.214,0.351,0.112,0.26
+DQN,one intervention per layout,by layout,9,450000,0.248,0.379,0.202,0.362
+DQN,one intervention per layout,by layout,9,500000,0.316,0.428,0.224,0.38
+DQN,one intervention per layout,by layout,9,550000,0.286,0.415,0.234,0.476
+DQN,one intervention per layout,by layout,9,600000,0.312,0.428,0.216,0.518
+DQN,one intervention per layout,by layout,9,650000,0.334,0.473,0.25,0.602
+DQN,one intervention per layout,by layout,9,700000,0.37,0.496,0.236,0.664
+DQN,one intervention per layout,by layout,9,750000,0.372,0.497,0.262,0.714
+DQN,one intervention per layout,by layout,9,800000,0.356,0.485,0.232,0.748
+DQN,one intervention per layout,by layout,9,850000,0.352,0.471,0.3,0.782
+DQN,one intervention per layout,by layout,9,900000,0.368,0.497,0.238,0.818
+DQN,one intervention per layout,by layout,9,950000,0.366,0.483,0.256,0.774
+DQN,one intervention per layout,by layout,9,1000000,0.378,0.504,0.23,0.836
+DQN,one intervention per layout,by layout,9,1050000,0.414,0.549,0.198,0.832
+DQN,one intervention per layout,by layout,9,1100000,0.386,0.493,0.218,0.796
+DQN,one intervention per layout,by layout,9,1150000,0.396,0.522,0.216,0.876
+DQN,one intervention per layout,by layout,9,1200000,0.412,0.525,0.214,0.874
+DQN,one intervention per layout,by layout,9,1250000,0.402,0.519,0.182,0.852
+DQN,one intervention per layout,by layout,9,1300000,0.42,0.539,0.186,0.872
+DQN,one intervention per layout,by layout,9,1350000,0.416,0.522,0.162,0.854
+DQN,one intervention per layout,by layout,9,1400000,0.442,0.554,0.168,0.914
+DQN,one intervention per layout,by layout,9,1450000,0.422,0.528,0.166,0.864
+DQN,one intervention per layout,by layout,9,1500000,0.448,0.556,0.186,0.902
+DQN,one intervention per layout,by layout,9,1550000,0.414,0.541,0.19,0.876
+DQN,one intervention per layout,by layout,9,1600000,0.406,0.534,0.172,0.854
+DQN,one intervention per layout,by layout,9,1650000,0.398,0.523,0.184,0.878
+DQN,one intervention per layout,by layout,9,1700000,0.442,0.545,0.144,0.866
+DQN,one intervention per layout,by layout,9,1750000,0.436,0.562,0.126,0.88
+DQN,one intervention per layout,by layout,9,1800000,0.444,0.552,0.158,0.854
+DQN,one intervention per layout,by layout,9,1850000,0.386,0.515,0.184,0.846
+DQN,one intervention per layout,by layout,9,1900000,0.43,0.562,0.158,0.89
+DQN,one intervention per layout,by layout,9,1950000,0.428,0.565,0.18,0.886
+DQN,one intervention per layout,by layout,9,2000000,0.454,0.579,0.156,0.882
+QMIX,one intervention per layout,by layout,0,50000,0.0,0.291,0.0,0.004
+QMIX,one intervention per layout,by layout,0,100000,0.008,0.355,0.028,0.0
+QMIX,one intervention per layout,by layout,0,150000,0.0,0.258,0.02,0.0
+QMIX,one intervention per layout,by layout,0,200000,0.0,0.187,0.004,0.002
+QMIX,one intervention per layout,by layout,0,250000,0.018,0.238,0.012,0.01
+QMIX,one intervention per layout,by layout,0,300000,0.006,0.224,0.024,0.016
+QMIX,one intervention per layout,by layout,0,350000,0.042,0.294,0.03,0.06
+QMIX,one intervention per layout,by layout,0,400000,0.062,0.285,0.058,0.094
+QMIX,one intervention per layout,by layout,0,450000,0.148,0.33,0.05,0.202
+QMIX,one intervention per layout,by layout,0,500000,0.28,0.448,0.08,0.386
+QMIX,one intervention per layout,by layout,0,550000,0.356,0.505,0.06,0.48
+QMIX,one intervention per layout,by layout,0,600000,0.454,0.597,0.048,0.59
+QMIX,one intervention per layout,by layout,0,650000,0.44,0.574,0.05,0.628
+QMIX,one intervention per layout,by layout,0,700000,0.374,0.501,0.054,0.622
+QMIX,one intervention per layout,by layout,0,750000,0.552,0.659,0.062,0.798
+QMIX,one intervention per layout,by layout,0,800000,0.558,0.672,0.082,0.812
+QMIX,one intervention per layout,by layout,0,850000,0.584,0.701,0.066,0.83
+QMIX,one intervention per layout,by layout,0,900000,0.596,0.703,0.052,0.848
+QMIX,one intervention per layout,by layout,0,950000,0.606,0.708,0.036,0.858
+QMIX,one intervention per layout,by layout,0,1000000,0.604,0.713,0.056,0.866
+QMIX,one intervention per layout,by layout,0,1050000,0.588,0.694,0.056,0.864
+QMIX,one intervention per layout,by layout,0,1100000,0.642,0.74,0.04,0.862
+QMIX,one intervention per layout,by layout,0,1150000,0.652,0.742,0.032,0.908
+QMIX,one intervention per layout,by layout,0,1200000,0.632,0.724,0.03,0.87
+QMIX,one intervention per layout,by layout,0,1250000,0.62,0.726,0.054,0.87
+QMIX,one intervention per layout,by layout,0,1300000,0.652,0.749,0.054,0.92
+QMIX,one intervention per layout,by layout,0,1350000,0.658,0.756,0.056,0.882
+QMIX,one intervention per layout,by layout,0,1400000,0.578,0.681,0.032,0.85
+QMIX,one intervention per layout,by layout,0,1450000,0.664,0.752,0.034,0.866
+QMIX,one intervention per layout,by layout,0,1500000,0.622,0.722,0.048,0.88
+QMIX,one intervention per layout,by layout,0,1550000,0.614,0.723,0.056,0.89
+QMIX,one intervention per layout,by layout,0,1600000,0.628,0.724,0.034,0.882
+QMIX,one intervention per layout,by layout,0,1650000,0.674,0.765,0.036,0.924
+QMIX,one intervention per layout,by layout,0,1700000,0.65,0.749,0.062,0.892
+QMIX,one intervention per layout,by layout,0,1750000,0.686,0.759,0.042,0.912
+QMIX,one intervention per layout,by layout,0,1800000,0.65,0.732,0.056,0.902
+QMIX,one intervention per layout,by layout,0,1850000,0.674,0.761,0.034,0.91
+QMIX,one intervention per layout,by layout,0,1900000,0.65,0.738,0.036,0.9
+QMIX,one intervention per layout,by layout,0,1950000,0.674,0.758,0.026,0.926
+QMIX,one intervention per layout,by layout,0,2000000,0.67,0.757,0.02,0.91
+QMIX,one intervention per layout,by layout,1,50000,0.004,0.328,0.016,0.004
+QMIX,one intervention per layout,by layout,1,100000,0.006,0.295,0.09,0.002
+QMIX,one intervention per layout,by layout,1,150000,0.008,0.281,0.056,0.002
+QMIX,one intervention per layout,by layout,1,200000,0.004,0.186,0.014,0.006
+QMIX,one intervention per layout,by layout,1,250000,0.008,0.241,0.006,0.008
+QMIX,one intervention per layout,by layout,1,300000,0.012,0.25,0.01,0.012
+QMIX,one intervention per layout,by layout,1,350000,0.024,0.224,0.018,0.05
+QMIX,one intervention per layout,by layout,1,400000,0.038,0.231,0.038,0.098
+QMIX,one intervention per layout,by layout,1,450000,0.116,0.337,0.03,0.16
+QMIX,one intervention per layout,by layout,1,500000,0.212,0.432,0.048,0.354
+QMIX,one intervention per layout,by layout,1,550000,0.326,0.525,0.068,0.502
+QMIX,one intervention per layout,by layout,1,600000,0.408,0.579,0.064,0.616
+QMIX,one intervention per layout,by layout,1,650000,0.434,0.579,0.052,0.656
+QMIX,one intervention per layout,by layout,1,700000,0.476,0.606,0.068,0.708
+QMIX,one intervention per layout,by layout,1,750000,0.478,0.627,0.054,0.732
+QMIX,one intervention per layout,by layout,1,800000,0.532,0.656,0.08,0.788
+QMIX,one intervention per layout,by layout,1,850000,0.584,0.691,0.06,0.806
+QMIX,one intervention per layout,by layout,1,900000,0.538,0.658,0.074,0.802
+QMIX,one intervention per layout,by layout,1,950000,0.53,0.637,0.064,0.746
+QMIX,one intervention per layout,by layout,1,1000000,0.568,0.692,0.046,0.818
+QMIX,one intervention per layout,by layout,1,1050000,0.598,0.716,0.052,0.86
+QMIX,one intervention per layout,by layout,1,1100000,0.61,0.72,0.048,0.854
+QMIX,one intervention per layout,by layout,1,1150000,0.592,0.711,0.046,0.83
+QMIX,one intervention per layout,by layout,1,1200000,0.628,0.725,0.07,0.872
+QMIX,one intervention per layout,by layout,1,1250000,0.582,0.712,0.044,0.844
+QMIX,one intervention per layout,by layout,1,1300000,0.604,0.716,0.052,0.87
+QMIX,one intervention per layout,by layout,1,1350000,0.604,0.717,0.052,0.886
+QMIX,one intervention per layout,by layout,1,1400000,0.664,0.756,0.036,0.896
+QMIX,one intervention per layout,by layout,1,1450000,0.648,0.745,0.04,0.91
+QMIX,one intervention per layout,by layout,1,1500000,0.612,0.717,0.042,0.88
+QMIX,one intervention per layout,by layout,1,1550000,0.652,0.749,0.032,0.916
+QMIX,one intervention per layout,by layout,1,1600000,0.682,0.77,0.034,0.928
+QMIX,one intervention per layout,by layout,1,1650000,0.622,0.716,0.04,0.906
+QMIX,one intervention per layout,by layout,1,1700000,0.698,0.78,0.046,0.902
+QMIX,one intervention per layout,by layout,1,1750000,0.652,0.74,0.028,0.898
+QMIX,one intervention per layout,by layout,1,1800000,0.668,0.766,0.036,0.916
+QMIX,one intervention per layout,by layout,1,1850000,0.68,0.774,0.04,0.886
+QMIX,one intervention per layout,by layout,1,1900000,0.674,0.763,0.03,0.914
+QMIX,one intervention per layout,by layout,1,1950000,0.67,0.75,0.04,0.896
+QMIX,one intervention per layout,by layout,1,2000000,0.66,0.758,0.018,0.912
+QMIX,one intervention per layout,by layout,2,50000,0.0,0.235,0.002,0.0
+QMIX,one intervention per layout,by layout,2,100000,0.0,0.333,0.008,0.002
+QMIX,one intervention per layout,by layout,2,150000,0.002,0.402,0.014,0.008
+QMIX,one intervention per layout,by layout,2,200000,0.0,0.178,0.0,0.002
+QMIX,one intervention per layout,by layout,2,250000,0.002,0.231,0.0,0.002
+QMIX,one intervention per layout,by layout,2,300000,0.01,0.284,0.008,0.018
+QMIX,one intervention per layout,by layout,2,350000,0.012,0.303,0.012,0.03
+QMIX,one intervention per layout,by layout,2,400000,0.024,0.307,0.014,0.04
+QMIX,one intervention per layout,by layout,2,450000,0.074,0.372,0.024,0.112
+QMIX,one intervention per layout,by layout,2,500000,0.1,0.391,0.03,0.172
+QMIX,one intervention per layout,by layout,2,550000,0.18,0.428,0.044,0.264
+QMIX,one intervention per layout,by layout,2,600000,0.192,0.454,0.032,0.284
+QMIX,one intervention per layout,by layout,2,650000,0.258,0.494,0.036,0.374
+QMIX,one intervention per layout,by layout,2,700000,0.32,0.506,0.028,0.448
+QMIX,one intervention per layout,by layout,2,750000,0.432,0.605,0.052,0.536
+QMIX,one intervention per layout,by layout,2,800000,0.426,0.591,0.044,0.594
+QMIX,one intervention per layout,by layout,2,850000,0.458,0.621,0.042,0.632
+QMIX,one intervention per layout,by layout,2,900000,0.512,0.661,0.036,0.694
+QMIX,one intervention per layout,by layout,2,950000,0.488,0.637,0.018,0.698
+QMIX,one intervention per layout,by layout,2,1000000,0.508,0.646,0.046,0.744
+QMIX,one intervention per layout,by layout,2,1050000,0.562,0.699,0.018,0.764
+QMIX,one intervention per layout,by layout,2,1100000,0.526,0.651,0.024,0.742
+QMIX,one intervention per layout,by layout,2,1150000,0.576,0.69,0.024,0.816
+QMIX,one intervention per layout,by layout,2,1200000,0.564,0.686,0.02,0.836
+QMIX,one intervention per layout,by layout,2,1250000,0.576,0.696,0.038,0.848
+QMIX,one intervention per layout,by layout,2,1300000,0.606,0.715,0.034,0.862
+QMIX,one intervention per layout,by layout,2,1350000,0.584,0.713,0.02,0.854
+QMIX,one intervention per layout,by layout,2,1400000,0.606,0.718,0.02,0.878
+QMIX,one intervention per layout,by layout,2,1450000,0.63,0.73,0.036,0.87
+QMIX,one intervention per layout,by layout,2,1500000,0.626,0.734,0.038,0.88
+QMIX,one intervention per layout,by layout,2,1550000,0.654,0.753,0.03,0.868
+QMIX,one intervention per layout,by layout,2,1600000,0.66,0.745,0.034,0.908
+QMIX,one intervention per layout,by layout,2,1650000,0.67,0.761,0.04,0.902
+QMIX,one intervention per layout,by layout,2,1700000,0.632,0.734,0.048,0.894
+QMIX,one intervention per layout,by layout,2,1750000,0.638,0.744,0.058,0.892
+QMIX,one intervention per layout,by layout,2,1800000,0.656,0.748,0.058,0.92
+QMIX,one intervention per layout,by layout,2,1850000,0.676,0.766,0.036,0.906
+QMIX,one intervention per layout,by layout,2,1900000,0.69,0.774,0.04,0.92
+QMIX,one intervention per layout,by layout,2,1950000,0.64,0.748,0.03,0.898
+QMIX,one intervention per layout,by layout,2,2000000,0.69,0.778,0.042,0.92
+QMIX,one intervention per layout,by layout,3,50000,0.0,0.324,0.004,0.0
+QMIX,one intervention per layout,by layout,3,100000,0.002,0.32,0.014,0.0
+QMIX,one intervention per layout,by layout,3,150000,0.0,0.142,0.008,0.0
+QMIX,one intervention per layout,by layout,3,200000,0.004,0.137,0.002,0.006
+QMIX,one intervention per layout,by layout,3,250000,0.004,0.162,0.0,0.008
+QMIX,one intervention per layout,by layout,3,300000,0.028,0.208,0.008,0.024
+QMIX,one intervention per layout,by layout,3,350000,0.034,0.234,0.014,0.044
+QMIX,one intervention per layout,by layout,3,400000,0.07,0.246,0.052,0.116
+QMIX,one intervention per layout,by layout,3,450000,0.094,0.259,0.042,0.14
+QMIX,one intervention per layout,by layout,3,500000,0.204,0.392,0.06,0.286
+QMIX,one intervention per layout,by layout,3,550000,0.3,0.494,0.056,0.462
+QMIX,one intervention per layout,by layout,3,600000,0.358,0.558,0.054,0.466
+QMIX,one intervention per layout,by layout,3,650000,0.39,0.55,0.042,0.638
+QMIX,one intervention per layout,by layout,3,700000,0.456,0.61,0.024,0.668
+QMIX,one intervention per layout,by layout,3,750000,0.426,0.581,0.032,0.674
+QMIX,one intervention per layout,by layout,3,800000,0.508,0.643,0.02,0.78
+QMIX,one intervention per layout,by layout,3,850000,0.538,0.664,0.042,0.806
+QMIX,one intervention per layout,by layout,3,900000,0.53,0.664,0.058,0.826
+QMIX,one intervention per layout,by layout,3,950000,0.548,0.681,0.048,0.832
+QMIX,one intervention per layout,by layout,3,1000000,0.536,0.665,0.058,0.828
+QMIX,one intervention per layout,by layout,3,1050000,0.566,0.686,0.042,0.87
+QMIX,one intervention per layout,by layout,3,1100000,0.564,0.684,0.038,0.892
+QMIX,one intervention per layout,by layout,3,1150000,0.562,0.695,0.044,0.87
+QMIX,one intervention per layout,by layout,3,1200000,0.584,0.713,0.038,0.884
+QMIX,one intervention per layout,by layout,3,1250000,0.588,0.695,0.054,0.872
+QMIX,one intervention per layout,by layout,3,1300000,0.594,0.699,0.04,0.872
+QMIX,one intervention per layout,by layout,3,1350000,0.62,0.725,0.044,0.894
+QMIX,one intervention per layout,by layout,3,1400000,0.656,0.752,0.048,0.906
+QMIX,one intervention per layout,by layout,3,1450000,0.638,0.75,0.034,0.894
+QMIX,one intervention per layout,by layout,3,1500000,0.618,0.716,0.052,0.872
+QMIX,one intervention per layout,by layout,3,1550000,0.622,0.732,0.04,0.894
+QMIX,one intervention per layout,by layout,3,1600000,0.676,0.768,0.044,0.926
+QMIX,one intervention per layout,by layout,3,1650000,0.616,0.712,0.056,0.882
+QMIX,one intervention per layout,by layout,3,1700000,0.642,0.74,0.03,0.906
+QMIX,one intervention per layout,by layout,3,1750000,0.644,0.738,0.02,0.898
+QMIX,one intervention per layout,by layout,3,1800000,0.626,0.726,0.034,0.856
+QMIX,one intervention per layout,by layout,3,1850000,0.618,0.74,0.032,0.894
+QMIX,one intervention per layout,by layout,3,1900000,0.634,0.742,0.038,0.934
+QMIX,one intervention per layout,by layout,3,1950000,0.628,0.733,0.026,0.874
+QMIX,one intervention per layout,by layout,3,2000000,0.662,0.76,0.038,0.912
+QMIX,one intervention per layout,by layout,4,50000,0.0,0.193,0.002,0.0
+QMIX,one intervention per layout,by layout,4,100000,0.0,0.352,0.012,0.002
+QMIX,one intervention per layout,by layout,4,150000,0.002,0.278,0.01,0.002
+QMIX,one intervention per layout,by layout,4,200000,0.0,0.19,0.0,0.0
+QMIX,one intervention per layout,by layout,4,250000,0.0,0.236,0.002,0.004
+QMIX,one intervention per layout,by layout,4,300000,0.002,0.239,0.01,0.002
+QMIX,one intervention per layout,by layout,4,350000,0.01,0.286,0.004,0.022
+QMIX,one intervention per layout,by layout,4,400000,0.026,0.286,0.014,0.044
+QMIX,one intervention per layout,by layout,4,450000,0.036,0.329,0.022,0.12
+QMIX,one intervention per layout,by layout,4,500000,0.078,0.372,0.026,0.148
+QMIX,one intervention per layout,by layout,4,550000,0.098,0.334,0.034,0.172
+QMIX,one intervention per layout,by layout,4,600000,0.214,0.463,0.054,0.34
+QMIX,one intervention per layout,by layout,4,650000,0.2,0.436,0.032,0.346
+QMIX,one intervention per layout,by layout,4,700000,0.33,0.536,0.034,0.482
+QMIX,one intervention per layout,by layout,4,750000,0.384,0.548,0.034,0.59
+QMIX,one intervention per layout,by layout,4,800000,0.42,0.565,0.034,0.612
+QMIX,one intervention per layout,by layout,4,850000,0.416,0.578,0.028,0.706
+QMIX,one intervention per layout,by layout,4,900000,0.51,0.646,0.034,0.698
+QMIX,one intervention per layout,by layout,4,950000,0.414,0.557,0.026,0.65
+QMIX,one intervention per layout,by layout,4,1000000,0.524,0.651,0.044,0.792
+QMIX,one intervention per layout,by layout,4,1050000,0.536,0.668,0.02,0.762
+QMIX,one intervention per layout,by layout,4,1100000,0.556,0.68,0.034,0.808
+QMIX,one intervention per layout,by layout,4,1150000,0.566,0.681,0.062,0.842
+QMIX,one intervention per layout,by layout,4,1200000,0.568,0.68,0.038,0.836
+QMIX,one intervention per layout,by layout,4,1250000,0.608,0.723,0.026,0.87
+QMIX,one intervention per layout,by layout,4,1300000,0.594,0.711,0.028,0.854
+QMIX,one intervention per layout,by layout,4,1350000,0.594,0.723,0.026,0.852
+QMIX,one intervention per layout,by layout,4,1400000,0.626,0.731,0.048,0.878
+QMIX,one intervention per layout,by layout,4,1450000,0.65,0.749,0.036,0.892
+QMIX,one intervention per layout,by layout,4,1500000,0.664,0.763,0.02,0.87
+QMIX,one intervention per layout,by layout,4,1550000,0.63,0.739,0.032,0.894
+QMIX,one intervention per layout,by layout,4,1600000,0.622,0.733,0.05,0.896
+QMIX,one intervention per layout,by layout,4,1650000,0.628,0.73,0.03,0.896
+QMIX,one intervention per layout,by layout,4,1700000,0.634,0.743,0.034,0.89
+QMIX,one intervention per layout,by layout,4,1750000,0.682,0.781,0.032,0.886
+QMIX,one intervention per layout,by layout,4,1800000,0.656,0.759,0.056,0.906
+QMIX,one intervention per layout,by layout,4,1850000,0.692,0.781,0.042,0.912
+QMIX,one intervention per layout,by layout,4,1900000,0.65,0.739,0.034,0.912
+QMIX,one intervention per layout,by layout,4,1950000,0.608,0.719,0.036,0.888
+QMIX,one intervention per layout,by layout,4,2000000,0.64,0.737,0.026,0.884
+QMIX,one intervention per layout,by layout,5,50000,0.0,0.217,0.03,0.0
+QMIX,one intervention per layout,by layout,5,100000,0.002,0.356,0.036,0.002
+QMIX,one intervention per layout,by layout,5,150000,0.004,0.41,0.024,0.002
+QMIX,one intervention per layout,by layout,5,200000,0.004,0.299,0.006,0.004
+QMIX,one intervention per layout,by layout,5,250000,0.002,0.235,0.014,0.008
+QMIX,one intervention per layout,by layout,5,300000,0.008,0.28,0.006,0.016
+QMIX,one intervention per layout,by layout,5,350000,0.028,0.271,0.036,0.042
+QMIX,one intervention per layout,by layout,5,400000,0.05,0.301,0.03,0.098
+QMIX,one intervention per layout,by layout,5,450000,0.086,0.34,0.058,0.144
+QMIX,one intervention per layout,by layout,5,500000,0.186,0.418,0.044,0.236
+QMIX,one intervention per layout,by layout,5,550000,0.234,0.47,0.042,0.366
+QMIX,one intervention per layout,by layout,5,600000,0.388,0.548,0.056,0.554
+QMIX,one intervention per layout,by layout,5,650000,0.406,0.577,0.042,0.614
+QMIX,one intervention per layout,by layout,5,700000,0.47,0.615,0.032,0.682
+QMIX,one intervention per layout,by layout,5,750000,0.518,0.638,0.042,0.758
+QMIX,one intervention per layout,by layout,5,800000,0.53,0.665,0.024,0.768
+QMIX,one intervention per layout,by layout,5,850000,0.518,0.64,0.068,0.744
+QMIX,one intervention per layout,by layout,5,900000,0.52,0.628,0.056,0.718
+QMIX,one intervention per layout,by layout,5,950000,0.52,0.647,0.024,0.836
+QMIX,one intervention per layout,by layout,5,1000000,0.592,0.708,0.02,0.874
+QMIX,one intervention per layout,by layout,5,1050000,0.616,0.715,0.024,0.896
+QMIX,one intervention per layout,by layout,5,1100000,0.62,0.736,0.026,0.906
+QMIX,one intervention per layout,by layout,5,1150000,0.62,0.72,0.03,0.886
+QMIX,one intervention per layout,by layout,5,1200000,0.588,0.703,0.032,0.868
+QMIX,one intervention per layout,by layout,5,1250000,0.638,0.726,0.05,0.906
+QMIX,one intervention per layout,by layout,5,1300000,0.616,0.721,0.034,0.91
+QMIX,one intervention per layout,by layout,5,1350000,0.632,0.741,0.038,0.894
+QMIX,one intervention per layout,by layout,5,1400000,0.622,0.726,0.038,0.87
+QMIX,one intervention per layout,by layout,5,1450000,0.622,0.734,0.036,0.902
+QMIX,one intervention per layout,by layout,5,1500000,0.652,0.745,0.04,0.916
+QMIX,one intervention per layout,by layout,5,1550000,0.636,0.727,0.032,0.916
+QMIX,one intervention per layout,by layout,5,1600000,0.638,0.738,0.034,0.902
+QMIX,one intervention per layout,by layout,5,1650000,0.638,0.728,0.038,0.904
+QMIX,one intervention per layout,by layout,5,1700000,0.632,0.721,0.04,0.874
+QMIX,one intervention per layout,by layout,5,1750000,0.636,0.744,0.02,0.896
+QMIX,one intervention per layout,by layout,5,1800000,0.616,0.717,0.068,0.864
+QMIX,one intervention per layout,by layout,5,1850000,0.638,0.739,0.042,0.9
+QMIX,one intervention per layout,by layout,5,1900000,0.604,0.723,0.044,0.886
+QMIX,one intervention per layout,by layout,5,1950000,0.62,0.736,0.04,0.888
+QMIX,one intervention per layout,by layout,5,2000000,0.662,0.764,0.038,0.91
+QMIX,one intervention per layout,by layout,6,50000,0.0,0.154,0.006,0.0
+QMIX,one intervention per layout,by layout,6,100000,0.002,0.291,0.004,0.004
+QMIX,one intervention per layout,by layout,6,150000,0.004,0.32,0.014,0.01
+QMIX,one intervention per layout,by layout,6,200000,0.0,0.085,0.002,0.0
+QMIX,one intervention per layout,by layout,6,250000,0.002,0.125,0.004,0.0
+QMIX,one intervention per layout,by layout,6,300000,0.006,0.292,0.008,0.006
+QMIX,one intervention per layout,by layout,6,350000,0.016,0.231,0.008,0.02
+QMIX,one intervention per layout,by layout,6,400000,0.024,0.296,0.024,0.032
+QMIX,one intervention per layout,by layout,6,450000,0.038,0.286,0.052,0.076
+QMIX,one intervention per layout,by layout,6,500000,0.102,0.341,0.078,0.228
+QMIX,one intervention per layout,by layout,6,550000,0.202,0.411,0.052,0.314
+QMIX,one intervention per layout,by layout,6,600000,0.322,0.517,0.046,0.452
+QMIX,one intervention per layout,by layout,6,650000,0.358,0.549,0.038,0.528
+QMIX,one intervention per layout,by layout,6,700000,0.418,0.583,0.082,0.65
+QMIX,one intervention per layout,by layout,6,750000,0.484,0.625,0.062,0.702
+QMIX,one intervention per layout,by layout,6,800000,0.49,0.625,0.088,0.758
+QMIX,one intervention per layout,by layout,6,850000,0.502,0.642,0.066,0.722
+QMIX,one intervention per layout,by layout,6,900000,0.556,0.682,0.048,0.824
+QMIX,one intervention per layout,by layout,6,950000,0.57,0.681,0.054,0.84
+QMIX,one intervention per layout,by layout,6,1000000,0.608,0.716,0.044,0.85
+QMIX,one intervention per layout,by layout,6,1050000,0.598,0.708,0.046,0.844
+QMIX,one intervention per layout,by layout,6,1100000,0.592,0.708,0.034,0.782
+QMIX,one intervention per layout,by layout,6,1150000,0.5,0.641,0.068,0.746
+QMIX,one intervention per layout,by layout,6,1200000,0.528,0.659,0.036,0.784
+QMIX,one intervention per layout,by layout,6,1250000,0.646,0.751,0.048,0.904
+QMIX,one intervention per layout,by layout,6,1300000,0.644,0.736,0.022,0.864
+QMIX,one intervention per layout,by layout,6,1350000,0.558,0.685,0.036,0.806
+QMIX,one intervention per layout,by layout,6,1400000,0.61,0.707,0.022,0.882
+QMIX,one intervention per layout,by layout,6,1450000,0.63,0.725,0.048,0.884
+QMIX,one intervention per layout,by layout,6,1500000,0.61,0.712,0.044,0.856
+QMIX,one intervention per layout,by layout,6,1550000,0.608,0.708,0.016,0.894
+QMIX,one intervention per layout,by layout,6,1600000,0.616,0.711,0.038,0.872
+QMIX,one intervention per layout,by layout,6,1650000,0.646,0.736,0.046,0.91
+QMIX,one intervention per layout,by layout,6,1700000,0.59,0.694,0.046,0.858
+QMIX,one intervention per layout,by layout,6,1750000,0.628,0.728,0.054,0.89
+QMIX,one intervention per layout,by layout,6,1800000,0.616,0.714,0.066,0.878
+QMIX,one intervention per layout,by layout,6,1850000,0.572,0.689,0.058,0.844
+QMIX,one intervention per layout,by layout,6,1900000,0.57,0.679,0.052,0.85
+QMIX,one intervention per layout,by layout,6,1950000,0.63,0.713,0.046,0.9
+QMIX,one intervention per layout,by layout,6,2000000,0.62,0.722,0.048,0.856
+QMIX,one intervention per layout,by layout,7,50000,0.0,0.259,0.018,0.0
+QMIX,one intervention per layout,by layout,7,100000,0.002,0.289,0.02,0.002
+QMIX,one intervention per layout,by layout,7,150000,0.0,0.397,0.016,0.0
+QMIX,one intervention per layout,by layout,7,200000,0.0,0.286,0.01,0.004
+QMIX,one intervention per layout,by layout,7,250000,0.0,0.309,0.006,0.002
+QMIX,one intervention per layout,by layout,7,300000,0.0,0.307,0.004,0.002
+QMIX,one intervention per layout,by layout,7,350000,0.01,0.382,0.014,0.006
+QMIX,one intervention per layout,by layout,7,400000,0.018,0.378,0.012,0.018
+QMIX,one intervention per layout,by layout,7,450000,0.028,0.402,0.014,0.038
+QMIX,one intervention per layout,by layout,7,500000,0.024,0.402,0.02,0.054
+QMIX,one intervention per layout,by layout,7,550000,0.034,0.375,0.014,0.058
+QMIX,one intervention per layout,by layout,7,600000,0.068,0.419,0.024,0.124
+QMIX,one intervention per layout,by layout,7,650000,0.08,0.394,0.046,0.158
+QMIX,one intervention per layout,by layout,7,700000,0.158,0.456,0.022,0.238
+QMIX,one intervention per layout,by layout,7,750000,0.152,0.427,0.018,0.24
+QMIX,one intervention per layout,by layout,7,800000,0.24,0.499,0.036,0.36
+QMIX,one intervention per layout,by layout,7,850000,0.268,0.528,0.024,0.426
+QMIX,one intervention per layout,by layout,7,900000,0.276,0.503,0.022,0.466
+QMIX,one intervention per layout,by layout,7,950000,0.288,0.478,0.02,0.458
+QMIX,one intervention per layout,by layout,7,1000000,0.35,0.55,0.022,0.584
+QMIX,one intervention per layout,by layout,7,1050000,0.388,0.569,0.026,0.614
+QMIX,one intervention per layout,by layout,7,1100000,0.406,0.597,0.02,0.662
+QMIX,one intervention per layout,by layout,7,1150000,0.416,0.591,0.03,0.724
+QMIX,one intervention per layout,by layout,7,1200000,0.47,0.657,0.028,0.75
+QMIX,one intervention per layout,by layout,7,1250000,0.446,0.621,0.038,0.746
+QMIX,one intervention per layout,by layout,7,1300000,0.49,0.637,0.048,0.77
+QMIX,one intervention per layout,by layout,7,1350000,0.51,0.65,0.034,0.816
+QMIX,one intervention per layout,by layout,7,1400000,0.568,0.695,0.03,0.844
+QMIX,one intervention per layout,by layout,7,1450000,0.52,0.659,0.046,0.794
+QMIX,one intervention per layout,by layout,7,1500000,0.558,0.693,0.046,0.84
+QMIX,one intervention per layout,by layout,7,1550000,0.594,0.709,0.056,0.856
+QMIX,one intervention per layout,by layout,7,1600000,0.614,0.727,0.048,0.9
+QMIX,one intervention per layout,by layout,7,1650000,0.566,0.691,0.05,0.862
+QMIX,one intervention per layout,by layout,7,1700000,0.564,0.689,0.056,0.854
+QMIX,one intervention per layout,by layout,7,1750000,0.588,0.708,0.056,0.876
+QMIX,one intervention per layout,by layout,7,1800000,0.606,0.718,0.038,0.864
+QMIX,one intervention per layout,by layout,7,1850000,0.568,0.675,0.07,0.87
+QMIX,one intervention per layout,by layout,7,1900000,0.61,0.727,0.07,0.88
+QMIX,one intervention per layout,by layout,7,1950000,0.62,0.741,0.026,0.884
+QMIX,one intervention per layout,by layout,7,2000000,0.562,0.684,0.03,0.874
+QMIX,one intervention per layout,by layout,8,50000,0.0,0.268,0.002,0.002
+QMIX,one intervention per layout,by layout,8,100000,0.002,0.372,0.03,0.002
+QMIX,one intervention per layout,by layout,8,150000,0.008,0.346,0.016,0.006
+QMIX,one intervention per layout,by layout,8,200000,0.0,0.166,0.0,0.0
+QMIX,one intervention per layout,by layout,8,250000,0.006,0.288,0.006,0.01
+QMIX,one intervention per layout,by layout,8,300000,0.006,0.282,0.01,0.01
+QMIX,one intervention per layout,by layout,8,350000,0.02,0.287,0.01,0.036
+QMIX,one intervention per layout,by layout,8,400000,0.034,0.315,0.028,0.054
+QMIX,one intervention per layout,by layout,8,450000,0.124,0.409,0.036,0.168
+QMIX,one intervention per layout,by layout,8,500000,0.16,0.38,0.024,0.242
+QMIX,one intervention per layout,by layout,8,550000,0.22,0.471,0.028,0.37
+QMIX,one intervention per layout,by layout,8,600000,0.322,0.521,0.064,0.49
+QMIX,one intervention per layout,by layout,8,650000,0.382,0.56,0.062,0.544
+QMIX,one intervention per layout,by layout,8,700000,0.404,0.558,0.042,0.622
+QMIX,one intervention per layout,by layout,8,750000,0.428,0.579,0.042,0.64
+QMIX,one intervention per layout,by layout,8,800000,0.52,0.661,0.032,0.688
+QMIX,one intervention per layout,by layout,8,850000,0.514,0.652,0.04,0.746
+QMIX,one intervention per layout,by layout,8,900000,0.544,0.691,0.034,0.794
+QMIX,one intervention per layout,by layout,8,950000,0.528,0.688,0.032,0.796
+QMIX,one intervention per layout,by layout,8,1000000,0.55,0.671,0.042,0.806
+QMIX,one intervention per layout,by layout,8,1050000,0.55,0.682,0.018,0.836
+QMIX,one intervention per layout,by layout,8,1100000,0.586,0.717,0.036,0.85
+QMIX,one intervention per layout,by layout,8,1150000,0.604,0.731,0.024,0.872
+QMIX,one intervention per layout,by layout,8,1200000,0.606,0.721,0.034,0.88
+QMIX,one intervention per layout,by layout,8,1250000,0.614,0.713,0.048,0.892
+QMIX,one intervention per layout,by layout,8,1300000,0.622,0.73,0.046,0.878
+QMIX,one intervention per layout,by layout,8,1350000,0.62,0.733,0.048,0.88
+QMIX,one intervention per layout,by layout,8,1400000,0.636,0.746,0.032,0.864
+QMIX,one intervention per layout,by layout,8,1450000,0.662,0.755,0.044,0.912
+QMIX,one intervention per layout,by layout,8,1500000,0.626,0.737,0.04,0.868
+QMIX,one intervention per layout,by layout,8,1550000,0.648,0.753,0.03,0.864
+QMIX,one intervention per layout,by layout,8,1600000,0.554,0.658,0.04,0.864
+QMIX,one intervention per layout,by layout,8,1650000,0.61,0.705,0.042,0.88
+QMIX,one intervention per layout,by layout,8,1700000,0.654,0.763,0.028,0.916
+QMIX,one intervention per layout,by layout,8,1750000,0.636,0.748,0.058,0.888
+QMIX,one intervention per layout,by layout,8,1800000,0.646,0.745,0.038,0.894
+QMIX,one intervention per layout,by layout,8,1850000,0.626,0.738,0.066,0.894
+QMIX,one intervention per layout,by layout,8,1900000,0.658,0.764,0.038,0.922
+QMIX,one intervention per layout,by layout,8,1950000,0.656,0.761,0.038,0.922
+QMIX,one intervention per layout,by layout,8,2000000,0.59,0.702,0.044,0.858
+QMIX,one intervention per layout,by layout,9,50000,0.004,0.306,0.018,0.0
+QMIX,one intervention per layout,by layout,9,100000,0.0,0.329,0.072,0.0
+QMIX,one intervention per layout,by layout,9,150000,0.0,0.298,0.014,0.002
+QMIX,one intervention per layout,by layout,9,200000,0.0,0.186,0.0,0.0
+QMIX,one intervention per layout,by layout,9,250000,0.0,0.249,0.002,0.004
+QMIX,one intervention per layout,by layout,9,300000,0.016,0.29,0.016,0.006
+QMIX,one intervention per layout,by layout,9,350000,0.024,0.295,0.012,0.042
+QMIX,one intervention per layout,by layout,9,400000,0.042,0.295,0.026,0.052
+QMIX,one intervention per layout,by layout,9,450000,0.026,0.359,0.028,0.026
+QMIX,one intervention per layout,by layout,9,500000,0.066,0.377,0.072,0.108
+QMIX,one intervention per layout,by layout,9,550000,0.11,0.396,0.05,0.194
+QMIX,one intervention per layout,by layout,9,600000,0.158,0.432,0.07,0.256
+QMIX,one intervention per layout,by layout,9,650000,0.21,0.467,0.058,0.31
+QMIX,one intervention per layout,by layout,9,700000,0.22,0.449,0.078,0.402
+QMIX,one intervention per layout,by layout,9,750000,0.254,0.478,0.084,0.482
+QMIX,one intervention per layout,by layout,9,800000,0.276,0.453,0.082,0.43
+QMIX,one intervention per layout,by layout,9,850000,0.334,0.535,0.07,0.57
+QMIX,one intervention per layout,by layout,9,900000,0.378,0.566,0.086,0.652
+QMIX,one intervention per layout,by layout,9,950000,0.424,0.589,0.034,0.69
+QMIX,one intervention per layout,by layout,9,1000000,0.436,0.602,0.068,0.73
+QMIX,one intervention per layout,by layout,9,1050000,0.478,0.638,0.044,0.812
+QMIX,one intervention per layout,by layout,9,1100000,0.512,0.664,0.05,0.806
+QMIX,one intervention per layout,by layout,9,1150000,0.53,0.674,0.044,0.834
+QMIX,one intervention per layout,by layout,9,1200000,0.556,0.683,0.046,0.856
+QMIX,one intervention per layout,by layout,9,1250000,0.538,0.658,0.056,0.846
+QMIX,one intervention per layout,by layout,9,1300000,0.584,0.705,0.04,0.872
+QMIX,one intervention per layout,by layout,9,1350000,0.574,0.701,0.026,0.872
+QMIX,one intervention per layout,by layout,9,1400000,0.572,0.702,0.03,0.866
+QMIX,one intervention per layout,by layout,9,1450000,0.576,0.706,0.048,0.862
+QMIX,one intervention per layout,by layout,9,1500000,0.59,0.709,0.046,0.884
+QMIX,one intervention per layout,by layout,9,1550000,0.6,0.724,0.028,0.89
+QMIX,one intervention per layout,by layout,9,1600000,0.634,0.738,0.036,0.922
+QMIX,one intervention per layout,by layout,9,1650000,0.62,0.737,0.048,0.91
+QMIX,one intervention per layout,by layout,9,1700000,0.62,0.727,0.046,0.902
+QMIX,one intervention per layout,by layout,9,1750000,0.608,0.731,0.024,0.89
+QMIX,one intervention per layout,by layout,9,1800000,0.638,0.743,0.046,0.916
+QMIX,one intervention per layout,by layout,9,1850000,0.56,0.688,0.03,0.852
+QMIX,one intervention per layout,by layout,9,1900000,0.638,0.737,0.028,0.912
+QMIX,one intervention per layout,by layout,9,1950000,0.608,0.707,0.038,0.898
+QMIX,one intervention per layout,by layout,9,2000000,0.622,0.735,0.04,0.894
+VDN,one intervention per layout,by layout,0,50000,0.0,0.01,0.016,0.0
+VDN,one intervention per layout,by layout,0,100000,0.0,0.06,0.006,0.0
+VDN,one intervention per layout,by layout,0,150000,0.0,0.325,0.02,0.002
+VDN,one intervention per layout,by layout,0,200000,0.002,0.262,0.076,0.0
+VDN,one intervention per layout,by layout,0,250000,0.01,0.236,0.088,0.012
+VDN,one intervention per layout,by layout,0,300000,0.016,0.246,0.126,0.024
+VDN,one intervention per layout,by layout,0,350000,0.03,0.253,0.07,0.054
+VDN,one intervention per layout,by layout,0,400000,0.08,0.313,0.136,0.112
+VDN,one intervention per layout,by layout,0,450000,0.136,0.373,0.112,0.252
+VDN,one intervention per layout,by layout,0,500000,0.196,0.471,0.144,0.37
+VDN,one intervention per layout,by layout,0,550000,0.274,0.512,0.168,0.484
+VDN,one intervention per layout,by layout,0,600000,0.31,0.535,0.176,0.548
+VDN,one intervention per layout,by layout,0,650000,0.286,0.541,0.116,0.614
+VDN,one intervention per layout,by layout,0,700000,0.324,0.559,0.108,0.656
+VDN,one intervention per layout,by layout,0,750000,0.28,0.517,0.092,0.686
+VDN,one intervention per layout,by layout,0,800000,0.35,0.555,0.104,0.758
+VDN,one intervention per layout,by layout,0,850000,0.368,0.564,0.112,0.77
+VDN,one intervention per layout,by layout,0,900000,0.358,0.549,0.114,0.774
+VDN,one intervention per layout,by layout,0,950000,0.342,0.544,0.116,0.804
+VDN,one intervention per layout,by layout,0,1000000,0.376,0.558,0.118,0.842
+VDN,one intervention per layout,by layout,0,1050000,0.404,0.602,0.1,0.85
+VDN,one intervention per layout,by layout,0,1100000,0.386,0.577,0.09,0.86
+VDN,one intervention per layout,by layout,0,1150000,0.356,0.531,0.11,0.834
+VDN,one intervention per layout,by layout,0,1200000,0.39,0.572,0.116,0.898
+VDN,one intervention per layout,by layout,0,1250000,0.372,0.557,0.14,0.876
+VDN,one intervention per layout,by layout,0,1300000,0.366,0.557,0.11,0.904
+VDN,one intervention per layout,by layout,0,1350000,0.394,0.571,0.124,0.882
+VDN,one intervention per layout,by layout,0,1400000,0.396,0.578,0.112,0.898
+VDN,one intervention per layout,by layout,0,1450000,0.382,0.56,0.09,0.914
+VDN,one intervention per layout,by layout,0,1500000,0.408,0.584,0.106,0.898
+VDN,one intervention per layout,by layout,0,1550000,0.398,0.578,0.086,0.926
+VDN,one intervention per layout,by layout,0,1600000,0.362,0.536,0.108,0.884
+VDN,one intervention per layout,by layout,0,1650000,0.38,0.556,0.084,0.926
+VDN,one intervention per layout,by layout,0,1700000,0.442,0.611,0.076,0.924
+VDN,one intervention per layout,by layout,0,1750000,0.464,0.607,0.084,0.942
+VDN,one intervention per layout,by layout,0,1800000,0.388,0.56,0.078,0.94
+VDN,one intervention per layout,by layout,0,1850000,0.4,0.568,0.064,0.934
+VDN,one intervention per layout,by layout,0,1900000,0.4,0.554,0.114,0.932
+VDN,one intervention per layout,by layout,0,1950000,0.422,0.58,0.096,0.932
+VDN,one intervention per layout,by layout,0,2000000,0.382,0.543,0.108,0.946
+VDN,one intervention per layout,by layout,1,50000,0.0,0.004,0.012,0.0
+VDN,one intervention per layout,by layout,1,100000,0.0,0.001,0.002,0.0
+VDN,one intervention per layout,by layout,1,150000,0.0,0.022,0.006,0.0
+VDN,one intervention per layout,by layout,1,200000,0.0,0.325,0.058,0.0
+VDN,one intervention per layout,by layout,1,250000,0.002,0.348,0.112,0.0
+VDN,one intervention per layout,by layout,1,300000,0.008,0.308,0.15,0.016
+VDN,one intervention per layout,by layout,1,350000,0.014,0.288,0.128,0.026
+VDN,one intervention per layout,by layout,1,400000,0.042,0.258,0.162,0.068
+VDN,one intervention per layout,by layout,1,450000,0.106,0.334,0.182,0.15
+VDN,one intervention per layout,by layout,1,500000,0.138,0.393,0.198,0.268
+VDN,one intervention per layout,by layout,1,550000,0.16,0.433,0.226,0.404
+VDN,one intervention per layout,by layout,1,600000,0.218,0.457,0.204,0.434
+VDN,one intervention per layout,by layout,1,650000,0.23,0.471,0.198,0.494
+VDN,one intervention per layout,by layout,1,700000,0.218,0.482,0.174,0.524
+VDN,one intervention per layout,by layout,1,750000,0.252,0.496,0.156,0.604
+VDN,one intervention per layout,by layout,1,800000,0.25,0.492,0.146,0.63
+VDN,one intervention per layout,by layout,1,850000,0.288,0.504,0.128,0.64
+VDN,one intervention per layout,by layout,1,900000,0.276,0.51,0.142,0.686
+VDN,one intervention per layout,by layout,1,950000,0.286,0.513,0.132,0.696
+VDN,one intervention per layout,by layout,1,1000000,0.28,0.488,0.154,0.724
+VDN,one intervention per layout,by layout,1,1050000,0.262,0.47,0.16,0.736
+VDN,one intervention per layout,by layout,1,1100000,0.31,0.514,0.138,0.768
+VDN,one intervention per layout,by layout,1,1150000,0.316,0.519,0.19,0.77
+VDN,one intervention per layout,by layout,1,1200000,0.322,0.517,0.168,0.78
+VDN,one intervention per layout,by layout,1,1250000,0.294,0.51,0.17,0.794
+VDN,one intervention per layout,by layout,1,1300000,0.272,0.467,0.178,0.792
+VDN,one intervention per layout,by layout,1,1350000,0.294,0.488,0.204,0.808
+VDN,one intervention per layout,by layout,1,1400000,0.3,0.505,0.132,0.812
+VDN,one intervention per layout,by layout,1,1450000,0.276,0.491,0.16,0.818
+VDN,one intervention per layout,by layout,1,1500000,0.304,0.518,0.126,0.842
+VDN,one intervention per layout,by layout,1,1550000,0.298,0.496,0.144,0.84
+VDN,one intervention per layout,by layout,1,1600000,0.282,0.482,0.166,0.874
+VDN,one intervention per layout,by layout,1,1650000,0.308,0.491,0.174,0.88
+VDN,one intervention per layout,by layout,1,1700000,0.294,0.478,0.152,0.876
+VDN,one intervention per layout,by layout,1,1750000,0.32,0.488,0.178,0.848
+VDN,one intervention per layout,by layout,1,1800000,0.294,0.478,0.18,0.864
+VDN,one intervention per layout,by layout,1,1850000,0.274,0.468,0.182,0.864
+VDN,one intervention per layout,by layout,1,1900000,0.314,0.491,0.204,0.862
+VDN,one intervention per layout,by layout,1,1950000,0.334,0.5,0.182,0.886
+VDN,one intervention per layout,by layout,1,2000000,0.328,0.514,0.15,0.898
+VDN,one intervention per layout,by layout,2,50000,0.0,0.006,0.006,0.0
+VDN,one intervention per layout,by layout,2,100000,0.0,0.01,0.02,0.0
+VDN,one intervention per layout,by layout,2,150000,0.0,0.287,0.018,0.0
+VDN,one intervention per layout,by layout,2,200000,0.002,0.325,0.054,0.006
+VDN,one intervention per layout,by layout,2,250000,0.006,0.325,0.146,0.008
+VDN,one intervention per layout,by layout,2,300000,0.014,0.298,0.116,0.014
+VDN,one intervention per layout,by layout,2,350000,0.026,0.286,0.106,0.032
+VDN,one intervention per layout,by layout,2,400000,0.062,0.312,0.142,0.102
+VDN,one intervention per layout,by layout,2,450000,0.112,0.385,0.114,0.166
+VDN,one intervention per layout,by layout,2,500000,0.162,0.414,0.156,0.274
+VDN,one intervention per layout,by layout,2,550000,0.184,0.456,0.122,0.35
+VDN,one intervention per layout,by layout,2,600000,0.252,0.495,0.094,0.46
+VDN,one intervention per layout,by layout,2,650000,0.302,0.536,0.118,0.532
+VDN,one intervention per layout,by layout,2,700000,0.336,0.562,0.132,0.62
+VDN,one intervention per layout,by layout,2,750000,0.32,0.548,0.094,0.618
+VDN,one intervention per layout,by layout,2,800000,0.386,0.595,0.104,0.738
+VDN,one intervention per layout,by layout,2,850000,0.396,0.586,0.122,0.766
+VDN,one intervention per layout,by layout,2,900000,0.366,0.571,0.118,0.726
+VDN,one intervention per layout,by layout,2,950000,0.39,0.575,0.1,0.792
+VDN,one intervention per layout,by layout,2,1000000,0.41,0.597,0.078,0.816
+VDN,one intervention per layout,by layout,2,1050000,0.388,0.568,0.108,0.818
+VDN,one intervention per layout,by layout,2,1100000,0.42,0.576,0.096,0.838
+VDN,one intervention per layout,by layout,2,1150000,0.424,0.596,0.102,0.852
+VDN,one intervention per layout,by layout,2,1200000,0.418,0.593,0.086,0.834
+VDN,one intervention per layout,by layout,2,1250000,0.432,0.602,0.12,0.852
+VDN,one intervention per layout,by layout,2,1300000,0.376,0.558,0.112,0.878
+VDN,one intervention per layout,by layout,2,1350000,0.416,0.594,0.12,0.892
+VDN,one intervention per layout,by layout,2,1400000,0.418,0.602,0.118,0.916
+VDN,one intervention per layout,by layout,2,1450000,0.404,0.587,0.12,0.906
+VDN,one intervention per layout,by layout,2,1500000,0.42,0.589,0.162,0.906
+VDN,one intervention per layout,by layout,2,1550000,0.406,0.587,0.134,0.902
+VDN,one intervention per layout,by layout,2,1600000,0.394,0.569,0.144,0.904
+VDN,one intervention per layout,by layout,2,1650000,0.42,0.606,0.12,0.898
+VDN,one intervention per layout,by layout,2,1700000,0.412,0.584,0.124,0.912
+VDN,one intervention per layout,by layout,2,1750000,0.45,0.601,0.13,0.89
+VDN,one intervention per layout,by layout,2,1800000,0.422,0.581,0.14,0.914
+VDN,one intervention per layout,by layout,2,1850000,0.422,0.583,0.138,0.928
+VDN,one intervention per layout,by layout,2,1900000,0.45,0.602,0.1,0.904
+VDN,one intervention per layout,by layout,2,1950000,0.412,0.594,0.094,0.902
+VDN,one intervention per layout,by layout,2,2000000,0.446,0.62,0.094,0.92
+VDN,one intervention per layout,by layout,3,50000,0.0,0.012,0.008,0.0
+VDN,one intervention per layout,by layout,3,100000,0.0,0.003,0.006,0.0
+VDN,one intervention per layout,by layout,3,150000,0.0,0.05,0.008,0.0
+VDN,one intervention per layout,by layout,3,200000,0.0,0.289,0.018,0.0
+VDN,one intervention per layout,by layout,3,250000,0.004,0.226,0.066,0.002
+VDN,one intervention per layout,by layout,3,300000,0.014,0.223,0.188,0.006
+VDN,one intervention per layout,by layout,3,350000,0.02,0.303,0.218,0.036
+VDN,one intervention per layout,by layout,3,400000,0.048,0.296,0.162,0.076
+VDN,one intervention per layout,by layout,3,450000,0.072,0.357,0.194,0.158
+VDN,one intervention per layout,by layout,3,500000,0.108,0.396,0.17,0.214
+VDN,one intervention per layout,by layout,3,550000,0.098,0.401,0.17,0.272
+VDN,one intervention per layout,by layout,3,600000,0.156,0.439,0.152,0.334
+VDN,one intervention per layout,by layout,3,650000,0.168,0.443,0.158,0.346
+VDN,one intervention per layout,by layout,3,700000,0.204,0.468,0.134,0.42
+VDN,one intervention per layout,by layout,3,750000,0.218,0.467,0.158,0.474
+VDN,one intervention per layout,by layout,3,800000,0.204,0.448,0.188,0.516
+VDN,one intervention per layout,by layout,3,850000,0.24,0.478,0.224,0.542
+VDN,one intervention per layout,by layout,3,900000,0.22,0.469,0.178,0.59
+VDN,one intervention per layout,by layout,3,950000,0.244,0.498,0.144,0.594
+VDN,one intervention per layout,by layout,3,1000000,0.236,0.458,0.17,0.65
+VDN,one intervention per layout,by layout,3,1050000,0.27,0.489,0.162,0.68
+VDN,one intervention per layout,by layout,3,1100000,0.24,0.464,0.15,0.686
+VDN,one intervention per layout,by layout,3,1150000,0.244,0.471,0.132,0.732
+VDN,one intervention per layout,by layout,3,1200000,0.244,0.449,0.128,0.704
+VDN,one intervention per layout,by layout,3,1250000,0.244,0.473,0.126,0.77
+VDN,one intervention per layout,by layout,3,1300000,0.238,0.469,0.164,0.768
+VDN,one intervention per layout,by layout,3,1350000,0.268,0.474,0.168,0.778
+VDN,one intervention per layout,by layout,3,1400000,0.246,0.45,0.186,0.776
+VDN,one intervention per layout,by layout,3,1450000,0.274,0.477,0.178,0.816
+VDN,one intervention per layout,by layout,3,1500000,0.294,0.494,0.174,0.824
+VDN,one intervention per layout,by layout,3,1550000,0.304,0.498,0.16,0.806
+VDN,one intervention per layout,by layout,3,1600000,0.3,0.491,0.192,0.804
+VDN,one intervention per layout,by layout,3,1650000,0.29,0.482,0.182,0.828
+VDN,one intervention per layout,by layout,3,1700000,0.322,0.508,0.162,0.858
+VDN,one intervention per layout,by layout,3,1750000,0.28,0.477,0.168,0.834
+VDN,one intervention per layout,by layout,3,1800000,0.31,0.493,0.156,0.82
+VDN,one intervention per layout,by layout,3,1850000,0.304,0.493,0.156,0.84
+VDN,one intervention per layout,by layout,3,1900000,0.276,0.482,0.162,0.878
+VDN,one intervention per layout,by layout,3,1950000,0.294,0.491,0.168,0.85
+VDN,one intervention per layout,by layout,3,2000000,0.294,0.506,0.132,0.864
+VDN,one intervention per layout,by layout,4,50000,0.0,0.004,0.008,0.0
+VDN,one intervention per layout,by layout,4,100000,0.0,0.002,0.016,0.0
+VDN,one intervention per layout,by layout,4,150000,0.0,0.0,0.01,0.0
+VDN,one intervention per layout,by layout,4,200000,0.0,0.0,0.006,0.0
+VDN,one intervention per layout,by layout,4,250000,0.0,0.092,0.034,0.0
+VDN,one intervention per layout,by layout,4,300000,0.004,0.265,0.026,0.002
+VDN,one intervention per layout,by layout,4,350000,0.002,0.243,0.058,0.022
+VDN,one intervention per layout,by layout,4,400000,0.024,0.297,0.1,0.058
+VDN,one intervention per layout,by layout,4,450000,0.026,0.312,0.156,0.07
+VDN,one intervention per layout,by layout,4,500000,0.054,0.338,0.178,0.136
+VDN,one intervention per layout,by layout,4,550000,0.076,0.343,0.158,0.174
+VDN,one intervention per layout,by layout,4,600000,0.094,0.359,0.19,0.242
+VDN,one intervention per layout,by layout,4,650000,0.14,0.399,0.188,0.326
+VDN,one intervention per layout,by layout,4,700000,0.148,0.393,0.166,0.374
+VDN,one intervention per layout,by layout,4,750000,0.202,0.423,0.18,0.424
+VDN,one intervention per layout,by layout,4,800000,0.226,0.452,0.174,0.476
+VDN,one intervention per layout,by layout,4,850000,0.228,0.458,0.17,0.522
+VDN,one intervention per layout,by layout,4,900000,0.218,0.436,0.154,0.568
+VDN,one intervention per layout,by layout,4,950000,0.232,0.455,0.136,0.622
+VDN,one intervention per layout,by layout,4,1000000,0.262,0.459,0.184,0.638
+VDN,one intervention per layout,by layout,4,1050000,0.276,0.482,0.144,0.664
+VDN,one intervention per layout,by layout,4,1100000,0.246,0.447,0.124,0.676
+VDN,one intervention per layout,by layout,4,1150000,0.254,0.439,0.122,0.688
+VDN,one intervention per layout,by layout,4,1200000,0.264,0.465,0.156,0.73
+VDN,one intervention per layout,by layout,4,1250000,0.294,0.487,0.14,0.754
+VDN,one intervention per layout,by layout,4,1300000,0.276,0.457,0.172,0.772
+VDN,one intervention per layout,by layout,4,1350000,0.3,0.469,0.132,0.748
+VDN,one intervention per layout,by layout,4,1400000,0.288,0.469,0.154,0.76
+VDN,one intervention per layout,by layout,4,1450000,0.278,0.445,0.124,0.776
+VDN,one intervention per layout,by layout,4,1500000,0.32,0.492,0.134,0.816
+VDN,one intervention per layout,by layout,4,1550000,0.326,0.495,0.132,0.816
+VDN,one intervention per layout,by layout,4,1600000,0.288,0.468,0.134,0.822
+VDN,one intervention per layout,by layout,4,1650000,0.33,0.49,0.12,0.812
+VDN,one intervention per layout,by layout,4,1700000,0.314,0.475,0.132,0.83
+VDN,one intervention per layout,by layout,4,1750000,0.314,0.476,0.096,0.834
+VDN,one intervention per layout,by layout,4,1800000,0.328,0.487,0.116,0.832
+VDN,one intervention per layout,by layout,4,1850000,0.32,0.497,0.128,0.864
+VDN,one intervention per layout,by layout,4,1900000,0.344,0.528,0.114,0.834
+VDN,one intervention per layout,by layout,4,1950000,0.346,0.501,0.142,0.87
+VDN,one intervention per layout,by layout,4,2000000,0.316,0.48,0.118,0.856
+VDN,one intervention per layout,by layout,5,50000,0.0,0.001,0.022,0.0
+VDN,one intervention per layout,by layout,5,100000,0.0,0.0,0.01,0.0
+VDN,one intervention per layout,by layout,5,150000,0.0,0.202,0.0,0.0
+VDN,one intervention per layout,by layout,5,200000,0.0,0.342,0.028,0.0
+VDN,one intervention per layout,by layout,5,250000,0.002,0.271,0.068,0.002
+VDN,one intervention per layout,by layout,5,300000,0.014,0.281,0.16,0.01
+VDN,one intervention per layout,by layout,5,350000,0.042,0.281,0.154,0.052
+VDN,one intervention per layout,by layout,5,400000,0.07,0.317,0.114,0.112
+VDN,one intervention per layout,by layout,5,450000,0.162,0.436,0.148,0.242
+VDN,one intervention per layout,by layout,5,500000,0.214,0.488,0.172,0.366
+VDN,one intervention per layout,by layout,5,550000,0.314,0.55,0.146,0.516
+VDN,one intervention per layout,by layout,5,600000,0.326,0.557,0.158,0.602
+VDN,one intervention per layout,by layout,5,650000,0.326,0.545,0.136,0.614
+VDN,one intervention per layout,by layout,5,700000,0.36,0.573,0.112,0.692
+VDN,one intervention per layout,by layout,5,750000,0.4,0.595,0.1,0.728
+VDN,one intervention per layout,by layout,5,800000,0.426,0.625,0.084,0.738
+VDN,one intervention per layout,by layout,5,850000,0.39,0.582,0.114,0.774
+VDN,one intervention per layout,by layout,5,900000,0.396,0.586,0.126,0.792
+VDN,one intervention per layout,by layout,5,950000,0.384,0.592,0.106,0.804
+VDN,one intervention per layout,by layout,5,1000000,0.444,0.62,0.11,0.848
+VDN,one intervention per layout,by layout,5,1050000,0.398,0.586,0.106,0.826
+VDN,one intervention per layout,by layout,5,1100000,0.4,0.579,0.1,0.83
+VDN,one intervention per layout,by layout,5,1150000,0.386,0.58,0.09,0.848
+VDN,one intervention per layout,by layout,5,1200000,0.37,0.554,0.112,0.866
+VDN,one intervention per layout,by layout,5,1250000,0.398,0.578,0.096,0.882
+VDN,one intervention per layout,by layout,5,1300000,0.39,0.567,0.096,0.892
+VDN,one intervention per layout,by layout,5,1350000,0.394,0.557,0.102,0.858
+VDN,one intervention per layout,by layout,5,1400000,0.42,0.576,0.094,0.91
+VDN,one intervention per layout,by layout,5,1450000,0.438,0.594,0.106,0.898
+VDN,one intervention per layout,by layout,5,1500000,0.41,0.562,0.122,0.908
+VDN,one intervention per layout,by layout,5,1550000,0.374,0.547,0.136,0.888
+VDN,one intervention per layout,by layout,5,1600000,0.392,0.55,0.12,0.908
+VDN,one intervention per layout,by layout,5,1650000,0.406,0.557,0.158,0.922
+VDN,one intervention per layout,by layout,5,1700000,0.41,0.554,0.124,0.9
+VDN,one intervention per layout,by layout,5,1750000,0.418,0.572,0.118,0.9
+VDN,one intervention per layout,by layout,5,1800000,0.392,0.551,0.11,0.922
+VDN,one intervention per layout,by layout,5,1850000,0.394,0.541,0.126,0.918
+VDN,one intervention per layout,by layout,5,1900000,0.392,0.552,0.114,0.934
+VDN,one intervention per layout,by layout,5,1950000,0.4,0.572,0.114,0.932
+VDN,one intervention per layout,by layout,5,2000000,0.4,0.564,0.12,0.932
+VDN,one intervention per layout,by layout,6,50000,0.0,0.01,0.008,0.0
+VDN,one intervention per layout,by layout,6,100000,0.0,0.002,0.0,0.0
+VDN,one intervention per layout,by layout,6,150000,0.0,0.002,0.002,0.0
+VDN,one intervention per layout,by layout,6,200000,0.0,0.313,0.002,0.0
+VDN,one intervention per layout,by layout,6,250000,0.006,0.155,0.044,0.004
+VDN,one intervention per layout,by layout,6,300000,0.038,0.208,0.126,0.044
+VDN,one intervention per layout,by layout,6,350000,0.072,0.252,0.08,0.088
+VDN,one intervention per layout,by layout,6,400000,0.186,0.402,0.072,0.258
+VDN,one intervention per layout,by layout,6,450000,0.256,0.487,0.09,0.386
+VDN,one intervention per layout,by layout,6,500000,0.302,0.527,0.128,0.502
+VDN,one intervention per layout,by layout,6,550000,0.35,0.551,0.126,0.616
+VDN,one intervention per layout,by layout,6,600000,0.394,0.585,0.104,0.694
+VDN,one intervention per layout,by layout,6,650000,0.402,0.589,0.144,0.728
+VDN,one intervention per layout,by layout,6,700000,0.422,0.592,0.138,0.764
+VDN,one intervention per layout,by layout,6,750000,0.422,0.62,0.102,0.796
+VDN,one intervention per layout,by layout,6,800000,0.422,0.61,0.074,0.81
+VDN,one intervention per layout,by layout,6,850000,0.44,0.615,0.094,0.816
+VDN,one intervention per layout,by layout,6,900000,0.436,0.609,0.084,0.842
+VDN,one intervention per layout,by layout,6,950000,0.414,0.595,0.084,0.864
+VDN,one intervention per layout,by layout,6,1000000,0.474,0.635,0.09,0.864
+VDN,one intervention per layout,by layout,6,1050000,0.43,0.597,0.094,0.88
+VDN,one intervention per layout,by layout,6,1100000,0.452,0.604,0.098,0.888
+VDN,one intervention per layout,by layout,6,1150000,0.4,0.582,0.096,0.886
+VDN,one intervention per layout,by layout,6,1200000,0.436,0.592,0.098,0.902
+VDN,one intervention per layout,by layout,6,1250000,0.44,0.583,0.094,0.884
+VDN,one intervention per layout,by layout,6,1300000,0.466,0.609,0.08,0.9
+VDN,one intervention per layout,by layout,6,1350000,0.448,0.603,0.082,0.902
+VDN,one intervention per layout,by layout,6,1400000,0.43,0.574,0.098,0.892
+VDN,one intervention per layout,by layout,6,1450000,0.458,0.617,0.092,0.928
+VDN,one intervention per layout,by layout,6,1500000,0.414,0.566,0.058,0.914
+VDN,one intervention per layout,by layout,6,1550000,0.44,0.579,0.058,0.912
+VDN,one intervention per layout,by layout,6,1600000,0.44,0.58,0.072,0.916
+VDN,one intervention per layout,by layout,6,1650000,0.426,0.558,0.078,0.902
+VDN,one intervention per layout,by layout,6,1700000,0.436,0.576,0.088,0.918
+VDN,one intervention per layout,by layout,6,1750000,0.448,0.596,0.078,0.9
+VDN,one intervention per layout,by layout,6,1800000,0.476,0.604,0.078,0.908
+VDN,one intervention per layout,by layout,6,1850000,0.438,0.576,0.07,0.908
+VDN,one intervention per layout,by layout,6,1900000,0.472,0.609,0.08,0.908
+VDN,one intervention per layout,by layout,6,1950000,0.466,0.586,0.094,0.918
+VDN,one intervention per layout,by layout,6,2000000,0.456,0.591,0.064,0.908
+VDN,one intervention per layout,by layout,7,50000,0.0,0.003,0.022,0.0
+VDN,one intervention per layout,by layout,7,100000,0.0,0.001,0.0,0.0
+VDN,one intervention per layout,by layout,7,150000,0.0,0.001,0.0,0.0
+VDN,one intervention per layout,by layout,7,200000,0.0,0.021,0.0,0.0
+VDN,one intervention per layout,by layout,7,250000,0.0,0.25,0.028,0.0
+VDN,one intervention per layout,by layout,7,300000,0.004,0.287,0.052,0.012
+VDN,one intervention per layout,by layout,7,350000,0.006,0.284,0.074,0.01
+VDN,one intervention per layout,by layout,7,400000,0.026,0.323,0.132,0.034
+VDN,one intervention per layout,by layout,7,450000,0.042,0.347,0.13,0.064
+VDN,one intervention per layout,by layout,7,500000,0.078,0.374,0.134,0.124
+VDN,one intervention per layout,by layout,7,550000,0.078,0.392,0.16,0.2
+VDN,one intervention per layout,by layout,7,600000,0.086,0.365,0.17,0.252
+VDN,one intervention per layout,by layout,7,650000,0.122,0.371,0.156,0.296
+VDN,one intervention per layout,by layout,7,700000,0.152,0.415,0.124,0.392
+VDN,one intervention per layout,by layout,7,750000,0.186,0.434,0.124,0.432
+VDN,one intervention per layout,by layout,7,800000,0.174,0.421,0.136,0.5
+VDN,one intervention per layout,by layout,7,850000,0.182,0.429,0.148,0.494
+VDN,one intervention per layout,by layout,7,900000,0.214,0.434,0.096,0.55
+VDN,one intervention per layout,by layout,7,950000,0.204,0.426,0.088,0.58
+VDN,one intervention per layout,by layout,7,1000000,0.218,0.452,0.096,0.634
+VDN,one intervention per layout,by layout,7,1050000,0.258,0.474,0.14,0.698
+VDN,one intervention per layout,by layout,7,1100000,0.252,0.482,0.13,0.676
+VDN,one intervention per layout,by layout,7,1150000,0.226,0.437,0.112,0.708
+VDN,one intervention per layout,by layout,7,1200000,0.238,0.463,0.13,0.736
+VDN,one intervention per layout,by layout,7,1250000,0.224,0.443,0.122,0.758
+VDN,one intervention per layout,by layout,7,1300000,0.246,0.439,0.136,0.784
+VDN,one intervention per layout,by layout,7,1350000,0.282,0.469,0.122,0.78
+VDN,one intervention per layout,by layout,7,1400000,0.266,0.451,0.166,0.794
+VDN,one intervention per layout,by layout,7,1450000,0.292,0.483,0.14,0.826
+VDN,one intervention per layout,by layout,7,1500000,0.266,0.475,0.156,0.832
+VDN,one intervention per layout,by layout,7,1550000,0.276,0.467,0.138,0.826
+VDN,one intervention per layout,by layout,7,1600000,0.3,0.488,0.118,0.838
+VDN,one intervention per layout,by layout,7,1650000,0.298,0.49,0.116,0.872
+VDN,one intervention per layout,by layout,7,1700000,0.296,0.482,0.142,0.864
+VDN,one intervention per layout,by layout,7,1750000,0.31,0.489,0.136,0.866
+VDN,one intervention per layout,by layout,7,1800000,0.306,0.49,0.154,0.864
+VDN,one intervention per layout,by layout,7,1850000,0.314,0.503,0.122,0.886
+VDN,one intervention per layout,by layout,7,1900000,0.322,0.501,0.146,0.878
+VDN,one intervention per layout,by layout,7,1950000,0.34,0.515,0.1,0.886
+VDN,one intervention per layout,by layout,7,2000000,0.304,0.489,0.124,0.888
+VDN,one intervention per layout,by layout,8,50000,0.0,0.033,0.002,0.0
+VDN,one intervention per layout,by layout,8,100000,0.0,0.231,0.002,0.002
+VDN,one intervention per layout,by layout,8,150000,0.006,0.258,0.008,0.004
+VDN,one intervention per layout,by layout,8,200000,0.006,0.136,0.036,0.002
+VDN,one intervention per layout,by layout,8,250000,0.016,0.121,0.072,0.016
+VDN,one intervention per layout,by layout,8,300000,0.056,0.269,0.154,0.068
+VDN,one intervention per layout,by layout,8,350000,0.09,0.33,0.18,0.15
+VDN,one intervention per layout,by layout,8,400000,0.194,0.439,0.144,0.252
+VDN,one intervention per layout,by layout,8,450000,0.232,0.468,0.112,0.308
+VDN,one intervention per layout,by layout,8,500000,0.27,0.511,0.162,0.432
+VDN,one intervention per layout,by layout,8,550000,0.364,0.557,0.214,0.56
+VDN,one intervention per layout,by layout,8,600000,0.366,0.562,0.164,0.652
+VDN,one intervention per layout,by layout,8,650000,0.4,0.573,0.176,0.718
+VDN,one intervention per layout,by layout,8,700000,0.388,0.573,0.148,0.708
+VDN,one intervention per layout,by layout,8,750000,0.384,0.572,0.144,0.766
+VDN,one intervention per layout,by layout,8,800000,0.41,0.582,0.1,0.792
+VDN,one intervention per layout,by layout,8,850000,0.38,0.565,0.134,0.828
+VDN,one intervention per layout,by layout,8,900000,0.38,0.554,0.138,0.836
+VDN,one intervention per layout,by layout,8,950000,0.366,0.547,0.138,0.856
+VDN,one intervention per layout,by layout,8,1000000,0.394,0.551,0.142,0.87
+VDN,one intervention per layout,by layout,8,1050000,0.39,0.562,0.124,0.884
+VDN,one intervention per layout,by layout,8,1100000,0.376,0.54,0.132,0.884
+VDN,one intervention per layout,by layout,8,1150000,0.382,0.549,0.136,0.892
+VDN,one intervention per layout,by layout,8,1200000,0.376,0.55,0.116,0.894
+VDN,one intervention per layout,by layout,8,1250000,0.35,0.522,0.106,0.896
+VDN,one intervention per layout,by layout,8,1300000,0.342,0.508,0.172,0.906
+VDN,one intervention per layout,by layout,8,1350000,0.35,0.515,0.162,0.914
+VDN,one intervention per layout,by layout,8,1400000,0.376,0.529,0.136,0.902
+VDN,one intervention per layout,by layout,8,1450000,0.342,0.508,0.134,0.898
+VDN,one intervention per layout,by layout,8,1500000,0.322,0.501,0.158,0.91
+VDN,one intervention per layout,by layout,8,1550000,0.366,0.514,0.148,0.908
+VDN,one intervention per layout,by layout,8,1600000,0.354,0.509,0.14,0.91
+VDN,one intervention per layout,by layout,8,1650000,0.378,0.546,0.128,0.924
+VDN,one intervention per layout,by layout,8,1700000,0.382,0.537,0.154,0.918
+VDN,one intervention per layout,by layout,8,1750000,0.364,0.529,0.146,0.916
+VDN,one intervention per layout,by layout,8,1800000,0.38,0.534,0.124,0.916
+VDN,one intervention per layout,by layout,8,1850000,0.386,0.528,0.11,0.93
+VDN,one intervention per layout,by layout,8,1900000,0.39,0.552,0.108,0.916
+VDN,one intervention per layout,by layout,8,1950000,0.386,0.532,0.134,0.952
+VDN,one intervention per layout,by layout,8,2000000,0.402,0.546,0.108,0.924
+VDN,one intervention per layout,by layout,9,50000,0.0,0.0,0.01,0.0
+VDN,one intervention per layout,by layout,9,100000,0.0,0.0,0.004,0.0
+VDN,one intervention per layout,by layout,9,150000,0.0,0.011,0.006,0.0
+VDN,one intervention per layout,by layout,9,200000,0.0,0.295,0.022,0.0
+VDN,one intervention per layout,by layout,9,250000,0.002,0.279,0.058,0.006
+VDN,one intervention per layout,by layout,9,300000,0.018,0.327,0.098,0.012
+VDN,one intervention per layout,by layout,9,350000,0.028,0.286,0.1,0.016
+VDN,one intervention per layout,by layout,9,400000,0.038,0.315,0.15,0.062
+VDN,one intervention per layout,by layout,9,450000,0.064,0.355,0.176,0.086
+VDN,one intervention per layout,by layout,9,500000,0.076,0.353,0.15,0.144
+VDN,one intervention per layout,by layout,9,550000,0.132,0.415,0.12,0.2
+VDN,one intervention per layout,by layout,9,600000,0.126,0.417,0.128,0.232
+VDN,one intervention per layout,by layout,9,650000,0.194,0.456,0.148,0.33
+VDN,one intervention per layout,by layout,9,700000,0.22,0.495,0.132,0.382
+VDN,one intervention per layout,by layout,9,750000,0.218,0.479,0.116,0.422
+VDN,one intervention per layout,by layout,9,800000,0.25,0.509,0.088,0.478
+VDN,one intervention per layout,by layout,9,850000,0.252,0.495,0.116,0.498
+VDN,one intervention per layout,by layout,9,900000,0.246,0.486,0.09,0.546
+VDN,one intervention per layout,by layout,9,950000,0.254,0.504,0.098,0.55
+VDN,one intervention per layout,by layout,9,1000000,0.274,0.514,0.124,0.608
+VDN,one intervention per layout,by layout,9,1050000,0.272,0.498,0.12,0.64
+VDN,one intervention per layout,by layout,9,1100000,0.306,0.522,0.128,0.63
+VDN,one intervention per layout,by layout,9,1150000,0.306,0.532,0.126,0.696
+VDN,one intervention per layout,by layout,9,1200000,0.29,0.503,0.144,0.702
+VDN,one intervention per layout,by layout,9,1250000,0.308,0.526,0.14,0.732
+VDN,one intervention per layout,by layout,9,1300000,0.336,0.521,0.134,0.744
+VDN,one intervention per layout,by layout,9,1350000,0.334,0.519,0.112,0.796
+VDN,one intervention per layout,by layout,9,1400000,0.332,0.513,0.124,0.79
+VDN,one intervention per layout,by layout,9,1450000,0.322,0.506,0.134,0.802
+VDN,one intervention per layout,by layout,9,1500000,0.338,0.513,0.144,0.806
+VDN,one intervention per layout,by layout,9,1550000,0.358,0.536,0.132,0.814
+VDN,one intervention per layout,by layout,9,1600000,0.374,0.525,0.11,0.83
+VDN,one intervention per layout,by layout,9,1650000,0.342,0.508,0.122,0.83
+VDN,one intervention per layout,by layout,9,1700000,0.348,0.528,0.124,0.842
+VDN,one intervention per layout,by layout,9,1750000,0.316,0.489,0.144,0.832
+VDN,one intervention per layout,by layout,9,1800000,0.32,0.48,0.136,0.856
+VDN,one intervention per layout,by layout,9,1850000,0.34,0.525,0.126,0.872
+VDN,one intervention per layout,by layout,9,1900000,0.292,0.469,0.138,0.882
+VDN,one intervention per layout,by layout,9,1950000,0.328,0.503,0.114,0.856
+VDN,one intervention per layout,by layout,9,2000000,0.326,0.508,0.126,0.874
+DQN,"one intervention per layout, same total",by layout,0,50000,0.0,0.003,0.018,0.0
+DQN,"one intervention per layout, same total",by layout,0,100000,0.0,0.233,0.036,0.0
+DQN,"one intervention per layout, same total",by layout,0,150000,0.0,0.253,0.068,0.002
+DQN,"one intervention per layout, same total",by layout,0,200000,0.0,0.135,0.046,0.0
+DQN,"one intervention per layout, same total",by layout,0,250000,0.0,0.202,0.09,0.0
+DQN,"one intervention per layout, same total",by layout,0,300000,0.0,0.142,0.066,0.002
+DQN,"one intervention per layout, same total",by layout,0,350000,0.0,0.081,0.058,0.002
+DQN,"one intervention per layout, same total",by layout,0,400000,0.002,0.099,0.04,0.0
+DQN,"one intervention per layout, same total",by layout,0,450000,0.002,0.155,0.11,0.0
+DQN,"one intervention per layout, same total",by layout,0,500000,0.002,0.186,0.176,0.0
+DQN,"one intervention per layout, same total",by layout,0,550000,0.0,0.19,0.156,0.0
+DQN,"one intervention per layout, same total",by layout,0,600000,0.0,0.191,0.094,0.004
+DQN,"one intervention per layout, same total",by layout,0,650000,0.018,0.241,0.104,0.006
+DQN,"one intervention per layout, same total",by layout,0,700000,0.02,0.286,0.058,0.016
+DQN,"one intervention per layout, same total",by layout,0,750000,0.004,0.205,0.042,0.006
+DQN,"one intervention per layout, same total",by layout,0,800000,0.016,0.307,0.106,0.032
+DQN,"one intervention per layout, same total",by layout,0,850000,0.022,0.25,0.098,0.036
+DQN,"one intervention per layout, same total",by layout,0,900000,0.032,0.284,0.088,0.088
+DQN,"one intervention per layout, same total",by layout,0,950000,0.022,0.251,0.114,0.08
+DQN,"one intervention per layout, same total",by layout,0,1000000,0.052,0.282,0.142,0.118
+DQN,"one intervention per layout, same total",by layout,0,1050000,0.058,0.27,0.118,0.144
+DQN,"one intervention per layout, same total",by layout,0,1100000,0.052,0.279,0.142,0.17
+DQN,"one intervention per layout, same total",by layout,0,1150000,0.068,0.283,0.108,0.198
+DQN,"one intervention per layout, same total",by layout,0,1200000,0.084,0.324,0.118,0.222
+DQN,"one intervention per layout, same total",by layout,0,1250000,0.076,0.331,0.158,0.248
+DQN,"one intervention per layout, same total",by layout,0,1300000,0.07,0.311,0.186,0.3
+DQN,"one intervention per layout, same total",by layout,0,1350000,0.08,0.336,0.182,0.282
+DQN,"one intervention per layout, same total",by layout,0,1400000,0.084,0.319,0.174,0.3
+DQN,"one intervention per layout, same total",by layout,0,1450000,0.09,0.351,0.18,0.33
+DQN,"one intervention per layout, same total",by layout,0,1500000,0.102,0.333,0.248,0.344
+DQN,"one intervention per layout, same total",by layout,0,1550000,0.098,0.33,0.238,0.366
+DQN,"one intervention per layout, same total",by layout,0,1600000,0.106,0.354,0.206,0.392
+DQN,"one intervention per layout, same total",by layout,0,1650000,0.102,0.339,0.226,0.402
+DQN,"one intervention per layout, same total",by layout,0,1700000,0.112,0.346,0.192,0.454
+DQN,"one intervention per layout, same total",by layout,0,1750000,0.11,0.366,0.194,0.472
+DQN,"one intervention per layout, same total",by layout,0,1800000,0.128,0.354,0.196,0.468
+DQN,"one intervention per layout, same total",by layout,0,1850000,0.118,0.354,0.226,0.504
+DQN,"one intervention per layout, same total",by layout,0,1900000,0.116,0.34,0.216,0.492
+DQN,"one intervention per layout, same total",by layout,0,1950000,0.132,0.364,0.184,0.516
+DQN,"one intervention per layout, same total",by layout,0,2000000,0.144,0.383,0.16,0.514
+DQN,"one intervention per layout, same total",by layout,1,50000,0.0,0.003,0.046,0.0
+DQN,"one intervention per layout, same total",by layout,1,100000,0.002,0.201,0.016,0.004
+DQN,"one intervention per layout, same total",by layout,1,150000,0.002,0.158,0.094,0.002
+DQN,"one intervention per layout, same total",by layout,1,200000,0.004,0.105,0.058,0.004
+DQN,"one intervention per layout, same total",by layout,1,250000,0.01,0.138,0.098,0.024
+DQN,"one intervention per layout, same total",by layout,1,300000,0.032,0.107,0.142,0.056
+DQN,"one intervention per layout, same total",by layout,1,350000,0.114,0.237,0.068,0.16
+DQN,"one intervention per layout, same total",by layout,1,400000,0.244,0.382,0.1,0.354
+DQN,"one intervention per layout, same total",by layout,1,450000,0.418,0.525,0.098,0.498
+DQN,"one intervention per layout, same total",by layout,1,500000,0.438,0.534,0.11,0.594
+DQN,"one intervention per layout, same total",by layout,1,550000,0.434,0.538,0.12,0.722
+DQN,"one intervention per layout, same total",by layout,1,600000,0.454,0.558,0.108,0.736
+DQN,"one intervention per layout, same total",by layout,1,650000,0.444,0.561,0.126,0.762
+DQN,"one intervention per layout, same total",by layout,1,700000,0.45,0.564,0.136,0.766
+DQN,"one intervention per layout, same total",by layout,1,750000,0.412,0.552,0.112,0.784
+DQN,"one intervention per layout, same total",by layout,1,800000,0.508,0.62,0.124,0.842
+DQN,"one intervention per layout, same total",by layout,1,850000,0.48,0.585,0.136,0.846
+DQN,"one intervention per layout, same total",by layout,1,900000,0.45,0.563,0.122,0.812
+DQN,"one intervention per layout, same total",by layout,1,950000,0.49,0.592,0.096,0.852
+DQN,"one intervention per layout, same total",by layout,1,1000000,0.512,0.605,0.112,0.882
+DQN,"one intervention per layout, same total",by layout,1,1050000,0.514,0.606,0.104,0.888
+DQN,"one intervention per layout, same total",by layout,1,1100000,0.498,0.592,0.11,0.882
+DQN,"one intervention per layout, same total",by layout,1,1150000,0.506,0.608,0.098,0.856
+DQN,"one intervention per layout, same total",by layout,1,1200000,0.466,0.559,0.134,0.838
+DQN,"one intervention per layout, same total",by layout,1,1250000,0.502,0.594,0.132,0.892
+DQN,"one intervention per layout, same total",by layout,1,1300000,0.476,0.599,0.106,0.834
+DQN,"one intervention per layout, same total",by layout,1,1350000,0.494,0.607,0.122,0.884
+DQN,"one intervention per layout, same total",by layout,1,1400000,0.498,0.604,0.108,0.856
+DQN,"one intervention per layout, same total",by layout,1,1450000,0.504,0.609,0.106,0.874
+DQN,"one intervention per layout, same total",by layout,1,1500000,0.534,0.624,0.108,0.894
+DQN,"one intervention per layout, same total",by layout,1,1550000,0.544,0.628,0.11,0.894
+DQN,"one intervention per layout, same total",by layout,1,1600000,0.526,0.63,0.118,0.914
+DQN,"one intervention per layout, same total",by layout,1,1650000,0.516,0.633,0.112,0.88
+DQN,"one intervention per layout, same total",by layout,1,1700000,0.562,0.67,0.088,0.902
+DQN,"one intervention per layout, same total",by layout,1,1750000,0.522,0.637,0.106,0.904
+DQN,"one intervention per layout, same total",by layout,1,1800000,0.478,0.579,0.116,0.84
+DQN,"one intervention per layout, same total",by layout,1,1850000,0.524,0.618,0.118,0.892
+DQN,"one intervention per layout, same total",by layout,1,1900000,0.528,0.627,0.1,0.908
+DQN,"one intervention per layout, same total",by layout,1,1950000,0.516,0.624,0.112,0.91
+DQN,"one intervention per layout, same total",by layout,1,2000000,0.536,0.631,0.124,0.916
+DQN,"one intervention per layout, same total",by layout,2,50000,0.0,0.088,0.024,0.0
+DQN,"one intervention per layout, same total",by layout,2,100000,0.0,0.329,0.006,0.002
+DQN,"one intervention per layout, same total",by layout,2,150000,0.0,0.242,0.046,0.004
+DQN,"one intervention per layout, same total",by layout,2,200000,0.004,0.135,0.084,0.004
+DQN,"one intervention per layout, same total",by layout,2,250000,0.004,0.092,0.09,0.008
+DQN,"one intervention per layout, same total",by layout,2,300000,0.026,0.107,0.098,0.032
+DQN,"one intervention per layout, same total",by layout,2,350000,0.11,0.214,0.114,0.18
+DQN,"one intervention per layout, same total",by layout,2,400000,0.294,0.398,0.094,0.366
+DQN,"one intervention per layout, same total",by layout,2,450000,0.394,0.514,0.07,0.504
+DQN,"one intervention per layout, same total",by layout,2,500000,0.446,0.551,0.056,0.572
+DQN,"one intervention per layout, same total",by layout,2,550000,0.434,0.556,0.11,0.634
+DQN,"one intervention per layout, same total",by layout,2,600000,0.486,0.589,0.108,0.698
+DQN,"one intervention per layout, same total",by layout,2,650000,0.504,0.599,0.14,0.74
+DQN,"one intervention per layout, same total",by layout,2,700000,0.482,0.591,0.142,0.782
+DQN,"one intervention per layout, same total",by layout,2,750000,0.442,0.56,0.132,0.75
+DQN,"one intervention per layout, same total",by layout,2,800000,0.49,0.592,0.12,0.812
+DQN,"one intervention per layout, same total",by layout,2,850000,0.492,0.598,0.114,0.818
+DQN,"one intervention per layout, same total",by layout,2,900000,0.516,0.609,0.09,0.814
+DQN,"one intervention per layout, same total",by layout,2,950000,0.492,0.597,0.082,0.858
+DQN,"one intervention per layout, same total",by layout,2,1000000,0.518,0.636,0.102,0.864
+DQN,"one intervention per layout, same total",by layout,2,1050000,0.488,0.614,0.082,0.846
+DQN,"one intervention per layout, same total",by layout,2,1100000,0.504,0.611,0.108,0.85
+DQN,"one intervention per layout, same total",by layout,2,1150000,0.498,0.602,0.11,0.886
+DQN,"one intervention per layout, same total",by layout,2,1200000,0.492,0.604,0.114,0.894
+DQN,"one intervention per layout, same total",by layout,2,1250000,0.532,0.621,0.116,0.926
+DQN,"one intervention per layout, same total",by layout,2,1300000,0.548,0.65,0.106,0.918
+DQN,"one intervention per layout, same total",by layout,2,1350000,0.512,0.607,0.118,0.892
+DQN,"one intervention per layout, same total",by layout,2,1400000,0.5,0.598,0.1,0.91
+DQN,"one intervention per layout, same total",by layout,2,1450000,0.5,0.605,0.088,0.906
+DQN,"one intervention per layout, same total",by layout,2,1500000,0.482,0.586,0.1,0.88
+DQN,"one intervention per layout, same total",by layout,2,1550000,0.502,0.599,0.124,0.902
+DQN,"one intervention per layout, same total",by layout,2,1600000,0.516,0.599,0.116,0.9
+DQN,"one intervention per layout, same total",by layout,2,1650000,0.506,0.602,0.096,0.902
+DQN,"one intervention per layout, same total",by layout,2,1700000,0.524,0.621,0.086,0.918
+DQN,"one intervention per layout, same total",by layout,2,1750000,0.506,0.599,0.116,0.904
+DQN,"one intervention per layout, same total",by layout,2,1800000,0.524,0.61,0.108,0.872
+DQN,"one intervention per layout, same total",by layout,2,1850000,0.566,0.649,0.114,0.914
+DQN,"one intervention per layout, same total",by layout,2,1900000,0.516,0.615,0.11,0.904
+DQN,"one intervention per layout, same total",by layout,2,1950000,0.518,0.603,0.098,0.91
+DQN,"one intervention per layout, same total",by layout,2,2000000,0.544,0.635,0.104,0.91
+DQN,"one intervention per layout, same total",by layout,3,50000,0.0,0.015,0.012,0.0
+DQN,"one intervention per layout, same total",by layout,3,100000,0.0,0.001,0.012,0.0
+DQN,"one intervention per layout, same total",by layout,3,150000,0.0,0.005,0.034,0.0
+DQN,"one intervention per layout, same total",by layout,3,200000,0.0,0.03,0.022,0.0
+DQN,"one intervention per layout, same total",by layout,3,250000,0.0,0.034,0.012,0.0
+DQN,"one intervention per layout, same total",by layout,3,300000,0.0,0.096,0.032,0.0
+DQN,"one intervention per layout, same total",by layout,3,350000,0.0,0.083,0.038,0.0
+DQN,"one intervention per layout, same total",by layout,3,400000,0.002,0.17,0.126,0.0
+DQN,"one intervention per layout, same total",by layout,3,450000,0.0,0.157,0.236,0.0
+DQN,"one intervention per layout, same total",by layout,3,500000,0.0,0.162,0.224,0.0
+DQN,"one intervention per layout, same total",by layout,3,550000,0.002,0.187,0.342,0.002
+DQN,"one intervention per layout, same total",by layout,3,600000,0.002,0.188,0.358,0.004
+DQN,"one intervention per layout, same total",by layout,3,650000,0.0,0.154,0.216,0.0
+DQN,"one intervention per layout, same total",by layout,3,700000,0.0,0.121,0.214,0.0
+DQN,"one intervention per layout, same total",by layout,3,750000,0.002,0.175,0.22,0.0
+DQN,"one intervention per layout, same total",by layout,3,800000,0.002,0.227,0.174,0.004
+DQN,"one intervention per layout, same total",by layout,3,850000,0.0,0.171,0.388,0.0
+DQN,"one intervention per layout, same total",by layout,3,900000,0.002,0.168,0.196,0.0
+DQN,"one intervention per layout, same total",by layout,3,950000,0.0,0.147,0.058,0.0
+DQN,"one intervention per layout, same total",by layout,3,1000000,0.0,0.156,0.102,0.002
+DQN,"one intervention per layout, same total",by layout,3,1050000,0.004,0.239,0.178,0.002
+DQN,"one intervention per layout, same total",by layout,3,1100000,0.0,0.184,0.102,0.0
+DQN,"one intervention per layout, same total",by layout,3,1150000,0.0,0.205,0.086,0.006
+DQN,"one intervention per layout, same total",by layout,3,1200000,0.002,0.214,0.074,0.0
+DQN,"one intervention per layout, same total",by layout,3,1250000,0.002,0.259,0.108,0.0
+DQN,"one intervention per layout, same total",by layout,3,1300000,0.004,0.202,0.096,0.002
+DQN,"one intervention per layout, same total",by layout,3,1350000,0.002,0.235,0.146,0.004
+DQN,"one intervention per layout, same total",by layout,3,1400000,0.0,0.205,0.088,0.0
+DQN,"one intervention per layout, same total",by layout,3,1450000,0.002,0.237,0.132,0.004
+DQN,"one intervention per layout, same total",by layout,3,1500000,0.0,0.241,0.116,0.002
+DQN,"one intervention per layout, same total",by layout,3,1550000,0.0,0.183,0.096,0.002
+DQN,"one intervention per layout, same total",by layout,3,1600000,0.002,0.214,0.108,0.004
+DQN,"one intervention per layout, same total",by layout,3,1650000,0.0,0.157,0.184,0.002
+DQN,"one intervention per layout, same total",by layout,3,1700000,0.002,0.213,0.132,0.004
+DQN,"one intervention per layout, same total",by layout,3,1750000,0.0,0.199,0.182,0.01
+DQN,"one intervention per layout, same total",by layout,3,1800000,0.002,0.218,0.17,0.004
+DQN,"one intervention per layout, same total",by layout,3,1850000,0.002,0.24,0.168,0.014
+DQN,"one intervention per layout, same total",by layout,3,1900000,0.0,0.237,0.192,0.016
+DQN,"one intervention per layout, same total",by layout,3,1950000,0.002,0.205,0.152,0.016
+DQN,"one intervention per layout, same total",by layout,3,2000000,0.004,0.218,0.134,0.016
+DQN,"one intervention per layout, same total",by layout,4,50000,0.0,0.009,0.018,0.0
+DQN,"one intervention per layout, same total",by layout,4,100000,0.0,0.124,0.038,0.002
+DQN,"one intervention per layout, same total",by layout,4,150000,0.0,0.081,0.078,0.004
+DQN,"one intervention per layout, same total",by layout,4,200000,0.002,0.096,0.05,0.006
+DQN,"one intervention per layout, same total",by layout,4,250000,0.028,0.099,0.142,0.048
+DQN,"one intervention per layout, same total",by layout,4,300000,0.1,0.211,0.132,0.122
+DQN,"one intervention per layout, same total",by layout,4,350000,0.222,0.332,0.064,0.268
+DQN,"one intervention per layout, same total",by layout,4,400000,0.346,0.458,0.058,0.43
+DQN,"one intervention per layout, same total",by layout,4,450000,0.48,0.592,0.056,0.58
+DQN,"one intervention per layout, same total",by layout,4,500000,0.536,0.619,0.082,0.642
+DQN,"one intervention per layout, same total",by layout,4,550000,0.482,0.569,0.088,0.668
+DQN,"one intervention per layout, same total",by layout,4,600000,0.48,0.557,0.096,0.748
+DQN,"one intervention per layout, same total",by layout,4,650000,0.468,0.554,0.126,0.756
+DQN,"one intervention per layout, same total",by layout,4,700000,0.48,0.577,0.106,0.802
+DQN,"one intervention per layout, same total",by layout,4,750000,0.474,0.563,0.1,0.796
+DQN,"one intervention per layout, same total",by layout,4,800000,0.484,0.57,0.116,0.826
+DQN,"one intervention per layout, same total",by layout,4,850000,0.484,0.582,0.106,0.834
+DQN,"one intervention per layout, same total",by layout,4,900000,0.502,0.593,0.096,0.826
+DQN,"one intervention per layout, same total",by layout,4,950000,0.486,0.579,0.128,0.834
+DQN,"one intervention per layout, same total",by layout,4,1000000,0.524,0.608,0.116,0.866
+DQN,"one intervention per layout, same total",by layout,4,1050000,0.492,0.59,0.128,0.882
+DQN,"one intervention per layout, same total",by layout,4,1100000,0.518,0.616,0.102,0.872
+DQN,"one intervention per layout, same total",by layout,4,1150000,0.518,0.617,0.102,0.87
+DQN,"one intervention per layout, same total",by layout,4,1200000,0.528,0.617,0.096,0.878
+DQN,"one intervention per layout, same total",by layout,4,1250000,0.514,0.611,0.082,0.864
+DQN,"one intervention per layout, same total",by layout,4,1300000,0.478,0.585,0.106,0.87
+DQN,"one intervention per layout, same total",by layout,4,1350000,0.486,0.597,0.074,0.852
+DQN,"one intervention per layout, same total",by layout,4,1400000,0.548,0.631,0.068,0.898
+DQN,"one intervention per layout, same total",by layout,4,1450000,0.55,0.633,0.096,0.91
+DQN,"one intervention per layout, same total",by layout,4,1500000,0.494,0.586,0.078,0.826
+DQN,"one intervention per layout, same total",by layout,4,1550000,0.564,0.654,0.072,0.9
+DQN,"one intervention per layout, same total",by layout,4,1600000,0.55,0.642,0.078,0.93
+DQN,"one intervention per layout, same total",by layout,4,1650000,0.534,0.636,0.088,0.9
+DQN,"one intervention per layout, same total",by layout,4,1700000,0.53,0.632,0.084,0.87
+DQN,"one intervention per layout, same total",by layout,4,1750000,0.5,0.602,0.082,0.898
+DQN,"one intervention per layout, same total",by layout,4,1800000,0.56,0.648,0.052,0.912
+DQN,"one intervention per layout, same total",by layout,4,1850000,0.526,0.615,0.08,0.89
+DQN,"one intervention per layout, same total",by layout,4,1900000,0.552,0.629,0.098,0.936
+DQN,"one intervention per layout, same total",by layout,4,1950000,0.572,0.658,0.078,0.932
+DQN,"one intervention per layout, same total",by layout,4,2000000,0.534,0.623,0.082,0.914
+DQN,"one intervention per layout, same total",by layout,5,50000,0.0,0.049,0.082,0.0
+DQN,"one intervention per layout, same total",by layout,5,100000,0.0,0.201,0.034,0.0
+DQN,"one intervention per layout, same total",by layout,5,150000,0.002,0.187,0.064,0.002
+DQN,"one intervention per layout, same total",by layout,5,200000,0.006,0.172,0.074,0.006
+DQN,"one intervention per layout, same total",by layout,5,250000,0.006,0.087,0.098,0.012
+DQN,"one intervention per layout, same total",by layout,5,300000,0.036,0.147,0.154,0.058
+DQN,"one intervention per layout, same total",by layout,5,350000,0.082,0.215,0.114,0.144
+DQN,"one intervention per layout, same total",by layout,5,400000,0.234,0.385,0.146,0.306
+DQN,"one intervention per layout, same total",by layout,5,450000,0.31,0.437,0.094,0.472
+DQN,"one intervention per layout, same total",by layout,5,500000,0.376,0.483,0.154,0.584
+DQN,"one intervention per layout, same total",by layout,5,550000,0.402,0.509,0.108,0.67
+DQN,"one intervention per layout, same total",by layout,5,600000,0.434,0.533,0.132,0.716
+DQN,"one intervention per layout, same total",by layout,5,650000,0.458,0.569,0.148,0.77
+DQN,"one intervention per layout, same total",by layout,5,700000,0.452,0.544,0.154,0.79
+DQN,"one intervention per layout, same total",by layout,5,750000,0.468,0.57,0.118,0.794
+DQN,"one intervention per layout, same total",by layout,5,800000,0.468,0.575,0.12,0.834
+DQN,"one intervention per layout, same total",by layout,5,850000,0.48,0.579,0.124,0.814
+DQN,"one intervention per layout, same total",by layout,5,900000,0.416,0.533,0.118,0.766
+DQN,"one intervention per layout, same total",by layout,5,950000,0.47,0.577,0.122,0.854
+DQN,"one intervention per layout, same total",by layout,5,1000000,0.472,0.584,0.106,0.836
+DQN,"one intervention per layout, same total",by layout,5,1050000,0.476,0.587,0.1,0.878
+DQN,"one intervention per layout, same total",by layout,5,1100000,0.48,0.579,0.134,0.872
+DQN,"one intervention per layout, same total",by layout,5,1150000,0.484,0.59,0.112,0.886
+DQN,"one intervention per layout, same total",by layout,5,1200000,0.442,0.566,0.096,0.882
+DQN,"one intervention per layout, same total",by layout,5,1250000,0.52,0.62,0.086,0.892
+DQN,"one intervention per layout, same total",by layout,5,1300000,0.488,0.598,0.104,0.89
+DQN,"one intervention per layout, same total",by layout,5,1350000,0.514,0.621,0.098,0.88
+DQN,"one intervention per layout, same total",by layout,5,1400000,0.484,0.598,0.112,0.89
+DQN,"one intervention per layout, same total",by layout,5,1450000,0.496,0.621,0.11,0.858
+DQN,"one intervention per layout, same total",by layout,5,1500000,0.508,0.619,0.106,0.898
+DQN,"one intervention per layout, same total",by layout,5,1550000,0.548,0.647,0.11,0.926
+DQN,"one intervention per layout, same total",by layout,5,1600000,0.494,0.608,0.132,0.914
+DQN,"one intervention per layout, same total",by layout,5,1650000,0.52,0.63,0.114,0.904
+DQN,"one intervention per layout, same total",by layout,5,1700000,0.506,0.623,0.15,0.906
+DQN,"one intervention per layout, same total",by layout,5,1750000,0.54,0.64,0.08,0.886
+DQN,"one intervention per layout, same total",by layout,5,1800000,0.514,0.63,0.088,0.912
+DQN,"one intervention per layout, same total",by layout,5,1850000,0.564,0.654,0.096,0.932
+DQN,"one intervention per layout, same total",by layout,5,1900000,0.524,0.634,0.07,0.912
+DQN,"one intervention per layout, same total",by layout,5,1950000,0.592,0.692,0.096,0.92
+DQN,"one intervention per layout, same total",by layout,5,2000000,0.554,0.656,0.106,0.898
+DQN,"one intervention per layout, same total",by layout,6,50000,0.0,0.04,0.014,0.0
+DQN,"one intervention per layout, same total",by layout,6,100000,0.0,0.215,0.004,0.0
+DQN,"one intervention per layout, same total",by layout,6,150000,0.004,0.127,0.008,0.002
+DQN,"one intervention per layout, same total",by layout,6,200000,0.0,0.075,0.044,0.0
+DQN,"one intervention per layout, same total",by layout,6,250000,0.018,0.093,0.088,0.016
+DQN,"one intervention per layout, same total",by layout,6,300000,0.048,0.134,0.18,0.068
+DQN,"one intervention per layout, same total",by layout,6,350000,0.1,0.209,0.062,0.158
+DQN,"one intervention per layout, same total",by layout,6,400000,0.23,0.37,0.092,0.336
+DQN,"one intervention per layout, same total",by layout,6,450000,0.386,0.494,0.128,0.468
+DQN,"one intervention per layout, same total",by layout,6,500000,0.392,0.507,0.116,0.57
+DQN,"one intervention per layout, same total",by layout,6,550000,0.428,0.539,0.12,0.686
+DQN,"one intervention per layout, same total",by layout,6,600000,0.418,0.534,0.094,0.702
+DQN,"one intervention per layout, same total",by layout,6,650000,0.434,0.566,0.104,0.772
+DQN,"one intervention per layout, same total",by layout,6,700000,0.492,0.583,0.156,0.808
+DQN,"one intervention per layout, same total",by layout,6,750000,0.484,0.588,0.114,0.82
+DQN,"one intervention per layout, same total",by layout,6,800000,0.494,0.591,0.098,0.81
+DQN,"one intervention per layout, same total",by layout,6,850000,0.468,0.579,0.136,0.802
+DQN,"one intervention per layout, same total",by layout,6,900000,0.444,0.555,0.128,0.822
+DQN,"one intervention per layout, same total",by layout,6,950000,0.472,0.574,0.14,0.862
+DQN,"one intervention per layout, same total",by layout,6,1000000,0.476,0.599,0.138,0.902
+DQN,"one intervention per layout, same total",by layout,6,1050000,0.452,0.562,0.112,0.85
+DQN,"one intervention per layout, same total",by layout,6,1100000,0.488,0.589,0.144,0.902
+DQN,"one intervention per layout, same total",by layout,6,1150000,0.48,0.59,0.102,0.882
+DQN,"one intervention per layout, same total",by layout,6,1200000,0.438,0.569,0.134,0.916
+DQN,"one intervention per layout, same total",by layout,6,1250000,0.484,0.597,0.146,0.882
+DQN,"one intervention per layout, same total",by layout,6,1300000,0.494,0.601,0.102,0.86
+DQN,"one intervention per layout, same total",by layout,6,1350000,0.446,0.562,0.13,0.898
+DQN,"one intervention per layout, same total",by layout,6,1400000,0.462,0.579,0.108,0.874
+DQN,"one intervention per layout, same total",by layout,6,1450000,0.456,0.581,0.114,0.82
+DQN,"one intervention per layout, same total",by layout,6,1500000,0.546,0.641,0.106,0.9
+DQN,"one intervention per layout, same total",by layout,6,1550000,0.484,0.585,0.136,0.884
+DQN,"one intervention per layout, same total",by layout,6,1600000,0.524,0.636,0.098,0.902
+DQN,"one intervention per layout, same total",by layout,6,1650000,0.514,0.628,0.084,0.872
+DQN,"one intervention per layout, same total",by layout,6,1700000,0.518,0.617,0.122,0.888
+DQN,"one intervention per layout, same total",by layout,6,1750000,0.532,0.616,0.094,0.912
+DQN,"one intervention per layout, same total",by layout,6,1800000,0.526,0.621,0.094,0.922
+DQN,"one intervention per layout, same total",by layout,6,1850000,0.52,0.608,0.118,0.918
+DQN,"one intervention per layout, same total",by layout,6,1900000,0.518,0.617,0.094,0.916
+DQN,"one intervention per layout, same total",by layout,6,1950000,0.51,0.608,0.086,0.912
+DQN,"one intervention per layout, same total",by layout,6,2000000,0.55,0.647,0.1,0.92
+DQN,"one intervention per layout, same total",by layout,7,50000,0.0,0.0,0.036,0.0
+DQN,"one intervention per layout, same total",by layout,7,100000,0.0,0.141,0.038,0.0
+DQN,"one intervention per layout, same total",by layout,7,150000,0.004,0.298,0.028,0.004
+DQN,"one intervention per layout, same total",by layout,7,200000,0.0,0.013,0.044,0.0
+DQN,"one intervention per layout, same total",by layout,7,250000,0.0,0.0,0.03,0.0
+DQN,"one intervention per layout, same total",by layout,7,300000,0.0,0.003,0.02,0.0
+DQN,"one intervention per layout, same total",by layout,7,350000,0.0,0.101,0.034,0.0
+DQN,"one intervention per layout, same total",by layout,7,400000,0.0,0.209,0.116,0.002
+DQN,"one intervention per layout, same total",by layout,7,450000,0.0,0.229,0.11,0.006
+DQN,"one intervention per layout, same total",by layout,7,500000,0.0,0.25,0.038,0.0
+DQN,"one intervention per layout, same total",by layout,7,550000,0.008,0.28,0.068,0.018
+DQN,"one intervention per layout, same total",by layout,7,600000,0.008,0.278,0.132,0.01
+DQN,"one intervention per layout, same total",by layout,7,650000,0.014,0.305,0.096,0.024
+DQN,"one intervention per layout, same total",by layout,7,700000,0.014,0.267,0.134,0.036
+DQN,"one intervention per layout, same total",by layout,7,750000,0.024,0.282,0.114,0.06
+DQN,"one intervention per layout, same total",by layout,7,800000,0.032,0.291,0.09,0.066
+DQN,"one intervention per layout, same total",by layout,7,850000,0.04,0.249,0.114,0.078
+DQN,"one intervention per layout, same total",by layout,7,900000,0.038,0.252,0.166,0.1
+DQN,"one intervention per layout, same total",by layout,7,950000,0.034,0.27,0.184,0.116
+DQN,"one intervention per layout, same total",by layout,7,1000000,0.064,0.307,0.192,0.15
+DQN,"one intervention per layout, same total",by layout,7,1050000,0.066,0.282,0.194,0.17
+DQN,"one intervention per layout, same total",by layout,7,1100000,0.064,0.281,0.14,0.212
+DQN,"one intervention per layout, same total",by layout,7,1150000,0.066,0.278,0.16,0.244
+DQN,"one intervention per layout, same total",by layout,7,1200000,0.078,0.317,0.172,0.268
+DQN,"one intervention per layout, same total",by layout,7,1250000,0.08,0.318,0.216,0.254
+DQN,"one intervention per layout, same total",by layout,7,1300000,0.118,0.348,0.18,0.29
+DQN,"one intervention per layout, same total",by layout,7,1350000,0.108,0.34,0.232,0.296
+DQN,"one intervention per layout, same total",by layout,7,1400000,0.114,0.362,0.236,0.33
+DQN,"one intervention per layout, same total",by layout,7,1450000,0.12,0.375,0.206,0.344
+DQN,"one intervention per layout, same total",by layout,7,1500000,0.112,0.367,0.168,0.364
+DQN,"one intervention per layout, same total",by layout,7,1550000,0.136,0.393,0.202,0.376
+DQN,"one intervention per layout, same total",by layout,7,1600000,0.122,0.366,0.224,0.36
+DQN,"one intervention per layout, same total",by layout,7,1650000,0.144,0.383,0.22,0.402
+DQN,"one intervention per layout, same total",by layout,7,1700000,0.13,0.36,0.226,0.41
+DQN,"one intervention per layout, same total",by layout,7,1750000,0.134,0.394,0.19,0.44
+DQN,"one intervention per layout, same total",by layout,7,1800000,0.12,0.379,0.228,0.432
+DQN,"one intervention per layout, same total",by layout,7,1850000,0.106,0.358,0.23,0.434
+DQN,"one intervention per layout, same total",by layout,7,1900000,0.116,0.357,0.212,0.464
+DQN,"one intervention per layout, same total",by layout,7,1950000,0.142,0.372,0.24,0.482
+DQN,"one intervention per layout, same total",by layout,7,2000000,0.138,0.361,0.228,0.51
+DQN,"one intervention per layout, same total",by layout,8,50000,0.0,0.02,0.052,0.0
+DQN,"one intervention per layout, same total",by layout,8,100000,0.0,0.149,0.014,0.0
+DQN,"one intervention per layout, same total",by layout,8,150000,0.002,0.067,0.058,0.0
+DQN,"one intervention per layout, same total",by layout,8,200000,0.0,0.1,0.052,0.004
+DQN,"one intervention per layout, same total",by layout,8,250000,0.002,0.09,0.064,0.01
+DQN,"one intervention per layout, same total",by layout,8,300000,0.0,0.045,0.01,0.0
+DQN,"one intervention per layout, same total",by layout,8,350000,0.0,0.132,0.016,0.0
+DQN,"one intervention per layout, same total",by layout,8,400000,0.0,0.124,0.018,0.0
+DQN,"one intervention per layout, same total",by layout,8,450000,0.0,0.191,0.06,0.0
+DQN,"one intervention per layout, same total",by layout,8,500000,0.002,0.182,0.106,0.0
+DQN,"one intervention per layout, same total",by layout,8,550000,0.002,0.175,0.104,0.0
+DQN,"one intervention per layout, same total",by layout,8,600000,0.0,0.193,0.07,0.0
+DQN,"one intervention per layout, same total",by layout,8,650000,0.002,0.166,0.172,0.004
+DQN,"one intervention per layout, same total",by layout,8,700000,0.0,0.133,0.246,0.0
+DQN,"one intervention per layout, same total",by layout,8,750000,0.002,0.187,0.192,0.0
+DQN,"one intervention per layout, same total",by layout,8,800000,0.0,0.176,0.098,0.0
+DQN,"one intervention per layout, same total",by layout,8,850000,0.0,0.167,0.082,0.0
+DQN,"one intervention per layout, same total",by layout,8,900000,0.0,0.118,0.14,0.0
+DQN,"one intervention per layout, same total",by layout,8,950000,0.0,0.064,0.068,0.0
+DQN,"one intervention per layout, same total",by layout,8,1000000,0.0,0.14,0.166,0.0
+DQN,"one intervention per layout, same total",by layout,8,1050000,0.0,0.166,0.132,0.0
+DQN,"one intervention per layout, same total",by layout,8,1100000,0.0,0.175,0.228,0.006
+DQN,"one intervention per layout, same total",by layout,8,1150000,0.0,0.163,0.092,0.0
+DQN,"one intervention per layout, same total",by layout,8,1200000,0.0,0.232,0.162,0.0
+DQN,"one intervention per layout, same total",by layout,8,1250000,0.002,0.205,0.036,0.0
+DQN,"one intervention per layout, same total",by layout,8,1300000,0.002,0.239,0.054,0.0
+DQN,"one intervention per layout, same total",by layout,8,1350000,0.0,0.278,0.07,0.004
+DQN,"one intervention per layout, same total",by layout,8,1400000,0.002,0.249,0.088,0.0
+DQN,"one intervention per layout, same total",by layout,8,1450000,0.008,0.235,0.104,0.004
+DQN,"one intervention per layout, same total",by layout,8,1500000,0.004,0.285,0.176,0.008
+DQN,"one intervention per layout, same total",by layout,8,1550000,0.004,0.21,0.128,0.006
+DQN,"one intervention per layout, same total",by layout,8,1600000,0.002,0.218,0.146,0.004
+DQN,"one intervention per layout, same total",by layout,8,1650000,0.008,0.222,0.144,0.018
+DQN,"one intervention per layout, same total",by layout,8,1700000,0.006,0.208,0.12,0.01
+DQN,"one intervention per layout, same total",by layout,8,1750000,0.004,0.259,0.164,0.018
+DQN,"one intervention per layout, same total",by layout,8,1800000,0.008,0.25,0.188,0.028
+DQN,"one intervention per layout, same total",by layout,8,1850000,0.006,0.238,0.176,0.042
+DQN,"one intervention per layout, same total",by layout,8,1900000,0.012,0.244,0.214,0.042
+DQN,"one intervention per layout, same total",by layout,8,1950000,0.01,0.247,0.206,0.044
+DQN,"one intervention per layout, same total",by layout,8,2000000,0.01,0.243,0.196,0.064
+DQN,"one intervention per layout, same total",by layout,9,50000,0.0,0.037,0.028,0.0
+DQN,"one intervention per layout, same total",by layout,9,100000,0.0,0.178,0.02,0.0
+DQN,"one intervention per layout, same total",by layout,9,150000,0.002,0.19,0.052,0.002
+DQN,"one intervention per layout, same total",by layout,9,200000,0.0,0.079,0.088,0.0
+DQN,"one intervention per layout, same total",by layout,9,250000,0.0,0.048,0.094,0.0
+DQN,"one intervention per layout, same total",by layout,9,300000,0.0,0.03,0.052,0.0
+DQN,"one intervention per layout, same total",by layout,9,350000,0.0,0.05,0.034,0.0
+DQN,"one intervention per layout, same total",by layout,9,400000,0.0,0.113,0.072,0.0
+DQN,"one intervention per layout, same total",by layout,9,450000,0.0,0.123,0.122,0.0
+DQN,"one intervention per layout, same total",by layout,9,500000,0.008,0.212,0.168,0.004
+DQN,"one intervention per layout, same total",by layout,9,550000,0.002,0.202,0.144,0.004
+DQN,"one intervention per layout, same total",by layout,9,600000,0.002,0.207,0.11,0.01
+DQN,"one intervention per layout, same total",by layout,9,650000,0.012,0.216,0.092,0.022
+DQN,"one intervention per layout, same total",by layout,9,700000,0.028,0.236,0.102,0.054
+DQN,"one intervention per layout, same total",by layout,9,750000,0.044,0.256,0.148,0.062
+DQN,"one intervention per layout, same total",by layout,9,800000,0.076,0.296,0.1,0.15
+DQN,"one intervention per layout, same total",by layout,9,850000,0.086,0.297,0.128,0.14
+DQN,"one intervention per layout, same total",by layout,9,900000,0.102,0.303,0.134,0.198
+DQN,"one intervention per layout, same total",by layout,9,950000,0.104,0.315,0.118,0.216
+DQN,"one intervention per layout, same total",by layout,9,1000000,0.156,0.358,0.154,0.29
+DQN,"one intervention per layout, same total",by layout,9,1050000,0.152,0.361,0.122,0.304
+DQN,"one intervention per layout, same total",by layout,9,1100000,0.132,0.342,0.164,0.354
+DQN,"one intervention per layout, same total",by layout,9,1150000,0.134,0.344,0.18,0.368
+DQN,"one intervention per layout, same total",by layout,9,1200000,0.136,0.337,0.186,0.396
+DQN,"one intervention per layout, same total",by layout,9,1250000,0.144,0.342,0.182,0.42
+DQN,"one intervention per layout, same total",by layout,9,1300000,0.162,0.331,0.182,0.44
+DQN,"one intervention per layout, same total",by layout,9,1350000,0.172,0.367,0.166,0.452
+DQN,"one intervention per layout, same total",by layout,9,1400000,0.18,0.379,0.16,0.508
+DQN,"one intervention per layout, same total",by layout,9,1450000,0.186,0.361,0.204,0.504
+DQN,"one intervention per layout, same total",by layout,9,1500000,0.174,0.356,0.198,0.524
+DQN,"one intervention per layout, same total",by layout,9,1550000,0.172,0.368,0.172,0.558
+DQN,"one intervention per layout, same total",by layout,9,1600000,0.176,0.343,0.19,0.576
+DQN,"one intervention per layout, same total",by layout,9,1650000,0.184,0.377,0.202,0.59
+DQN,"one intervention per layout, same total",by layout,9,1700000,0.174,0.374,0.178,0.59
+DQN,"one intervention per layout, same total",by layout,9,1750000,0.206,0.377,0.198,0.648
+DQN,"one intervention per layout, same total",by layout,9,1800000,0.222,0.388,0.192,0.66
+DQN,"one intervention per layout, same total",by layout,9,1850000,0.22,0.393,0.2,0.682
+DQN,"one intervention per layout, same total",by layout,9,1900000,0.226,0.388,0.18,0.666
+DQN,"one intervention per layout, same total",by layout,9,1950000,0.238,0.402,0.178,0.706
+DQN,"one intervention per layout, same total",by layout,9,2000000,0.232,0.402,0.21,0.714
+QMIX,"one intervention per layout, same total",by layout,0,50000,0.0,0.176,0.024,0.0
+QMIX,"one intervention per layout, same total",by layout,0,100000,0.002,0.283,0.036,0.002
+QMIX,"one intervention per layout, same total",by layout,0,150000,0.0,0.214,0.02,0.0
+QMIX,"one intervention per layout, same total",by layout,0,200000,0.008,0.164,0.012,0.004
+QMIX,"one intervention per layout, same total",by layout,0,250000,0.014,0.209,0.034,0.018
+QMIX,"one intervention per layout, same total",by layout,0,300000,0.024,0.238,0.024,0.026
+QMIX,"one intervention per layout, same total",by layout,0,350000,0.06,0.258,0.012,0.108
+QMIX,"one intervention per layout, same total",by layout,0,400000,0.084,0.263,0.022,0.15
+QMIX,"one intervention per layout, same total",by layout,0,450000,0.202,0.397,0.02,0.328
+QMIX,"one intervention per layout, same total",by layout,0,500000,0.274,0.456,0.034,0.414
+QMIX,"one intervention per layout, same total",by layout,0,550000,0.326,0.511,0.052,0.464
+QMIX,"one intervention per layout, same total",by layout,0,600000,0.43,0.571,0.06,0.668
+QMIX,"one intervention per layout, same total",by layout,0,650000,0.43,0.561,0.026,0.68
+QMIX,"one intervention per layout, same total",by layout,0,700000,0.444,0.584,0.042,0.762
+QMIX,"one intervention per layout, same total",by layout,0,750000,0.486,0.613,0.056,0.794
+QMIX,"one intervention per layout, same total",by layout,0,800000,0.562,0.674,0.044,0.832
+QMIX,"one intervention per layout, same total",by layout,0,850000,0.572,0.673,0.038,0.854
+QMIX,"one intervention per layout, same total",by layout,0,900000,0.54,0.661,0.036,0.878
+QMIX,"one intervention per layout, same total",by layout,0,950000,0.562,0.683,0.026,0.86
+QMIX,"one intervention per layout, same total",by layout,0,1000000,0.546,0.665,0.022,0.898
+QMIX,"one intervention per layout, same total",by layout,0,1050000,0.564,0.674,0.044,0.854
+QMIX,"one intervention per layout, same total",by layout,0,1100000,0.596,0.719,0.04,0.91
+QMIX,"one intervention per layout, same total",by layout,0,1150000,0.576,0.693,0.052,0.866
+QMIX,"one intervention per layout, same total",by layout,0,1200000,0.6,0.717,0.046,0.898
+QMIX,"one intervention per layout, same total",by layout,0,1250000,0.61,0.714,0.032,0.898
+QMIX,"one intervention per layout, same total",by layout,0,1300000,0.644,0.742,0.04,0.92
+QMIX,"one intervention per layout, same total",by layout,0,1350000,0.606,0.716,0.036,0.934
+QMIX,"one intervention per layout, same total",by layout,0,1400000,0.614,0.715,0.036,0.92
+QMIX,"one intervention per layout, same total",by layout,0,1450000,0.648,0.741,0.04,0.918
+QMIX,"one intervention per layout, same total",by layout,0,1500000,0.622,0.728,0.044,0.928
+QMIX,"one intervention per layout, same total",by layout,0,1550000,0.65,0.741,0.038,0.948
+QMIX,"one intervention per layout, same total",by layout,0,1600000,0.614,0.71,0.058,0.906
+QMIX,"one intervention per layout, same total",by layout,0,1650000,0.646,0.736,0.056,0.93
+QMIX,"one intervention per layout, same total",by layout,0,1700000,0.672,0.76,0.054,0.946
+QMIX,"one intervention per layout, same total",by layout,0,1750000,0.662,0.754,0.034,0.932
+QMIX,"one intervention per layout, same total",by layout,0,1800000,0.664,0.756,0.036,0.938
+QMIX,"one intervention per layout, same total",by layout,0,1850000,0.674,0.749,0.034,0.938
+QMIX,"one intervention per layout, same total",by layout,0,1900000,0.658,0.745,0.024,0.938
+QMIX,"one intervention per layout, same total",by layout,0,1950000,0.628,0.732,0.034,0.912
+QMIX,"one intervention per layout, same total",by layout,0,2000000,0.64,0.734,0.05,0.932
+QMIX,"one intervention per layout, same total",by layout,1,50000,0.0,0.309,0.022,0.002
+QMIX,"one intervention per layout, same total",by layout,1,100000,0.006,0.365,0.074,0.008
+QMIX,"one intervention per layout, same total",by layout,1,150000,0.002,0.205,0.02,0.004
+QMIX,"one intervention per layout, same total",by layout,1,200000,0.0,0.183,0.012,0.004
+QMIX,"one intervention per layout, same total",by layout,1,250000,0.012,0.216,0.052,0.008
+QMIX,"one intervention per layout, same total",by layout,1,300000,0.016,0.126,0.046,0.028
+QMIX,"one intervention per layout, same total",by layout,1,350000,0.032,0.213,0.034,0.078
+QMIX,"one intervention per layout, same total",by layout,1,400000,0.096,0.264,0.054,0.126
+QMIX,"one intervention per layout, same total",by layout,1,450000,0.176,0.369,0.08,0.262
+QMIX,"one intervention per layout, same total",by layout,1,500000,0.28,0.459,0.056,0.402
+QMIX,"one intervention per layout, same total",by layout,1,550000,0.45,0.604,0.084,0.648
+QMIX,"one intervention per layout, same total",by layout,1,600000,0.502,0.629,0.082,0.69
+QMIX,"one intervention per layout, same total",by layout,1,650000,0.592,0.705,0.06,0.762
+QMIX,"one intervention per layout, same total",by layout,1,700000,0.546,0.665,0.07,0.79
+QMIX,"one intervention per layout, same total",by layout,1,750000,0.534,0.66,0.066,0.822
+QMIX,"one intervention per layout, same total",by layout,1,800000,0.62,0.728,0.088,0.874
+QMIX,"one intervention per layout, same total",by layout,1,850000,0.634,0.743,0.048,0.872
+QMIX,"one intervention per layout, same total",by layout,1,900000,0.602,0.708,0.046,0.846
+QMIX,"one intervention per layout, same total",by layout,1,950000,0.674,0.775,0.056,0.902
+QMIX,"one intervention per layout, same total",by layout,1,1000000,0.632,0.723,0.062,0.914
+QMIX,"one intervention per layout, same total",by layout,1,1050000,0.634,0.743,0.05,0.898
+QMIX,"one intervention per layout, same total",by layout,1,1100000,0.656,0.752,0.06,0.888
+QMIX,"one intervention per layout, same total",by layout,1,1150000,0.604,0.71,0.06,0.868
+QMIX,"one intervention per layout, same total",by layout,1,1200000,0.664,0.758,0.048,0.916
+QMIX,"one intervention per layout, same total",by layout,1,1250000,0.646,0.751,0.042,0.906
+QMIX,"one intervention per layout, same total",by layout,1,1300000,0.664,0.759,0.062,0.906
+QMIX,"one intervention per layout, same total",by layout,1,1350000,0.67,0.756,0.042,0.942
+QMIX,"one intervention per layout, same total",by layout,1,1400000,0.646,0.731,0.054,0.92
+QMIX,"one intervention per layout, same total",by layout,1,1450000,0.67,0.753,0.06,0.938
+QMIX,"one intervention per layout, same total",by layout,1,1500000,0.656,0.753,0.07,0.908
+QMIX,"one intervention per layout, same total",by layout,1,1550000,0.676,0.759,0.058,0.942
+QMIX,"one intervention per layout, same total",by layout,1,1600000,0.666,0.756,0.038,0.938
+QMIX,"one intervention per layout, same total",by layout,1,1650000,0.69,0.768,0.036,0.916
+QMIX,"one intervention per layout, same total",by layout,1,1700000,0.696,0.766,0.044,0.94
+QMIX,"one intervention per layout, same total",by layout,1,1750000,0.658,0.747,0.068,0.948
+QMIX,"one intervention per layout, same total",by layout,1,1800000,0.682,0.761,0.05,0.936
+QMIX,"one intervention per layout, same total",by layout,1,1850000,0.692,0.779,0.056,0.956
+QMIX,"one intervention per layout, same total",by layout,1,1900000,0.66,0.752,0.054,0.94
+QMIX,"one intervention per layout, same total",by layout,1,1950000,0.684,0.748,0.08,0.958
+QMIX,"one intervention per layout, same total",by layout,1,2000000,0.722,0.792,0.068,0.942
+QMIX,"one intervention per layout, same total",by layout,2,50000,0.002,0.195,0.012,0.0
+QMIX,"one intervention per layout, same total",by layout,2,100000,0.0,0.378,0.026,0.002
+QMIX,"one intervention per layout, same total",by layout,2,150000,0.006,0.306,0.01,0.008
+QMIX,"one intervention per layout, same total",by layout,2,200000,0.0,0.172,0.0,0.004
+QMIX,"one intervention per layout, same total",by layout,2,250000,0.0,0.132,0.0,0.0
+QMIX,"one intervention per layout, same total",by layout,2,300000,0.004,0.245,0.008,0.02
+QMIX,"one intervention per layout, same total",by layout,2,350000,0.03,0.304,0.012,0.022
+QMIX,"one intervention per layout, same total",by layout,2,400000,0.056,0.326,0.034,0.1
+QMIX,"one intervention per layout, same total",by layout,2,450000,0.12,0.351,0.026,0.174
+QMIX,"one intervention per layout, same total",by layout,2,500000,0.228,0.43,0.034,0.346
+QMIX,"one intervention per layout, same total",by layout,2,550000,0.322,0.488,0.064,0.536
+QMIX,"one intervention per layout, same total",by layout,2,600000,0.468,0.615,0.06,0.692
+QMIX,"one intervention per layout, same total",by layout,2,650000,0.51,0.644,0.034,0.744
+QMIX,"one intervention per layout, same total",by layout,2,700000,0.54,0.662,0.036,0.82
+QMIX,"one intervention per layout, same total",by layout,2,750000,0.572,0.671,0.038,0.82
+QMIX,"one intervention per layout, same total",by layout,2,800000,0.62,0.715,0.052,0.858
+QMIX,"one intervention per layout, same total",by layout,2,850000,0.62,0.716,0.04,0.87
+QMIX,"one intervention per layout, same total",by layout,2,900000,0.618,0.712,0.054,0.898
+QMIX,"one intervention per layout, same total",by layout,2,950000,0.658,0.744,0.034,0.914
+QMIX,"one intervention per layout, same total",by layout,2,1000000,0.668,0.756,0.056,0.924
+QMIX,"one intervention per layout, same total",by layout,2,1050000,0.658,0.749,0.038,0.932
+QMIX,"one intervention per layout, same total",by layout,2,1100000,0.666,0.759,0.03,0.936
+QMIX,"one intervention per layout, same total",by layout,2,1150000,0.664,0.749,0.05,0.938
+QMIX,"one intervention per layout, same total",by layout,2,1200000,0.674,0.756,0.044,0.934
+QMIX,"one intervention per layout, same total",by layout,2,1250000,0.642,0.739,0.044,0.928
+QMIX,"one intervention per layout, same total",by layout,2,1300000,0.652,0.726,0.04,0.904
+QMIX,"one intervention per layout, same total",by layout,2,1350000,0.684,0.758,0.046,0.944
+QMIX,"one intervention per layout, same total",by layout,2,1400000,0.62,0.711,0.028,0.92
+QMIX,"one intervention per layout, same total",by layout,2,1450000,0.664,0.753,0.044,0.936
+QMIX,"one intervention per layout, same total",by layout,2,1500000,0.642,0.732,0.072,0.938
+QMIX,"one intervention per layout, same total",by layout,2,1550000,0.694,0.782,0.032,0.946
+QMIX,"one intervention per layout, same total",by layout,2,1600000,0.672,0.743,0.056,0.916
+QMIX,"one intervention per layout, same total",by layout,2,1650000,0.7,0.779,0.036,0.944
+QMIX,"one intervention per layout, same total",by layout,2,1700000,0.652,0.751,0.026,0.928
+QMIX,"one intervention per layout, same total",by layout,2,1750000,0.662,0.751,0.044,0.924
+QMIX,"one intervention per layout, same total",by layout,2,1800000,0.648,0.739,0.026,0.914
+QMIX,"one intervention per layout, same total",by layout,2,1850000,0.628,0.732,0.038,0.898
+QMIX,"one intervention per layout, same total",by layout,2,1900000,0.684,0.768,0.04,0.944
+QMIX,"one intervention per layout, same total",by layout,2,1950000,0.708,0.775,0.03,0.946
+QMIX,"one intervention per layout, same total",by layout,2,2000000,0.694,0.769,0.042,0.946
+QMIX,"one intervention per layout, same total",by layout,3,50000,0.0,0.194,0.002,0.0
+QMIX,"one intervention per layout, same total",by layout,3,100000,0.002,0.295,0.024,0.0
+QMIX,"one intervention per layout, same total",by layout,3,150000,0.002,0.108,0.0,0.0
+QMIX,"one intervention per layout, same total",by layout,3,200000,0.002,0.037,0.002,0.004
+QMIX,"one intervention per layout, same total",by layout,3,250000,0.006,0.094,0.01,0.01
+QMIX,"one intervention per layout, same total",by layout,3,300000,0.014,0.123,0.016,0.014
+QMIX,"one intervention per layout, same total",by layout,3,350000,0.054,0.221,0.008,0.1
+QMIX,"one intervention per layout, same total",by layout,3,400000,0.132,0.261,0.026,0.2
+QMIX,"one intervention per layout, same total",by layout,3,450000,0.238,0.383,0.036,0.354
+QMIX,"one intervention per layout, same total",by layout,3,500000,0.318,0.47,0.042,0.474
+QMIX,"one intervention per layout, same total",by layout,3,550000,0.456,0.597,0.066,0.692
+QMIX,"one intervention per layout, same total",by layout,3,600000,0.486,0.601,0.032,0.698
+QMIX,"one intervention per layout, same total",by layout,3,650000,0.558,0.665,0.06,0.818
+QMIX,"one intervention per layout, same total",by layout,3,700000,0.556,0.662,0.042,0.838
+QMIX,"one intervention per layout, same total",by layout,3,750000,0.536,0.649,0.062,0.846
+QMIX,"one intervention per layout, same total",by layout,3,800000,0.654,0.755,0.038,0.884
+QMIX,"one intervention per layout, same total",by layout,3,850000,0.62,0.74,0.048,0.896
+QMIX,"one intervention per layout, same total",by layout,3,900000,0.588,0.7,0.09,0.888
+QMIX,"one intervention per layout, same total",by layout,3,950000,0.618,0.731,0.048,0.898
+QMIX,"one intervention per layout, same total",by layout,3,1000000,0.604,0.719,0.056,0.906
+QMIX,"one intervention per layout, same total",by layout,3,1050000,0.6,0.717,0.036,0.928
+QMIX,"one intervention per layout, same total",by layout,3,1100000,0.626,0.727,0.058,0.936
+QMIX,"one intervention per layout, same total",by layout,3,1150000,0.604,0.717,0.058,0.91
+QMIX,"one intervention per layout, same total",by layout,3,1200000,0.612,0.715,0.048,0.916
+QMIX,"one intervention per layout, same total",by layout,3,1250000,0.61,0.722,0.066,0.93
+QMIX,"one intervention per layout, same total",by layout,3,1300000,0.638,0.726,0.056,0.926
+QMIX,"one intervention per layout, same total",by layout,3,1350000,0.61,0.723,0.05,0.918
+QMIX,"one intervention per layout, same total",by layout,3,1400000,0.594,0.698,0.044,0.898
+QMIX,"one intervention per layout, same total",by layout,3,1450000,0.584,0.701,0.036,0.926
+QMIX,"one intervention per layout, same total",by layout,3,1500000,0.626,0.732,0.036,0.916
+QMIX,"one intervention per layout, same total",by layout,3,1550000,0.654,0.743,0.054,0.95
+QMIX,"one intervention per layout, same total",by layout,3,1600000,0.658,0.737,0.042,0.946
+QMIX,"one intervention per layout, same total",by layout,3,1650000,0.646,0.745,0.042,0.94
+QMIX,"one intervention per layout, same total",by layout,3,1700000,0.624,0.731,0.052,0.95
+QMIX,"one intervention per layout, same total",by layout,3,1750000,0.614,0.709,0.052,0.94
+QMIX,"one intervention per layout, same total",by layout,3,1800000,0.632,0.722,0.046,0.944
+QMIX,"one intervention per layout, same total",by layout,3,1850000,0.604,0.713,0.028,0.906
+QMIX,"one intervention per layout, same total",by layout,3,1900000,0.634,0.728,0.04,0.942
+QMIX,"one intervention per layout, same total",by layout,3,1950000,0.596,0.7,0.034,0.916
+QMIX,"one intervention per layout, same total",by layout,3,2000000,0.616,0.692,0.048,0.94
+QMIX,"one intervention per layout, same total",by layout,4,50000,0.006,0.181,0.09,0.002
+QMIX,"one intervention per layout, same total",by layout,4,100000,0.002,0.275,0.008,0.002
+QMIX,"one intervention per layout, same total",by layout,4,150000,0.002,0.178,0.004,0.0
+QMIX,"one intervention per layout, same total",by layout,4,200000,0.002,0.211,0.004,0.0
+QMIX,"one intervention per layout, same total",by layout,4,250000,0.0,0.163,0.006,0.004
+QMIX,"one intervention per layout, same total",by layout,4,300000,0.014,0.19,0.012,0.018
+QMIX,"one intervention per layout, same total",by layout,4,350000,0.012,0.252,0.018,0.046
+QMIX,"one intervention per layout, same total",by layout,4,400000,0.058,0.277,0.012,0.064
+QMIX,"one intervention per layout, same total",by layout,4,450000,0.054,0.281,0.018,0.112
+QMIX,"one intervention per layout, same total",by layout,4,500000,0.14,0.378,0.062,0.272
+QMIX,"one intervention per layout, same total",by layout,4,550000,0.218,0.394,0.052,0.372
+QMIX,"one intervention per layout, same total",by layout,4,600000,0.286,0.469,0.036,0.504
+QMIX,"one intervention per layout, same total",by layout,4,650000,0.348,0.519,0.032,0.622
+QMIX,"one intervention per layout, same total",by layout,4,700000,0.42,0.569,0.05,0.678
+QMIX,"one intervention per layout, same total",by layout,4,750000,0.458,0.605,0.028,0.75
+QMIX,"one intervention per layout, same total",by layout,4,800000,0.492,0.62,0.048,0.8
+QMIX,"one intervention per layout, same total",by layout,4,850000,0.53,0.66,0.05,0.812
+QMIX,"one intervention per layout, same total",by layout,4,900000,0.486,0.63,0.064,0.826
+QMIX,"one intervention per layout, same total",by layout,4,950000,0.556,0.677,0.042,0.884
+QMIX,"one intervention per layout, same total",by layout,4,1000000,0.588,0.697,0.024,0.9
+QMIX,"one intervention per layout, same total",by layout,4,1050000,0.542,0.661,0.03,0.856
+QMIX,"one intervention per layout, same total",by layout,4,1100000,0.54,0.667,0.038,0.888
+QMIX,"one intervention per layout, same total",by layout,4,1150000,0.594,0.706,0.034,0.89
+QMIX,"one intervention per layout, same total",by layout,4,1200000,0.554,0.668,0.036,0.872
+QMIX,"one intervention per layout, same total",by layout,4,1250000,0.616,0.72,0.048,0.92
+QMIX,"one intervention per layout, same total",by layout,4,1300000,0.594,0.693,0.016,0.888
+QMIX,"one intervention per layout, same total",by layout,4,1350000,0.59,0.693,0.028,0.908
+QMIX,"one intervention per layout, same total",by layout,4,1400000,0.626,0.725,0.034,0.92
+QMIX,"one intervention per layout, same total",by layout,4,1450000,0.65,0.743,0.05,0.912
+QMIX,"one intervention per layout, same total",by layout,4,1500000,0.592,0.705,0.042,0.92
+QMIX,"one intervention per layout, same total",by layout,4,1550000,0.628,0.723,0.032,0.92
+QMIX,"one intervention per layout, same total",by layout,4,1600000,0.638,0.73,0.028,0.892
+QMIX,"one intervention per layout, same total",by layout,4,1650000,0.634,0.732,0.03,0.918
+QMIX,"one intervention per layout, same total",by layout,4,1700000,0.702,0.779,0.042,0.942
+QMIX,"one intervention per layout, same total",by layout,4,1750000,0.646,0.742,0.024,0.932
+QMIX,"one intervention per layout, same total",by layout,4,1800000,0.612,0.694,0.018,0.926
+QMIX,"one intervention per layout, same total",by layout,4,1850000,0.59,0.686,0.042,0.906
+QMIX,"one intervention per layout, same total",by layout,4,1900000,0.662,0.77,0.04,0.902
+QMIX,"one intervention per layout, same total",by layout,4,1950000,0.65,0.741,0.028,0.92
+QMIX,"one intervention per layout, same total",by layout,4,2000000,0.644,0.728,0.03,0.91
+QMIX,"one intervention per layout, same total",by layout,5,50000,0.002,0.286,0.02,0.002
+QMIX,"one intervention per layout, same total",by layout,5,100000,0.0,0.33,0.042,0.006
+QMIX,"one intervention per layout, same total",by layout,5,150000,0.004,0.33,0.008,0.002
+QMIX,"one intervention per layout, same total",by layout,5,200000,0.01,0.252,0.022,0.002
+QMIX,"one intervention per layout, same total",by layout,5,250000,0.01,0.258,0.01,0.01
+QMIX,"one intervention per layout, same total",by layout,5,300000,0.004,0.211,0.02,0.008
+QMIX,"one intervention per layout, same total",by layout,5,350000,0.026,0.255,0.016,0.04
+QMIX,"one intervention per layout, same total",by layout,5,400000,0.082,0.312,0.02,0.106
+QMIX,"one intervention per layout, same total",by layout,5,450000,0.156,0.355,0.022,0.228
+QMIX,"one intervention per layout, same total",by layout,5,500000,0.236,0.399,0.056,0.428
+QMIX,"one intervention per layout, same total",by layout,5,550000,0.396,0.55,0.066,0.596
+QMIX,"one intervention per layout, same total",by layout,5,600000,0.476,0.607,0.038,0.738
+QMIX,"one intervention per layout, same total",by layout,5,650000,0.498,0.621,0.036,0.76
+QMIX,"one intervention per layout, same total",by layout,5,700000,0.548,0.666,0.044,0.796
+QMIX,"one intervention per layout, same total",by layout,5,750000,0.574,0.677,0.032,0.84
+QMIX,"one intervention per layout, same total",by layout,5,800000,0.584,0.69,0.038,0.836
+QMIX,"one intervention per layout, same total",by layout,5,850000,0.568,0.683,0.026,0.864
+QMIX,"one intervention per layout, same total",by layout,5,900000,0.59,0.709,0.036,0.876
+QMIX,"one intervention per layout, same total",by layout,5,950000,0.586,0.693,0.032,0.88
+QMIX,"one intervention per layout, same total",by layout,5,1000000,0.618,0.715,0.038,0.906
+QMIX,"one intervention per layout, same total",by layout,5,1050000,0.652,0.755,0.034,0.894
+QMIX,"one intervention per layout, same total",by layout,5,1100000,0.632,0.738,0.042,0.904
+QMIX,"one intervention per layout, same total",by layout,5,1150000,0.626,0.72,0.042,0.914
+QMIX,"one intervention per layout, same total",by layout,5,1200000,0.582,0.677,0.042,0.896
+QMIX,"one intervention per layout, same total",by layout,5,1250000,0.588,0.708,0.036,0.902
+QMIX,"one intervention per layout, same total",by layout,5,1300000,0.606,0.731,0.032,0.896
+QMIX,"one intervention per layout, same total",by layout,5,1350000,0.642,0.746,0.046,0.928
+QMIX,"one intervention per layout, same total",by layout,5,1400000,0.65,0.753,0.03,0.948
+QMIX,"one intervention per layout, same total",by layout,5,1450000,0.648,0.749,0.032,0.906
+QMIX,"one intervention per layout, same total",by layout,5,1500000,0.608,0.715,0.028,0.852
+QMIX,"one intervention per layout, same total",by layout,5,1550000,0.646,0.745,0.05,0.94
+QMIX,"one intervention per layout, same total",by layout,5,1600000,0.642,0.74,0.024,0.942
+QMIX,"one intervention per layout, same total",by layout,5,1650000,0.65,0.738,0.038,0.932
+QMIX,"one intervention per layout, same total",by layout,5,1700000,0.652,0.738,0.032,0.924
+QMIX,"one intervention per layout, same total",by layout,5,1750000,0.682,0.772,0.03,0.894
+QMIX,"one intervention per layout, same total",by layout,5,1800000,0.618,0.705,0.044,0.902
+QMIX,"one intervention per layout, same total",by layout,5,1850000,0.656,0.741,0.054,0.932
+QMIX,"one intervention per layout, same total",by layout,5,1900000,0.604,0.715,0.048,0.91
+QMIX,"one intervention per layout, same total",by layout,5,1950000,0.71,0.786,0.048,0.938
+QMIX,"one intervention per layout, same total",by layout,5,2000000,0.704,0.781,0.014,0.944
+QMIX,"one intervention per layout, same total",by layout,6,50000,0.0,0.116,0.008,0.0
+QMIX,"one intervention per layout, same total",by layout,6,100000,0.0,0.315,0.016,0.006
+QMIX,"one intervention per layout, same total",by layout,6,150000,0.002,0.25,0.014,0.002
+QMIX,"one intervention per layout, same total",by layout,6,200000,0.0,0.14,0.004,0.0
+QMIX,"one intervention per layout, same total",by layout,6,250000,0.002,0.191,0.008,0.004
+QMIX,"one intervention per layout, same total",by layout,6,300000,0.026,0.256,0.028,0.014
+QMIX,"one intervention per layout, same total",by layout,6,350000,0.008,0.201,0.038,0.024
+QMIX,"one intervention per layout, same total",by layout,6,400000,0.066,0.249,0.038,0.118
+QMIX,"one intervention per layout, same total",by layout,6,450000,0.084,0.255,0.024,0.164
+QMIX,"one intervention per layout, same total",by layout,6,500000,0.278,0.44,0.094,0.406
+QMIX,"one intervention per layout, same total",by layout,6,550000,0.328,0.478,0.094,0.56
+QMIX,"one intervention per layout, same total",by layout,6,600000,0.432,0.575,0.076,0.686
+QMIX,"one intervention per layout, same total",by layout,6,650000,0.486,0.626,0.084,0.744
+QMIX,"one intervention per layout, same total",by layout,6,700000,0.492,0.619,0.052,0.79
+QMIX,"one intervention per layout, same total",by layout,6,750000,0.508,0.634,0.056,0.822
+QMIX,"one intervention per layout, same total",by layout,6,800000,0.516,0.652,0.124,0.836
+QMIX,"one intervention per layout, same total",by layout,6,850000,0.552,0.671,0.058,0.862
+QMIX,"one intervention per layout, same total",by layout,6,900000,0.566,0.687,0.062,0.86
+QMIX,"one intervention per layout, same total",by layout,6,950000,0.636,0.742,0.044,0.902
+QMIX,"one intervention per layout, same total",by layout,6,1000000,0.58,0.696,0.088,0.89
+QMIX,"one intervention per layout, same total",by layout,6,1050000,0.58,0.713,0.054,0.844
+QMIX,"one intervention per layout, same total",by layout,6,1100000,0.624,0.717,0.056,0.902
+QMIX,"one intervention per layout, same total",by layout,6,1150000,0.622,0.722,0.06,0.876
+QMIX,"one intervention per layout, same total",by layout,6,1200000,0.624,0.737,0.034,0.9
+QMIX,"one intervention per layout, same total",by layout,6,1250000,0.586,0.698,0.054,0.872
+QMIX,"one intervention per layout, same total",by layout,6,1300000,0.582,0.702,0.034,0.9
+QMIX,"one intervention per layout, same total",by layout,6,1350000,0.61,0.708,0.08,0.924
+QMIX,"one intervention per layout, same total",by layout,6,1400000,0.642,0.747,0.04,0.916
+QMIX,"one intervention per layout, same total",by layout,6,1450000,0.626,0.729,0.046,0.898
+QMIX,"one intervention per layout, same total",by layout,6,1500000,0.624,0.728,0.042,0.91
+QMIX,"one intervention per layout, same total",by layout,6,1550000,0.65,0.739,0.056,0.898
+QMIX,"one intervention per layout, same total",by layout,6,1600000,0.66,0.754,0.046,0.916
+QMIX,"one intervention per layout, same total",by layout,6,1650000,0.668,0.755,0.052,0.91
+QMIX,"one intervention per layout, same total",by layout,6,1700000,0.65,0.745,0.032,0.91
+QMIX,"one intervention per layout, same total",by layout,6,1750000,0.61,0.708,0.042,0.906
+QMIX,"one intervention per layout, same total",by layout,6,1800000,0.63,0.728,0.05,0.914
+QMIX,"one intervention per layout, same total",by layout,6,1850000,0.644,0.732,0.058,0.932
+QMIX,"one intervention per layout, same total",by layout,6,1900000,0.652,0.744,0.048,0.932
+QMIX,"one intervention per layout, same total",by layout,6,1950000,0.64,0.732,0.054,0.942
+QMIX,"one intervention per layout, same total",by layout,6,2000000,0.682,0.764,0.036,0.934
+QMIX,"one intervention per layout, same total",by layout,7,50000,0.002,0.309,0.02,0.002
+QMIX,"one intervention per layout, same total",by layout,7,100000,0.008,0.376,0.028,0.006
+QMIX,"one intervention per layout, same total",by layout,7,150000,0.0,0.3,0.018,0.006
+QMIX,"one intervention per layout, same total",by layout,7,200000,0.002,0.206,0.0,0.0
+QMIX,"one intervention per layout, same total",by layout,7,250000,0.0,0.156,0.0,0.0
+QMIX,"one intervention per layout, same total",by layout,7,300000,0.002,0.296,0.004,0.014
+QMIX,"one intervention per layout, same total",by layout,7,350000,0.016,0.342,0.016,0.042
+QMIX,"one intervention per layout, same total",by layout,7,400000,0.054,0.329,0.022,0.076
+QMIX,"one intervention per layout, same total",by layout,7,450000,0.072,0.304,0.022,0.126
+QMIX,"one intervention per layout, same total",by layout,7,500000,0.144,0.33,0.042,0.292
+QMIX,"one intervention per layout, same total",by layout,7,550000,0.236,0.43,0.02,0.45
+QMIX,"one intervention per layout, same total",by layout,7,600000,0.318,0.487,0.036,0.574
+QMIX,"one intervention per layout, same total",by layout,7,650000,0.408,0.548,0.038,0.69
+QMIX,"one intervention per layout, same total",by layout,7,700000,0.498,0.634,0.024,0.752
+QMIX,"one intervention per layout, same total",by layout,7,750000,0.474,0.62,0.02,0.796
+QMIX,"one intervention per layout, same total",by layout,7,800000,0.484,0.619,0.03,0.812
+QMIX,"one intervention per layout, same total",by layout,7,850000,0.51,0.653,0.034,0.854
+QMIX,"one intervention per layout, same total",by layout,7,900000,0.532,0.653,0.028,0.872
+QMIX,"one intervention per layout, same total",by layout,7,950000,0.516,0.647,0.028,0.88
+QMIX,"one intervention per layout, same total",by layout,7,1000000,0.602,0.704,0.056,0.922
+QMIX,"one intervention per layout, same total",by layout,7,1050000,0.57,0.683,0.036,0.906
+QMIX,"one intervention per layout, same total",by layout,7,1100000,0.63,0.728,0.056,0.908
+QMIX,"one intervention per layout, same total",by layout,7,1150000,0.586,0.703,0.048,0.926
+QMIX,"one intervention per layout, same total",by layout,7,1200000,0.578,0.692,0.052,0.896
+QMIX,"one intervention per layout, same total",by layout,7,1250000,0.608,0.721,0.026,0.944
+QMIX,"one intervention per layout, same total",by layout,7,1300000,0.588,0.695,0.038,0.928
+QMIX,"one intervention per layout, same total",by layout,7,1350000,0.584,0.698,0.046,0.904
+QMIX,"one intervention per layout, same total",by layout,7,1400000,0.626,0.734,0.06,0.922
+QMIX,"one intervention per layout, same total",by layout,7,1450000,0.638,0.737,0.038,0.924
+QMIX,"one intervention per layout, same total",by layout,7,1500000,0.588,0.703,0.052,0.92
+QMIX,"one intervention per layout, same total",by layout,7,1550000,0.574,0.691,0.06,0.906
+QMIX,"one intervention per layout, same total",by layout,7,1600000,0.608,0.719,0.05,0.912
+QMIX,"one intervention per layout, same total",by layout,7,1650000,0.606,0.723,0.032,0.932
+QMIX,"one intervention per layout, same total",by layout,7,1700000,0.602,0.698,0.044,0.912
+QMIX,"one intervention per layout, same total",by layout,7,1750000,0.654,0.737,0.034,0.936
+QMIX,"one intervention per layout, same total",by layout,7,1800000,0.61,0.708,0.038,0.918
+QMIX,"one intervention per layout, same total",by layout,7,1850000,0.598,0.708,0.034,0.908
+QMIX,"one intervention per layout, same total",by layout,7,1900000,0.628,0.729,0.024,0.922
+QMIX,"one intervention per layout, same total",by layout,7,1950000,0.648,0.734,0.036,0.942
+QMIX,"one intervention per layout, same total",by layout,7,2000000,0.598,0.703,0.026,0.89
+QMIX,"one intervention per layout, same total",by layout,8,50000,0.0,0.207,0.02,0.0
+QMIX,"one intervention per layout, same total",by layout,8,100000,0.002,0.375,0.038,0.002
+QMIX,"one intervention per layout, same total",by layout,8,150000,0.006,0.314,0.008,0.002
+QMIX,"one intervention per layout, same total",by layout,8,200000,0.0,0.119,0.006,0.0
+QMIX,"one intervention per layout, same total",by layout,8,250000,0.01,0.193,0.026,0.004
+QMIX,"one intervention per layout, same total",by layout,8,300000,0.03,0.272,0.022,0.022
+QMIX,"one intervention per layout, same total",by layout,8,350000,0.054,0.277,0.014,0.084
+QMIX,"one intervention per layout, same total",by layout,8,400000,0.152,0.368,0.014,0.212
+QMIX,"one intervention per layout, same total",by layout,8,450000,0.23,0.392,0.02,0.362
+QMIX,"one intervention per layout, same total",by layout,8,500000,0.302,0.477,0.028,0.442
+QMIX,"one intervention per layout, same total",by layout,8,550000,0.418,0.559,0.048,0.634
+QMIX,"one intervention per layout, same total",by layout,8,600000,0.464,0.597,0.082,0.718
+QMIX,"one intervention per layout, same total",by layout,8,650000,0.55,0.683,0.032,0.766
+QMIX,"one intervention per layout, same total",by layout,8,700000,0.542,0.657,0.072,0.83
+QMIX,"one intervention per layout, same total",by layout,8,750000,0.524,0.661,0.044,0.854
+QMIX,"one intervention per layout, same total",by layout,8,800000,0.58,0.683,0.05,0.874
+QMIX,"one intervention per layout, same total",by layout,8,850000,0.558,0.677,0.056,0.84
+QMIX,"one intervention per layout, same total",by layout,8,900000,0.616,0.722,0.056,0.922
+QMIX,"one intervention per layout, same total",by layout,8,950000,0.622,0.729,0.066,0.914
+QMIX,"one intervention per layout, same total",by layout,8,1000000,0.628,0.719,0.044,0.912
+QMIX,"one intervention per layout, same total",by layout,8,1050000,0.636,0.728,0.058,0.91
+QMIX,"one intervention per layout, same total",by layout,8,1100000,0.618,0.711,0.046,0.916
+QMIX,"one intervention per layout, same total",by layout,8,1150000,0.666,0.762,0.036,0.938
+QMIX,"one intervention per layout, same total",by layout,8,1200000,0.612,0.72,0.052,0.922
+QMIX,"one intervention per layout, same total",by layout,8,1250000,0.664,0.75,0.062,0.946
+QMIX,"one intervention per layout, same total",by layout,8,1300000,0.652,0.744,0.026,0.94
+QMIX,"one intervention per layout, same total",by layout,8,1350000,0.66,0.75,0.048,0.932
+QMIX,"one intervention per layout, same total",by layout,8,1400000,0.658,0.741,0.026,0.904
+QMIX,"one intervention per layout, same total",by layout,8,1450000,0.662,0.732,0.044,0.956
+QMIX,"one intervention per layout, same total",by layout,8,1500000,0.662,0.728,0.042,0.926
+QMIX,"one intervention per layout, same total",by layout,8,1550000,0.62,0.705,0.054,0.91
+QMIX,"one intervention per layout, same total",by layout,8,1600000,0.672,0.749,0.04,0.936
+QMIX,"one intervention per layout, same total",by layout,8,1650000,0.664,0.745,0.042,0.944
+QMIX,"one intervention per layout, same total",by layout,8,1700000,0.718,0.773,0.046,0.936
+QMIX,"one intervention per layout, same total",by layout,8,1750000,0.662,0.745,0.048,0.918
+QMIX,"one intervention per layout, same total",by layout,8,1800000,0.676,0.75,0.034,0.948
+QMIX,"one intervention per layout, same total",by layout,8,1850000,0.684,0.756,0.048,0.952
+QMIX,"one intervention per layout, same total",by layout,8,1900000,0.648,0.732,0.04,0.936
+QMIX,"one intervention per layout, same total",by layout,8,1950000,0.66,0.744,0.036,0.948
+QMIX,"one intervention per layout, same total",by layout,8,2000000,0.66,0.746,0.026,0.954
+QMIX,"one intervention per layout, same total",by layout,9,50000,0.0,0.158,0.018,0.0
+QMIX,"one intervention per layout, same total",by layout,9,100000,0.012,0.334,0.044,0.004
+QMIX,"one intervention per layout, same total",by layout,9,150000,0.002,0.308,0.032,0.004
+QMIX,"one intervention per layout, same total",by layout,9,200000,0.004,0.148,0.032,0.0
+QMIX,"one intervention per layout, same total",by layout,9,250000,0.002,0.256,0.014,0.004
+QMIX,"one intervention per layout, same total",by layout,9,300000,0.006,0.243,0.006,0.002
+QMIX,"one intervention per layout, same total",by layout,9,350000,0.03,0.226,0.014,0.04
+QMIX,"one intervention per layout, same total",by layout,9,400000,0.056,0.25,0.026,0.068
+QMIX,"one intervention per layout, same total",by layout,9,450000,0.132,0.331,0.048,0.208
+QMIX,"one intervention per layout, same total",by layout,9,500000,0.226,0.41,0.078,0.354
+QMIX,"one intervention per layout, same total",by layout,9,550000,0.318,0.498,0.068,0.534
+QMIX,"one intervention per layout, same total",by layout,9,600000,0.434,0.565,0.056,0.67
+QMIX,"one intervention per layout, same total",by layout,9,650000,0.464,0.597,0.046,0.77
+QMIX,"one intervention per layout, same total",by layout,9,700000,0.526,0.641,0.05,0.794
+QMIX,"one intervention per layout, same total",by layout,9,750000,0.53,0.645,0.056,0.812
+QMIX,"one intervention per layout, same total",by layout,9,800000,0.55,0.67,0.048,0.842
+QMIX,"one intervention per layout, same total",by layout,9,850000,0.524,0.654,0.048,0.832
+QMIX,"one intervention per layout, same total",by layout,9,900000,0.554,0.657,0.052,0.872
+QMIX,"one intervention per layout, same total",by layout,9,950000,0.534,0.639,0.05,0.858
+QMIX,"one intervention per layout, same total",by layout,9,1000000,0.56,0.68,0.06,0.894
+QMIX,"one intervention per layout, same total",by layout,9,1050000,0.536,0.649,0.052,0.862
+QMIX,"one intervention per layout, same total",by layout,9,1100000,0.616,0.713,0.038,0.918
+QMIX,"one intervention per layout, same total",by layout,9,1150000,0.588,0.705,0.044,0.898
+QMIX,"one intervention per layout, same total",by layout,9,1200000,0.592,0.696,0.038,0.898
+QMIX,"one intervention per layout, same total",by layout,9,1250000,0.578,0.68,0.032,0.884
+QMIX,"one intervention per layout, same total",by layout,9,1300000,0.596,0.691,0.042,0.876
+QMIX,"one intervention per layout, same total",by layout,9,1350000,0.576,0.678,0.048,0.902
+QMIX,"one intervention per layout, same total",by layout,9,1400000,0.588,0.685,0.048,0.924
+QMIX,"one intervention per layout, same total",by layout,9,1450000,0.61,0.709,0.038,0.928
+QMIX,"one intervention per layout, same total",by layout,9,1500000,0.65,0.744,0.042,0.906
+QMIX,"one intervention per layout, same total",by layout,9,1550000,0.624,0.718,0.056,0.918
+QMIX,"one intervention per layout, same total",by layout,9,1600000,0.636,0.73,0.034,0.892
+QMIX,"one intervention per layout, same total",by layout,9,1650000,0.622,0.722,0.044,0.928
+QMIX,"one intervention per layout, same total",by layout,9,1700000,0.596,0.695,0.062,0.874
+QMIX,"one intervention per layout, same total",by layout,9,1750000,0.608,0.703,0.05,0.928
+QMIX,"one intervention per layout, same total",by layout,9,1800000,0.614,0.703,0.05,0.924
+QMIX,"one intervention per layout, same total",by layout,9,1850000,0.65,0.735,0.04,0.908
+QMIX,"one intervention per layout, same total",by layout,9,1900000,0.664,0.732,0.036,0.93
+QMIX,"one intervention per layout, same total",by layout,9,1950000,0.628,0.71,0.058,0.902
+QMIX,"one intervention per layout, same total",by layout,9,2000000,0.61,0.707,0.042,0.874
+VDN,"one intervention per layout, same total",by layout,0,50000,0.0,0.003,0.008,0.0
+VDN,"one intervention per layout, same total",by layout,0,100000,0.0,0.041,0.012,0.0
+VDN,"one intervention per layout, same total",by layout,0,150000,0.006,0.305,0.014,0.0
+VDN,"one intervention per layout, same total",by layout,0,200000,0.008,0.231,0.062,0.01
+VDN,"one intervention per layout, same total",by layout,0,250000,0.004,0.242,0.122,0.002
+VDN,"one intervention per layout, same total",by layout,0,300000,0.034,0.22,0.138,0.036
+VDN,"one intervention per layout, same total",by layout,0,350000,0.088,0.303,0.166,0.124
+VDN,"one intervention per layout, same total",by layout,0,400000,0.082,0.288,0.092,0.16
+VDN,"one intervention per layout, same total",by layout,0,450000,0.218,0.434,0.08,0.354
+VDN,"one intervention per layout, same total",by layout,0,500000,0.352,0.537,0.158,0.544
+VDN,"one intervention per layout, same total",by layout,0,550000,0.39,0.585,0.1,0.636
+VDN,"one intervention per layout, same total",by layout,0,600000,0.47,0.639,0.1,0.738
+VDN,"one intervention per layout, same total",by layout,0,650000,0.464,0.619,0.09,0.776
+VDN,"one intervention per layout, same total",by layout,0,700000,0.468,0.61,0.062,0.802
+VDN,"one intervention per layout, same total",by layout,0,750000,0.458,0.61,0.072,0.82
+VDN,"one intervention per layout, same total",by layout,0,800000,0.458,0.611,0.084,0.858
+VDN,"one intervention per layout, same total",by layout,0,850000,0.498,0.629,0.062,0.85
+VDN,"one intervention per layout, same total",by layout,0,900000,0.426,0.569,0.124,0.864
+VDN,"one intervention per layout, same total",by layout,0,950000,0.474,0.606,0.078,0.9
+VDN,"one intervention per layout, same total",by layout,0,1000000,0.47,0.602,0.082,0.934
+VDN,"one intervention per layout, same total",by layout,0,1050000,0.49,0.623,0.096,0.902
+VDN,"one intervention per layout, same total",by layout,0,1100000,0.514,0.639,0.076,0.904
+VDN,"one intervention per layout, same total",by layout,0,1150000,0.466,0.584,0.068,0.89
+VDN,"one intervention per layout, same total",by layout,0,1200000,0.47,0.593,0.066,0.882
+VDN,"one intervention per layout, same total",by layout,0,1250000,0.458,0.582,0.074,0.91
+VDN,"one intervention per layout, same total",by layout,0,1300000,0.48,0.594,0.102,0.938
+VDN,"one intervention per layout, same total",by layout,0,1350000,0.524,0.64,0.064,0.91
+VDN,"one intervention per layout, same total",by layout,0,1400000,0.482,0.597,0.1,0.934
+VDN,"one intervention per layout, same total",by layout,0,1450000,0.492,0.609,0.08,0.93
+VDN,"one intervention per layout, same total",by layout,0,1500000,0.522,0.634,0.082,0.93
+VDN,"one intervention per layout, same total",by layout,0,1550000,0.514,0.627,0.072,0.942
+VDN,"one intervention per layout, same total",by layout,0,1600000,0.518,0.623,0.07,0.93
+VDN,"one intervention per layout, same total",by layout,0,1650000,0.518,0.628,0.066,0.952
+VDN,"one intervention per layout, same total",by layout,0,1700000,0.508,0.614,0.092,0.93
+VDN,"one intervention per layout, same total",by layout,0,1750000,0.554,0.653,0.08,0.93
+VDN,"one intervention per layout, same total",by layout,0,1800000,0.494,0.608,0.078,0.94
+VDN,"one intervention per layout, same total",by layout,0,1850000,0.5,0.611,0.062,0.922
+VDN,"one intervention per layout, same total",by layout,0,1900000,0.518,0.622,0.06,0.946
+VDN,"one intervention per layout, same total",by layout,0,1950000,0.474,0.588,0.104,0.936
+VDN,"one intervention per layout, same total",by layout,0,2000000,0.534,0.631,0.074,0.956
+VDN,"one intervention per layout, same total",by layout,1,50000,0.0,0.0,0.004,0.0
+VDN,"one intervention per layout, same total",by layout,1,100000,0.0,0.001,0.004,0.0
+VDN,"one intervention per layout, same total",by layout,1,150000,0.004,0.102,0.03,0.002
+VDN,"one intervention per layout, same total",by layout,1,200000,0.0,0.049,0.056,0.002
+VDN,"one intervention per layout, same total",by layout,1,250000,0.022,0.212,0.092,0.032
+VDN,"one intervention per layout, same total",by layout,1,300000,0.078,0.278,0.142,0.116
+VDN,"one intervention per layout, same total",by layout,1,350000,0.122,0.332,0.15,0.206
+VDN,"one intervention per layout, same total",by layout,1,400000,0.264,0.461,0.108,0.342
+VDN,"one intervention per layout, same total",by layout,1,450000,0.354,0.525,0.084,0.516
+VDN,"one intervention per layout, same total",by layout,1,500000,0.388,0.567,0.112,0.6
+VDN,"one intervention per layout, same total",by layout,1,550000,0.426,0.581,0.108,0.752
+VDN,"one intervention per layout, same total",by layout,1,600000,0.43,0.595,0.072,0.776
+VDN,"one intervention per layout, same total",by layout,1,650000,0.402,0.551,0.094,0.816
+VDN,"one intervention per layout, same total",by layout,1,700000,0.456,0.617,0.076,0.85
+VDN,"one intervention per layout, same total",by layout,1,750000,0.438,0.583,0.102,0.856
+VDN,"one intervention per layout, same total",by layout,1,800000,0.444,0.581,0.106,0.846
+VDN,"one intervention per layout, same total",by layout,1,850000,0.44,0.564,0.096,0.868
+VDN,"one intervention per layout, same total",by layout,1,900000,0.416,0.557,0.106,0.854
+VDN,"one intervention per layout, same total",by layout,1,950000,0.428,0.565,0.072,0.878
+VDN,"one intervention per layout, same total",by layout,1,1000000,0.496,0.632,0.072,0.884
+VDN,"one intervention per layout, same total",by layout,1,1050000,0.46,0.588,0.06,0.856
+VDN,"one intervention per layout, same total",by layout,1,1100000,0.468,0.589,0.056,0.868
+VDN,"one intervention per layout, same total",by layout,1,1150000,0.452,0.58,0.07,0.878
+VDN,"one intervention per layout, same total",by layout,1,1200000,0.478,0.594,0.07,0.904
+VDN,"one intervention per layout, same total",by layout,1,1250000,0.49,0.603,0.09,0.898
+VDN,"one intervention per layout, same total",by layout,1,1300000,0.442,0.569,0.098,0.89
+VDN,"one intervention per layout, same total",by layout,1,1350000,0.49,0.593,0.07,0.89
+VDN,"one intervention per layout, same total",by layout,1,1400000,0.482,0.599,0.09,0.904
+VDN,"one intervention per layout, same total",by layout,1,1450000,0.498,0.618,0.054,0.886
+VDN,"one intervention per layout, same total",by layout,1,1500000,0.484,0.596,0.066,0.914
+VDN,"one intervention per layout, same total",by layout,1,1550000,0.49,0.601,0.078,0.912
+VDN,"one intervention per layout, same total",by layout,1,1600000,0.494,0.599,0.066,0.912
+VDN,"one intervention per layout, same total",by layout,1,1650000,0.482,0.585,0.074,0.924
+VDN,"one intervention per layout, same total",by layout,1,1700000,0.508,0.614,0.084,0.918
+VDN,"one intervention per layout, same total",by layout,1,1750000,0.464,0.576,0.09,0.946
+VDN,"one intervention per layout, same total",by layout,1,1800000,0.492,0.6,0.09,0.91
+VDN,"one intervention per layout, same total",by layout,1,1850000,0.49,0.589,0.086,0.9
+VDN,"one intervention per layout, same total",by layout,1,1900000,0.478,0.589,0.078,0.882
+VDN,"one intervention per layout, same total",by layout,1,1950000,0.524,0.619,0.086,0.914
+VDN,"one intervention per layout, same total",by layout,1,2000000,0.476,0.583,0.094,0.868
+VDN,"one intervention per layout, same total",by layout,2,50000,0.0,0.016,0.008,0.0
+VDN,"one intervention per layout, same total",by layout,2,100000,0.0,0.001,0.004,0.0
+VDN,"one intervention per layout, same total",by layout,2,150000,0.0,0.289,0.018,0.002
+VDN,"one intervention per layout, same total",by layout,2,200000,0.008,0.259,0.084,0.012
+VDN,"one intervention per layout, same total",by layout,2,250000,0.01,0.293,0.19,0.02
+VDN,"one intervention per layout, same total",by layout,2,300000,0.018,0.247,0.07,0.022
+VDN,"one intervention per layout, same total",by layout,2,350000,0.044,0.305,0.064,0.046
+VDN,"one intervention per layout, same total",by layout,2,400000,0.094,0.301,0.044,0.09
+VDN,"one intervention per layout, same total",by layout,2,450000,0.148,0.361,0.074,0.204
+VDN,"one intervention per layout, same total",by layout,2,500000,0.294,0.52,0.128,0.468
+VDN,"one intervention per layout, same total",by layout,2,550000,0.326,0.541,0.088,0.596
+VDN,"one intervention per layout, same total",by layout,2,600000,0.458,0.635,0.082,0.67
+VDN,"one intervention per layout, same total",by layout,2,650000,0.462,0.608,0.06,0.732
+VDN,"one intervention per layout, same total",by layout,2,700000,0.458,0.61,0.092,0.792
+VDN,"one intervention per layout, same total",by layout,2,750000,0.5,0.64,0.106,0.864
+VDN,"one intervention per layout, same total",by layout,2,800000,0.438,0.592,0.108,0.866
+VDN,"one intervention per layout, same total",by layout,2,850000,0.48,0.627,0.078,0.85
+VDN,"one intervention per layout, same total",by layout,2,900000,0.494,0.609,0.068,0.884
+VDN,"one intervention per layout, same total",by layout,2,950000,0.49,0.637,0.104,0.916
+VDN,"one intervention per layout, same total",by layout,2,1000000,0.5,0.633,0.1,0.908
+VDN,"one intervention per layout, same total",by layout,2,1050000,0.456,0.598,0.126,0.88
+VDN,"one intervention per layout, same total",by layout,2,1100000,0.48,0.626,0.096,0.89
+VDN,"one intervention per layout, same total",by layout,2,1150000,0.438,0.591,0.122,0.912
+VDN,"one intervention per layout, same total",by layout,2,1200000,0.448,0.587,0.088,0.908
+VDN,"one intervention per layout, same total",by layout,2,1250000,0.468,0.612,0.122,0.92
+VDN,"one intervention per layout, same total",by layout,2,1300000,0.456,0.594,0.116,0.926
+VDN,"one intervention per layout, same total",by layout,2,1350000,0.488,0.613,0.116,0.906
+VDN,"one intervention per layout, same total",by layout,2,1400000,0.476,0.599,0.104,0.922
+VDN,"one intervention per layout, same total",by layout,2,1450000,0.49,0.627,0.106,0.938
+VDN,"one intervention per layout, same total",by layout,2,1500000,0.458,0.607,0.084,0.944
+VDN,"one intervention per layout, same total",by layout,2,1550000,0.506,0.625,0.082,0.93
+VDN,"one intervention per layout, same total",by layout,2,1600000,0.47,0.611,0.08,0.946
+VDN,"one intervention per layout, same total",by layout,2,1650000,0.466,0.601,0.104,0.934
+VDN,"one intervention per layout, same total",by layout,2,1700000,0.506,0.63,0.076,0.924
+VDN,"one intervention per layout, same total",by layout,2,1750000,0.512,0.63,0.082,0.944
+VDN,"one intervention per layout, same total",by layout,2,1800000,0.506,0.633,0.07,0.934
+VDN,"one intervention per layout, same total",by layout,2,1850000,0.498,0.628,0.092,0.952
+VDN,"one intervention per layout, same total",by layout,2,1900000,0.482,0.612,0.078,0.942
+VDN,"one intervention per layout, same total",by layout,2,1950000,0.504,0.622,0.064,0.954
+VDN,"one intervention per layout, same total",by layout,2,2000000,0.544,0.641,0.062,0.93
+VDN,"one intervention per layout, same total",by layout,3,50000,0.0,0.007,0.01,0.0
+VDN,"one intervention per layout, same total",by layout,3,100000,0.0,0.002,0.004,0.0
+VDN,"one intervention per layout, same total",by layout,3,150000,0.0,0.066,0.002,0.0
+VDN,"one intervention per layout, same total",by layout,3,200000,0.0,0.272,0.046,0.002
+VDN,"one intervention per layout, same total",by layout,3,250000,0.006,0.209,0.246,0.006
+VDN,"one intervention per layout, same total",by layout,3,300000,0.02,0.234,0.164,0.026
+VDN,"one intervention per layout, same total",by layout,3,350000,0.066,0.282,0.156,0.08
+VDN,"one intervention per layout, same total",by layout,3,400000,0.094,0.346,0.086,0.156
+VDN,"one intervention per layout, same total",by layout,3,450000,0.17,0.422,0.172,0.264
+VDN,"one intervention per layout, same total",by layout,3,500000,0.31,0.547,0.144,0.476
+VDN,"one intervention per layout, same total",by layout,3,550000,0.444,0.639,0.078,0.608
+VDN,"one intervention per layout, same total",by layout,3,600000,0.5,0.654,0.114,0.738
+VDN,"one intervention per layout, same total",by layout,3,650000,0.522,0.671,0.078,0.786
+VDN,"one intervention per layout, same total",by layout,3,700000,0.456,0.613,0.102,0.814
+VDN,"one intervention per layout, same total",by layout,3,750000,0.488,0.632,0.082,0.842
+VDN,"one intervention per layout, same total",by layout,3,800000,0.468,0.617,0.09,0.868
+VDN,"one intervention per layout, same total",by layout,3,850000,0.478,0.629,0.078,0.868
+VDN,"one intervention per layout, same total",by layout,3,900000,0.466,0.596,0.082,0.882
+VDN,"one intervention per layout, same total",by layout,3,950000,0.488,0.62,0.056,0.886
+VDN,"one intervention per layout, same total",by layout,3,1000000,0.454,0.597,0.078,0.914
+VDN,"one intervention per layout, same total",by layout,3,1050000,0.448,0.592,0.074,0.86
+VDN,"one intervention per layout, same total",by layout,3,1100000,0.472,0.611,0.084,0.904
+VDN,"one intervention per layout, same total",by layout,3,1150000,0.462,0.598,0.052,0.904
+VDN,"one intervention per layout, same total",by layout,3,1200000,0.444,0.591,0.068,0.884
+VDN,"one intervention per layout, same total",by layout,3,1250000,0.424,0.584,0.074,0.898
+VDN,"one intervention per layout, same total",by layout,3,1300000,0.456,0.601,0.094,0.882
+VDN,"one intervention per layout, same total",by layout,3,1350000,0.48,0.628,0.09,0.896
+VDN,"one intervention per layout, same total",by layout,3,1400000,0.476,0.602,0.086,0.902
+VDN,"one intervention per layout, same total",by layout,3,1450000,0.5,0.622,0.066,0.922
+VDN,"one intervention per layout, same total",by layout,3,1500000,0.474,0.598,0.104,0.9
+VDN,"one intervention per layout, same total",by layout,3,1550000,0.51,0.632,0.066,0.922
+VDN,"one intervention per layout, same total",by layout,3,1600000,0.488,0.608,0.074,0.914
+VDN,"one intervention per layout, same total",by layout,3,1650000,0.486,0.599,0.062,0.928
+VDN,"one intervention per layout, same total",by layout,3,1700000,0.476,0.61,0.054,0.93
+VDN,"one intervention per layout, same total",by layout,3,1750000,0.468,0.603,0.082,0.94
+VDN,"one intervention per layout, same total",by layout,3,1800000,0.484,0.612,0.076,0.936
+VDN,"one intervention per layout, same total",by layout,3,1850000,0.538,0.649,0.068,0.94
+VDN,"one intervention per layout, same total",by layout,3,1900000,0.51,0.628,0.082,0.914
+VDN,"one intervention per layout, same total",by layout,3,1950000,0.516,0.626,0.052,0.924
+VDN,"one intervention per layout, same total",by layout,3,2000000,0.502,0.624,0.08,0.94
+VDN,"one intervention per layout, same total",by layout,4,50000,0.0,0.041,0.002,0.0
+VDN,"one intervention per layout, same total",by layout,4,100000,0.0,0.193,0.008,0.0
+VDN,"one intervention per layout, same total",by layout,4,150000,0.0,0.241,0.004,0.0
+VDN,"one intervention per layout, same total",by layout,4,200000,0.0,0.033,0.0,0.0
+VDN,"one intervention per layout, same total",by layout,4,250000,0.01,0.141,0.09,0.01
+VDN,"one intervention per layout, same total",by layout,4,300000,0.036,0.239,0.112,0.062
+VDN,"one intervention per layout, same total",by layout,4,350000,0.07,0.316,0.126,0.148
+VDN,"one intervention per layout, same total",by layout,4,400000,0.132,0.387,0.15,0.246
+VDN,"one intervention per layout, same total",by layout,4,450000,0.27,0.488,0.152,0.412
+VDN,"one intervention per layout, same total",by layout,4,500000,0.326,0.531,0.132,0.538
+VDN,"one intervention per layout, same total",by layout,4,550000,0.392,0.595,0.142,0.658
+VDN,"one intervention per layout, same total",by layout,4,600000,0.454,0.625,0.12,0.74
+VDN,"one intervention per layout, same total",by layout,4,650000,0.39,0.583,0.162,0.748
+VDN,"one intervention per layout, same total",by layout,4,700000,0.4,0.572,0.13,0.794
+VDN,"one intervention per layout, same total",by layout,4,750000,0.44,0.606,0.096,0.796
+VDN,"one intervention per layout, same total",by layout,4,800000,0.404,0.576,0.124,0.838
+VDN,"one intervention per layout, same total",by layout,4,850000,0.4,0.569,0.104,0.868
+VDN,"one intervention per layout, same total",by layout,4,900000,0.398,0.545,0.124,0.884
+VDN,"one intervention per layout, same total",by layout,4,950000,0.376,0.541,0.102,0.848
+VDN,"one intervention per layout, same total",by layout,4,1000000,0.406,0.559,0.086,0.872
+VDN,"one intervention per layout, same total",by layout,4,1050000,0.436,0.587,0.082,0.892
+VDN,"one intervention per layout, same total",by layout,4,1100000,0.436,0.581,0.116,0.904
+VDN,"one intervention per layout, same total",by layout,4,1150000,0.4,0.56,0.082,0.862
+VDN,"one intervention per layout, same total",by layout,4,1200000,0.392,0.547,0.09,0.884
+VDN,"one intervention per layout, same total",by layout,4,1250000,0.41,0.557,0.092,0.88
+VDN,"one intervention per layout, same total",by layout,4,1300000,0.404,0.555,0.09,0.886
+VDN,"one intervention per layout, same total",by layout,4,1350000,0.456,0.588,0.068,0.908
+VDN,"one intervention per layout, same total",by layout,4,1400000,0.466,0.592,0.092,0.912
+VDN,"one intervention per layout, same total",by layout,4,1450000,0.426,0.552,0.076,0.904
+VDN,"one intervention per layout, same total",by layout,4,1500000,0.37,0.516,0.088,0.904
+VDN,"one intervention per layout, same total",by layout,4,1550000,0.456,0.594,0.086,0.902
+VDN,"one intervention per layout, same total",by layout,4,1600000,0.414,0.558,0.094,0.904
+VDN,"one intervention per layout, same total",by layout,4,1650000,0.436,0.558,0.082,0.902
+VDN,"one intervention per layout, same total",by layout,4,1700000,0.446,0.577,0.088,0.902
+VDN,"one intervention per layout, same total",by layout,4,1750000,0.478,0.597,0.084,0.922
+VDN,"one intervention per layout, same total",by layout,4,1800000,0.474,0.598,0.064,0.906
+VDN,"one intervention per layout, same total",by layout,4,1850000,0.492,0.615,0.084,0.89
+VDN,"one intervention per layout, same total",by layout,4,1900000,0.478,0.595,0.1,0.92
+VDN,"one intervention per layout, same total",by layout,4,1950000,0.496,0.627,0.062,0.916
+VDN,"one intervention per layout, same total",by layout,4,2000000,0.492,0.616,0.048,0.916
+VDN,"one intervention per layout, same total",by layout,5,50000,0.0,0.002,0.014,0.0
+VDN,"one intervention per layout, same total",by layout,5,100000,0.0,0.005,0.0,0.0
+VDN,"one intervention per layout, same total",by layout,5,150000,0.0,0.315,0.008,0.002
+VDN,"one intervention per layout, same total",by layout,5,200000,0.002,0.205,0.05,0.0
+VDN,"one intervention per layout, same total",by layout,5,250000,0.016,0.199,0.164,0.012
+VDN,"one intervention per layout, same total",by layout,5,300000,0.018,0.209,0.12,0.036
+VDN,"one intervention per layout, same total",by layout,5,350000,0.106,0.342,0.096,0.16
+VDN,"one intervention per layout, same total",by layout,5,400000,0.262,0.486,0.078,0.294
+VDN,"one intervention per layout, same total",by layout,5,450000,0.35,0.574,0.078,0.46
+VDN,"one intervention per layout, same total",by layout,5,500000,0.458,0.637,0.11,0.662
+VDN,"one intervention per layout, same total",by layout,5,550000,0.46,0.623,0.088,0.742
+VDN,"one intervention per layout, same total",by layout,5,600000,0.5,0.64,0.088,0.804
+VDN,"one intervention per layout, same total",by layout,5,650000,0.436,0.608,0.076,0.788
+VDN,"one intervention per layout, same total",by layout,5,700000,0.508,0.656,0.082,0.826
+VDN,"one intervention per layout, same total",by layout,5,750000,0.484,0.637,0.068,0.84
+VDN,"one intervention per layout, same total",by layout,5,800000,0.5,0.654,0.084,0.878
+VDN,"one intervention per layout, same total",by layout,5,850000,0.46,0.609,0.124,0.86
+VDN,"one intervention per layout, same total",by layout,5,900000,0.474,0.626,0.076,0.902
+VDN,"one intervention per layout, same total",by layout,5,950000,0.488,0.631,0.054,0.92
+VDN,"one intervention per layout, same total",by layout,5,1000000,0.48,0.623,0.08,0.906
+VDN,"one intervention per layout, same total",by layout,5,1050000,0.468,0.61,0.09,0.906
+VDN,"one intervention per layout, same total",by layout,5,1100000,0.5,0.644,0.058,0.922
+VDN,"one intervention per layout, same total",by layout,5,1150000,0.52,0.647,0.068,0.94
+VDN,"one intervention per layout, same total",by layout,5,1200000,0.454,0.598,0.05,0.884
+VDN,"one intervention per layout, same total",by layout,5,1250000,0.47,0.61,0.07,0.934
+VDN,"one intervention per layout, same total",by layout,5,1300000,0.492,0.632,0.064,0.922
+VDN,"one intervention per layout, same total",by layout,5,1350000,0.46,0.601,0.08,0.94
+VDN,"one intervention per layout, same total",by layout,5,1400000,0.472,0.607,0.068,0.956
+VDN,"one intervention per layout, same total",by layout,5,1450000,0.512,0.641,0.054,0.946
+VDN,"one intervention per layout, same total",by layout,5,1500000,0.506,0.63,0.066,0.95
+VDN,"one intervention per layout, same total",by layout,5,1550000,0.482,0.615,0.072,0.934
+VDN,"one intervention per layout, same total",by layout,5,1600000,0.454,0.586,0.076,0.926
+VDN,"one intervention per layout, same total",by layout,5,1650000,0.488,0.617,0.076,0.936
+VDN,"one intervention per layout, same total",by layout,5,1700000,0.484,0.628,0.076,0.938
+VDN,"one intervention per layout, same total",by layout,5,1750000,0.478,0.604,0.07,0.95
+VDN,"one intervention per layout, same total",by layout,5,1800000,0.518,0.656,0.068,0.956
+VDN,"one intervention per layout, same total",by layout,5,1850000,0.496,0.617,0.068,0.938
+VDN,"one intervention per layout, same total",by layout,5,1900000,0.498,0.635,0.068,0.95
+VDN,"one intervention per layout, same total",by layout,5,1950000,0.508,0.612,0.074,0.946
+VDN,"one intervention per layout, same total",by layout,5,2000000,0.54,0.664,0.062,0.948
+VDN,"one intervention per layout, same total",by layout,6,50000,0.0,0.018,0.004,0.0
+VDN,"one intervention per layout, same total",by layout,6,100000,0.0,0.003,0.008,0.0
+VDN,"one intervention per layout, same total",by layout,6,150000,0.0,0.192,0.01,0.0
+VDN,"one intervention per layout, same total",by layout,6,200000,0.0,0.044,0.026,0.0
+VDN,"one intervention per layout, same total",by layout,6,250000,0.012,0.143,0.064,0.014
+VDN,"one intervention per layout, same total",by layout,6,300000,0.042,0.198,0.096,0.08
+VDN,"one intervention per layout, same total",by layout,6,350000,0.144,0.331,0.116,0.23
+VDN,"one intervention per layout, same total",by layout,6,400000,0.28,0.46,0.08,0.388
+VDN,"one intervention per layout, same total",by layout,6,450000,0.412,0.565,0.098,0.548
+VDN,"one intervention per layout, same total",by layout,6,500000,0.52,0.643,0.106,0.728
+VDN,"one intervention per layout, same total",by layout,6,550000,0.538,0.66,0.072,0.782
+VDN,"one intervention per layout, same total",by layout,6,600000,0.49,0.632,0.086,0.842
+VDN,"one intervention per layout, same total",by layout,6,650000,0.514,0.633,0.09,0.802
+VDN,"one intervention per layout, same total",by layout,6,700000,0.5,0.622,0.098,0.824
+VDN,"one intervention per layout, same total",by layout,6,750000,0.476,0.599,0.086,0.84
+VDN,"one intervention per layout, same total",by layout,6,800000,0.486,0.616,0.072,0.82
+VDN,"one intervention per layout, same total",by layout,6,850000,0.54,0.649,0.076,0.858
+VDN,"one intervention per layout, same total",by layout,6,900000,0.484,0.602,0.076,0.858
+VDN,"one intervention per layout, same total",by layout,6,950000,0.484,0.601,0.064,0.862
+VDN,"one intervention per layout, same total",by layout,6,1000000,0.492,0.625,0.05,0.882
+VDN,"one intervention per layout, same total",by layout,6,1050000,0.514,0.633,0.058,0.908
+VDN,"one intervention per layout, same total",by layout,6,1100000,0.54,0.653,0.076,0.926
+VDN,"one intervention per layout, same total",by layout,6,1150000,0.504,0.617,0.09,0.904
+VDN,"one intervention per layout, same total",by layout,6,1200000,0.512,0.638,0.054,0.89
+VDN,"one intervention per layout, same total",by layout,6,1250000,0.488,0.623,0.058,0.93
+VDN,"one intervention per layout, same total",by layout,6,1300000,0.49,0.621,0.072,0.936
+VDN,"one intervention per layout, same total",by layout,6,1350000,0.512,0.632,0.056,0.94
+VDN,"one intervention per layout, same total",by layout,6,1400000,0.5,0.617,0.06,0.946
+VDN,"one intervention per layout, same total",by layout,6,1450000,0.514,0.611,0.05,0.93
+VDN,"one intervention per layout, same total",by layout,6,1500000,0.526,0.64,0.05,0.932
+VDN,"one intervention per layout, same total",by layout,6,1550000,0.524,0.634,0.066,0.936
+VDN,"one intervention per layout, same total",by layout,6,1600000,0.532,0.632,0.062,0.936
+VDN,"one intervention per layout, same total",by layout,6,1650000,0.51,0.623,0.054,0.928
+VDN,"one intervention per layout, same total",by layout,6,1700000,0.544,0.649,0.042,0.928
+VDN,"one intervention per layout, same total",by layout,6,1750000,0.52,0.638,0.066,0.928
+VDN,"one intervention per layout, same total",by layout,6,1800000,0.536,0.638,0.056,0.942
+VDN,"one intervention per layout, same total",by layout,6,1850000,0.554,0.665,0.048,0.942
+VDN,"one intervention per layout, same total",by layout,6,1900000,0.536,0.662,0.054,0.958
+VDN,"one intervention per layout, same total",by layout,6,1950000,0.542,0.649,0.05,0.952
+VDN,"one intervention per layout, same total",by layout,6,2000000,0.552,0.661,0.05,0.934
+VDN,"one intervention per layout, same total",by layout,7,50000,0.0,0.004,0.016,0.0
+VDN,"one intervention per layout, same total",by layout,7,100000,0.0,0.003,0.008,0.0
+VDN,"one intervention per layout, same total",by layout,7,150000,0.0,0.339,0.032,0.002
+VDN,"one intervention per layout, same total",by layout,7,200000,0.0,0.269,0.104,0.006
+VDN,"one intervention per layout, same total",by layout,7,250000,0.01,0.294,0.07,0.014
+VDN,"one intervention per layout, same total",by layout,7,300000,0.024,0.249,0.09,0.044
+VDN,"one intervention per layout, same total",by layout,7,350000,0.062,0.275,0.086,0.066
+VDN,"one intervention per layout, same total",by layout,7,400000,0.206,0.436,0.112,0.284
+VDN,"one intervention per layout, same total",by layout,7,450000,0.27,0.499,0.112,0.444
+VDN,"one intervention per layout, same total",by layout,7,500000,0.402,0.595,0.102,0.636
+VDN,"one intervention per layout, same total",by layout,7,550000,0.496,0.673,0.088,0.74
+VDN,"one intervention per layout, same total",by layout,7,600000,0.488,0.644,0.116,0.79
+VDN,"one intervention per layout, same total",by layout,7,650000,0.488,0.643,0.052,0.826
+VDN,"one intervention per layout, same total",by layout,7,700000,0.51,0.665,0.05,0.858
+VDN,"one intervention per layout, same total",by layout,7,750000,0.512,0.656,0.076,0.872
+VDN,"one intervention per layout, same total",by layout,7,800000,0.494,0.636,0.078,0.836
+VDN,"one intervention per layout, same total",by layout,7,850000,0.488,0.628,0.064,0.882
+VDN,"one intervention per layout, same total",by layout,7,900000,0.474,0.615,0.062,0.892
+VDN,"one intervention per layout, same total",by layout,7,950000,0.47,0.617,0.044,0.898
+VDN,"one intervention per layout, same total",by layout,7,1000000,0.468,0.619,0.048,0.894
+VDN,"one intervention per layout, same total",by layout,7,1050000,0.494,0.638,0.062,0.914
+VDN,"one intervention per layout, same total",by layout,7,1100000,0.498,0.635,0.054,0.926
+VDN,"one intervention per layout, same total",by layout,7,1150000,0.518,0.661,0.054,0.9
+VDN,"one intervention per layout, same total",by layout,7,1200000,0.522,0.645,0.052,0.904
+VDN,"one intervention per layout, same total",by layout,7,1250000,0.504,0.636,0.066,0.92
+VDN,"one intervention per layout, same total",by layout,7,1300000,0.52,0.649,0.062,0.912
+VDN,"one intervention per layout, same total",by layout,7,1350000,0.52,0.664,0.044,0.91
+VDN,"one intervention per layout, same total",by layout,7,1400000,0.458,0.616,0.062,0.9
+VDN,"one intervention per layout, same total",by layout,7,1450000,0.546,0.662,0.056,0.92
+VDN,"one intervention per layout, same total",by layout,7,1500000,0.518,0.651,0.058,0.942
+VDN,"one intervention per layout, same total",by layout,7,1550000,0.528,0.658,0.048,0.924
+VDN,"one intervention per layout, same total",by layout,7,1600000,0.518,0.654,0.062,0.918
+VDN,"one intervention per layout, same total",by layout,7,1650000,0.548,0.671,0.044,0.918
+VDN,"one intervention per layout, same total",by layout,7,1700000,0.54,0.665,0.046,0.95
+VDN,"one intervention per layout, same total",by layout,7,1750000,0.514,0.642,0.072,0.922
+VDN,"one intervention per layout, same total",by layout,7,1800000,0.512,0.64,0.07,0.926
+VDN,"one intervention per layout, same total",by layout,7,1850000,0.536,0.656,0.058,0.946
+VDN,"one intervention per layout, same total",by layout,7,1900000,0.508,0.63,0.08,0.944
+VDN,"one intervention per layout, same total",by layout,7,1950000,0.544,0.657,0.07,0.952
+VDN,"one intervention per layout, same total",by layout,7,2000000,0.56,0.668,0.052,0.952
+VDN,"one intervention per layout, same total",by layout,8,50000,0.0,0.078,0.0,0.0
+VDN,"one intervention per layout, same total",by layout,8,100000,0.0,0.27,0.008,0.002
+VDN,"one intervention per layout, same total",by layout,8,150000,0.002,0.241,0.012,0.002
+VDN,"one intervention per layout, same total",by layout,8,200000,0.004,0.05,0.008,0.0
+VDN,"one intervention per layout, same total",by layout,8,250000,0.002,0.141,0.072,0.018
+VDN,"one intervention per layout, same total",by layout,8,300000,0.046,0.241,0.096,0.09
+VDN,"one intervention per layout, same total",by layout,8,350000,0.12,0.368,0.092,0.17
+VDN,"one intervention per layout, same total",by layout,8,400000,0.322,0.528,0.086,0.394
+VDN,"one intervention per layout, same total",by layout,8,450000,0.384,0.535,0.082,0.546
+VDN,"one intervention per layout, same total",by layout,8,500000,0.496,0.628,0.1,0.704
+VDN,"one intervention per layout, same total",by layout,8,550000,0.51,0.63,0.1,0.754
+VDN,"one intervention per layout, same total",by layout,8,600000,0.5,0.632,0.082,0.782
+VDN,"one intervention per layout, same total",by layout,8,650000,0.518,0.636,0.088,0.838
+VDN,"one intervention per layout, same total",by layout,8,700000,0.52,0.639,0.098,0.834
+VDN,"one intervention per layout, same total",by layout,8,750000,0.502,0.632,0.084,0.874
+VDN,"one intervention per layout, same total",by layout,8,800000,0.522,0.655,0.086,0.868
+VDN,"one intervention per layout, same total",by layout,8,850000,0.466,0.608,0.078,0.858
+VDN,"one intervention per layout, same total",by layout,8,900000,0.51,0.614,0.064,0.876
+VDN,"one intervention per layout, same total",by layout,8,950000,0.462,0.587,0.068,0.894
+VDN,"one intervention per layout, same total",by layout,8,1000000,0.496,0.616,0.078,0.896
+VDN,"one intervention per layout, same total",by layout,8,1050000,0.494,0.611,0.072,0.88
+VDN,"one intervention per layout, same total",by layout,8,1100000,0.464,0.571,0.08,0.904
+VDN,"one intervention per layout, same total",by layout,8,1150000,0.474,0.594,0.098,0.906
+VDN,"one intervention per layout, same total",by layout,8,1200000,0.496,0.608,0.094,0.902
+VDN,"one intervention per layout, same total",by layout,8,1250000,0.488,0.595,0.074,0.9
+VDN,"one intervention per layout, same total",by layout,8,1300000,0.5,0.609,0.09,0.908
+VDN,"one intervention per layout, same total",by layout,8,1350000,0.496,0.607,0.074,0.924
+VDN,"one intervention per layout, same total",by layout,8,1400000,0.514,0.616,0.086,0.912
+VDN,"one intervention per layout, same total",by layout,8,1450000,0.474,0.585,0.088,0.936
+VDN,"one intervention per layout, same total",by layout,8,1500000,0.508,0.604,0.092,0.914
+VDN,"one intervention per layout, same total",by layout,8,1550000,0.526,0.649,0.086,0.922
+VDN,"one intervention per layout, same total",by layout,8,1600000,0.486,0.587,0.076,0.914
+VDN,"one intervention per layout, same total",by layout,8,1650000,0.522,0.642,0.084,0.906
+VDN,"one intervention per layout, same total",by layout,8,1700000,0.484,0.595,0.072,0.906
+VDN,"one intervention per layout, same total",by layout,8,1750000,0.536,0.639,0.062,0.962
+VDN,"one intervention per layout, same total",by layout,8,1800000,0.504,0.616,0.064,0.93
+VDN,"one intervention per layout, same total",by layout,8,1850000,0.534,0.641,0.076,0.938
+VDN,"one intervention per layout, same total",by layout,8,1900000,0.564,0.659,0.066,0.92
+VDN,"one intervention per layout, same total",by layout,8,1950000,0.556,0.663,0.086,0.942
+VDN,"one intervention per layout, same total",by layout,8,2000000,0.534,0.65,0.1,0.93
+VDN,"one intervention per layout, same total",by layout,9,50000,0.0,0.017,0.006,0.0
+VDN,"one intervention per layout, same total",by layout,9,100000,0.0,0.255,0.006,0.0
+VDN,"one intervention per layout, same total",by layout,9,150000,0.002,0.201,0.028,0.0
+VDN,"one intervention per layout, same total",by layout,9,200000,0.002,0.086,0.046,0.006
+VDN,"one intervention per layout, same total",by layout,9,250000,0.012,0.102,0.076,0.0
+VDN,"one intervention per layout, same total",by layout,9,300000,0.058,0.246,0.096,0.064
+VDN,"one intervention per layout, same total",by layout,9,350000,0.134,0.366,0.148,0.172
+VDN,"one intervention per layout, same total",by layout,9,400000,0.156,0.341,0.096,0.184
+VDN,"one intervention per layout, same total",by layout,9,450000,0.36,0.537,0.148,0.476
+VDN,"one intervention per layout, same total",by layout,9,500000,0.442,0.606,0.146,0.67
+VDN,"one intervention per layout, same total",by layout,9,550000,0.51,0.64,0.114,0.742
+VDN,"one intervention per layout, same total",by layout,9,600000,0.484,0.614,0.106,0.802
+VDN,"one intervention per layout, same total",by layout,9,650000,0.472,0.609,0.128,0.812
+VDN,"one intervention per layout, same total",by layout,9,700000,0.494,0.608,0.106,0.86
+VDN,"one intervention per layout, same total",by layout,9,750000,0.432,0.561,0.118,0.834
+VDN,"one intervention per layout, same total",by layout,9,800000,0.486,0.618,0.104,0.85
+VDN,"one intervention per layout, same total",by layout,9,850000,0.462,0.608,0.096,0.872
+VDN,"one intervention per layout, same total",by layout,9,900000,0.458,0.585,0.108,0.89
+VDN,"one intervention per layout, same total",by layout,9,950000,0.46,0.595,0.102,0.898
+VDN,"one intervention per layout, same total",by layout,9,1000000,0.5,0.636,0.094,0.908
+VDN,"one intervention per layout, same total",by layout,9,1050000,0.498,0.626,0.076,0.882
+VDN,"one intervention per layout, same total",by layout,9,1100000,0.498,0.623,0.094,0.912
+VDN,"one intervention per layout, same total",by layout,9,1150000,0.482,0.608,0.062,0.894
+VDN,"one intervention per layout, same total",by layout,9,1200000,0.512,0.62,0.074,0.892
+VDN,"one intervention per layout, same total",by layout,9,1250000,0.508,0.618,0.08,0.908
+VDN,"one intervention per layout, same total",by layout,9,1300000,0.502,0.616,0.056,0.892
+VDN,"one intervention per layout, same total",by layout,9,1350000,0.492,0.602,0.09,0.906
+VDN,"one intervention per layout, same total",by layout,9,1400000,0.51,0.619,0.09,0.928
+VDN,"one intervention per layout, same total",by layout,9,1450000,0.484,0.592,0.078,0.924
+VDN,"one intervention per layout, same total",by layout,9,1500000,0.504,0.599,0.056,0.894
+VDN,"one intervention per layout, same total",by layout,9,1550000,0.52,0.616,0.062,0.938
+VDN,"one intervention per layout, same total",by layout,9,1600000,0.522,0.612,0.046,0.932
+VDN,"one intervention per layout, same total",by layout,9,1650000,0.516,0.62,0.064,0.91
+VDN,"one intervention per layout, same total",by layout,9,1700000,0.524,0.613,0.084,0.932
+VDN,"one intervention per layout, same total",by layout,9,1750000,0.514,0.609,0.078,0.874
+VDN,"one intervention per layout, same total",by layout,9,1800000,0.492,0.595,0.07,0.892
+VDN,"one intervention per layout, same total",by layout,9,1850000,0.522,0.611,0.094,0.93
+VDN,"one intervention per layout, same total",by layout,9,1900000,0.518,0.619,0.068,0.932
+VDN,"one intervention per layout, same total",by layout,9,1950000,0.546,0.64,0.088,0.922
+VDN,"one intervention per layout, same total",by layout,9,2000000,0.524,0.62,0.108,0.924

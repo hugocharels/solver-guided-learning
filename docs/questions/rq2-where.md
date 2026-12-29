@@ -15,13 +15,16 @@ In two ways.
 
 On the eight hand-written layouts, one trained on at a time (ten seeds, tested): demonstration replay, jump-start, $T^*$ shaping and the reverse curriculum are better than plain on 5 to 7 of the 8 layouts on each reward; the crossings potential, the step penalty and the cooperation bonus on 7, 4 and 3 layouts on joint exit only and on none on the environment reward; PBRS on none, and worse on hazard ([the short runs](../experiments/rq2-short-runs.md)).
 
-On the layouts of RQ1 (ten seeds, validation layouts, described and not tested):
+On the layouts of RQ1 (ten seeds, test layouts, described and not tested):
 
-- Where an intervention gains depends little on the properties: 43 of 376 products of a method and a property have an interval that leaves 0, about 19 would by chance.
-- Only two leave 0 on the three learners: PBRS on the environment reward gains more where the way to the beam is long and where the delay is long.
-- Choosing the intervention from the properties of the layout does no better than the best single one: -0.004 on DQN, +0.008 on VDN, -0.002 on QMIX.
+- 67 of 376 products of a method and a property have an interval that leaves 0 on the test layouts, 43 on the validation layouts; about 19 would by chance. Of the 43, 33 leave 0 on the same side on the test layouts, none on the other.
+- On both sets and on the three learners, PBRS on the environment reward gains more where the way to the beam is long and where the delay is long.
+- On joint exit only, the crossings potential, the cooperation bonus, the step penalty and PBRS gain less where the solution is long, on the three learners (plain solves few layouts on this reward on DQN and QMIX, so the models say little there).
+- Choosing the intervention from the properties of the layout does no better than the best single one: -0.004 on DQN, +0.008 on VDN, -0.002 on QMIX (validation layouts).
 
 ![Gain against each property](../../results/rq2-properties/effects.png)
+
+![Gain of three interventions on each test layout](../../results/rq2-properties/gain.png)
 
 Tables: [`results/rq2-properties/`](../../results/rq2-properties).
 

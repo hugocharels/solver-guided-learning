@@ -15,7 +15,7 @@ Two methods of the same learner and seed train on the same 500 layouts, so they 
 
 Two families: **interventions** (each method against plain on its reward) and **rewards** (the plain learner and each reward term on joint exit only against the same on the environment reward).
 
-For now the score of a run is on the validation layouts; the final numbers of the article are on the test layouts.
+The score of a run is on the test layouts, opened once on 28 December 2026. The choices were made on the validation layouts.
 
 ## When a method is "better" in RQ1
 
@@ -26,7 +26,9 @@ Only if both hold:
 
 Otherwise the result is "not separated", which does not mean "equal".
 
-[RQ3](../questions/rq3-composition.md) uses the same test and the same rule, for one comparison: the combination that passed the pilot against the best single intervention.
+[RQ3](../questions/rq3-composition.md) uses the same test and the same rule, for one comparison: the combination that passed the pilot against the best single intervention. One intervention per layout has a family of its own, two comparisons: against the best single intervention and against the combination. Its version with the same total reward on every layout was added after that result and is not tested.
+
+[RQ4](../questions/rq4-scope.md) uses it too: four interventions on four kinds of cooperation, 16 comparisons of 15 pairs, all against plain on the environment reward.
 
 ## When a test is made
 
@@ -34,7 +36,7 @@ Only when all seeds of both methods are finished, so that reading figures seed b
 
 ## What is tested so far
 
-[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests), the [short runs of RQ2](../experiments/rq2-short-runs.md) on the hand-written layouts (10 seeds, 144 tests), and [RQ1](../experiments/rq1-generalization.md) on the validation layouts (10 seeds, 16 and 6 tests) and [RQ3](../questions/rq3-composition.md) (10 seeds, 1 test) on the same layouts, both to be made again on the test layouts. Everything else is an indication.
+[The dead-end termination study](../experiments/dead-end-study.md) (10 seeds, 30 tests), the [short runs of RQ2](../experiments/rq2-short-runs.md) on the hand-written layouts (10 seeds, 144 tests), and [RQ1](../experiments/rq1-generalization.md) (10 seeds, 16 and 6 tests) and [RQ3](../questions/rq3-composition.md) (10 seeds, 1 test), both on the test layouts; one intervention per layout (10 seeds, 2 tests) on the validation layouts. Everything else is an indication.
 
 ## The test of the experiments on one layout
 

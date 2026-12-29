@@ -10,13 +10,15 @@ curves.csv  one row per run and evaluation: learner, method, reward, seed, step,
             policy on the 500 validation layouts), exit_rate, death, fit_joint (the same policy on the 500 layouts it
             trains on). Runs of 2,000,000 steps, an evaluation every 50,000 steps.
 
+final-test.csv  one row per run: joint success of its last five networks on the 500 test layouts (import_test.py).
+
 The score of a run is the mean of its last five evaluations; a figure shows the mean of the seeds, and each seed
 when there are several.
 
-final.png                  the score of each method on the validation layouts (bar) and on its training layouts (mark).
+final.png                  the score of each method on the test layouts (bar) and on its training layouts (mark).
 curves.png                 joint success on the validation layouts along training.
-fit-vs-generalization.png  the score on the training layouts against the score on the validation layouts.
-summary.csv                the numbers of final.png.
+fit-vs-generalization.png  the score on the training layouts against the score on the test layouts.
+summary.csv                the scores on the test, validation and training layouts.
 """
 import sys
 from pathlib import Path
@@ -47,6 +49,8 @@ seeds = sorted(curves.seed.unique())
 SEEDS = f"seed {seeds[0]} only" if len(seeds) == 1 else f"mean of {len(seeds)} seeds"
 # one row per run: its score on the validation layouts and on its training layouts
 score = curves.groupby(["learner", "method", "reward", "seed"])[["joint", "fit_joint"]].apply(lambda d: d.tail(LAST).mean()).reset_index()
+score = score.merge(pd.read_csv(HERE / "final-test.csv")[["learner", "method", "reward", "seed", "joint"]].rename(columns={"joint": "test"}), how="left", validate="1:1")
+assert score.test.notna().all(), "a run has no score on the test layouts"
 for _, n in score.groupby(["learner", "method", "reward"]).seed.count().items():
     assert n == len(seeds), "a method lacks a seed: the means would not be over the same seeds"
 
@@ -62,22 +66,22 @@ def final():
             d = of(score, learner, method, reward)
             if d.empty:  # DQfD is not run on DQN
                 continue
-            ax.barh(y, d.joint.mean(), color=colour(method, reward), height=0.75)
+            ax.barh(y, d.test.mean(), color=colour(method, reward), height=0.75)
             ax.plot(d.fit_joint.mean(), y, marker="|", color="black", markersize=11, markeredgewidth=1.6, ls="")
             if len(d) > 1:
-                ax.plot(d.joint, [y] * len(d), marker="o", color="black", markersize=2.5, ls="", alpha=0.6)
-        ax.axvline(of(score, learner, "plain", ENVIRONMENT).joint.mean(), color="#555555", lw=0.8, ls=":")
+                ax.plot(d.test, [y] * len(d), marker="o", color="black", markersize=2.5, ls="", alpha=0.6)
+        ax.axvline(of(score, learner, "plain", ENVIRONMENT).test.mean(), color="#555555", lw=0.8, ls=":")
         ax.set_yticks(range(len(METHODS)), [label(*m) for m in METHODS])
         ax.set_ylim(len(METHODS) - 0.5, -0.5)
         ax.set_xlim(0, 1)
         ax.set_title(learner)
         ax.set_xlabel("joint success")
     fig.suptitle(f"RQ1: joint success at the end of training (mean of the last {LAST} evaluations), {SEEDS}", fontsize=11)
-    handles = [plt.Rectangle((0, 0), 1, 1, color="#999999", label="on the 500 validation layouts (never trained on)"),
+    handles = [plt.Rectangle((0, 0), 1, 1, color="#999999", label="on the 500 test layouts (never trained on)"),
                Line2D([], [], marker="|", color="black", ls="", markersize=11, markeredgewidth=1.6, label="on the 500 layouts it trains on"),
-               Line2D([], [], color="#555555", lw=0.8, ls=":", label="plain, validation layouts")]
+               Line2D([], [], color="#555555", lw=0.8, ls=":", label="plain, test layouts")]
     if len(seeds) > 1:
-        handles.append(Line2D([], [], marker="o", color="black", ls="", markersize=2.5, label="one seed, validation layouts"))
+        handles.append(Line2D([], [], marker="o", color="black", ls="", markersize=2.5, label="one seed, test layouts"))
     legend_below(fig, handles, len(handles))
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     save(fig, HERE / "final.png")
@@ -120,13 +124,13 @@ def fit_generalization():
             d = of(score, learner, method, reward)
             if d.empty:
                 continue
-            handles[label(method, reward)] = ax.scatter(d.fit_joint.mean(), d.joint.mean(), s=70, color=colour(method, reward), edgecolor="black", linewidth=0.6, marker="o" if reward == ENVIRONMENT else "s", label=label(method, reward), zorder=3)
+            handles[label(method, reward)] = ax.scatter(d.fit_joint.mean(), d.test.mean(), s=70, color=colour(method, reward), edgecolor="black", linewidth=0.6, marker="o" if reward == ENVIRONMENT else "s", label=label(method, reward), zorder=3)
         ax.set_xlim(0, 1.03)
         ax.set_ylim(0, 1.03)
         ax.set_aspect("equal")
         ax.set_title(learner)
         ax.set_xlabel("joint success on the layouts it trains on")
-    axes[0].set_ylabel("joint success on the validation layouts")
+    axes[0].set_ylabel("joint success on the test layouts")
     fig.suptitle(f"RQ1: fit against generalization at the end of training, {SEEDS} (on the grey line both are equal)", fontsize=11)
     legend_below(fig, list(handles.values()), 6)
     fig.tight_layout(rect=(0, 0.14, 1, 1))
@@ -134,8 +138,8 @@ def fit_generalization():
 
 
 def summary():
-    """summary.csv: the mean of the seeds, per method and learner, on the validation layouts and on the training layouts."""
-    table = score.groupby(["method", "reward", "learner"], as_index=False).agg(seeds=("seed", "count"), validation=("joint", "mean"), training=("fit_joint", "mean"))
+    """summary.csv: the mean of the seeds, per method and learner, on the test, validation and training layouts."""
+    table = score.groupby(["method", "reward", "learner"], as_index=False).agg(seeds=("seed", "count"), test=("test", "mean"), validation=("joint", "mean"), training=("fit_joint", "mean"))
     table.round(4).to_csv(HERE / "summary.csv", index=False, lineterminator="\n")
     print("written", HERE / "summary.csv")
 

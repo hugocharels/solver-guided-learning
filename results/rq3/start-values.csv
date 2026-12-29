@@ -1,0 +1,13 @@
+method,layouts,group,seeds,value,joint,timeout,one_out
+one intervention per layout,training,reverse curriculum,10,2.789,0.931,0.065,0.052
+one intervention per layout,training,"crossings potential, joint exit only",10,1.414,0.886,0.092,0.063
+one intervention per layout,validation,,10,1.674,0.365,0.523,0.341
+reverse curriculum,training,reverse curriculum,10,2.798,0.952,0.043,0.031
+reverse curriculum,training,"crossings potential, joint exit only",10,2.716,0.915,0.08,0.061
+reverse curriculum,validation,,10,2.723,0.657,0.324,0.218
+"reverse curriculum + crossings potential, joint exit only",training,reverse curriculum,10,1.418,0.96,0.034,0.015
+"reverse curriculum + crossings potential, joint exit only",training,"crossings potential, joint exit only",10,1.396,0.949,0.047,0.023
+"reverse curriculum + crossings potential, joint exit only",validation,,10,1.382,0.663,0.298,0.147
+"crossings potential, joint exit only",training,reverse curriculum,10,1.422,0.964,0.033,0.019
+"crossings potential, joint exit only",training,"crossings potential, joint exit only",10,1.399,0.95,0.043,0.022
+"crossings potential, joint exit only",validation,,10,1.391,0.662,0.293,0.164

@@ -1,0 +1,847 @@
+intervention,reward,learner,seeds,n,mean_intervention,mean_plain,near_edge,term,coefficient,low,high,gain_low,gain_high
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,intercept,0.101815,-0.00499521,0.210594,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method,0.00242916,-0.123506,0.125458,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,length of the solution,-0.457213,-0.662053,-0.270305,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,way to the beam,-0.46002,-0.584009,-0.334811,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,early exit,0.193972,0.0368488,0.364599,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,delay,-0.54784,-0.71836,-0.392668,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,waiting,-0.179027,-0.311943,-0.0530715,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,dead ends,-0.10737,-0.274877,0.0767268,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,dead ends in random play,0.0253156,-0.123922,0.176692,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,deaths in random play,0.179367,0.0229171,0.355047,,
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x length of the solution,-0.0621103,-0.280178,0.15329,0.0150357,-0.0191412
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x way to the beam,0.0654549,-0.0738901,0.194298,-0.0122074,0.0118552
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x early exit,-0.084552,-0.231237,0.0640569,0.0153123,-0.0175064
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x delay,0.105763,-0.0430853,0.263486,-0.0206778,0.0214852
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x waiting,0.059006,-0.0501944,0.165597,-0.012443,0.0107169
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x dead ends,-0.0438131,-0.185886,0.100795,0.00791083,-0.0109059
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x dead ends in random play,-0.0105458,-0.159165,0.142928,0.000363252,-0.00375672
+dead_end_stop,environment reward,dqn,10,10000,0.53596,0.53772,False,method x deaths in random play,-0.124696,-0.26976,0.0145804,0.0226435,-0.0270437
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,intercept,0.101833,-0.00492711,0.210454,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method,0.034007,-0.103851,0.178965,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,length of the solution,-0.457345,-0.663206,-0.270219,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,way to the beam,-0.459988,-0.583717,-0.335116,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,early exit,0.194623,0.0377229,0.365194,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,delay,-0.547761,-0.718075,-0.391504,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,waiting,-0.17902,-0.311852,-0.053059,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,dead ends,-0.107459,-0.274649,0.0759645,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,dead ends in random play,0.0260218,-0.123899,0.177893,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,deaths in random play,0.179744,0.0231684,0.355111,,
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x length of the solution,-0.0383659,-0.247531,0.195439,0.017267,-0.00796308
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x way to the beam,0.0970643,-0.0223013,0.217115,-0.0117392,0.0242383
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x early exit,-0.00374924,-0.159337,0.155549,0.00341287,0.00451656
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x delay,0.139752,-0.030003,0.309682,-0.0205145,0.0348413
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x waiting,0.0511883,-0.0632483,0.16501,-0.00477755,0.0142312
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x dead ends,-0.0731577,-0.240748,0.090218,0.020024,-0.0118516
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x dead ends in random play,0.138263,0.000539806,0.285205,-0.0260452,0.0325364
+tstar,environment reward,dqn,10,10000,0.54168,0.53772,False,method x deaths in random play,-0.0519892,-0.215319,0.10327,0.0130682,-0.00565657
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,intercept,-3.36638,-5.63308,-2.44681,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method,2.73581,1.78189,5.00146,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,length of the solution,-0.148351,-0.45427,0.0735358,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,way to the beam,-0.530608,-0.713505,-0.235491,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,early exit,0.22953,-0.0247569,0.701417,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,delay,-0.68931,-0.950261,-0.191898,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,waiting,-0.200014,-0.529716,-0.0300802,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,dead ends,0.00034856,-0.246789,0.359161,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,dead ends in random play,0.0284127,-0.202079,0.478064,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,deaths in random play,0.0320344,-0.16808,0.427144,,
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x length of the solution,-0.203339,-0.46081,0.124237,0.389198,0.250708
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x way to the beam,0.0481882,-0.245408,0.25174,0.400852,0.24065
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x early exit,-0.0635948,-0.529046,0.192659,0.304689,0.352267
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x delay,0.303829,-0.200292,0.561829,0.377786,0.268929
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x waiting,0.0937353,-0.0739707,0.406308,0.340832,0.314168
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x dead ends,-0.0685894,-0.431752,0.182879,0.344036,0.315736
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x dead ends in random play,0.0634095,-0.367513,0.308271,0.311131,0.346632
+tstar_only,joint exit only,dqn,10,10000,0.37772,0.04728,True,method x deaths in random play,0.135994,-0.236819,0.365828,0.296678,0.363419
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,intercept,0.102067,-0.00481926,0.210838,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method,0.271881,0.176944,0.365751,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,length of the solution,-0.45723,-0.662637,-0.270805,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,way to the beam,-0.460101,-0.584257,-0.335154,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,early exit,0.194445,0.0376256,0.365218,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,delay,-0.547857,-0.719467,-0.391615,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,waiting,-0.179,-0.312048,-0.0530041,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,dead ends,-0.107394,-0.275023,0.0762481,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,dead ends in random play,0.0257913,-0.123849,0.17768,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,deaths in random play,0.179726,0.0232416,0.354954,,
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x length of the solution,-0.0729311,-0.251091,0.110849,0.0711219,0.0409541
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x way to the beam,0.0236195,-0.092075,0.138057,0.0492722,0.061948
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x early exit,-0.00344101,-0.136058,0.129417,0.0543764,0.051418
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x delay,0.109676,-0.0414503,0.261573,0.0313762,0.0835841
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x waiting,0.0535496,-0.0607711,0.160834,0.0431958,0.066265
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x dead ends,-0.0605432,-0.218112,0.0905366,0.0643428,0.041706
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x dead ends in random play,0.0589845,-0.0679579,0.182806,0.0415808,0.0647929
+stages,environment reward,dqn,10,10000,0.5914,0.53772,False,method x deaths in random play,-0.0416082,-0.197803,0.116032,0.0621599,0.044425
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,intercept,-3.35729,-5.57557,-2.44153,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method,3.78083,2.9205,5.98021,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,length of the solution,-0.151722,-0.467054,0.0630876,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,way to the beam,-0.524046,-0.699174,-0.204576,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,early exit,0.227978,-0.0231653,0.697648,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,delay,-0.683427,-0.93917,-0.171459,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,waiting,-0.198305,-0.507566,-0.0294278,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,dead ends,-0.00325318,-0.252024,0.322208,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,dead ends in random play,0.0281187,-0.203326,0.471832,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,deaths in random play,0.0276824,-0.171563,0.391039,,
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x length of the solution,-0.420731,-0.718616,-0.0618428,0.668448,0.428568
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x way to the beam,0.175485,-0.176061,0.399433,0.599442,0.498176
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x early exit,-0.0535544,-0.510312,0.189678,0.524406,0.573333
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x delay,0.280589,-0.220506,0.564879,0.60705,0.491784
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x waiting,0.0789609,-0.0940623,0.411815,0.567016,0.536168
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x dead ends,-0.275951,-0.610721,-0.0253327,0.605806,0.497059
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x dead ends in random play,0.0301444,-0.413217,0.266618,0.541032,0.561897
+stages_only,joint exit only,dqn,10,10000,0.60132,0.04728,True,method x deaths in random play,-7.71101e-06,-0.367122,0.212207,0.547498,0.556118
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,intercept,0.101922,-0.00499472,0.210746,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method,0.120197,0.0180675,0.222528,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,length of the solution,-0.457744,-0.662921,-0.27107,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,way to the beam,-0.459827,-0.583546,-0.334965,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,early exit,0.194545,0.0378116,0.364873,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,delay,-0.547545,-0.718278,-0.391316,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,waiting,-0.178965,-0.31192,-0.0530441,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,dead ends,-0.107615,-0.275108,0.0762285,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,dead ends in random play,0.0258781,-0.123647,0.1774,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,deaths in random play,0.179451,0.0229855,0.354903,,
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x length of the solution,-0.121342,-0.285034,0.0528936,0.0525984,-0.00774048
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x way to the beam,0.092035,-0.0283355,0.212228,0.00633004,0.0434622
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x early exit,0.0193374,-0.119281,0.161348,0.0175064,0.0263459
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x delay,0.147596,0.0110274,0.282889,-0.00537911,0.0573906
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x waiting,0.0693983,-0.0450197,0.176896,0.00960594,0.0375467
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x dead ends,-0.101025,-0.248697,0.0468601,0.0429186,0.00194951
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x dead ends in random play,0.0628367,-0.0770871,0.221067,0.0090717,0.0350429
+help_bonus,environment reward,dqn,10,10000,0.5602,0.53772,False,method x deaths in random play,-0.0954772,-0.251337,0.0420168,0.0410727,0.00320773
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,intercept,-3.36386,-5.61681,-2.44527,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method,3.03028,2.11668,5.2844,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,length of the solution,-0.152417,-0.471781,0.0678105,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,way to the beam,-0.527647,-0.707552,-0.217845,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,early exit,0.230617,-0.0210445,0.702398,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,delay,-0.685679,-0.945808,-0.177372,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,waiting,-0.199265,-0.521264,-0.0298514,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,dead ends,-0.00164585,-0.250052,0.333668,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,dead ends in random play,0.0300418,-0.202031,0.478862,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,deaths in random play,0.0300705,-0.171597,0.410087,,
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x length of the solution,-0.383662,-0.637526,-0.0372686,0.499056,0.26961
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x way to the beam,0.100156,-0.215497,0.316506,0.457964,0.315311
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x early exit,-0.0356583,-0.526103,0.221167,0.363505,0.423897
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x delay,0.333585,-0.169775,0.613931,0.438984,0.339489
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x waiting,0.0948977,-0.0761842,0.409358,0.40691,0.380136
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x dead ends,-0.163059,-0.54425,0.111379,0.431498,0.362842
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x dead ends in random play,0.127944,-0.333544,0.389995,0.362501,0.426361
+help_bonus_only,joint exit only,dqn,10,10000,0.44372,0.04728,True,method x deaths in random play,0.0567352,-0.333947,0.294211,0.377911,0.411872
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,intercept,0.101924,-0.00492995,0.210784,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method,0.136719,0.031104,0.239175,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,length of the solution,-0.456544,-0.661002,-0.270215,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,way to the beam,-0.460484,-0.584214,-0.335861,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,early exit,0.194332,0.0371935,0.364459,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,delay,-0.548433,-0.71938,-0.392604,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,waiting,-0.179054,-0.311998,-0.0531843,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,dead ends,-0.107382,-0.274572,0.0764094,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,dead ends in random play,0.0256184,-0.124108,0.177271,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,deaths in random play,0.179843,0.0236687,0.355425,,
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x length of the solution,-0.00193443,-0.188521,0.199371,0.0283161,0.0290873
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x way to the beam,-0.0477043,-0.171663,0.0772616,0.0368568,0.0167056
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x early exit,-0.00889745,-0.170324,0.136823,0.0287112,0.0243929
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x delay,0.0260247,-0.123384,0.169513,0.0213086,0.0353552
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x waiting,0.0747626,-0.0298329,0.177222,0.0123945,0.0436627
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x dead ends,-0.0494427,-0.192622,0.0921265,0.0362149,0.0172746
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x dead ends in random play,0.0240817,-0.138033,0.183663,0.0219541,0.0315136
+step_penalty,environment reward,dqn,10,10000,0.5646,0.53772,False,method x deaths in random play,-0.0320119,-0.177244,0.114523,0.0333721,0.0199629
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,intercept,-3.35973,-5.58536,-2.44319,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method,3.59493,2.64157,5.83798,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,length of the solution,-0.149094,-0.452928,0.0714786,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,way to the beam,-0.527212,-0.708189,-0.218523,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,early exit,0.22922,-0.0192764,0.701502,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,delay,-0.686495,-0.946076,-0.184105,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,waiting,-0.198932,-0.510264,-0.0300039,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,dead ends,-0.00161486,-0.248821,0.329286,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,dead ends in random play,0.0288336,-0.203476,0.476727,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,deaths in random play,0.0305032,-0.167074,0.410952,,
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x length of the solution,-0.358252,-0.620222,-0.0210964,0.615621,0.405538
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x way to the beam,0.0439398,-0.284776,0.25358,0.588508,0.429519
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x early exit,-0.00923883,-0.443562,0.238192,0.47962,0.546099
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x delay,0.19623,-0.32394,0.483536,0.587656,0.434106
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x waiting,0.064972,-0.11774,0.393738,0.533483,0.496987
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x dead ends,-0.138935,-0.534013,0.154902,0.544295,0.489051
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x dead ends in random play,0.0617598,-0.352534,0.319183,0.498877,0.532461
+step_penalty_only,joint exit only,dqn,10,10000,0.56548,0.04728,True,method x deaths in random play,0.0787409,-0.318306,0.336911,0.495873,0.53667
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,intercept,0.101579,-0.00517665,0.210333,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method,-0.238216,-0.383938,-0.0915933,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,length of the solution,-0.45786,-0.662849,-0.271157,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,way to the beam,-0.459678,-0.583519,-0.334726,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,early exit,0.194364,0.0377175,0.365113,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,delay,-0.547253,-0.718166,-0.390925,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,waiting,-0.179006,-0.312147,-0.0532192,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,dead ends,-0.107268,-0.274729,0.0762288,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,dead ends in random play,0.0257689,-0.124318,0.177468,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,deaths in random play,0.17959,0.0234902,0.354768,,
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x length of the solution,-0.0900454,-0.305285,0.122363,-0.0309774,-0.0838881
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x way to the beam,0.164206,0.0246702,0.296477,-0.085475,-0.0220764
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x early exit,-0.0371169,-0.195746,0.124895,-0.0496255,-0.0605399
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x delay,0.240252,0.0708825,0.410423,-0.101938,-0.00316368
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x waiting,0.0256973,-0.0987451,0.139866,-0.0593702,-0.0528956
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x dead ends,-0.0782129,-0.246528,0.0839633,-0.0368838,-0.0733173
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x dead ends in random play,0.0417955,-0.121629,0.202766,-0.0657244,-0.0470092
+pbrs,environment reward,dqn,10,10000,0.48132,0.53772,False,method x deaths in random play,-0.0281182,-0.18988,0.130878,-0.0530449,-0.0598069
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,intercept,-3.37485,-5.68469,-2.45248,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method,1.66538,0.415247,4.21285,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,length of the solution,-0.155919,-0.494469,0.0638914,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,way to the beam,-0.530011,-0.716206,-0.220152,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,early exit,0.232431,-0.0212554,0.724019,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,delay,-0.689336,-0.951734,-0.184759,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,waiting,-0.200656,-0.540327,-0.0307274,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,dead ends,-0.00134345,-0.25216,0.334375,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,dead ends in random play,0.0304689,-0.202652,0.491711,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,deaths in random play,0.030005,-0.171626,0.415029,,
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x length of the solution,-0.392896,-0.652563,-0.0528786,0.193698,0.060621
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x way to the beam,0.2824,-0.0535578,0.500128,0.1413,0.11765
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x early exit,-0.0684444,-0.543978,0.181869,0.123168,0.147918
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x delay,0.378914,-0.149178,0.635203,0.143822,0.113399
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x waiting,0.13769,-0.055521,0.499399,0.133381,0.133487
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x dead ends,-0.137858,-0.541225,0.150826,0.15652,0.117674
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x dead ends in random play,0.115271,-0.323609,0.362624,0.116071,0.15383
+pbrs_only,joint exit only,dqn,10,10000,0.18248,0.04728,True,method x deaths in random play,0.0536006,-0.33453,0.302618,0.12385,0.144454
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,intercept,0.101989,-0.00476786,0.210574,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method,0.199684,0.0589663,0.35242,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,length of the solution,-0.457212,-0.662341,-0.270187,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,way to the beam,-0.46023,-0.583991,-0.335465,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,early exit,0.194343,0.0370852,0.364625,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,delay,-0.547995,-0.719297,-0.391715,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,waiting,-0.178952,-0.311994,-0.0531029,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,dead ends,-0.107473,-0.274882,0.0761201,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,dead ends in random play,0.0256204,-0.124242,0.17714,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,deaths in random play,0.17964,0.0230054,0.354741,,
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x length of the solution,-0.126041,-0.321008,0.0743409,0.065189,0.0140577
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x way to the beam,-0.0557501,-0.183924,0.0678155,0.0486157,0.0301582
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x early exit,-0.00446971,-0.149895,0.137602,0.0410515,0.0363975
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x delay,0.0695296,-0.0934135,0.223683,0.0224699,0.061311
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x waiting,0.0925249,-0.0197421,0.209098,0.0209474,0.060432
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x dead ends,-0.0849652,-0.267413,0.0839496,0.054569,0.0239459
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x dead ends in random play,-0.0150054,-0.167369,0.136218,0.0423814,0.0361402
+jump_start,environment reward,dqn,10,10000,0.577,0.53772,False,method x deaths in random play,-0.037084,-0.183342,0.113204,0.0476663,0.0307044
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,intercept,0.102279,-0.0045458,0.210984,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method,0.487735,0.344661,0.651105,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,length of the solution,-0.456996,-0.662188,-0.270384,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,way to the beam,-0.460247,-0.584032,-0.335559,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,early exit,0.194451,0.0370956,0.365315,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,delay,-0.548146,-0.719227,-0.392108,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,waiting,-0.178952,-0.311824,-0.0531117,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,dead ends,-0.107558,-0.274726,0.0762555,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,dead ends in random play,0.0257409,-0.123793,0.177563,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,deaths in random play,0.17969,0.0229423,0.354947,,
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x length of the solution,-0.0675368,-0.311387,0.181372,0.10801,0.0924985
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x way to the beam,-0.0176667,-0.147387,0.113203,0.0948226,0.100185
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x early exit,0.0144458,-0.144743,0.189355,0.0936639,0.0934553
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x delay,0.0483379,-0.118514,0.210842,0.0804561,0.117346
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x waiting,0.10119,-0.0174551,0.218059,0.0746696,0.118665
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x dead ends,-0.0948852,-0.273824,0.0908174,0.10906,0.0776663
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x dead ends in random play,0.0328271,-0.13034,0.197919,0.08878,0.100344
+reverse,environment reward,dqn,10,10000,0.63276,0.53772,False,method x deaths in random play,-0.0444715,-0.202584,0.0993247,0.105394,0.0835525
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,intercept,0.1021,-0.00474893,0.210805,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method,0.302982,0.176822,0.434967,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,length of the solution,-0.458438,-0.663722,-0.272702,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,way to the beam,-0.459544,-0.583456,-0.334519,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,early exit,0.19477,0.0378003,0.365669,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,delay,-0.547188,-0.718053,-0.391405,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,waiting,-0.178871,-0.311811,-0.0530888,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,dead ends,-0.1079,-0.274943,0.0755683,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,dead ends in random play,0.0260576,-0.123575,0.177691,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,deaths in random play,0.179221,0.0228075,0.354453,,
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x length of the solution,-0.247103,-0.456892,-0.033493,0.112041,0.00453916
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x way to the beam,0.111845,-0.00951289,0.235656,0.0364742,0.0890561
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x early exit,0.0771243,-0.066929,0.223027,0.0437004,0.0708752
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x delay,0.157367,-0.0178466,0.314563,0.0266165,0.101195
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x waiting,0.0897121,-0.0262337,0.195973,0.0415921,0.0797573
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x dead ends,-0.156484,-0.342065,0.0164884,0.0868076,0.0293667
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x dead ends in random play,0.0498796,-0.0938867,0.198514,0.0490474,0.0682088
+demos,environment reward,dqn,10,10000,0.59696,0.53772,False,method x deaths in random play,-0.119033,-0.289954,0.0343315,0.0831284,0.0343995
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,intercept,0.100166,-0.00671213,0.208885,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method,-1.66616,-1.82255,-1.52831,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,length of the solution,-0.459925,-0.665044,-0.273381,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,way to the beam,-0.458871,-0.582363,-0.334332,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,early exit,0.194405,0.037953,0.364837,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,delay,-0.54582,-0.71553,-0.390422,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,waiting,-0.178936,-0.311852,-0.0530126,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,dead ends,-0.107565,-0.274587,0.0758136,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,dead ends in random play,0.0256861,-0.12422,0.1775,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,deaths in random play,0.178639,0.0226243,0.354143,,
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x length of the solution,-0.351238,-0.609019,-0.0863109,-0.304542,-0.337641
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x way to the beam,0.242171,0.0606179,0.416506,-0.389989,-0.260212
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x early exit,0.0595966,-0.138924,0.261485,-0.322768,-0.325266
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x delay,0.456026,0.253871,0.680963,-0.425568,-0.217615
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x waiting,0.0495474,-0.128314,0.216404,-0.344027,-0.309363
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x dead ends,-0.0885545,-0.30348,0.120234,-0.314819,-0.330931
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x dead ends in random play,-0.102613,-0.305094,0.116989,-0.311,-0.344528
+imitation,environment reward,dqn,10,10000,0.21004,0.53772,False,method x deaths in random play,-0.23901,-0.451253,-0.0276544,-0.282362,-0.372568
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,intercept,-0.444124,-0.906002,-0.0409305,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method,-0.153731,-0.701847,0.43569,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,length of the solution,-0.45086,-0.638992,-0.279851,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,way to the beam,-0.487691,-0.642338,-0.351559,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,early exit,0.224497,0.082621,0.374432,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,delay,-0.450249,-0.61241,-0.29994,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,waiting,-0.124027,-0.241276,-0.0184095,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,dead ends,-0.112101,-0.279003,0.0531443,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,dead ends in random play,0.0570852,-0.0838133,0.198786,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,deaths in random play,0.166012,0.0207883,0.317449,,
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x length of the solution,0.0111781,-0.208441,0.251535,-0.0390844,-0.0310595
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x way to the beam,0.0926801,-0.0468002,0.254476,-0.0545791,-0.0123642
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x early exit,0.0511399,-0.100646,0.196429,-0.0438749,-0.0237022
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x delay,0.00104825,-0.190524,0.195157,-0.0365126,-0.0349009
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x waiting,-0.0117991,-0.129606,0.0978034,-0.0330178,-0.0377478
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x dead ends,-0.0256596,-0.212213,0.159724,-0.0289175,-0.0391835
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x dead ends in random play,0.0904542,-0.0738117,0.249949,-0.0532283,-0.016107
+dead_end_stop,environment reward,vdn,10,10000,0.38716,0.42224,False,method x deaths in random play,-0.0549262,-0.228556,0.114671,-0.0239295,-0.0468004
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,intercept,-0.443549,-0.905586,-0.0402146,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method,0.377953,-0.0620234,0.864857,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,length of the solution,-0.450404,-0.637551,-0.279845,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,way to the beam,-0.487729,-0.64244,-0.351254,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,early exit,0.224225,0.0819279,0.37392,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,delay,-0.450508,-0.613288,-0.299946,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,waiting,-0.124027,-0.241105,-0.0183263,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,dead ends,-0.112373,-0.278834,0.0528018,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,dead ends in random play,0.056804,-0.0844517,0.19837,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,deaths in random play,0.165705,0.0209642,0.316931,,
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x length of the solution,0.0729803,-0.168612,0.314466,0.0684491,0.0932498
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x way to the beam,0.0705994,-0.0591391,0.222743,0.0670406,0.0892888
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x early exit,-0.00109949,-0.150034,0.144321,0.0729291,0.076021
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x delay,-0.0178765,-0.161931,0.136586,0.085435,0.0683206
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x waiting,0.000880348,-0.102517,0.110687,0.0767289,0.0748733
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x dead ends,-0.1261,-0.296612,0.0423018,0.103155,0.0486005
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x dead ends in random play,0.0555527,-0.0854722,0.210257,0.0625703,0.0874388
+tstar,environment reward,vdn,10,10000,0.49788,0.42224,False,method x deaths in random play,-0.0751377,-0.238813,0.0818105,0.0892701,0.0597465
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,intercept,-1.40799,-2.01982,-0.958459,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method,1.16911,0.784244,1.71306,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,length of the solution,-0.202861,-0.365419,-0.0351723,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,way to the beam,-0.477268,-0.628389,-0.353502,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,early exit,0.228595,0.0839572,0.367515,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,delay,-0.522287,-0.688634,-0.369098,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,waiting,-0.135933,-0.260621,-0.021076,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,dead ends,-0.0430145,-0.198204,0.125858,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,dead ends in random play,0.091202,-0.0565865,0.237417,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,deaths in random play,0.0788833,-0.0658406,0.249008,,
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x length of the solution,-0.193918,-0.382077,-0.00042051,0.285809,0.168993
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x way to the beam,0.0913209,-0.0491108,0.234464,0.236445,0.216697
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x early exit,-0.0279376,-0.197732,0.154491,0.220034,0.232121
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x delay,0.124254,-0.0188052,0.278658,0.233579,0.222336
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x waiting,0.0013927,-0.149187,0.157836,0.235734,0.22098
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x dead ends,-0.144506,-0.307983,0.00323492,0.263119,0.196749
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x dead ends in random play,0.0411902,-0.148551,0.242018,0.213968,0.241727
+tstar_only,joint exit only,vdn,10,10000,0.45968,0.23044,False,method x deaths in random play,-0.0268,-0.214609,0.150597,0.228971,0.225878
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,intercept,-0.44332,-0.905725,-0.039875,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method,0.594834,0.326589,0.869189,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,length of the solution,-0.450989,-0.639257,-0.278433,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,way to the beam,-0.487403,-0.642203,-0.351118,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,early exit,0.223901,0.0814769,0.373628,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,delay,-0.449801,-0.612923,-0.299002,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,waiting,-0.12385,-0.240952,-0.0183066,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,dead ends,-0.111625,-0.278666,0.0540501,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,dead ends in random play,0.0565838,-0.0845712,0.198591,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,deaths in random play,0.166004,0.0214573,0.317897,,
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x length of the solution,-0.0725012,-0.229459,0.0847996,0.147163,0.109708
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x way to the beam,0.0745611,-0.0448456,0.196202,0.11105,0.142812
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x early exit,-0.0328688,-0.178822,0.115596,0.129461,0.115579
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x delay,0.0280784,-0.117283,0.174091,0.121176,0.131839
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x waiting,-0.0131725,-0.122029,0.0926418,0.127087,0.121923
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x dead ends,0.0339898,-0.127471,0.182925,0.115469,0.129817
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x dead ends in random play,-0.0220058,-0.16592,0.138475,0.128486,0.119245
+stages,environment reward,vdn,10,10000,0.54664,0.42224,False,method x deaths in random play,-0.00300802,-0.158555,0.154365,0.124289,0.122207
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,intercept,-1.40681,-2.01766,-0.957667,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method,1.95373,1.48623,2.61011,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,length of the solution,-0.203372,-0.365387,-0.0358957,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,way to the beam,-0.476627,-0.627571,-0.352924,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,early exit,0.228743,0.0844725,0.367341,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,delay,-0.521809,-0.687062,-0.369589,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,waiting,-0.135658,-0.260301,-0.0210138,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,dead ends,-0.0434054,-0.198351,0.125174,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,dead ends in random play,0.0914575,-0.0564168,0.238377,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,deaths in random play,0.0787068,-0.0659576,0.248583,,
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x length of the solution,-0.366493,-0.592117,-0.150346,0.485293,0.309354
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x way to the beam,0.0988253,-0.0411005,0.254114,0.394011,0.396132
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x early exit,-0.014153,-0.169354,0.151163,0.384625,0.391805
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x delay,0.04548,-0.15885,0.252851,0.408139,0.382658
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x waiting,0.00872169,-0.126924,0.141291,0.397211,0.392156
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x dead ends,-0.242956,-0.451923,-0.0608682,0.437434,0.344742
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x dead ends in random play,0.0584155,-0.104184,0.234673,0.378157,0.405792
+stages_only,joint exit only,vdn,10,10000,0.6252,0.23044,False,method x deaths in random play,0.00982011,-0.17312,0.172498,0.388568,0.396825
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,intercept,-0.44336,-0.905356,-0.0400445,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method,0.550815,0.147729,1.02574,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,length of the solution,-0.450977,-0.638754,-0.278216,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,way to the beam,-0.487418,-0.642204,-0.351183,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,early exit,0.22387,0.0815807,0.373349,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,delay,-0.449846,-0.612492,-0.298779,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,waiting,-0.123898,-0.240803,-0.0185623,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,dead ends,-0.111852,-0.278583,0.0537116,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,dead ends in random play,0.0565353,-0.0843224,0.197937,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,deaths in random play,0.165764,0.0209122,0.317422,,
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x length of the solution,-0.0553685,-0.259955,0.149497,0.134635,0.102918
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x way to the beam,0.0686757,-0.0663571,0.214666,0.103736,0.130362
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x early exit,-0.053117,-0.200871,0.106141,0.123573,0.102373
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x delay,0.0445047,-0.100022,0.195461,0.108769,0.124953
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x waiting,-0.0174753,-0.141002,0.107831,0.11853,0.110731
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x dead ends,-0.0220875,-0.181284,0.131576,0.117886,0.108812
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x dead ends in random play,-0.0167399,-0.185657,0.144965,0.117487,0.110645
+help_bonus,environment reward,vdn,10,10000,0.53684,0.42224,False,method x deaths in random play,-0.0462951,-0.189738,0.095567,0.122932,0.103978
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,intercept,-1.40776,-2.01926,-0.958514,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method,1.28845,0.854329,1.90497,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,length of the solution,-0.204271,-0.366088,-0.0370128,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,way to the beam,-0.476564,-0.627144,-0.352742,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,early exit,0.22881,0.0844093,0.367808,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,delay,-0.521158,-0.68645,-0.368247,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,waiting,-0.135586,-0.260377,-0.0205447,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,dead ends,-0.0430496,-0.197484,0.125789,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,dead ends in random play,0.0914978,-0.0566864,0.23788,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,deaths in random play,0.0786984,-0.0657115,0.248607,,
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x length of the solution,-0.377346,-0.552912,-0.207172,0.355052,0.15021
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x way to the beam,0.145789,0.0156811,0.292701,0.250859,0.25662
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x early exit,0.00469203,-0.15119,0.166156,0.239273,0.264411
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x delay,0.213897,0.0553433,0.370121,0.240305,0.271112
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x waiting,0.0619962,-0.0916213,0.224942,0.249505,0.261721
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x dead ends,-0.184074,-0.345569,-0.0267015,0.297333,0.21502
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x dead ends in random play,0.0298423,-0.138964,0.203241,0.242839,0.265172
+help_bonus_only,joint exit only,vdn,10,10000,0.486,0.23044,False,method x deaths in random play,-0.0164518,-0.195332,0.173678,0.253125,0.254322
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,intercept,-0.443419,-0.905657,-0.0400614,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method,0.506758,0.158447,0.867943,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,length of the solution,-0.450803,-0.639167,-0.278891,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,way to the beam,-0.487592,-0.642177,-0.351101,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,early exit,0.223866,0.081617,0.373551,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,delay,-0.449867,-0.612516,-0.299187,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,waiting,-0.123889,-0.241072,-0.0184782,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,dead ends,-0.111527,-0.278644,0.0538805,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,dead ends in random play,0.0565289,-0.0845468,0.198252,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,deaths in random play,0.166064,0.0215052,0.317887,,
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x length of the solution,-0.0387442,-0.211304,0.144297,0.121248,0.0993285
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x way to the beam,0.00410029,-0.135764,0.153179,0.10787,0.10686
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x early exit,-0.0237459,-0.183869,0.122198,0.109829,0.100193
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x delay,0.0537601,-0.0952183,0.210168,0.0982054,0.119816
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x waiting,-0.0178886,-0.128765,0.0930838,0.11052,0.10308
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x dead ends,0.0653956,-0.0837193,0.217773,0.0915262,0.118527
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x dead ends in random play,-0.0328649,-0.211431,0.13564,0.11327,0.0996307
+step_penalty,environment reward,vdn,10,10000,0.52912,0.42224,False,method x deaths in random play,-0.0151353,-0.180603,0.147453,0.10923,0.102523
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,intercept,-1.40743,-2.01886,-0.958216,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method,1.57584,1.07979,2.26261,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,length of the solution,-0.203195,-0.365665,-0.0361729,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,way to the beam,-0.477135,-0.627906,-0.353572,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,early exit,0.228672,0.0845545,0.367753,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,delay,-0.521936,-0.688322,-0.368854,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,waiting,-0.13568,-0.260356,-0.0205405,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,dead ends,-0.0430841,-0.198882,0.125659,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,dead ends in random play,0.091279,-0.0569305,0.237731,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,deaths in random play,0.0788276,-0.0655434,0.248632,,
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x length of the solution,-0.318022,-0.500474,-0.132947,0.402543,0.234926
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x way to the beam,-0.0086127,-0.137031,0.134778,0.344474,0.288142
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x early exit,0.0129845,-0.152063,0.1736,0.302916,0.326601
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x delay,0.0992678,-0.0697099,0.269372,0.326556,0.31277
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x waiting,0.0475008,-0.0691376,0.169166,0.316286,0.324138
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x dead ends,-0.152245,-0.373653,0.0387824,0.351256,0.286957
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x dead ends in random play,0.0155065,-0.155698,0.193706,0.311507,0.32536
+step_penalty_only,joint exit only,vdn,10,10000,0.55072,0.23044,False,method x deaths in random play,-0.0300335,-0.227513,0.164399,0.321139,0.315347
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,intercept,-0.443413,-0.905522,-0.0400308,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method,0.465533,0.0781338,0.870602,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,length of the solution,-0.451911,-0.639802,-0.280541,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,way to the beam,-0.486888,-0.641426,-0.350346,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,early exit,0.223807,0.0817569,0.373412,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,delay,-0.448996,-0.611404,-0.297855,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,waiting,-0.123835,-0.240982,-0.0182913,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,dead ends,-0.111701,-0.278957,0.0537724,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,dead ends in random play,0.0565797,-0.0847172,0.198264,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,deaths in random play,0.165606,0.020722,0.317557,,
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x length of the solution,-0.151934,-0.35304,0.0727838,0.138909,0.0568195
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x way to the beam,0.179143,0.0601271,0.321113,0.0623622,0.13555
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x early exit,-0.0976718,-0.248976,0.0647629,0.113044,0.0745768
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x delay,0.180582,0.0300642,0.328708,0.0615496,0.136161
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x waiting,-0.048785,-0.162111,0.0686635,0.105743,0.0829537
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x dead ends,-0.0227601,-0.195142,0.148094,0.0991561,0.0883925
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x dead ends in random play,-0.00735394,-0.151564,0.137312,0.0954903,0.0930104
+pbrs,environment reward,vdn,10,10000,0.51704,0.42224,False,method x deaths in random play,-0.0447858,-0.188088,0.100319,0.102175,0.0851068
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,intercept,-1.40827,-2.02019,-0.959155,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method,0.938438,0.468956,1.57648,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,length of the solution,-0.204043,-0.366544,-0.0372436,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,way to the beam,-0.47678,-0.627997,-0.35235,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,early exit,0.228842,0.0840545,0.368633,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,delay,-0.521393,-0.686754,-0.368683,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,waiting,-0.135826,-0.260599,-0.0208523,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,dead ends,-0.0430212,-0.197251,0.125571,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,dead ends in random play,0.0915374,-0.0562962,0.238388,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,deaths in random play,0.0787722,-0.0655191,0.248317,,
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x length of the solution,-0.285937,-0.470666,-0.0979628,0.251177,0.0955338
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x way to the beam,0.176598,0.0506831,0.314171,0.163239,0.184076
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x early exit,-0.0369739,-0.194803,0.127594,0.169953,0.17745
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x delay,0.260676,0.108876,0.42244,0.149336,0.202436
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x waiting,0.0112113,-0.116662,0.142311,0.17949,0.169518
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x dead ends,-0.195446,-0.390047,-0.0186779,0.221436,0.133435
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x dead ends in random play,0.0714501,-0.0850256,0.240399,0.154305,0.194541
+pbrs_only,joint exit only,vdn,10,10000,0.40572,0.23044,False,method x deaths in random play,-0.00226099,-0.180248,0.175623,0.169781,0.177203
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,intercept,-0.44361,-0.906085,-0.0399934,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method,0.367213,0.152138,0.612755,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,length of the solution,-0.450958,-0.638777,-0.27866,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,way to the beam,-0.487795,-0.642831,-0.351565,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,early exit,0.223993,0.0818499,0.373872,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,delay,-0.449891,-0.612625,-0.299712,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,waiting,-0.123997,-0.241137,-0.0183926,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,dead ends,-0.111882,-0.278643,0.0534777,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,dead ends in random play,0.0564743,-0.0839439,0.198517,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,deaths in random play,0.165717,0.0210842,0.317651,,
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x length of the solution,-0.101348,-0.300157,0.0947015,0.104172,0.0613337
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x way to the beam,-0.13706,-0.260656,-0.0120915,0.10706,0.0502647
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x early exit,0.0615964,-0.0925471,0.216295,0.0689977,0.0909828
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x delay,0.0749652,-0.0630884,0.217912,0.0661787,0.103054
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x waiting,-0.0467265,-0.149161,0.0611116,0.0909909,0.0737845
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x dead ends,0.0145431,-0.14452,0.171424,0.078292,0.0858008
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x dead ends in random play,-0.120874,-0.29983,0.0384793,0.107263,0.058007
+jump_start,environment reward,vdn,10,10000,0.50516,0.42224,False,method x deaths in random play,-0.0928748,-0.239541,0.0530511,0.101659,0.0621294
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,intercept,-0.442904,-0.904802,-0.0395259,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method,1.0117,0.592611,1.50054,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,length of the solution,-0.450966,-0.639666,-0.279052,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,way to the beam,-0.487445,-0.642085,-0.351287,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,early exit,0.224007,0.0818549,0.37379,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,delay,-0.449866,-0.612302,-0.299179,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,waiting,-0.123874,-0.240993,-0.0182056,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,dead ends,-0.112134,-0.279103,0.0531714,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,dead ends in random play,0.0566428,-0.0842298,0.198112,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,deaths in random play,0.165594,0.0207649,0.317143,,
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x length of the solution,-0.0930805,-0.275689,0.103548,0.230045,0.201846
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x way to the beam,-0.0122377,-0.142671,0.139022,0.206153,0.215013
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x early exit,-0.0139366,-0.165207,0.133681,0.210564,0.197506
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x delay,0.0252688,-0.12921,0.183781,0.199686,0.224147
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x waiting,-0.0138769,-0.108891,0.0884362,0.208383,0.207556
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x dead ends,-0.0697589,-0.237504,0.0884528,0.215011,0.193924
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x dead ends in random play,-0.00180973,-0.149371,0.147327,0.207917,0.205125
+reverse,environment reward,vdn,10,10000,0.62968,0.42224,False,method x deaths in random play,-0.0836262,-0.23128,0.0619175,0.224713,0.186962
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,intercept,-0.445,-0.907248,-0.0421226,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method,-1.07528,-2.31732,-0.146933,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,length of the solution,-0.453054,-0.64027,-0.283702,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,way to the beam,-0.486698,-0.641936,-0.350329,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,early exit,0.22414,0.0820356,0.373954,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,delay,-0.448354,-0.610772,-0.297457,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,waiting,-0.123781,-0.241054,-0.0181276,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,dead ends,-0.111557,-0.278217,0.0541558,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,dead ends in random play,0.0568104,-0.0836592,0.198694,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,deaths in random play,0.16559,0.0207104,0.317559,,
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x length of the solution,-0.199731,-0.514413,0.0731108,-0.208229,-0.203547
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x way to the beam,0.294884,0.134808,0.462694,-0.284682,-0.134555
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x early exit,0.0121895,-0.157896,0.215285,-0.202551,-0.222436
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x delay,0.342186,0.158057,0.524303,-0.289488,-0.129598
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x waiting,0.0313076,-0.0809961,0.145509,-0.22552,-0.202142
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x dead ends,0.0381661,-0.183696,0.224526,-0.226739,-0.203257
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x dead ends in random play,-0.056255,-0.222358,0.119138,-0.202776,-0.226131
+demos,environment reward,vdn,10,10000,0.20752,0.42224,False,method x deaths in random play,-0.0997894,-0.275527,0.0845579,-0.19135,-0.239785
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,intercept,-0.445505,-0.908229,-0.0421038,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method,-1.50589,-1.92014,-1.04275,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,length of the solution,-0.453889,-0.643125,-0.281919,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,way to the beam,-0.48666,-0.641481,-0.350037,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,early exit,0.224211,0.0824788,0.373045,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,delay,-0.447978,-0.6104,-0.296918,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,waiting,-0.124131,-0.241463,-0.0185223,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,dead ends,-0.112285,-0.27893,0.05403,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,dead ends in random play,0.0566697,-0.083975,0.198228,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,deaths in random play,0.164587,0.019531,0.316168,,
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x length of the solution,-0.37227,-0.665365,-0.0753244,-0.251278,-0.244515
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x way to the beam,0.171772,-0.0621246,0.411274,-0.321044,-0.189224
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x early exit,0.0560593,-0.180584,0.287683,-0.244795,-0.267263
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x delay,0.413563,0.174742,0.667037,-0.342738,-0.15923
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x waiting,-0.136355,-0.340288,0.0673096,-0.252181,-0.264698
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x dead ends,-0.0503765,-0.325693,0.224035,-0.257986,-0.252793
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x dead ends in random play,-0.13596,-0.383398,0.0972508,-0.236948,-0.280201
+imitation,environment reward,vdn,10,10000,0.164,0.42224,False,method x deaths in random play,-0.320919,-0.565368,-0.0789078,-0.204702,-0.311766
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,intercept,-0.44423,-0.906357,-0.0412166,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method,-0.325156,-1.13463,0.384308,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,length of the solution,-0.452232,-0.640124,-0.281472,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,way to the beam,-0.486964,-0.641907,-0.351001,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,early exit,0.223948,0.0819642,0.373719,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,delay,-0.448922,-0.611288,-0.298273,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,waiting,-0.123895,-0.241201,-0.0183415,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,dead ends,-0.111975,-0.278282,0.0538806,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,dead ends in random play,0.0565795,-0.0841171,0.198072,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,deaths in random play,0.165254,0.0203963,0.316349,,
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x length of the solution,-0.125049,-0.390792,0.136606,-0.0525761,-0.0953452
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x way to the beam,0.184396,0.0270971,0.344326,-0.116488,-0.0322343
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x early exit,-0.0214783,-0.189618,0.147293,-0.0709944,-0.0812942
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x delay,0.258004,0.0725674,0.436547,-0.130564,-0.0163229
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x waiting,-0.00430122,-0.140358,0.137885,-0.0765811,-0.0770899
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x dead ends,-0.0446477,-0.241352,0.15423,-0.0666988,-0.0837856
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x dead ends in random play,-0.0518397,-0.21998,0.110011,-0.0661026,-0.0876118
+dqfd,environment reward,vdn,10,10000,0.3454,0.42224,False,method x deaths in random play,-0.16625,-0.358497,0.0177597,-0.043814,-0.112687
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,intercept,-0.877297,-1.29534,-0.50525,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method,1.14241,0.780432,1.55298,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,length of the solution,-0.374597,-0.583542,-0.164939,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,way to the beam,-0.379697,-0.51272,-0.253239,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,early exit,0.238802,0.0809815,0.4162,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,delay,-0.408752,-0.587215,-0.246548,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,waiting,-0.182835,-0.315176,-0.0657348,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,dead ends,-0.0789968,-0.244024,0.0996021,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,dead ends in random play,0.161112,0.0170968,0.327982,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,deaths in random play,0.1753,0.0234059,0.360854,,
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x length of the solution,-0.200198,-0.444416,0.0279322,0.30047,0.191497
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x way to the beam,0.075467,-0.0757667,0.238407,0.234066,0.255723
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x early exit,-0.0155285,-0.199693,0.151217,0.237782,0.235346
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x delay,-0.0508955,-0.240803,0.147062,0.26194,0.225359
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x waiting,0.0750121,-0.0825661,0.234639,0.229921,0.257461
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x dead ends,-0.24752,-0.457837,-0.0629541,0.289117,0.19075
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x dead ends in random play,0.0107586,-0.162636,0.170685,0.235793,0.243183
+dead_end_stop,environment reward,qmix,10,10000,0.56888,0.3266,False,method x deaths in random play,-0.17102,-0.372629,0.00944139,0.273055,0.205796
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,intercept,-0.877173,-1.29541,-0.505171,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method,1.24505,0.90097,1.63775,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,length of the solution,-0.374704,-0.583587,-0.165103,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,way to the beam,-0.379686,-0.512919,-0.253167,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,early exit,0.238841,0.0808768,0.416645,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,delay,-0.408536,-0.587416,-0.245456,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,waiting,-0.182713,-0.315096,-0.0655304,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,dead ends,-0.0788107,-0.243703,0.099702,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,dead ends in random play,0.161209,0.0170555,0.327965,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,deaths in random play,0.175481,0.0232439,0.361401,,
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x length of the solution,-0.210207,-0.430486,-0.0104598,0.32286,0.21261
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x way to the beam,0.0383794,-0.0939208,0.180071,0.262098,0.269176
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x early exit,-0.0164334,-0.197541,0.146552,0.258913,0.254836
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x delay,-0.00508893,-0.187615,0.185218,0.272593,0.259436
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x waiting,0.109835,-0.0201548,0.271074,0.243658,0.286141
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x dead ends,-0.226112,-0.409706,-0.0588624,0.304495,0.215664
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x dead ends in random play,0.0329661,-0.137809,0.197495,0.252268,0.267642
+tstar,environment reward,qmix,10,10000,0.58968,0.3266,False,method x deaths in random play,-0.138224,-0.331121,0.0370845,0.287342,0.233379
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,intercept,-3.05324,-4.47241,-2.34341,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method,3.45049,2.76898,4.85285,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,length of the solution,-0.196429,-0.432752,0.0499684,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,way to the beam,-0.402959,-0.583369,-0.121497,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,early exit,0.189725,-0.064776,0.512551,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,delay,-0.372448,-0.616009,-0.152192,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,waiting,-0.227204,-0.479025,-0.0487228,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,dead ends,-0.058266,-0.319597,0.210713,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,dead ends in random play,0.0148078,-0.225985,0.276205,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,deaths in random play,0.0348642,-0.187315,0.250338,,
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x length of the solution,-0.272438,-0.555685,0.00983397,0.631378,0.444459
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x way to the beam,-0.0025151,-0.309817,0.212322,0.602341,0.470564
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x early exit,0.0146386,-0.339465,0.289866,0.505228,0.567573
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x delay,-0.125374,-0.367953,0.128122,0.62345,0.447687
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x waiting,0.167891,-0.0389151,0.422312,0.540525,0.539296
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x dead ends,-0.254636,-0.553089,0.0304092,0.596592,0.480127
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x dead ends in random play,0.0696676,-0.220806,0.329762,0.522752,0.5554
+tstar_only,joint exit only,qmix,10,10000,0.59588,0.05424,True,method x deaths in random play,0.00564156,-0.238783,0.263036,0.533357,0.546166
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,intercept,-0.877203,-1.29526,-0.505032,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method,1.25493,0.86698,1.6677,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,length of the solution,-0.373676,-0.582358,-0.163854,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,way to the beam,-0.380273,-0.513289,-0.254163,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,early exit,0.238518,0.0808251,0.41603,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,delay,-0.409264,-0.58824,-0.246682,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,waiting,-0.182865,-0.315195,-0.0656232,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,dead ends,-0.0784313,-0.243494,0.100236,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,dead ends in random play,0.16077,0.0168638,0.327211,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,deaths in random play,0.175883,0.0234545,0.361657,,
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x length of the solution,-0.137722,-0.372526,0.0691464,0.306422,0.236411
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x way to the beam,-0.0971978,-0.238181,0.0428088,0.288715,0.242607
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x early exit,-0.0164694,-0.181282,0.130605,0.263028,0.25649
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x delay,-0.0995971,-0.274957,0.0718753,0.290182,0.242903
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x waiting,0.0561215,-0.078008,0.213433,0.255929,0.278041
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x dead ends,-0.156054,-0.333582,-0.000849469,0.293143,0.234089
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x dead ends in random play,-0.0953793,-0.256913,0.050663,0.282331,0.244828
+stages,environment reward,qmix,10,10000,0.59228,0.3266,False,method x deaths in random play,-0.0498164,-0.2365,0.104261,0.27328,0.253442
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,intercept,-3.05079,-4.46244,-2.34223,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method,3.86199,3.1753,5.26305,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,length of the solution,-0.202262,-0.437859,0.0409996,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,way to the beam,-0.39943,-0.580063,-0.115324,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,early exit,0.190972,-0.0639765,0.516088,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,delay,-0.366618,-0.606815,-0.146239,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,waiting,-0.226338,-0.475517,-0.0478065,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,dead ends,-0.0584939,-0.3215,0.209417,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,dead ends in random play,0.0169554,-0.22304,0.281559,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,deaths in random play,0.0338921,-0.188601,0.251446,,
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x length of the solution,-0.509148,-0.810675,-0.231251,0.748508,0.483219
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x way to the beam,0.0551773,-0.247712,0.262578,0.663569,0.573484
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x early exit,0.0454337,-0.243908,0.298982,0.580637,0.64535
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x delay,0.0371223,-0.236462,0.315715,0.663923,0.576022
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x waiting,0.131735,-0.0649721,0.379599,0.624678,0.613124
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x dead ends,-0.277855,-0.592128,-0.00354831,0.669437,0.558236
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x dead ends in random play,0.153257,-0.106192,0.408593,0.586844,0.646469
+stages_only,joint exit only,qmix,10,10000,0.67488,0.05424,True,method x deaths in random play,-0.0306959,-0.272216,0.227469,0.619542,0.617191
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,intercept,-0.877174,-1.29513,-0.505128,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method,1.24586,0.864429,1.69253,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,length of the solution,-0.374597,-0.582622,-0.165315,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,way to the beam,-0.379744,-0.513264,-0.253193,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,early exit,0.238571,0.0812325,0.415913,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,delay,-0.408523,-0.587746,-0.245631,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,waiting,-0.182721,-0.31503,-0.0653414,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,dead ends,-0.0785067,-0.243518,0.100097,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,dead ends in random play,0.160911,0.0169013,0.327366,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,deaths in random play,0.17557,0.0231565,0.360835,,
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x length of the solution,-0.227861,-0.456066,-0.0308873,0.325674,0.209837
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x way to the beam,0.00659825,-0.121092,0.14688,0.26785,0.263291
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x early exit,-0.0229088,-0.196658,0.13723,0.261605,0.254058
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x delay,-0.0132025,-0.185539,0.168927,0.273557,0.259173
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x waiting,0.0887299,-0.0377959,0.22665,0.248141,0.28255
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x dead ends,-0.159362,-0.372705,0.0254828,0.292181,0.230384
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x dead ends in random play,-0.0535245,-0.219373,0.112068,0.27151,0.251185
+help_bonus,environment reward,qmix,10,10000,0.59032,0.3266,False,method x deaths in random play,-0.120107,-0.319486,0.043165,0.284579,0.237615
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,intercept,-3.05421,-4.46995,-2.34504,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method,3.23061,2.10353,4.94167,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,length of the solution,-0.201165,-0.439479,0.0419473,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,way to the beam,-0.401066,-0.581965,-0.112475,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,early exit,0.192401,-0.0613141,0.520338,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,delay,-0.368877,-0.610504,-0.147161,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,waiting,-0.227248,-0.479197,-0.0488385,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,dead ends,-0.0585019,-0.320559,0.208426,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,dead ends in random play,0.0179261,-0.218071,0.284716,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,deaths in random play,0.0351442,-0.18853,0.252348,,
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x length of the solution,-0.358638,-0.7436,-0.0660218,0.608578,0.367488
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x way to the beam,0.127665,-0.226574,0.351838,0.531607,0.449667
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x early exit,0.0830283,-0.211323,0.356838,0.441484,0.537616
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x delay,0.0371706,-0.214225,0.271021,0.546883,0.434654
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x waiting,0.162172,-0.0319093,0.403019,0.495545,0.490244
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x dead ends,-0.266849,-0.596157,-0.0304956,0.557865,0.428186
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x dead ends in random play,0.20971,-0.0330287,0.449584,0.443497,0.53903
+help_bonus_only,joint exit only,qmix,10,10000,0.549,0.05424,True,method x deaths in random play,0.00790659,-0.238903,0.246474,0.485475,0.500422
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,intercept,-0.877759,-1.29633,-0.505416,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method,0.749767,0.459073,1.14169,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,length of the solution,-0.373772,-0.582731,-0.16404,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,way to the beam,-0.380243,-0.513634,-0.253753,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,early exit,0.238462,0.0806292,0.415812,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,delay,-0.409196,-0.588216,-0.246007,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,waiting,-0.182928,-0.315383,-0.0657167,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,dead ends,-0.0780369,-0.243135,0.101124,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,dead ends in random play,0.160763,0.0170468,0.327255,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,deaths in random play,0.17616,0.0237049,0.362232,,
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x length of the solution,-0.0903466,-0.289808,0.0800496,0.192341,0.131496
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x way to the beam,-0.00425517,-0.125084,0.12382,0.168841,0.151967
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x early exit,-0.030963,-0.194364,0.122218,0.159785,0.153827
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x delay,-0.0704986,-0.203455,0.0742071,0.184517,0.135201
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x waiting,0.0490586,-0.0712123,0.178984,0.153839,0.169073
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x dead ends,-0.0528875,-0.193155,0.0823368,0.172185,0.148112
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x dead ends in random play,-0.0829246,-0.227269,0.0518548,0.174195,0.143946
+step_penalty,environment reward,qmix,10,10000,0.48732,0.3266,False,method x deaths in random play,-0.0355043,-0.176187,0.0859887,0.163863,0.153875
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,intercept,-3.05355,-4.47248,-2.34389,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method,3.43338,2.64252,4.9238,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,length of the solution,-0.198375,-0.435098,0.043681,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,way to the beam,-0.402398,-0.5825,-0.117534,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,early exit,0.190803,-0.0629928,0.515936,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,delay,-0.370572,-0.612733,-0.149318,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,waiting,-0.228055,-0.479891,-0.0498527,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,dead ends,-0.0577569,-0.318425,0.210911,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,dead ends in random play,0.0159534,-0.220004,0.27772,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,deaths in random play,0.0352191,-0.186847,0.251952,,
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x length of the solution,-0.354835,-0.671216,-0.0803944,0.644909,0.422092
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x way to the beam,-0.00298828,-0.288141,0.184666,0.598362,0.469209
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x early exit,0.0618552,-0.268646,0.342961,0.49377,0.573349
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x delay,-0.064407,-0.314869,0.187062,0.607697,0.461539
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x waiting,0.0490331,-0.144387,0.309291,0.561174,0.512019
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x dead ends,-0.19493,-0.524494,0.0809791,0.582658,0.49097
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x dead ends in random play,0.103511,-0.164218,0.354528,0.513888,0.55966
+step_penalty_only,joint exit only,qmix,10,10000,0.59392,0.05424,True,method x deaths in random play,0.00589706,-0.234135,0.241786,0.531438,0.544155
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,intercept,-0.877249,-1.29559,-0.505116,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method,1.13583,0.786809,1.52489,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,length of the solution,-0.376532,-0.585344,-0.167423,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,way to the beam,-0.378698,-0.511733,-0.252034,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,early exit,0.238776,0.0812481,0.416328,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,delay,-0.407039,-0.584788,-0.244103,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,waiting,-0.18262,-0.315057,-0.0653526,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,dead ends,-0.0787869,-0.24393,0.100043,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,dead ends in random play,0.161221,0.0172684,0.327259,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,deaths in random play,0.174966,0.0226602,0.360424,,
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x length of the solution,-0.43877,-0.665544,-0.21462,0.35022,0.129256
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x way to the beam,0.211523,0.0827513,0.354614,0.203403,0.283168
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x early exit,-0.0353963,-0.209057,0.109872,0.238554,0.228757
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x delay,0.192655,0.0170369,0.390783,0.208182,0.279526
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x waiting,0.0576747,-0.0652478,0.180465,0.230321,0.25015
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x dead ends,-0.270861,-0.445659,-0.103819,0.292415,0.182438
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x dead ends in random play,-0.0350909,-0.205838,0.11879,0.241756,0.230652
+pbrs,environment reward,qmix,10,10000,0.56548,0.3266,False,method x deaths in random play,-0.159836,-0.334564,-0.018758,0.267423,0.204818
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,intercept,-3.06039,-4.49369,-2.34877,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method,1.995,0.697147,3.80026,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,length of the solution,-0.203205,-0.443091,0.0399139,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,way to the beam,-0.401613,-0.584208,-0.111585,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,early exit,0.189983,-0.0706987,0.518904,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,delay,-0.367782,-0.610324,-0.143727,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,waiting,-0.228297,-0.479443,-0.0496224,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,dead ends,-0.0549863,-0.31925,0.217544,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,dead ends in random play,0.0151925,-0.226234,0.279981,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,deaths in random play,0.0355995,-0.189132,0.252785,,
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x length of the solution,-0.280875,-0.591263,-0.0330229,0.297661,0.134335
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x way to the beam,0.310514,0.00135195,0.50556,0.214185,0.218963
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x early exit,-0.0580684,-0.374508,0.214124,0.203426,0.23332
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x delay,0.212184,-0.0152203,0.462447,0.226987,0.204066
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x waiting,0.172683,-0.0408772,0.434481,0.216371,0.218315
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x dead ends,-0.0943382,-0.399458,0.180502,0.245063,0.194559
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x dead ends in random play,0.103417,-0.151296,0.347173,0.196834,0.239823
+pbrs_only,joint exit only,qmix,10,10000,0.2732,0.05424,True,method x deaths in random play,0.0182,-0.228349,0.258455,0.209204,0.225819
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,intercept,-0.87721,-1.29538,-0.505249,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method,1.21338,0.84416,1.62789,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,length of the solution,-0.374043,-0.583351,-0.164053,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,way to the beam,-0.380171,-0.513418,-0.253609,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,early exit,0.237996,0.080405,0.415006,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,delay,-0.408818,-0.58756,-0.246019,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,waiting,-0.182666,-0.314957,-0.0653495,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,dead ends,-0.0782627,-0.24321,0.100556,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,dead ends in random play,0.160242,0.0160453,0.326327,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,deaths in random play,0.175501,0.0234448,0.361472,,
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x length of the solution,-0.200134,-0.388999,-0.0107709,0.310109,0.212101
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x way to the beam,-0.167405,-0.300246,-0.0370598,0.294194,0.216509
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x early exit,-0.0677938,-0.2433,0.0876021,0.264922,0.238737
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x delay,-0.00992521,-0.185271,0.172442,0.263411,0.255325
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x waiting,0.134236,0.0112783,0.272794,0.232371,0.285555
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x dead ends,-0.138817,-0.31088,0.0339788,0.281713,0.2292
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x dead ends in random play,-0.222276,-0.384064,-0.0696342,0.299115,0.211835
+jump_start,environment reward,qmix,10,10000,0.58352,0.3266,False,method x deaths in random play,-0.117761,-0.289696,0.0313393,0.277681,0.231204
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,intercept,-0.876958,-1.29478,-0.50501,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method,1.41375,1.03462,1.85375,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,length of the solution,-0.37422,-0.582934,-0.164423,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,way to the beam,-0.379867,-0.512956,-0.253428,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,early exit,0.238123,0.0805607,0.415596,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,delay,-0.40866,-0.586991,-0.245936,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,waiting,-0.182676,-0.31491,-0.065656,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,dead ends,-0.0783542,-0.243534,0.100314,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,dead ends in random play,0.160448,0.0165222,0.326417,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,deaths in random play,0.17548,0.0232126,0.361775,,
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x length of the solution,-0.202431,-0.423751,0.00296404,0.350325,0.255692
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x way to the beam,-0.0514788,-0.173661,0.0802002,0.309855,0.286441
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x early exit,-0.078515,-0.268167,0.0888905,0.306609,0.275029
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x delay,-0.0198181,-0.181634,0.163739,0.304591,0.294667
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x waiting,0.100906,-0.0487634,0.260606,0.277754,0.318324
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x dead ends,-0.154455,-0.329251,0.0127906,0.321544,0.264849
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x dead ends in random play,-0.142149,-0.319521,0.0459097,0.322301,0.266331
+reverse,environment reward,qmix,10,10000,0.62276,0.3266,False,method x deaths in random play,-0.11521,-0.326132,0.0496798,0.316484,0.270574
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,intercept,-0.877598,-1.2961,-0.505323,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method,0.781718,0.044987,1.51746,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,length of the solution,-0.374942,-0.58362,-0.165692,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,way to the beam,-0.379421,-0.512273,-0.253062,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,early exit,0.238039,0.0807951,0.415276,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,delay,-0.408096,-0.585726,-0.245187,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,waiting,-0.182747,-0.315222,-0.0654329,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,dead ends,-0.0782953,-0.243359,0.100649,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,dead ends in random play,0.160388,0.0166888,0.326519,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,deaths in random play,0.175206,0.0226788,0.361017,,
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x length of the solution,-0.161593,-0.528628,0.108728,0.21621,0.112896
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x way to the beam,0.159548,0.0234502,0.295323,0.137798,0.188997
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x early exit,-0.0859867,-0.283902,0.0867159,0.16961,0.144073
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x delay,0.130327,-0.0607504,0.303743,0.145288,0.181795
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x waiting,0.0994686,-0.0414171,0.256478,0.144618,0.179698
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x dead ends,-0.151063,-0.367204,0.0183679,0.195469,0.126204
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x dead ends in random play,-0.166154,-0.358216,0.0128554,0.191812,0.126271
+demos,environment reward,qmix,10,10000,0.48712,0.3266,False,method x deaths in random play,-0.173221,-0.383982,-0.0141406,0.191843,0.123743
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,intercept,-0.879216,-1.2982,-0.5072,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method,-0.585535,-0.962454,-0.179505,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,length of the solution,-0.376488,-0.584881,-0.167212,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,way to the beam,-0.379326,-0.51241,-0.252716,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,early exit,0.238047,0.0808287,0.416218,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,delay,-0.407145,-0.585203,-0.242888,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,waiting,-0.183033,-0.315774,-0.0655886,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,dead ends,-0.0781989,-0.242908,0.100978,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,dead ends in random play,0.160299,0.0154322,0.326714,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,deaths in random play,0.174779,0.0219922,0.360864,,
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x length of the solution,-0.342111,-0.622413,-0.0673756,-0.0617551,-0.131595
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x way to the beam,0.101905,-0.0761627,0.275898,-0.136226,-0.0720014
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x early exit,-0.0867648,-0.30475,0.109948,-0.0838452,-0.129148
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x delay,0.360138,0.128416,0.584523,-0.17226,-0.0242299
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x waiting,0.0134139,-0.151664,0.182227,-0.113141,-0.0939845
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x dead ends,-0.118363,-0.318444,0.0720329,-0.0858273,-0.117275
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x dead ends in random play,-0.289208,-0.518675,-0.0816635,-0.0542751,-0.157803
+imitation,environment reward,qmix,10,10000,0.22228,0.3266,False,method x deaths in random play,-0.265704,-0.468986,-0.0754747,-0.0570248,-0.154304
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,intercept,-0.878368,-1.29674,-0.506306,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method,0.199346,-0.146288,0.600688,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,length of the solution,-0.375854,-0.584939,-0.16671,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,way to the beam,-0.379437,-0.512811,-0.25308,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,early exit,0.238427,0.0809974,0.41631,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,delay,-0.407816,-0.585337,-0.245237,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,waiting,-0.182969,-0.315553,-0.0655113,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,dead ends,-0.0787433,-0.243659,0.0997982,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,dead ends in random play,0.160572,0.0163386,0.326898,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,deaths in random play,0.174755,0.0225409,0.36086,,
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x length of the solution,-0.345334,-0.579372,-0.0960327,0.122439,-0.0298592
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x way to the beam,0.0741075,-0.114817,0.239011,0.0326062,0.0589975
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x early exit,0.0235045,-0.165847,0.198433,0.0375419,0.0490666
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x delay,0.151582,-0.0524807,0.351564,0.018279,0.0767713
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x waiting,0.0318813,-0.117807,0.19565,0.0414586,0.0529104
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x dead ends,-0.180251,-0.360446,-0.0158426,0.0870957,0.0158404
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x dead ends in random play,-0.24321,-0.440437,-0.0673729,0.0932024,-0.00313119
+dqfd,environment reward,qmix,10,10000,0.3732,0.3266,False,method x deaths in random play,-0.27833,-0.455864,-0.110175,0.0988636,-0.0113097

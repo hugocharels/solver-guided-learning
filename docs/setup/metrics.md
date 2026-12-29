@@ -14,6 +14,9 @@ Every run is evaluated at regular intervals on its training layouts and on 500 v
 
 - **Fit** is that score on the training layouts.
 - **Generalization** is that score on layouts never trained on.
+- **Generalization at equal fit** is read at the first evaluation where the fit of the run reaches the final fit of the plain learner (same learner, reward and seed). It tells a better learner from a faster one.
+- **Learning speed** is the number of steps before joint success on the validation layouts reaches 0.3, and 0.5. The two levels were chosen after the runs.
+- **How the episodes end**: all agents exit, some exit while others are still in, an agent dies, or time runs out.
 
 The final numbers of the article are on the test layouts, which are used for no choice ([the layouts](../problem/layouts.md)).
 
