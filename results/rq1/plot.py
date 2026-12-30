@@ -60,7 +60,7 @@ def of(table, learner, method, reward):
 
 
 def final():
-    fig, axes = plt.subplots(1, len(LEARNERS), figsize=(12, 6), sharex=True, sharey=True)
+    fig, axes = plt.subplots(1, len(LEARNERS), figsize=(8.5, 6), sharex=True, sharey=True)
     for ax, learner in zip(axes, LEARNERS):
         for y, (method, reward) in enumerate(METHODS):
             d = of(score, learner, method, reward)
@@ -76,42 +76,36 @@ def final():
         ax.set_xlim(0, 1)
         ax.set_title(learner)
         ax.set_xlabel("joint success")
-    fig.suptitle(f"RQ1: joint success at the end of training (mean of the last {LAST} evaluations), {SEEDS}", fontsize=11)
     handles = [plt.Rectangle((0, 0), 1, 1, color="#999999", label="on the 500 test layouts (never trained on)"),
                Line2D([], [], marker="|", color="black", ls="", markersize=11, markeredgewidth=1.6, label="on the 500 layouts it trains on"),
                Line2D([], [], color="#555555", lw=0.8, ls=":", label="plain, test layouts")]
     if len(seeds) > 1:
         handles.append(Line2D([], [], marker="o", color="black", ls="", markersize=2.5, label="one seed, test layouts"))
-    legend_below(fig, handles, len(handles))
-    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    legend_below(fig, handles, 2)
+    fig.tight_layout(rect=(0, 0.08, 1, 1))
     save(fig, HERE / "final.png")
 
 
 def learning():
-    fig, axes = plt.subplots(len(LEARNERS), len(GROUPS), figsize=(15, 9), sharex=True, sharey=True)
-    handles = {}
+    fig, axes = plt.subplots(len(LEARNERS), len(GROUPS), figsize=(9.5, 7.6), sharex=True, sharey=True)
     for row, learner in zip(axes, LEARNERS):
         for ax, (group, methods) in zip(row, GROUPS.items()):
             for method, reward in methods:
                 d = of(curves, learner, method, reward)
-                if d.empty:
+                if d.empty:  # DQfD is not run on DQN
+                    ax.plot([], [], color=colour(method, reward), label=method)
                     continue
-                runs = d.pivot(index="step", columns="seed", values="joint")
-                (line,) = ax.plot(runs.index, runs.mean(axis=1), color=colour(method, reward), lw=1.8, label=label(method, reward))
-                if len(seeds) > 1:
-                    ax.fill_between(runs.index, runs.min(axis=1), runs.max(axis=1), color=colour(method, reward), alpha=0.15, lw=0)
-                handles[label(method, reward)] = line
+                runs = d.pivot(index="step", columns="seed", values="joint").mean(axis=1)
+                ax.plot(runs.index, runs, color=colour(method, reward), lw=1.8, label=method)
             steps_axis(ax)
             ax.set_ylim(-0.03, 1.03)
             if learner == LEARNERS[0]:
-                ax.set_title(group, fontsize=10)
+                ax.set_title(group.replace(", ", ",\n"), fontsize=10)
         row[0].set_ylabel(f"{learner}\njoint success")
-    for ax in axes[-1]:
+    for ax in axes[-1]:  # each column has its own methods, so its own legend under it
         ax.set_xlabel("training steps")
-    band = "" if len(seeds) == 1 else " (band: lowest to highest seed)"
-    fig.suptitle(f"RQ1: joint success on the validation layouts along training, {SEEDS}{band}", fontsize=11)
-    legend_below(fig, list(handles.values()), 6)
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+        ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.32), frameon=False, fontsize=9, handlelength=1.2)
+    fig.tight_layout()
     save(fig, HERE / "curves.png")
 
 

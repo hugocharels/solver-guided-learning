@@ -34,7 +34,7 @@ validation = curves.groupby(RUN).tail(5).groupby(RUN).joint.mean()
 
 
 def draw(score, bars, layouts: str, name: str):
-    fig, axes = plt.subplots(1, 3, figsize=(10, 0.6 + 0.5 * len(bars)), sharex=True, sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(8, 0.6 + 0.5 * len(bars)), sharex=True, sharey=True)
     for ax, learner in zip(axes, ("DQN", "VDN", "QMIX")):
         for y, (method, reward, _, c) in enumerate(bars):
             s = score[learner, method, reward]

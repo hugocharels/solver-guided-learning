@@ -17,7 +17,7 @@ A layout requires exactly one of the four. Each kind has 2,500 training layouts 
 
 [Level 6](../experiments/level-6.md) of LLE, 13x12 with four agents and three lasers, is a case study: one layout, so it measures how well that layout is learned, not generalization.
 
-**The test**, fixed on 29 December 2026 before any run had finished: on each kind, each of the four interventions against plain on the environment reward (the only plain run here), the learners together, paired by learner and seed (15 pairs), on joint success on the 500 evaluation layouts. One family of 16 comparisons, the rule of [RQ1](../setup/statistics.md): corrected p below 0.05 and a mean difference of at least 0.03. Per learner, the mean difference as a number. The kinds are not tested against one another.
+**The test**, fixed on 29 December 2026 before any run had finished: on each kind, each of the four interventions against plain on the environment reward (the only plain run here), the learners together, paired by learner and seed (15 pairs), on joint success on the 500 evaluation layouts. One family of 16 comparisons, the rule of [RQ1](../setup/statistics.md): corrected p below 0.05 and a mean difference of at least 0.03. Per learner, the mean difference as a number. The kinds are not tested against one another. The scripts are in [`results/rq4/`](../../results/rq4) and were written before any score was read: `import_table.py` takes whole seeds from the table of the earlier repository, `tests.py` makes the test, `plot.py` the figures. Until the five seeds are in, every comparison is "pending"; `summary.csv` already gives the means of the seeds that are in.
 
 ## Answer
 

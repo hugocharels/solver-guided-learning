@@ -12,6 +12,7 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | [`short-run-tuning/`](short-run-tuning) | [Tuning of the short runs](../docs/setup/tuning.md#tuning-of-the-short-runs) | `curves.csv.gz`, `ranking.csv` | `rank.py` | |
 | [`rq2-properties/`](rq2-properties) | [RQ2 on the layouts of RQ1](../docs/questions/rq2-where.md) | `per-layout.csv.gz` (each run of RQ1 on each validation layout, method names of the earlier repository), `per-layout-test.csv.gz` (RQ1 and RQ3, test layouts), `layout-properties-test.csv`, `models.csv`, `models-test.csv` | `scripts/rq2_analysis.py` of the earlier repository, `gain.py` | `effects.png` (test layouts), `gain.png` |
 | [`rq3/`](rq3) | [RQ3: composition](../docs/questions/rq3-composition.md) | `curves.csv`, `final-test.csv`, `summary.csv`, `tests.csv`, `start-values.csv` | `tests.py`, `plot.py`, `import_layout.py` | `final.png`, `per-layout.png` |
+| [`rq4/`](rq4) | [RQ4: scope](../docs/questions/rq4-scope.md) | none yet: `curves.csv`, `summary.csv` and `tests.csv` when the first whole seed is in | `import_table.py`, `tests.py`, `plot.py` | `final.png`, `scale.png`, then |
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
 | [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv`, `final-test.csv`, `outcomes.csv`, `summary.csv`, `measures.csv`, `baseline.csv`, `tests.csv` | `plot.py`, `measures.py`, `baseline.py`, `import_table.py`, `import_test.py` | `final.png`, `curves.png`, `fit-vs-generalization.png`, `equal-fit.png`, `fit-path.png`, `outcomes.png` |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz`, `tests.csv` | `tests.py`, `plot.py` | `gain.png`, `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
@@ -34,6 +35,8 @@ uv run python results/short-run-settings/summary.py
 uv run python results/short-run-tuning/rank.py
 uv run python results/rq3/tests.py
 uv run results/rq3/plot.py
+uv run python results/rq4/tests.py
+uv run results/rq4/plot.py
 ```
 
 The top of each `plot.py` says what the columns of its table are and what each figure shows. `common.py` holds what the plot scripts share: the colour of each method and learner, and how steps are written.

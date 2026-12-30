@@ -41,7 +41,7 @@ if __name__ == "__main__":
     solved = runs.groupby(["method", "layout"]).joint.mean().unstack("method")
     assert list(solved.index) == list(z.index) and len(z) == 500
     rng = np.random.default_rng(0)
-    fig, axes = plt.subplots(3, 3, figsize=(10.5, 7.2), sharey=True, sharex="col")
+    fig, axes = plt.subplots(3, 3, figsize=(7.4, 6.4), sharey=True, sharex="col")
     for row, (method, plain, name, reward) in zip(axes, ROWS):
         gain, c = solved[method] - solved[plain], colour(name)
         for ax, p in zip(row, PROPERTIES):

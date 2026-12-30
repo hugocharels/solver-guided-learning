@@ -52,42 +52,40 @@ def table(solved: pd.Series, reward: str) -> pd.DataFrame:
     return solved[reward].xs(last, level="step").unstack("layout").loc[METHODS, LAYOUTS]
 
 
-def heatmaps(axes, solved: pd.Series, name: str):
+def heatmaps(axes, solved: pd.Series, name: str, digits: int = 2):
     tables = [table(solved, ENVIRONMENT), table(solved, JOINT_ONLY)]
     tables.append(tables[1] - tables[0])
-    titles = [ENVIRONMENT, JOINT_ONLY, f"{JOINT_ONLY} minus {ENVIRONMENT}"]
+    titles = [ENVIRONMENT, JOINT_ONLY, "difference"]  # joint exit only minus environment reward
     for ax, t, title, difference in zip(axes, tables, titles, (False, False, True)):
-        image = ax.imshow(t.values, cmap="RdBu" if difference else "Blues", vmin=-1 if difference else 0, vmax=1, aspect="auto")
+        ax.imshow(t.values, cmap="RdBu" if difference else "Blues", vmin=-1 if difference else 0, vmax=1, aspect="auto")
         for (i, j), v in pd.DataFrame(t.values).stack().items():
-            text = f"{v:+.2f}" if difference else f"{v:.2f}"
-            ax.text(j, i, text.replace("0.", "."), ha="center", va="center", fontsize=6.5, color="white" if abs(v) > 0.6 else "black")
+            text = f"{v:+.{digits}f}" if difference else f"{v:.{digits}f}"
+            ax.text(j, i, text.replace("0.", "."), ha="center", va="center", fontsize=8, color="white" if abs(v) > 0.6 else "black")
         ax.set_title(f"{name}: {title}", fontsize=9)
-        ax.set_xticks(range(len(LAYOUTS)), LAYOUTS, rotation=40, ha="right", fontsize=7)
-        ax.set_yticks(range(len(METHODS)), METHODS if ax is axes[0] else [""] * len(METHODS), fontsize=8)
-        ax.figure.colorbar(image, ax=ax, fraction=0.046, pad=0.03)
+        ax.set_xticks(range(len(LAYOUTS)), LAYOUTS, rotation=40, ha="right", fontsize=8.5)
+        ax.set_yticks(range(len(METHODS)), METHODS if ax is axes[0] else [""] * len(METHODS), fontsize=9)
 
 
 def curves_figure(solved: pd.Series, name: str, path: Path):
     """One row of panels per group of methods and reward, one column per layout. The two baselines on the reward of
     the row are in every panel."""
     rows = [(group, methods, reward) for group, methods in (("reward terms", REWARD_TERMS), ("start state and data", OTHERS)) for reward in REWARDS]
-    fig, axes = plt.subplots(len(rows), len(LAYOUTS), figsize=(16, 9), sharex=True, sharey=True)
+    fig, axes = plt.subplots(len(rows), len(LAYOUTS), figsize=(11.5, 7), sharex=True, sharey=True)
     handles = {}
     for row, (group, methods, reward) in zip(axes, rows):
         for ax, layout in zip(row, LAYOUTS):
             for method in [*BASELINES, *methods]:
                 line = trailing(solved[reward, method, layout])
-                (h,) = ax.plot(line.index, line.values, color=colour(method), lw=1.5 if method in BASELINES else 1.8, label=method)
+                (h,) = ax.plot(line.index, line.values, color=colour(method), lw=2.6 if method in BASELINES else 1.4, label=method)
                 handles[method] = h
             steps_axis(ax)
             ax.set_ylim(-0.03, 1.03)
         row[0].set_ylabel(f"{group}\n{reward}", fontsize=8)
     for ax, layout in zip(axes[0], LAYOUTS):
         ax.set_title(layout, fontsize=10)
-    fig.suptitle(f"{name}: share of the seeds that solve the layout (greedy policy, every 1,000 steps, mean of the last 5 evaluations; {SEEDS})", fontsize=10)
-    fig.supxlabel("training steps", y=0.075)
-    legend_below(fig, [handles[m] for m in METHODS], 5)
-    fig.tight_layout(rect=(0, 0.08, 1, 1))
+    fig.supxlabel("training steps", y=0.11, fontsize=10)
+    legend_below(fig, [handles[m] for m in METHODS], 4)
+    fig.tight_layout(rect=(0, 0.12, 1, 1))
     save(fig, path)
 
 
@@ -117,10 +115,9 @@ fig.tight_layout()
 save(fig, HERE / "solved-mean.png")
 
 # solved.png
-fig, axes = plt.subplots(len(LEARNERS), 3, figsize=(15, 4.4 * len(LEARNERS)))
+fig, axes = plt.subplots(len(LEARNERS), 3, figsize=(9.6, 3.9 * len(LEARNERS)))
 for row, learner in zip(axes, LEARNERS):
-    heatmaps(row, by_learner[learner], learner)
-fig.suptitle(f"Layout solved at the last evaluation ({last:,} steps): share of the seeds, per learner ({SEEDS})", fontsize=10, y=1.0)
+    heatmaps(row, by_learner[learner], learner, digits=1)  # shares of ten seeds
 fig.tight_layout()
 save(fig, HERE / "solved.png")
 
