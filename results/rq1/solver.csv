@@ -1,0 +1,5 @@
+method,reward,against,against_reward,diff,diff_low,diff_high,above,pairs,DQN,VDN,QMIX
+crossings potential,environment reward,cooperation bonus,environment reward,0.014320,-0.009014,0.035827,20,30,0.031200,0.009800,0.001960
+crossings potential,joint exit only,cooperation bonus,joint exit only,0.140893,0.110759,0.183921,30,30,0.157600,0.139200,0.125880
+crossings potential,joint exit only,cooperation bonus,environment reward,0.071347,0.054626,0.087973,28,30,0.041120,0.088360,0.084560
+reverse curriculum,environment reward,cooperation bonus,environment reward,0.065947,0.046840,0.086135,26,30,0.072560,0.092840,0.032440

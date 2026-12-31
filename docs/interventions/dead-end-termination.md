@@ -18,7 +18,7 @@ The dead ends ([the solver](../problem/solver.md)).
 
 ## Why it was made
 
-After a dead end, the rest of the episode can teach nothing about joint success, and those steps fill the replay memory. It is an optimization more than a way to teach: it does not tell the learner what to do, it stops spending training steps on an episode that can no longer succeed.
+After a dead end, the rest of the episode can teach nothing about joint success, and those steps fill the replay memory. Termination changes two things at once: it stops spending training steps on an episode that can no longer succeed, and it takes back the pay of the step that makes success impossible, so it also changes the reward.
 
 ## Why the cut step pays nothing
 

@@ -1,0 +1,54 @@
+method,reward,learner,joint,fit_joint
+DQfD,environment reward,QMIX,0.015200,0.000440
+DQfD,environment reward,VDN,0.007240,0.000080
+PBRS,environment reward,DQN,0.014880,0.008000
+PBRS,environment reward,QMIX,0.002880,0.008080
+PBRS,environment reward,VDN,0.005200,0.009240
+PBRS,joint exit only,DQN,0.071600,0.176840
+PBRS,joint exit only,QMIX,0.092000,0.159960
+PBRS,joint exit only,VDN,0.002520,0.009720
+T* shaping,environment reward,DQN,0.012720,0.000480
+T* shaping,environment reward,QMIX,0.007960,-0.004440
+T* shaping,environment reward,VDN,0.020760,0.009280
+T* shaping,joint exit only,DQN,0.025120,0.012120
+T* shaping,joint exit only,QMIX,0.004440,-0.001800
+T* shaping,joint exit only,VDN,0.008120,0.006000
+cooperation bonus,environment reward,DQN,0.013880,0.009600
+cooperation bonus,environment reward,QMIX,0.030520,0.027680
+cooperation bonus,environment reward,VDN,0.006400,0.018600
+cooperation bonus,joint exit only,DQN,0.010160,0.010120
+cooperation bonus,joint exit only,QMIX,0.012720,0.020520
+cooperation bonus,joint exit only,VDN,-0.000920,-0.002920
+crossings potential,environment reward,DQN,0.009680,0.011840
+crossings potential,environment reward,QMIX,0.033080,0.021480
+crossings potential,environment reward,VDN,0.034040,0.036720
+crossings potential,joint exit only,DQN,-0.000520,0.000240
+crossings potential,joint exit only,QMIX,0.005920,0.008320
+crossings potential,joint exit only,VDN,0.010960,0.007800
+demonstration replay,environment reward,DQN,0.009880,0.004880
+demonstration replay,environment reward,QMIX,0.008280,0.003080
+demonstration replay,environment reward,VDN,0.035440,0.060240
+imitation only,environment reward,DQN,-0.001520,-0.000280
+imitation only,environment reward,QMIX,0.008600,0.007640
+imitation only,environment reward,VDN,-0.000280,-0.003400
+jump-start,environment reward,DQN,0.014840,0.018680
+jump-start,environment reward,QMIX,0.006320,0.014800
+jump-start,environment reward,VDN,0.036080,0.042720
+plain,environment reward,DQN,0.024080,0.023080
+plain,environment reward,QMIX,0.083400,0.127280
+plain,environment reward,VDN,0.053480,0.067920
+plain,joint exit only,DQN,0.008440,0.016280
+plain,joint exit only,QMIX,0.020240,0.042240
+plain,joint exit only,VDN,0.037240,0.057280
+"plain, dead-end termination",environment reward,DQN,0.024880,0.013640
+"plain, dead-end termination",environment reward,QMIX,0.019480,0.010480
+"plain, dead-end termination",environment reward,VDN,0.050680,0.058360
+reverse curriculum,environment reward,DQN,0.002080,0.001680
+reverse curriculum,environment reward,QMIX,0.000520,0.000720
+reverse curriculum,environment reward,VDN,0.022160,0.013080
+step penalty,environment reward,DQN,0.023040,0.020360
+step penalty,environment reward,QMIX,0.064960,0.091480
+step penalty,environment reward,VDN,0.040840,0.039800
+step penalty,joint exit only,DQN,0.019160,0.010240
+step penalty,joint exit only,QMIX,0.024400,0.018720
+step penalty,joint exit only,VDN,0.030880,0.021040

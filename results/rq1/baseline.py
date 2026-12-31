@@ -2,7 +2,8 @@
 # requires-python = ">=3.11"
 # dependencies = ["pandas", "matplotlib", "numpy", "scipy"]
 # ///
-"""Two more readings of RQ1, made after its tests: every method against one baseline, and the gap between fit and generalization.
+"""More readings of RQ1, made after its tests: every method against one baseline, the gap between fit and generalization, methods with
+the solver against the cooperation bonus, which uses none, and what is still rising at the end.
 
     uv run results/rq1/baseline.py
 
@@ -12,6 +13,10 @@ baseline.csv      one row per method and reward, test layouts, ten seeds, the pa
                   learner. `gap`: fit minus joint success on the test layouts. `p_seeds`: the comparison of tests.csv made
                   again on the seeds, one value per seed (the mean of its learners), exact sign flips, Holm over the same 16.
                   No verdict is drawn from the first two.
+solver.csv        one method minus another on the test layouts, paired by learner and seed, with 95% bootstrap intervals; `above`: pairs in
+                  which the first is higher. The cooperation bonus on the environment reward is the best method without a solver.
+still-rising.csv  mean of the last five evaluations minus the mean of the five before (250,000 steps earlier), for the validation
+                  layouts (`joint`) and the training layouts (`fit_joint`), mean of the ten seeds.
 fit-path.png      joint success on the validation layouts against joint success on the training layouts, along training.
 """
 import itertools
@@ -56,6 +61,22 @@ for r, p in zip(tested, holm([r["p_seeds"] for r in tested])):
     r["p_seeds"] = p
 table = pd.DataFrame(rows).sort_values("diff", ascending=False)
 table.to_csv(HERE / "baseline.csv", index=False, float_format="%.6f", lineterminator="\n")
+
+BONUS, CROSSINGS = "cooperation bonus", "crossings potential"
+assert test[BONUS, ENVIRONMENT].mean() == max(test[m, r].mean() for m, r in ((BONUS, ENVIRONMENT), (BONUS, JOINT_ONLY), ("PBRS", ENVIRONMENT), ("PBRS", JOINT_ONLY)))
+pairs = []
+for a, b in [((CROSSINGS, ENVIRONMENT), (BONUS, ENVIRONMENT)), ((CROSSINGS, JOINT_ONLY), (BONUS, JOINT_ONLY)),
+             ((CROSSINGS, JOINT_ONLY), (BONUS, ENVIRONMENT)), (("reverse curriculum", ENVIRONMENT), (BONUS, ENVIRONMENT))]:  # fmt: skip
+    d = test[a] - test[b]
+    assert len(d) == 30 and d.notna().all()
+    mean, low, high = bootstrap_mean(d.to_numpy())
+    pairs.append(dict(method=a[0], reward=a[1], against=b[0], against_reward=b[1], diff=mean, diff_low=low, diff_high=high, above=int((d > 0).sum()), pairs=len(d)) | {x: d[x].mean() for x in LEARNERS})
+pd.DataFrame(pairs).to_csv(HERE / "solver.csv", index=False, float_format="%.6f", lineterminator="\n")
+
+scores, by = ["joint", "fit_joint"], ["method", "reward", "learner"]
+last = curves.groupby(RUN).tail(5).groupby(by)[scores].mean()
+before = curves.groupby(RUN).tail(10).groupby(RUN).head(5).groupby(by)[scores].mean()
+(last - before).reset_index().to_csv(HERE / "still-rising.csv", index=False, float_format="%.6f", lineterminator="\n")
 
 SHOWN = [("plain", ENVIRONMENT), ("T* shaping", ENVIRONMENT), ("crossings potential", ENVIRONMENT), ("crossings potential", JOINT_ONLY), ("cooperation bonus", ENVIRONMENT),
          ("step penalty", ENVIRONMENT), ("PBRS", ENVIRONMENT), ("jump-start", ENVIRONMENT), ("reverse curriculum", ENVIRONMENT)]  # fmt: skip

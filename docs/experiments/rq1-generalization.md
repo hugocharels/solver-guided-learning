@@ -107,6 +107,16 @@ Made on 29 December 2026, after the tests, so described and not tested ([`baseli
 - **The gap.** Joint success on the training layouts minus the test layouts: plain 0.29, jump-start 0.24 (it fits less, 0.80), reverse curriculum 0.28, crossings potential on joint exit only 0.30, T* shaping and PBRS 0.38, imitation only 0.80.
 - **One value per seed.** The three learners of a seed share their layouts. With the mean of the learners as one value per seed, 15 of the 16 verdicts are the same; dead-end termination becomes better (corrected p 0.03), its gain being all on QMIX. The article keeps the verdict of the test fixed before the results.
 
+- **Still rising.** Between the last five evaluations and the five before (250,000 steps), plain on the environment reward still gains 0.02 on DQN, 0.05 on VDN and 0.08 on QMIX on the validation layouts; the crossings potential on joint exit only 0.01 or less, the reverse curriculum 0.02 or less ([`still-rising.csv`](../../results/rq1/still-rising.csv)). So the tested claim is "more unseen layouts solved after 2,000,000 steps", not "generalizes better".
+- **With the solver against without** ([`solver.csv`](../../results/rq1/solver.csv), comparisons chosen after the results). The best method without a solver is the cooperation bonus on the environment reward (0.56).
+
+| With the solver | Without | Difference (95% interval) | Pairs above |
+| --- | --- | --- | --- |
+| crossings potential | cooperation bonus | +0.01 (-0.01 to +0.04) | 20 of 30 |
+| crossings potential, joint exit only | cooperation bonus, joint exit only | +0.14 (+0.11 to +0.18) | 30 of 30 |
+| crossings potential, joint exit only | cooperation bonus | +0.07 (+0.05 to +0.09) | 28 of 30 |
+| reverse curriculum | cooperation bonus | +0.07 (+0.05 to +0.09) | 26 of 30 |
+
 ![Along training: training layouts against validation layouts](../../results/rq1/fit-path.png)
 
 Above the line of plain, a method generalizes better for the same number of training layouts solved: the reverse curriculum and jump-start, on the three learners.

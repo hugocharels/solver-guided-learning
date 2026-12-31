@@ -30,6 +30,8 @@ Otherwise the result is "not separated", which does not mean "equal".
 
 [RQ4](../questions/rq4-scope.md) uses it too: four interventions on four kinds of cooperation, 16 comparisons of 15 pairs, all against plain on the environment reward.
 
+The [longer runs of RQ1](../questions/rq1-effect.md) use it on seeds 3 to 9: three interventions against plain on the environment reward after 6,000,000 steps, on the validation layouts, 3 comparisons of 21 pairs. It was fixed on 31 December 2026, after seed 0 had been read and before any run of seeds 3 to 9; seeds 0 to 2 are described.
+
 ## When a test is made
 
 Only when all seeds of both methods are finished, so that reading figures seed by seed does not make any test easier. Until then a comparison is "pending".

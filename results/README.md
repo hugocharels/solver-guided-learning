@@ -15,6 +15,7 @@ One folder per experiment. Each holds the tables of its runs, the scripts that c
 | [`rq4/`](rq4) | [RQ4: scope](../docs/questions/rq4-scope.md) | none yet: `curves.csv`, `summary.csv` and `tests.csv` when the first whole seed is in | `import_table.py`, `tests.py`, `plot.py` | `final.png`, `scale.png`, then |
 | [`level-6/`](level-6) | [Level 6](../docs/experiments/level-6.md) | `curves.csv` | `plot.py` | `mean-joint.png`, `mean-exit.png` |
 | [`rq1/`](rq1) | [RQ1: generalization](../docs/experiments/rq1-generalization.md) | `curves.csv`, `final-test.csv`, `outcomes.csv`, `summary.csv`, `measures.csv`, `baseline.csv`, `tests.csv` | `plot.py`, `measures.py`, `baseline.py`, `import_table.py`, `import_test.py` | `final.png`, `curves.png`, `fit-vs-generalization.png`, `equal-fit.png`, `fit-path.png`, `outcomes.png` |
+| [`rq1-longer/`](rq1-longer) | [RQ1, three times longer](../docs/questions/rq1-effect.md) | none yet: `curves.csv`, `summary.csv` and `tests.csv` when the runs are in | `import_table.py`, `tests.py` | |
 | [`rq2-short-runs/`](rq2-short-runs) | [RQ2: short runs on one layout](../docs/experiments/rq2-short-runs.md) | `curves.csv.gz`, `tests.csv` | `tests.py`, `plot.py` | `gain.png`, `solved-mean.png`, `solved.png`, `curves-mean.png`, `curves-<learner>.png` |
 | [`rq2-generated-layouts/`](rq2-generated-layouts) | [RQ2: the 60 generated layouts](../docs/experiments/rq2-short-runs.md#the-60-generated-layouts) | `speed.csv` (share of the run solved per learner, method, reward and layout, method names of the earlier repository), `layouts.csv` (the properties), `properties.csv` (the models), `length.csv` | `scripts/figures.py rq2gen` and `scripts/rq2_speed.py` of the earlier repository | `properties.png`, `speed.png` |
 
@@ -27,6 +28,7 @@ uv run results/dead-end-study/plot.py
 uv run results/level-6/plot.py
 uv run results/rq1/plot.py
 uv run results/rq1/baseline.py
+uv run python results/rq1-longer/tests.py
 uv run python results/rq2-short-runs/tests.py
 uv run results/rq2-short-runs/plot.py
 uv run python results/dead-end-study/tests.py
