@@ -40,7 +40,7 @@ def legend_below(fig, handles, columns: int):
     fig.legend(handles=handles, loc="lower center", ncol=columns, frameon=False)
 
 
-def save(fig, path):
-    fig.savefig(path, dpi=150, bbox_inches="tight")
+def save(fig, path, dpi: int = 150):
+    fig.savefig(path, dpi=dpi, bbox_inches="tight")
     plt.close(fig)
     print("written", path)

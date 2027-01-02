@@ -618,8 +618,8 @@ _On which reward._ The crossings potential, the step penalty and the cooperation
 _On which layouts._ The largest gains are on late help and crossed exit, two of the layouts that the plain learner solves least: demonstration replay adds 0.59 to 0.75 of the run there. On hazard almost nothing helps: only jump-start and the reverse curriculum are better, on the environment reward, by 0.13 and 0.16. The two comparisons that are worse are both PBRS on hazard, by 0.11 on the environment reward and 0.30 on joint exit only.
 
 #figure(
-  pad(x: -1.4cm, image("/results/rq2-short-runs/gain.png", width: 100%)),
-  caption: [RQ2, hand-written layouts, DQN, VDN and QMIX together, ten seeds: the share of the run during which the layout is solved, method minus the plain learner on the same reward. Rows are methods, columns layouts, with the plain learner's own share in brackets. Bold with a star: better or worse than the plain learner by the rule of @sec-setup-stats; grey: not separated.],
+  image("/results/rq2-short-runs/gain.png", width: 100%),
+  caption: [RQ2, hand-written layouts, DQN, VDN and QMIX together, ten seeds: the share of the run during which the layout is solved, method minus the plain learner on the same reward (blue: more, red: less). Rows are methods, columns layouts; the first row of each part is the plain learner's own share. Bold with a star: better or worse than the plain learner by the rule of @sec-setup-stats; grey: not separated.],
 ) <fig-rq2-gain>
 
 *Learning one generated layout.* On the 60 generated layouts, each trained on alone with two seeds, one property counts more than the others: the length of the solver's shortest solution (@tab-rq2-length). The plain learner on the environment reward solves its layout during 0.48 of the run when the solution has at most 5 steps, and during 0.03 when it has 12 or more. The interventions fall into two groups. #Ts shaping, jump-start, the reverse curriculum and demonstration replay still solve the long layouts during 0.24 to 0.54 of the run on the environment reward, and 0.39 to 0.56 on joint exit only. The crossings potential, the cooperation bonus, the step penalty, PBRS and dead-end termination fall with the plain learner, to 0.04 or less on both rewards.
@@ -1275,10 +1275,12 @@ Over the 30 pairs of layout and learner and the ten seeds, the layout is solved 
 
 *Results.* The models were built on the validation layouts and are reported on the test layouts, with the ten seeds of RQ1 (@fig-rq2-effects). Of the 376 products of a method with a property, 67 have an interval that leaves 0 on the test layouts, and 43 on the validation layouts; about 19 would by chance if no property mattered. Of these 43, 33 leave 0 on the same side on the test layouts, and none on the other side. Two effects hold on the three learners on both sets of layouts: on the environment reward, PBRS gains more on layouts with a long way to the beam and on layouts with a long delay. On joint exit only, the crossings potential, the cooperation bonus, the step penalty and PBRS gain less on layouts with a long solution, on the three learners; on the validation layouts the first three did on VDN and QMIX only. The plain learner on this reward solves few layouts on DQN and QMIX, so the models say little for these two. #later[To fit on the training layouts.]
 
+#page(margin: 1.3cm)[
 #figure(
-  image("/results/rq2-properties/effects.png", width: 92%),
-  caption: [RQ2 on the test layouts, ten seeds of RQ1: how the gain of each method over the plain learner on the same reward changes with each property of the layout. One panel per property, one mark per learner, with its 95% bootstrap interval over seeds and layouts. The row "demonstrations" is demonstration replay.],
+  image("/results/rq2-properties/effects.png", width: 100%),
+  caption: [RQ2 on the test layouts, ten seeds of RQ1: how much the gain of each method over the plain learner on the same reward changes, in log-odds, when a property of the layout is one standard deviation higher, the others fixed. One panel per property, one mark per learner, with its 95% bootstrap interval over seeds and layouts. Not tested. Hollow: the method or the plain learner solves under 10% or over 90% of the layouts, so the mark says little, and its interval may leave the panel.],
 ) <fig-rq2-effects>
+]
 
 *The 60 generated layouts.* On the generated layouts the gain of an intervention on a layout is its share of the run solved (@sec-setup-rq2) minus that of the plain learner on the same reward, the mean of the two seeds. For each intervention, reward and learner, and for the mean of the three learners, we fit the linear model for which the layouts were chosen: the gain against the ranks of the eight properties, standardized. A coefficient is the change of the gain when a property is one standard deviation higher, the others fixed, with its 95% interval. The coefficients are not tested. To say how many intervals would leave 0 by chance, the properties are dealt again at random among the layouts, 2,000 times, and the intervals are counted each time.
 
@@ -1286,7 +1288,7 @@ The linear models agree with @tab-rq2-length (@fig-rq2-generated). For #Ts shapi
 
 #figure(
   image("/results/rq2-generated-layouts/properties.png", width: 100%),
-  caption: [RQ2, the 60 generated layouts, mean of the learners: how the gain of each method over the plain learner on the same reward changes when a property of the layout is one standard deviation higher, the others fixed. The first row is the share of the run solved by the plain learner itself. Bold: the 95% interval leaves 0. Not tested. The share of the run solved by each learner alone is in @fig-app-rq2-generated.],
+  caption: [RQ2, the 60 generated layouts, mean of the learners: how the gain of each method over the plain learner on the same reward changes when a property of the layout is one standard deviation higher, the others fixed. Blue: more, red: less. The first row of each part is the share of the run solved by the plain learner itself. Bold: the 95% interval leaves 0. "Random": in random play. Not tested. The share of the run solved by each learner alone is in @fig-app-rq2-generated.],
 ) <fig-rq2-generated>
 
 = RQ3: one intervention per layout <app-per-layout>
@@ -1361,7 +1363,7 @@ The figures of the short runs in @sec-results-rq2 take DQN, VDN and QMIX togethe
 #page(margin: 1.3cm)[
 #figure(
   image("/results/rq2-short-runs/curves-mean.png", width: 100%),
-  caption: [RQ2, hand-written layouts: learning curves, mean of DQN, VDN and QMIX, ten seeds: share of the seeds that solve the training layout, every 1,000 steps, each point the mean of five evaluations. One column per layout. Rows one and two: the reward terms, on the environment reward and on joint exit only; rows three and four: the start-state interventions and demonstration replay, on the environment reward and on joint exit only. The two thick lines of a panel are the plain learner (grey) and the plain learner with dead-end termination (green) on the reward of that row.],
+  caption: [RQ2, hand-written layouts: learning curves, mean of DQN, VDN and QMIX, ten seeds: share of the seeds that solve the training layout, every 1,000 steps, each point the mean of five evaluations. One row per layout. Left, the reward terms; right, the start-state interventions and demonstration replay; each on the environment reward and on joint exit only. The two thick lines of a panel are the plain learner (grey) and the plain learner with dead-end termination (green) on the reward of that column.],
 ) <fig-rq2-curves>
 ]
 
@@ -1396,7 +1398,7 @@ The figures of the short runs in @sec-results-rq2 take DQN, VDN and QMIX togethe
   #for learner in ("DQN", "VDN", "QMIX") [
     #figure(
       image("/results/rq2-short-runs/curves-" + learner + ".png", width: 100%),
-      caption: [RQ2, hand-written layouts: learning curves of #learner. Share of the ten seeds that solve the training layout, every 1,000 steps, each point the mean of five evaluations. One column per layout; rows one and two are the reward terms, rows three and four the start-state interventions and demonstration replay, each on the environment reward and then on joint exit only; the thick lines are the plain learner (grey) and the plain learner with dead-end termination (green).],
+      caption: [RQ2, hand-written layouts: learning curves of #learner. Share of the ten seeds that solve the training layout, every 1,000 steps, each point the mean of five evaluations. One row per layout; left, the reward terms, right, the start-state interventions and demonstration replay, each on the environment reward and on joint exit only; the thick lines are the plain learner (grey) and the plain learner with dead-end termination (green).],
     )
   ]
 ]
